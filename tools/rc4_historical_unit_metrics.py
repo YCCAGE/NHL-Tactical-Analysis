@@ -76,7 +76,7 @@ for g in games:
   for kind in ('F','D'):
    assert abs(sum(v[0] for k,v in metrics.items() if k[:2]==(team,kind))-matched[i])<1e-7
    assert abs(sum(v[1] for k,v in metrics.items() if k[:2]==(team,kind))-matched[1-i])<1e-7
- out.append({'id':gid,'status':'DERIVED','units':[{'team':k[0],'kind':k[1],'players':k[2],'toi_seconds':v,'xgf':round(metrics[k][0],5),'xga':round(metrics[k][1],5)} for k,v in toi.items() if v>=60],'eligible':eligible,'linked':linked,'ambiguous':ambiguous,'conservation':'PASS','units_with_events':len(metrics),'toi_units':len(toi),'clock_assumption':'cumulative game seconds; requires independent event match','xg_coverage':[round(matched[i]/total[i],4) if total[i] else None for i in range(2)]})
+ out.append({'id':gid,'status':'DERIVED','units':[{'team':k[0],'team_abbrev':g['home'] if k[0]==teams[0] else g['away'],'kind':k[1],'players':k[2],'toi_seconds':v,'xgf':round(metrics[k][0],5),'xga':round(metrics[k][1],5)} for k,v in toi.items()],'eligible':eligible,'linked':linked,'ambiguous':ambiguous,'conservation':'PASS','units_with_events':len(metrics),'toi_units':len(toi),'clock_assumption':'cumulative game seconds; requires independent event match','xg_coverage':[round(matched[i]/total[i],4) if total[i] else None for i in range(2)]})
 report={'games':out,'source':'MoneyPuck.com and NHL','scope':'coverage and conservation test only; no raw xG redistribution'}
 Path('historical-unit-metrics.json').write_text(json.dumps(report))
 print('RC4_HIST_METRICS '+json.dumps({'games':[{k:v for k,v in g.items() if k!='units'} for g in out],'unit_rows':sum(len(g.get('units',[])) for g in out)}))
