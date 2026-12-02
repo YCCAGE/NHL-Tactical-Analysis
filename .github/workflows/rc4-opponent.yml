@@ -1,0 +1,17 @@
+name: RC4 opponent strength test
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  opponent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_opponent.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: opponent-report
+          path: opponent.json
+          retention-days: 7
