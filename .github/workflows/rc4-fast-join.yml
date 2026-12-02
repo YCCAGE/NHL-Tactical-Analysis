@@ -1,0 +1,16 @@
+name: RC4 fast indexed join test
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'tools/rc4_fast_join.py'
+      - '.github/workflows/rc4-fast-join.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_fast_join.py
