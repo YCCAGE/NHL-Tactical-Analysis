@@ -4,8 +4,12 @@ exec(Path('tools/rc4_historical_cutoff.py').read_text().split('b=get(')[0])
 teams=sorted({g[k] for g in fixtures for k in ('home','away')})
 seqs={t:sorted((i for i,g in history.items() if t in (g['home'],g['away'])),key=lambda i:history[i]['start'])[-10:] for t in teams}
 def fetch(i):
- b=json.loads(get(f'https://api-web.nhle.com/v1/gamecenter/{i}/landing'))
- return i,b.get('summary',{}).get('teamGameStats',[])
+ b=json.loads(get(f'https://api-web.nhle.com/v1/gamecenter/{i}/boxscore'))
+ h,a=b['homeTeam'],b['awayTeam']
+ if all('powerPlayConversion' in t for t in (h,a)):
+  return i,[{'category':'powerPlay','homeValue':h['powerPlayConversion'],'awayValue':a['powerPlayConversion']}]
+ b=json.loads(get(f'https://api-web.nhle.com/v1/gamecenter/{i}/right-rail'))
+ return i,b.get('teamGameStats',b.get('summary',{}).get('teamGameStats',[]))
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
  data=dict(pool.map(fetch,sorted(set(sum(seqs.values(),[])))))
 def parse(s):
