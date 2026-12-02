@@ -12,11 +12,11 @@ for s in p.scripts:
  except (ValueError,AttributeError):pass
 assert data is not None
 schedule=json.loads(get('https://api-web.nhle.com/v1/schedule/'+date))
-games=[g for day in schedule['gameWeek'] for g in day['games']]
+games=[dict(g, schedule_date=day['date']) for day in schedule['gameWeek'] for g in day['games']]
 rows=[];issues=[];teamlinks=set()
 for d in data:
  h=d.get('homeTeamAbbreviation');a=d.get('awayTeamAbbreviation')
- candidates=[g for g in games if g['homeTeam']['abbrev']==h and g['awayTeam']['abbrev']==a and g['gameDate']==date]
+ candidates=[g for g in games if g['homeTeam']['abbrev']==h and g['awayTeam']['abbrev']==a and g['schedule_date']==date]
  if len(candidates)!=1:issues.append({'pair':[a,h],'reason':'fixture match not unique'});continue
  g=candidates[0];start=datetime.datetime.fromisoformat(g['startTimeUTC'].replace('Z','+00:00'))
  for side in ('home','away'):
@@ -32,6 +32,17 @@ for d in data:
   rows.append({'game_id':g['id'],'team':d.get(side+'TeamAbbreviation'),'name':name,'provider_id':d.get(side+'GoalieId'),'status_raw':status,'state':state,'published':stamp,'source':d.get(side+'NewsSourceUrl')})
   slug=d.get(side+'TeamSlug')
   if slug:teamlinks.add(slug)
+import unicodedata
+def norm(s):return ''.join(c for c in unicodedata.normalize('NFKD',s or '').casefold() if c.isascii() and c.isalnum())
+rosters={}
+for row in rows:
+ team=row['team']
+ if team not in rosters:
+  try:rosters[team]=json.loads(get('https://api-web.nhle.com/v1/roster/'+team+'/current'))['goalies']
+  except Exception as e:rosters[team]=None
+ candidates=[p['id'] for p in (rosters[team] or []) if norm(p['firstName']['default']+' '+p['lastName']['default'])==norm(row['name']) and row['name']]
+ row['nhl_id']=candidates[0] if len(candidates)==1 else None
+ row['identity_state']='VERIFIED_ROSTER_NAME' if len(candidates)==1 else 'RETRY_REQUIRED'
 schemas={}
 for slug in sorted(teamlinks)[:4]:
  try:schemas[slug]=inspect('https://www.dailyfaceoff.com/teams/'+slug+'/line-combinations')
