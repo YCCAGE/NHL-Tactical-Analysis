@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'tools/rc4_integrated_test.py'
+      - 'tools/rc4_quality_audit.py'
       - '.github/workflows/rc4-integrated-test.yml'
   workflow_dispatch:
 permissions:
@@ -18,9 +19,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/rc4_integrated_test.py
+      - run: python3 tools/rc4_quality_audit.py
+        if: always()
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: integrated-test
-          path: integrated-test.json
+          path: |
+            integrated-test.json
+            quality-audit.json
           retention-days: 7
