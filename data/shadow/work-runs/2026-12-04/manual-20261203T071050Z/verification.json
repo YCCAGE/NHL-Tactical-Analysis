@@ -1,0 +1,133 @@
+{
+  "run_id": "manual-20261203T071050Z",
+  "verification": "PASS",
+  "run_status": "PARTIAL_EVIDENCE",
+  "start_utc": "2026-12-03T07:10:50Z",
+  "verified_utc": "2026-12-03T07:27:08.169Z",
+  "elapsed_seconds_through_independent_full_readback": 978,
+  "elapsed_seconds_through_sealed_r2_commit": 875,
+  "final_rank_commit_utc": "2026-12-03T07:25:25Z",
+  "final_rank_commit": "86762fb715ef070064f8aaa7bc29f015dfa50fab",
+  "readback_commit": "0932cce0dc81af5dd71426025f91014d8e331f4e",
+  "files_read": [
+    {
+      "name": "manifest.json",
+      "blob": "1fb23141ad6fabb16a2a83f1156710e196692809"
+    },
+    {
+      "name": "01-FLA-TOR_NJD-OTT.json",
+      "blob": "cfdcb69e3bf593047bc22d6da2a19a6eedb7ea21"
+    },
+    {
+      "name": "02-COL-DET_SJS-NYR.json",
+      "blob": "f7f307ec801d246e346cb592607b66e9cc8b7e9b"
+    },
+    {
+      "name": "03-CBJ-CAR_NYI-PHI.json",
+      "blob": "d5d7e738de40db4448f74681a8f4063ef949da5f"
+    },
+    {
+      "name": "04-CHI-NSH_BUF-CGY.json",
+      "blob": "c2dad492e257dcb808d2b6b366615d9b85a95c2d"
+    },
+    {
+      "name": "05-WSH-EDM_DAL-SEA.json",
+      "blob": "048b6df82e39a8c1e719013700ca022d71d75a5d"
+    },
+    {
+      "name": "06-UTA-VGK_MIN-LAK.json",
+      "blob": "1b4eb46014dd7d83bbb6a5ce6796905e452e2e5a"
+    },
+    {
+      "name": "ranked-predictions.json",
+      "blob": "62e16f3e8760bcd7ca74a671e014258454c91598"
+    },
+    {
+      "name": "ranked-predictions-r2.json",
+      "blob": "438c9ce1d9a32c80d162eb58beb36d95fe516a68"
+    },
+    {
+      "name": "NHL_RC4_2026-12-04_KST.md",
+      "blob": "851ed70541f8b91f2455d3674f75897187ba7541"
+    }
+  ],
+  "checks": {
+    "unique_official_game_ids": 12,
+    "cards_with_two_team_paths_and_draw_and_challenge": 12,
+    "market_rank_side_consistency": 12,
+    "main": 3,
+    "excluded_started": 0,
+    "frozen_before_deadline": true,
+    "raw_hash_match": true,
+    "official_FUT_or_PRE_collection_and_independent_schedule_matched": 12,
+    "per_game_exact_raw_NHL_state": null
+  },
+  "checkpoints": [
+    {
+      "name": "01-FLA-TOR_NJD-OTT.json",
+      "sha": "47797e2379fc01751570c6898abe076e4d83a6d5",
+      "blob": "cfdcb69e3bf593047bc22d6da2a19a6eedb7ea21",
+      "ids": [
+        2026020448,
+        2026020449
+      ],
+      "github_commit_utc": "2026-12-03T07:17:36Z",
+      "readback_utc": "2026-12-03T07:24:34.203Z"
+    },
+    {
+      "name": "02-COL-DET_SJS-NYR.json",
+      "sha": "0bba4dcaeb4d64a592c9b965cc8538564c9108b8",
+      "blob": "f7f307ec801d246e346cb592607b66e9cc8b7e9b",
+      "ids": [
+        2026020450,
+        2026020451
+      ],
+      "github_commit_utc": "2026-12-03T07:18:27Z",
+      "readback_utc": "2026-12-03T07:24:34.305Z"
+    },
+    {
+      "name": "03-CBJ-CAR_NYI-PHI.json",
+      "sha": "64d6ec93172a9d6e133aabe659c88f4fa207aac4",
+      "blob": "d5d7e738de40db4448f74681a8f4063ef949da5f",
+      "ids": [
+        2026020453,
+        2026020452
+      ],
+      "github_commit_utc": "2026-12-03T07:19:19Z",
+      "readback_utc": "2026-12-03T07:24:34.171Z"
+    },
+    {
+      "name": "04-CHI-NSH_BUF-CGY.json",
+      "sha": "11e21f4030a48a6dda3243959b418fc641e55cab",
+      "blob": "c2dad492e257dcb808d2b6b366615d9b85a95c2d",
+      "ids": [
+        2026020454,
+        2026020455
+      ],
+      "github_commit_utc": "2026-12-03T07:20:21Z",
+      "readback_utc": "2026-12-03T07:24:34.158Z"
+    },
+    {
+      "name": "05-WSH-EDM_DAL-SEA.json",
+      "sha": "8c55180397c23d4d478b6fe82799561253549650",
+      "blob": "048b6df82e39a8c1e719013700ca022d71d75a5d",
+      "ids": [
+        2026020456,
+        2026020457
+      ],
+      "github_commit_utc": "2026-12-03T07:21:26Z",
+      "readback_utc": "2026-12-03T07:24:34.198Z"
+    },
+    {
+      "name": "06-UTA-VGK_MIN-LAK.json",
+      "sha": "d73db66fcdf1edcd3b1154baaaac188822948f0c",
+      "blob": "1b4eb46014dd7d83bbb6a5ce6796905e452e2e5a",
+      "ids": [
+        2026020458,
+        2026020459
+      ],
+      "github_commit_utc": "2026-12-03T07:22:39Z",
+      "readback_utc": "2026-12-03T07:24:34.372Z"
+    }
+  ]
+}
