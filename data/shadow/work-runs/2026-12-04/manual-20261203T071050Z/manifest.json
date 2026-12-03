@@ -1,0 +1,108 @@
+{
+  "run_id": "manual-20261203T071050Z",
+  "target_kst": "2026-12-04",
+  "mode": "MANUAL_SHADOW",
+  "state": "RUNNING",
+  "start_utc": "2026-12-03T07:10:50Z",
+  "source_revision": "286d94bd9cbbfe6a76efe63925f758fd0ae37da3",
+  "snapshot": {
+    "bytes": 525542,
+    "path": "data/snapshots/slates/2026-12-03/d4ef63ddeb5bbf773c976ae1ce3df93c04b0febfaca7ff874a7c00a30fb0360c.json",
+    "sha256": "d4ef63ddeb5bbf773c976ae1ce3df93c04b0febfaca7ff874a7c00a30fb0360c",
+    "slate_et": "2026-12-03",
+    "source_run": 47054706942,
+    "state": "INTEGRATED_TEST_ONLY"
+  },
+  "mode_reason": "Prospective with fresh research. Fixed parity packet is reserved for historical replay.",
+  "observation": "2026-12-03T07:02:42.856898+00:00",
+  "publication": "2026-12-03T07:04:35.790951+00:00",
+  "hash_check": "MATCH (525542 bytes)",
+  "market": "REG_3WAY_60",
+  "games": [
+    {
+      "id": 2026020448,
+      "away": "FLA",
+      "home": "TOR",
+      "start": "2026-12-04T00:00:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/fla-vs-tor/2026/12/03/2026020448"
+    },
+    {
+      "id": 2026020449,
+      "away": "NJD",
+      "home": "OTT",
+      "start": "2026-12-04T00:00:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/njd-vs-ott/2026/12/03/2026020449"
+    },
+    {
+      "id": 2026020450,
+      "away": "COL",
+      "home": "DET",
+      "start": "2026-12-04T00:00:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/col-vs-det/2026/12/03/2026020450"
+    },
+    {
+      "id": 2026020451,
+      "away": "SJS",
+      "home": "NYR",
+      "start": "2026-12-04T00:00:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/sjs-vs-nyr/2026/12/03/2026020451"
+    },
+    {
+      "id": 2026020453,
+      "away": "CBJ",
+      "home": "CAR",
+      "start": "2026-12-04T00:00:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/cbj-vs-car/2026/12/03/2026020453"
+    },
+    {
+      "id": 2026020452,
+      "away": "NYI",
+      "home": "PHI",
+      "start": "2026-12-04T00:30:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/nyi-vs-phi/2026/12/03/2026020452"
+    },
+    {
+      "id": 2026020454,
+      "away": "CHI",
+      "home": "NSH",
+      "start": "2026-12-04T01:00:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/chi-vs-nsh/2026/12/03/2026020454"
+    },
+    {
+      "id": 2026020455,
+      "away": "BUF",
+      "home": "CGY",
+      "start": "2026-12-04T01:00:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/buf-vs-cgy/2026/12/03/2026020455"
+    },
+    {
+      "id": 2026020456,
+      "away": "WSH",
+      "home": "EDM",
+      "start": "2026-12-04T01:00:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/wsh-vs-edm/2026/12/03/2026020456"
+    },
+    {
+      "id": 2026020457,
+      "away": "DAL",
+      "home": "SEA",
+      "start": "2026-12-04T03:00:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/dal-vs-sea/2026/12/03/2026020457"
+    },
+    {
+      "id": 2026020458,
+      "away": "UTA",
+      "home": "VGK",
+      "start": "2026-12-04T03:00:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/uta-vs-vgk/2026/12/03/2026020458"
+    },
+    {
+      "id": 2026020459,
+      "away": "MIN",
+      "home": "LAK",
+      "start": "2026-12-04T03:00:00Z",
+      "nhl": "https://www.nhl.com/gamecenter/min-vs-lak/2026/12/03/2026020459"
+    }
+  ],
+  "schedule_crosscheck": "https://www.cbssports.com/nhl/schedule/20261203/"
+}
