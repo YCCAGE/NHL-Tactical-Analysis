@@ -25,8 +25,26 @@ jobs:
           path: test-store
       - run: python3 tools/rc4_publish_slate.py restore test-store
       - run: python3 tools/rc4_live_manifest.py
-      - run: python3 tools/rc4_historical_unit_metrics.py
-      - run: python3 tools/rc4_lineup_extract.py
+      - name: Collect historical evidence in parallel
+        run: |
+          python3 tools/rc4_historical_unit_metrics.py &
+          u=$!
+          python3 tools/rc4_live_context.py &
+          c=$!
+          ur=0; wait "$u" || ur=$?
+          cr=0; wait "$c" || cr=$?
+          echo "unit_exit=$ur context_exit=$cr"
+          test "$ur" -eq 0
+      - name: Refresh projected lineup and goalies in parallel
+        run: |
+          python3 tools/rc4_lineup_extract.py &
+          l=$!
+          python3 tools/rc4_goalie_extract.py &
+          g=$!
+          lr=0; wait "$l" || lr=$?
+          gr=0; wait "$g" || gr=$?
+          echo "lineup_exit=$lr goalie_exit=$gr"
+          test "$lr" -eq 0
       - run: python3 tools/rc4_fast_join.py
       - run: python3 tools/rc4_publish_slate.py publish test-store
       - name: Commit test snapshots only

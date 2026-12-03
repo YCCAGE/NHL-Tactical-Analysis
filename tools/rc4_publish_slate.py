@@ -18,6 +18,13 @@ elif sys.argv[1]=='publish':
  assert index.get('latest_live') is None
  m=load('live-manifest.json');l=load('lineup-normalized.json');u=load('joined-units.json');h=load('historical-unit-metrics.json')
  cache=load('live-unit-cache.json')
+ def optional(path):
+  try:return load(path)
+  except (OSError,ValueError):return {}
+ context=optional('live-context.json');goalies=optional('goalie-extract.json')
+ if set(context.get('fixtures',[]))!={g['id'] for g in m['fixtures']}:context={}
+ if goalies.get('source_date')!=m['date']:goalies={}
+ goalie_map={(r['game_id'],r['team']):r for r in goalies.get('rows',[])}
  assert cache['schema']==1
  ids={g['id'] for g in m['fixtures']}
  assert set(l['fixtures']).issubset(ids)
@@ -31,9 +38,9 @@ elif sys.argv[1]=='publish':
   for t in (g['away'],g['home']):
    requested=m['wanted'][t]
    coverage=[{k:v for k,v in x.items() if k!='units'} for x in h['games'] if x['id'] in requested]
-   sides[t]={'projected_lineup':l['teams'].get(t),'historical_unit_metrics':u.get(t),'requested_game_ids':requested,'historical_coverage':coverage}
+   sides[t]={'projected_lineup':l['teams'].get(t),'historical_unit_metrics':u.get(t),'requested_game_ids':requested,'historical_coverage':coverage,'team_context':context.get('teams',{}).get(t),'goalie_candidate':goalie_map.get((g['id'],t))}
   fixtures.append(dict(g,pregame_clock_state='BEFORE_SCHEDULED_START' if dt(g['start'])>now and g['id'] in l['fixtures'] else 'NOT_ELIGIBLE',teams=sides))
- packet={'schema':1,'state':'PARTIAL_TEST_ONLY','source_run':int(os.environ['GITHUB_RUN_ID']),'observed_at':m['observed_at'],'lineup_observed_at':l['observed_at'],'published_at':now.isoformat(),'slate_et':m['date'],'fixtures':fixtures,'limitations':['not an execution packet','official last-second state and independent xG event clock unverified','lineup source projections not confirmed','team, goalie, special teams, opponent and rest not yet integrated']}
+ packet={'schema':1,'state':'INTEGRATED_TEST_ONLY','source_run':int(os.environ['GITHUB_RUN_ID']),'observed_at':m['observed_at'],'lineup_observed_at':l['observed_at'],'published_at':now.isoformat(),'slate_et':m['date'],'fixtures':fixtures,'context_observed_at':context.get('observed_at'),'goalie_observed_at':goalies.get('observed_at'),'context_errors':context.get('errors',{}),'context_limitations':context.get('limitations',[]),'goalie_source':goalies.get('source'),'coverage':{'team_context':sum(v['team_context'] is not None for g in fixtures for v in g['teams'].values()),'goalie_candidates':sum(v['goalie_candidate'] is not None for g in fixtures for v in g['teams'].values()),'expected_team_sides':2*len(fixtures)},'limitations':['not an execution packet','official last-second state and independent xG event clock unverified','lineup source projections not confirmed','GSAx reconciliation and injury cross-check pending','goalie last3 restricted to team last10; start-to-start hours not actual rest']}
  entry=immutable(root,'snapshots/slates/'+m['date'],packet)
  # Preserve every distinct derived game version, including failure observations.
  refs=dict(index.get('unit_cache',{}))
@@ -48,7 +55,7 @@ elif sys.argv[1]=='publish':
  index['state']='TEST_ONLY'
  atomic(index_path,canonical(index))
  assert verify(root,entry)==packet
- print('RC4_AUTO_PUBLISH '+json.dumps({'entry':entry,'fixtures':len(fixtures),'cache_games':len(refs),'state':packet['state']}))
+ print('RC4_AUTO_PUBLISH '+json.dumps({'entry':entry,'fixtures':len(fixtures),'cache_games':len(refs),'state':packet['state'],'coverage':packet['coverage']}))
 elif sys.argv[1]=='verify':
  index=read_index()
  assert index['latest_live'] is None
