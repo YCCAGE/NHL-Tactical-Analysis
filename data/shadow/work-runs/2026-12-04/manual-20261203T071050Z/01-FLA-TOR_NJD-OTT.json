@@ -1,0 +1,1696 @@
+{
+  "scope": "MANUAL_SHADOW",
+  "predictions": [
+    {
+      "game_id": 2026020448,
+      "away": "FLA",
+      "home": "TOR",
+      "start_utc": "2026-12-04T00:00:00Z",
+      "start_kst": "2026-12-04T09:00+09:00",
+      "source_commit": "286d94bd9cbbfe6a76efe63925f758fd0ae37da3",
+      "snapshot": "d4ef63ddeb5bbf773c976ae1ce3df93c04b0febfaca7ff874a7c00a30fb0360c",
+      "source_packet": "data/snapshots/slates/2026-12-03/d4ef63ddeb5bbf773c976ae1ce3df93c04b0febfaca7ff874a7c00a30fb0360c.json",
+      "snapshot_published_utc": "2026-12-03T07:04:35.790951+00:00",
+      "recorded_utc": "2026-12-03T07:17:35.667Z",
+      "evidence_cutoff_utc": "2026-12-03T07:16:17.944Z",
+      "eligibility": "Upcoming on schedule and listed with time on independent scoreboard. NHL official identity checked; raw live state flag unavailable.",
+      "official_state_code": null,
+      "team_facts": {
+        "FLA": {
+          "season_and_recent_5v5": {
+            "away": {
+              "adjustment_n": 12,
+              "n": 17,
+              "opponent_residual_pp": -6.07615016628873,
+              "xga": 30.290969999999998,
+              "xgf": 27.90814,
+              "xgf_pct": 47.952863884000976
+            },
+            "home": {
+              "adjustment_n": 10,
+              "n": 11,
+              "opponent_residual_pp": 2.9339278370310713,
+              "xga": 19.85334,
+              "xgf": 23.808490000000003,
+              "xgf_pct": 54.52929939033705
+            },
+            "last10": {
+              "adjustment_n": 10,
+              "n": 10,
+              "opponent_residual_pp": -0.6428430002764852,
+              "xga": 20.452579999999998,
+              "xgf": 20.41402,
+              "xgf_pct": 49.95282210900834
+            },
+            "last5": {
+              "adjustment_n": 5,
+              "n": 5,
+              "opponent_residual_pp": -0.6493610603356806,
+              "xga": 10.908349999999999,
+              "xgf": 10.375510000000002,
+              "xgf_pct": 48.748253371333966
+            },
+            "missing_game_ids": [],
+            "season": {
+              "adjustment_n": 22,
+              "n": 28,
+              "opponent_residual_pp": -1.9806601647797293,
+              "xga": 50.14431,
+              "xgf": 51.71663,
+              "xgf_pct": 50.7717973150454
+            }
+          },
+          "recent5_games_with_xg": [
+            {
+              "game": 2026020361,
+              "opponent": "BUF",
+              "opponent_prior_n": 22,
+              "opponent_prior_pct": 48.87642953935906,
+              "residual_pp": -7.540765105240268,
+              "start": "2026-11-21T23:00:00Z",
+              "venue": "home",
+              "xga": 2.3997899999999994,
+              "xgf": 1.8538600000000007
+            },
+            {
+              "game": 2026020389,
+              "opponent": "OTT",
+              "opponent_prior_n": 25,
+              "opponent_prior_pct": 55.49168338917238,
+              "residual_pp": 5.914435560411434,
+              "start": "2026-11-26T00:00:00Z",
+              "venue": "home",
+              "xga": 2.5876200000000003,
+              "xgf": 2.6317500000000003
+            },
+            {
+              "game": 2026020406,
+              "opponent": "WSH",
+              "opponent_prior_n": 22,
+              "opponent_prior_pct": 53.35685337704403,
+              "residual_pp": 10.615918286025753,
+              "start": "2026-11-27T20:00:00Z",
+              "venue": "away",
+              "xga": 1.7365299999999997,
+              "xgf": 2.32639
+            },
+            {
+              "game": 2026020416,
+              "opponent": "TBL",
+              "opponent_prior_n": 25,
+              "opponent_prior_pct": 55.874733090107675,
+              "residual_pp": -17.532699344948806,
+              "start": "2026-11-28T23:00:00Z",
+              "venue": "home",
+              "xga": 1.8901899999999998,
+              "xgf": 0.68474
+            },
+            {
+              "game": 2026020438,
+              "opponent": "NYI",
+              "opponent_prior_n": 26,
+              "opponent_prior_pct": 49.64628471436695,
+              "residual_pp": 5.296305302073485,
+              "start": "2026-12-02T00:00:00Z",
+              "venue": "away",
+              "xga": 2.29422,
+              "xgf": 2.8787700000000007
+            }
+          ],
+          "regulation_last10": [
+            {
+              "ga": 1,
+              "game": 2026020289,
+              "gf": 4,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 4,
+              "game": 2026020302,
+              "gf": 5,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 1,
+              "game": 2026020320,
+              "gf": 4,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 1,
+              "game": 2026020327,
+              "gf": 1,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 5,
+              "game": 2026020335,
+              "gf": 2,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 3,
+              "game": 2026020361,
+              "gf": 4,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 3,
+              "game": 2026020389,
+              "gf": 5,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020406,
+              "gf": 3,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020416,
+              "gf": 1,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 3,
+              "game": 2026020438,
+              "gf": 6,
+              "venue": "awayTeam"
+            }
+          ],
+          "full_game_special_last10": {
+            "pk_goals_against": 5,
+            "pk_opportunities": 28,
+            "pk_pct": 82.14285714285714,
+            "pp_goals": 5,
+            "pp_opportunities": 27,
+            "pp_pct": 18.51851851851852
+          },
+          "h2h": {
+            "games": [],
+            "missing_game_ids": [],
+            "opponent": "TOR",
+            "summary": {
+              "adjustment_n": 0,
+              "n": 0,
+              "opponent_residual_pp": null,
+              "xga": 0,
+              "xgf": 0,
+              "xgf_pct": null
+            }
+          },
+          "previous_venue": "NYI",
+          "start_to_start_hours": 48,
+          "projection_asof_utc": "2026-12-02T14:57:18.890Z",
+          "projected_units": {
+            "d1": [
+              "Gustav Forsling",
+              "Aaron Ekblad"
+            ],
+            "d2": [
+              "Niko Mikkola",
+              "Seth Jones"
+            ],
+            "d3": [
+              "Dmitry Kulikov",
+              "Radko Gudas"
+            ],
+            "f1": [
+              "Brady Tkachuk",
+              "Aleksander Barkov",
+              "Sam Reinhart"
+            ],
+            "f2": [
+              "Carter Verhaeghe",
+              "Sam Bennett",
+              "Matthew Tkachuk"
+            ],
+            "f3": [
+              "Eetu Luostarinen",
+              "Anton Lundell",
+              "Brad Marchand"
+            ],
+            "f4": [
+              "Bokondji Imama",
+              "Lars Eller",
+              "Sandis Vilmanis"
+            ],
+            "pk1": [
+              "Anton Lundell",
+              "Eetu Luostarinen",
+              "Gustav Forsling",
+              "Aaron Ekblad"
+            ],
+            "pk2": [
+              "Aleksander Barkov",
+              "Sam Reinhart",
+              "Niko Mikkola",
+              "Seth Jones"
+            ],
+            "pp1": [
+              "Brady Tkachuk",
+              "Aleksander Barkov",
+              "Sam Reinhart",
+              "Seth Jones",
+              "Matthew Tkachuk"
+            ],
+            "pp2": [
+              "Carter Verhaeghe",
+              "Sam Bennett",
+              "Anton Lundell",
+              "Brad Marchand",
+              "Aaron Ekblad"
+            ]
+          },
+          "recent_exact_units": {
+            "d1": {
+              "seconds": 3395,
+              "games": 4,
+              "xgf": 2.31914,
+              "xga": 2.24654,
+              "state": "DERIVED_PARTIAL"
+            },
+            "d2": {
+              "seconds": 3245,
+              "games": 4,
+              "xgf": 1.62127,
+              "xga": 1.71571,
+              "state": "DERIVED_PARTIAL"
+            },
+            "d3": {
+              "seconds": 2228,
+              "games": 3,
+              "xgf": 0.79066,
+              "xga": 1.1798600000000001,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f1": {
+              "seconds": 980,
+              "games": 3,
+              "xgf": 0.55219,
+              "xga": 0.64601,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f2": {
+              "seconds": 1005,
+              "games": 3,
+              "xgf": 0.60724,
+              "xga": 0.49652,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f3": {
+              "seconds": 1778,
+              "games": 3,
+              "xgf": 0.41864999999999997,
+              "xga": 1.64561,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f4": {
+              "seconds": 670,
+              "games": 2,
+              "xgf": 0.18783999999999998,
+              "xga": 0.7161,
+              "state": "DERIVED_PARTIAL"
+            }
+          },
+          "goalie_candidate": {
+            "game_id": 2026020448,
+            "identity_state": "VERIFIED_ROSTER_NAME",
+            "name": "Jacob Markstrom",
+            "nhl_id": 8474593,
+            "provider_id": 594,
+            "published": null,
+            "source": null,
+            "state": "RETRY_REQUIRED",
+            "status_raw": null,
+            "team": "FLA"
+          },
+          "goalie_starts": {
+            "8474593": [
+              {
+                "id": 2026020389,
+                "name": "J. Markstrom",
+                "saves": 25,
+                "shots": 28,
+                "gsax": 0.80417,
+                "state": "EVENT_RECONCILED_SOURCE_GSAX"
+              },
+              {
+                "id": 2026020406,
+                "name": "J. Markstrom",
+                "saves": 24,
+                "shots": 26,
+                "gsax": 0.5985,
+                "state": "EVENT_RECONCILED_SOURCE_GSAX"
+              },
+              {
+                "id": 2026020438,
+                "name": "J. Markstrom",
+                "saves": 22,
+                "shots": 25,
+                "gsax": null,
+                "state": "CONFLICT"
+              }
+            ],
+            "8481033": [
+              {
+                "id": 2026020302,
+                "name": "A. Schmid",
+                "saves": 24,
+                "shots": 28,
+                "gsax": null,
+                "state": "COUNT_MATCH_EVENT_INCOMPLETE"
+              },
+              {
+                "id": 2026020327,
+                "name": "A. Schmid",
+                "saves": 20,
+                "shots": 22,
+                "gsax": 0.5943200000000002,
+                "state": "EVENT_RECONCILED_SOURCE_GSAX"
+              },
+              {
+                "id": 2026020416,
+                "name": "A. Schmid",
+                "saves": 19,
+                "shots": 21,
+                "gsax": 1.3982,
+                "state": "EVENT_RECONCILED_SOURCE_GSAX"
+              }
+            ]
+          },
+          "unresolved": "Actual starters/units until game day except TOR starter single-source. xG event clocks only partially checked. Shift/goalie TOI and score-state-specific rates not independently verified."
+        },
+        "TOR": {
+          "season_and_recent_5v5": {
+            "away": {
+              "adjustment_n": 10,
+              "n": 12,
+              "opponent_residual_pp": -4.756715417927455,
+              "xga": 23.854753,
+              "xgf": 19.54191,
+              "xgf_pct": 45.03090479560606
+            },
+            "home": {
+              "adjustment_n": 13,
+              "n": 17,
+              "opponent_residual_pp": -1.6064919241602005,
+              "xga": 35.805440000000004,
+              "xgf": 31.83409,
+              "xgf_pct": 47.06432762025401
+            },
+            "last10": {
+              "adjustment_n": 10,
+              "n": 10,
+              "opponent_residual_pp": -3.953266721971855,
+              "xga": 19.863973,
+              "xgf": 17.36499,
+              "xgf_pct": 46.64376496331632
+            },
+            "last5": {
+              "adjustment_n": 5,
+              "n": 5,
+              "opponent_residual_pp": -4.367534837199129,
+              "xga": 9.850843000000001,
+              "xgf": 8.25246,
+              "xgf_pct": 45.585382954701686
+            },
+            "missing_game_ids": [],
+            "season": {
+              "adjustment_n": 23,
+              "n": 29,
+              "opponent_residual_pp": -2.976154312754659,
+              "xga": 59.660193,
+              "xgf": 51.376,
+              "xgf_pct": 46.26959787787393
+            }
+          },
+          "recent5_games_with_xg": [
+            {
+              "game": 2026020364,
+              "opponent": "CBJ",
+              "opponent_prior_n": 20,
+              "opponent_prior_pct": 48.00479023757572,
+              "residual_pp": -9.429755680686924,
+              "start": "2026-11-22T00:00:00Z",
+              "venue": "home",
+              "xga": 1.9591900000000002,
+              "xgf": 1.4519800000000003
+            },
+            {
+              "game": 2026020381,
+              "opponent": "NYI",
+              "opponent_prior_n": 22,
+              "opponent_prior_pct": 50.22526516786309,
+              "residual_pp": 3.614570262491199,
+              "start": "2026-11-24T00:30:00Z",
+              "venue": "away",
+              "xga": 1.9689630000000002,
+              "xgf": 2.2553099999999997
+            },
+            {
+              "game": 2026020400,
+              "opponent": "BOS",
+              "opponent_prior_n": 24,
+              "opponent_prior_pct": 53.86534170403727,
+              "residual_pp": 6.633109450660733,
+              "start": "2026-11-27T18:00:00Z",
+              "venue": "away",
+              "xga": 1.11802,
+              "xgf": 1.24905
+            },
+            {
+              "game": 2026020420,
+              "opponent": "PIT",
+              "opponent_prior_n": 25,
+              "opponent_prior_pct": 52.14247311947695,
+              "residual_pp": -17.23267948083231,
+              "start": "2026-11-29T00:00:00Z",
+              "venue": "away",
+              "xga": 2.7277199999999993,
+              "xgf": 1.20412
+            },
+            {
+              "game": 2026020433,
+              "opponent": "PHI",
+              "opponent_prior_n": 29,
+              "opponent_prior_pct": 44.396580176966474,
+              "residual_pp": -5.422918737628343,
+              "start": "2026-12-01T00:30:00Z",
+              "venue": "home",
+              "xga": 2.0769500000000005,
+              "xgf": 2.0919999999999996
+            }
+          ],
+          "regulation_last10": [
+            {
+              "ga": 6,
+              "game": 2026020286,
+              "gf": 3,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 5,
+              "game": 2026020300,
+              "gf": 2,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 1,
+              "game": 2026020314,
+              "gf": 0,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 6,
+              "game": 2026020338,
+              "gf": 3,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 3,
+              "game": 2026020347,
+              "gf": 3,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 4,
+              "game": 2026020364,
+              "gf": 3,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020381,
+              "gf": 4,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 1,
+              "game": 2026020400,
+              "gf": 3,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020420,
+              "gf": 2,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020433,
+              "gf": 3,
+              "venue": "homeTeam"
+            }
+          ],
+          "full_game_special_last10": {
+            "pk_goals_against": 6,
+            "pk_opportunities": 24,
+            "pk_pct": 75,
+            "pp_goals": 5,
+            "pp_opportunities": 23,
+            "pp_pct": 21.73913043478261
+          },
+          "h2h": {
+            "games": [],
+            "missing_game_ids": [],
+            "opponent": "FLA",
+            "summary": {
+              "adjustment_n": 0,
+              "n": 0,
+              "opponent_residual_pp": null,
+              "xga": 0,
+              "xgf": 0,
+              "xgf_pct": null
+            }
+          },
+          "previous_venue": "TOR",
+          "start_to_start_hours": 71.5,
+          "projection_asof_utc": "2026-12-02T18:02:44.688Z",
+          "projected_units": {
+            "d1": [
+              "Jake McCabe",
+              "Darren Raddysh"
+            ],
+            "d2": [
+              "Morgan Rielly",
+              "Troy Stecher"
+            ],
+            "d3": [
+              "Dakota Mermis",
+              "Oliver Ekman-Larsson"
+            ],
+            "f1": [
+              "Nick Paul",
+              "Auston Matthews",
+              "Jack Roslovic"
+            ],
+            "f2": [
+              "Easton Cowan",
+              "John Tavares",
+              "William Nylander"
+            ],
+            "f3": [
+              "Gavin McKenna",
+              "Colton Sissons",
+              "Kirill Marchenko"
+            ],
+            "f4": [
+              "Brandon Duhaime",
+              "Teddy Blueger",
+              "Zack MacEwen"
+            ],
+            "pk1": [
+              "Teddy Blueger",
+              "Colton Sissons",
+              "Oliver Ekman-Larsson",
+              "Troy Stecher"
+            ],
+            "pk2": [
+              "Nick Paul",
+              "Brandon Duhaime",
+              "Morgan Rielly",
+              "Jake McCabe"
+            ],
+            "pp1": [
+              "Kirill Marchenko",
+              "John Tavares",
+              "Gavin McKenna",
+              "Darren Raddysh",
+              "Auston Matthews"
+            ],
+            "pp2": [
+              "Easton Cowan",
+              "Jack Roslovic",
+              "William Nylander",
+              "Morgan Rielly",
+              "Oliver Ekman-Larsson"
+            ]
+          },
+          "recent_exact_units": {
+            "d1": {
+              "seconds": 4548,
+              "games": 5,
+              "xgf": 2.41912,
+              "xga": 1.98178,
+              "state": "DERIVED_PARTIAL"
+            },
+            "d2": {
+              "seconds": 2063,
+              "games": 5,
+              "xgf": 1.01789,
+              "xga": 0.6758200000000001,
+              "state": "DERIVED_PARTIAL"
+            },
+            "d3": {
+              "seconds": 318,
+              "games": 2,
+              "xgf": 0.01618,
+              "xga": 0.43313,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f1": {
+              "seconds": 666,
+              "games": 2,
+              "xgf": 0.37527,
+              "xga": 0.30048,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f2": {
+              "seconds": 526,
+              "games": 1,
+              "xgf": 0.34524,
+              "xga": 0.13092,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f3": {
+              "seconds": 505,
+              "games": 1,
+              "xgf": 0.33375,
+              "xga": 0.01221,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f4": {
+              "seconds": 1001,
+              "games": 3,
+              "xgf": 0.24669,
+              "xga": 0.50547,
+              "state": "DERIVED_PARTIAL"
+            }
+          },
+          "goalie_candidate": {
+            "game_id": 2026020448,
+            "identity_state": "VERIFIED_ROSTER_NAME",
+            "name": "Sergei Bobrovsky",
+            "nhl_id": 8475683,
+            "provider_id": 1117,
+            "published": "2026-12-02T17:24:40.574Z",
+            "source": "https://x.com/Arunthings/status/2128178365790310726?a=SoVz9qiFM-y9Tkv10-I&s=20",
+            "state": "SOURCE_CONFIRMED",
+            "status_raw": "Confirmed",
+            "team": "TOR"
+          },
+          "goalie_starts": {
+            "8475683": [
+              {
+                "id": 2026020286,
+                "name": "S. Bobrovsky",
+                "saves": 22,
+                "shots": 27,
+                "gsax": -1.9074900000000001,
+                "state": "EVENT_RECONCILED_SOURCE_GSAX"
+              },
+              {
+                "id": 2026020338,
+                "name": "S. Bobrovsky",
+                "saves": 19,
+                "shots": 25,
+                "gsax": null,
+                "state": "COUNT_MATCH_EVENT_INCOMPLETE"
+              },
+              {
+                "id": 2026020420,
+                "name": "S. Bobrovsky",
+                "saves": 38,
+                "shots": 41,
+                "gsax": null,
+                "state": "COUNT_MATCH_EVENT_INCOMPLETE"
+              }
+            ],
+            "8476932": [
+              {
+                "id": 2026020381,
+                "name": "A. Stolarz",
+                "saves": 20,
+                "shots": 22,
+                "gsax": null,
+                "state": "COUNT_MATCH_EVENT_INCOMPLETE"
+              },
+              {
+                "id": 2026020400,
+                "name": "A. Stolarz",
+                "saves": 28,
+                "shots": 29,
+                "gsax": 1.51599,
+                "state": "EVENT_RECONCILED_SOURCE_GSAX"
+              },
+              {
+                "id": 2026020433,
+                "name": "A. Stolarz",
+                "saves": 19,
+                "shots": 21,
+                "gsax": 0.45282,
+                "state": "EVENT_RECONCILED_SOURCE_GSAX"
+              }
+            ]
+          },
+          "unresolved": "Actual starters/units until game day except TOR starter single-source. xG event clocks only partially checked. Shift/goalie TOI and score-state-specific rates not independently verified."
+        }
+      },
+      "direct_opposing_units_state": "NO_PRIOR_MATCHUP",
+      "historical_simultaneous_only": [],
+      "sources": [
+        {
+          "id": "turn995804800view0",
+          "url": "https://www.nhl.com/gamecenter/fla-vs-tor/2026/12/03/2026020448",
+          "observed_utc": "2026-12-03T07:12:17.497Z",
+          "published": null
+        },
+        {
+          "id": "turn164406076view0",
+          "url": "https://creasechaos.com/games/2026-12-03-fla-tor/",
+          "observed_utc": "2026-12-03T07:14:24.791Z",
+          "published": null
+        },
+        {
+          "id": "turn958263898view0",
+          "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-03",
+          "observed_utc": "2026-12-03T07:12:57.525Z",
+          "published": null
+        },
+        {
+          "id": "turn797978708search2",
+          "url": "https://www.nhl.com/panthers/news/we-ve-been-building-panthers-new-look-top-line-showing-tons-of-promise",
+          "observed_utc": "2026-12-03T07:16:17.944Z",
+          "published": null
+        },
+        {
+          "id": "turn267616788view0",
+          "url": "https://www.reuters.com/sports/nhl/gavin-mckenna-maple-leafs-riding-high-into-matchup-vs-panthers--flm-2026-12-02/",
+          "observed_utc": "2026-12-03T07:14:03.790Z",
+          "published": null
+        },
+        {
+          "id": "turn650597473news12",
+          "url": "https://www.reuters.com/sports/nhl/gavin-mckennas-late-goal-helps-leafs-hold-off-flyers-home--flm-2026-12-01/",
+          "observed_utc": "2026-12-03T07:12:17.383Z",
+          "published": "Tue Dec  1 03:35:47 2026 UTC"
+        }
+      ],
+      "external": "플로리다 구단이 브레이디 트카척–바르코프–라인하트의 직전 선발 조합을 확인했다. 토론토는 매케나가 직전 PP에서 결승골을 넣었고 태너브는 주 단위 부상이다. 보브롭스키는 12월 2일 17:24 UTC 원취재 인용 선발 보도 1건.",
+      "home_path": "매튜스조와 타바레스–닐란데르조가 직접 앞서거나 매케나가 PP에서 차이를 만든다. 맥케이브–래디시(76분 xG 2.4–2.0)가 중간 지역에서 시간을 벌고 보브롭스키가 직전 피츠버그전처럼 첫 슛을 막아야 한 골 리드를 지킨다.",
+      "away_path": "브레이디–바르코프–라인하트가 골문 앞에서 수비 스틱을 이기고, 베넷–매슈 트카척조까지 매치업을 나눠 갖는다. 포슬링–에크블라드와 미콜라–존스가 트레이드를 최소화하면 토론토가 5대5에서 두 골을 되찾기 어렵다.",
+      "draw_path": "토론토가 플로리다 하위 라인 시간을 이용해 동점골을 넣거나 PP로 따라붙고, 홈 상위 수비 페어와 보브롭스키가 두 번째 실점을 억제하면 동점이 남는다.",
+      "collision": "FLA 최근 5경기 찬스 총량은 10.38–10.91로 지배적이지 않다. TOR는 8.3–9.9. TOR의 71.5시간 간격과 좋은 수비 페어는 FLA 하위 라인 공격을 약화시킨다. 바르코프 복귀로 바뀐 상위 두 조의 공격은 살아 있다.",
+      "first_order": "FLA > TOR > DRAW",
+      "challenge": "플로리다 1조 최근 공동시간은 약 16분, 연결 xG도 0.55–0.65다. 직전 득점 폭발을 반복한다는 가정은 버렸다. 토론토 골리의 시즌 수치만으로 선택할 수 없지만 FLA의 두 공격조와 TOR 하위 수비의 작은 표본을 함께 보면 근소 원정 우위다.",
+      "final_order": "FLA > TOR > DRAW",
+      "final": "AWAY_REG",
+      "confidence": "SUPPORTED",
+      "trigger": "바르코프 또는 상위조 분리 확인 시 하향. 마르크스트롬 대신 슈미트만으로 방향 반전 근거는 부족.",
+      "short": "복귀한 바르코프 중심의 두 공격조. 토론토의 PP와 보브롭스키 반등이 반론.",
+      "market": "REG_3WAY_60",
+      "settlement": "Regulation score (P1-P3), excluding OT and SO",
+      "fair_probability": null,
+      "scenario": "CONDITIONAL",
+      "revision": "manual-shadow-v1",
+      "rank_at_checkpoint": "RANK_PENDING_AT_FREEZE",
+      "quote": "NOT_USED"
+    },
+    {
+      "game_id": 2026020449,
+      "away": "NJD",
+      "home": "OTT",
+      "start_utc": "2026-12-04T00:00:00Z",
+      "start_kst": "2026-12-04T09:00+09:00",
+      "source_commit": "286d94bd9cbbfe6a76efe63925f758fd0ae37da3",
+      "snapshot": "d4ef63ddeb5bbf773c976ae1ce3df93c04b0febfaca7ff874a7c00a30fb0360c",
+      "source_packet": "data/snapshots/slates/2026-12-03/d4ef63ddeb5bbf773c976ae1ce3df93c04b0febfaca7ff874a7c00a30fb0360c.json",
+      "snapshot_published_utc": "2026-12-03T07:04:35.790951+00:00",
+      "recorded_utc": "2026-12-03T07:17:35.678Z",
+      "evidence_cutoff_utc": "2026-12-03T07:15:22.516Z",
+      "eligibility": "Upcoming on schedule and listed with time on independent scoreboard. NHL official identity checked; raw live state flag unavailable.",
+      "official_state_code": null,
+      "team_facts": {
+        "NJD": {
+          "season_and_recent_5v5": {
+            "away": {
+              "adjustment_n": 11,
+              "n": 12,
+              "opponent_residual_pp": 1.7039503114200358,
+              "xga": 26.785183,
+              "xgf": 28.857400000000002,
+              "xgf_pct": 51.862078365413055
+            },
+            "home": {
+              "adjustment_n": 14,
+              "n": 16,
+              "opponent_residual_pp": 8.04865637028725,
+              "xga": 27.73104,
+              "xgf": 39.18482,
+              "xgf_pct": 58.558344763109965
+            },
+            "last10": {
+              "adjustment_n": 10,
+              "n": 10,
+              "opponent_residual_pp": 2.1553054920729453,
+              "xga": 20.229403,
+              "xgf": 22.938940000000002,
+              "xgf_pct": 53.138337971415766
+            },
+            "last5": {
+              "adjustment_n": 5,
+              "n": 5,
+              "opponent_residual_pp": 2.1590557971923543,
+              "xga": 8.842843,
+              "xgf": 11.35806,
+              "xgf_pct": 56.22550635483968
+            },
+            "missing_game_ids": [],
+            "season": {
+              "adjustment_n": 25,
+              "n": 28,
+              "opponent_residual_pp": 5.256985704385675,
+              "xga": 54.516223,
+              "xgf": 68.04222,
+              "xgf_pct": 55.518182456022224
+            }
+          },
+          "recent5_games_with_xg": [
+            {
+              "game": 2026020378,
+              "opponent": "CBJ",
+              "opponent_prior_n": 21,
+              "opponent_prior_pct": 48.35624561110995,
+              "residual_pp": 12.376304840206224,
+              "start": "2026-11-24T00:00:00Z",
+              "venue": "home",
+              "xga": 1.2441000000000002,
+              "xgf": 2.21366
+            },
+            {
+              "game": 2026020393,
+              "opponent": "CBJ",
+              "opponent_prior_n": 22,
+              "opponent_prior_pct": 47.905691499615656,
+              "residual_pp": -11.748292394291795,
+              "start": "2026-11-26T00:00:00Z",
+              "venue": "away",
+              "xga": 1.8534630000000003,
+              "xgf": 1.25356
+            },
+            {
+              "game": 2026020401,
+              "opponent": "CGY",
+              "opponent_prior_n": 26,
+              "opponent_prior_pct": 47.274068352935785,
+              "residual_pp": 16.66394658422709,
+              "start": "2026-11-27T18:00:00Z",
+              "venue": "home",
+              "xga": 1.72421,
+              "xgf": 3.9086
+            },
+            {
+              "game": 2026020418,
+              "opponent": "WPG",
+              "opponent_prior_n": 27,
+              "opponent_prior_pct": 47.881210707776056,
+              "residual_pp": -2.820273929130657,
+              "start": "2026-11-29T00:00:00Z",
+              "venue": "home",
+              "xga": 2.01148,
+              "xgf": 1.9558200000000001
+            },
+            {
+              "game": 2026020437,
+              "opponent": "SJS",
+              "opponent_prior_n": 29,
+              "opponent_prior_pct": 46.11509588816696,
+              "residual_pp": -3.6764061150490903,
+              "start": "2026-12-02T00:30:00Z",
+              "venue": "home",
+              "xga": 2.00959,
+              "xgf": 2.0264199999999994
+            }
+          ],
+          "regulation_last10": [
+            {
+              "ga": 4,
+              "game": 2026020291,
+              "gf": 2,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020303,
+              "gf": 5,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 4,
+              "game": 2026020318,
+              "gf": 7,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 3,
+              "game": 2026020345,
+              "gf": 2,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 9,
+              "game": 2026020368,
+              "gf": 6,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020378,
+              "gf": 3,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020393,
+              "gf": 2,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 3,
+              "game": 2026020401,
+              "gf": 5,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 1,
+              "game": 2026020418,
+              "gf": 2,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020437,
+              "gf": 5,
+              "venue": "homeTeam"
+            }
+          ],
+          "full_game_special_last10": {
+            "pk_goals_against": 8,
+            "pk_opportunities": 27,
+            "pk_pct": 70.37037037037037,
+            "pp_goals": 8,
+            "pp_opportunities": 32,
+            "pp_pct": 25
+          },
+          "h2h": {
+            "games": [
+              {
+                "game": 2026020088,
+                "opponent": "OTT",
+                "opponent_prior_n": 5,
+                "opponent_prior_pct": 49.02658520475563,
+                "residual_pp": -0.27159075908027575,
+                "start": "2026-10-12T23:00:00Z",
+                "venue": "home",
+                "xga": 2.02405,
+                "xgf": 2.0816800000000004
+              }
+            ],
+            "missing_game_ids": [],
+            "opponent": "OTT",
+            "summary": {
+              "adjustment_n": 1,
+              "n": 1,
+              "opponent_residual_pp": -0.27159075908027575,
+              "xga": 2.02405,
+              "xgf": 2.0816800000000004,
+              "xgf_pct": 50.7018240361641
+            }
+          },
+          "previous_venue": "NJD",
+          "start_to_start_hours": 47.5,
+          "projection_asof_utc": "2026-12-02T14:55:38.627Z",
+          "projected_units": {
+            "d1": [
+              "Luke Hughes",
+              "Brett Pesce"
+            ],
+            "d2": [
+              "Jonas Siegenthaler",
+              "Dougie Hamilton"
+            ],
+            "d3": [
+              "Anton Silayev",
+              "Declan Chisholm"
+            ],
+            "f1": [
+              "Timo Meier",
+              "Jack Hughes",
+              "Connor Brown"
+            ],
+            "f2": [
+              "Arseny Gritsyuk",
+              "Nico Hischier",
+              "Jesper Bratt"
+            ],
+            "f3": [
+              "Stefan Noesen",
+              "Evan Rodrigues",
+              "Luke Evangelista"
+            ],
+            "f4": [
+              "Amadeus Lombardi",
+              "Cody Glass",
+              "Jesper Boqvist"
+            ],
+            "pk1": [
+              "Cody Glass",
+              "Connor Brown",
+              "Jonas Siegenthaler",
+              "Brett Pesce"
+            ],
+            "pk2": [
+              "Nico Hischier",
+              "Evan Rodrigues",
+              "Declan Chisholm",
+              "Dougie Hamilton"
+            ],
+            "pp1": [
+              "Jesper Bratt",
+              "Nico Hischier",
+              "Connor Brown",
+              "Jack Hughes",
+              "Luke Hughes"
+            ],
+            "pp2": [
+              "Timo Meier",
+              "Evan Rodrigues",
+              "Luke Evangelista",
+              "Arseny Gritsyuk",
+              "Dougie Hamilton"
+            ]
+          },
+          "recent_exact_units": {
+            "d1": {
+              "seconds": 4003,
+              "games": 4,
+              "xgf": 2.99413,
+              "xga": 1.92926,
+              "state": "DERIVED_PARTIAL"
+            },
+            "d2": {
+              "seconds": 3443,
+              "games": 4,
+              "xgf": 3.29513,
+              "xga": 2.45894,
+              "state": "DERIVED_PARTIAL"
+            },
+            "d3": {
+              "seconds": null,
+              "games": null,
+              "xgf": null,
+              "xga": null,
+              "state": "RETRY_REQUIRED"
+            },
+            "f1": {
+              "seconds": 2532,
+              "games": 4,
+              "xgf": 2.86871,
+              "xga": 1.36806,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f2": {
+              "seconds": 2164,
+              "games": 4,
+              "xgf": 2.204,
+              "xga": 0.872,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f3": {
+              "seconds": 1504,
+              "games": 3,
+              "xgf": 1.13247,
+              "xga": 0.8920399999999999,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f4": {
+              "seconds": 1221,
+              "games": 3,
+              "xgf": 0.62375,
+              "xga": 0.57385,
+              "state": "DERIVED_PARTIAL"
+            }
+          },
+          "goalie_candidate": {
+            "game_id": 2026020449,
+            "identity_state": "VERIFIED_ROSTER_NAME",
+            "name": "Connor Hellebuyck",
+            "nhl_id": 8476945,
+            "provider_id": 2465,
+            "published": null,
+            "source": null,
+            "state": "RETRY_REQUIRED",
+            "status_raw": null,
+            "team": "NJD"
+          },
+          "goalie_starts": {
+            "8474596": [
+              {
+                "id": 2026020291,
+                "name": "J. Allen",
+                "saves": 21,
+                "shots": 24,
+                "gsax": null,
+                "state": "COUNT_MATCH_EVENT_INCOMPLETE"
+              },
+              {
+                "id": 2026020401,
+                "name": "J. Allen",
+                "saves": 26,
+                "shots": 29,
+                "gsax": -0.9258299999999999,
+                "state": "EVENT_RECONCILED_SOURCE_GSAX"
+              }
+            ],
+            "8476945": [
+              {
+                "id": 2026020393,
+                "name": "C. Hellebuyck",
+                "saves": 22,
+                "shots": 24,
+                "gsax": null,
+                "state": "CONFLICT"
+              },
+              {
+                "id": 2026020418,
+                "name": "C. Hellebuyck",
+                "saves": 31,
+                "shots": 32,
+                "gsax": null,
+                "state": "CONFLICT"
+              },
+              {
+                "id": 2026020437,
+                "name": "C. Hellebuyck",
+                "saves": 21,
+                "shots": 23,
+                "gsax": null,
+                "state": "CONFLICT"
+              }
+            ]
+          },
+          "unresolved": "Actual starters/units until game day except TOR starter single-source. xG event clocks only partially checked. Shift/goalie TOI and score-state-specific rates not independently verified."
+        },
+        "OTT": {
+          "season_and_recent_5v5": {
+            "away": {
+              "adjustment_n": 12,
+              "n": 16,
+              "opponent_residual_pp": 5.179150030521265,
+              "xga": 29.29453,
+              "xgf": 34.20745,
+              "xgf_pct": 53.86832032638983
+            },
+            "home": {
+              "adjustment_n": 11,
+              "n": 13,
+              "opponent_residual_pp": 8.621152967342452,
+              "xga": 21.91342,
+              "xgf": 27.57211,
+              "xgf_pct": 55.717519848731534
+            },
+            "last10": {
+              "adjustment_n": 10,
+              "n": 10,
+              "opponent_residual_pp": 9.690576223560083,
+              "xga": 16.74916,
+              "xgf": 22.79093,
+              "xgf_pct": 57.64005595333748
+            },
+            "last5": {
+              "adjustment_n": 5,
+              "n": 5,
+              "opponent_residual_pp": 6.564698051426873,
+              "xga": 10.18243,
+              "xgf": 11.72345,
+              "xgf_pct": 53.51736611357316
+            },
+            "missing_game_ids": [],
+            "season": {
+              "adjustment_n": 23,
+              "n": 29,
+              "opponent_residual_pp": 6.825325348131398,
+              "xga": 51.207950000000004,
+              "xgf": 61.779560000000004,
+              "xgf_pct": 54.67822062810305
+            }
+          },
+          "recent5_games_with_xg": [
+            {
+              "game": 2026020380,
+              "opponent": "CGY",
+              "opponent_prior_n": 24,
+              "opponent_prior_pct": 47.48635519620451,
+              "residual_pp": 13.132535624236958,
+              "start": "2026-11-24T00:30:00Z",
+              "venue": "home",
+              "xga": 1.6462899999999998,
+              "xgf": 3.14587
+            },
+            {
+              "game": 2026020389,
+              "opponent": "FLA",
+              "opponent_prior_n": 24,
+              "opponent_prior_pct": 50.919024273397156,
+              "residual_pp": 0.4962721021580947,
+              "start": "2026-11-26T00:00:00Z",
+              "venue": "away",
+              "xga": 2.6317500000000003,
+              "xgf": 2.5876200000000003
+            },
+            {
+              "game": 2026020404,
+              "opponent": "TBL",
+              "opponent_prior_n": 24,
+              "opponent_prior_pct": 56.36615477855694,
+              "residual_pp": 13.392733789401007,
+              "start": "2026-11-27T20:00:00Z",
+              "venue": "away",
+              "xga": 1.6747,
+              "xgf": 2.2223599999999997
+            },
+            {
+              "game": 2026020421,
+              "opponent": "CAR",
+              "opponent_prior_n": 25,
+              "opponent_prior_pct": 59.52525469134185,
+              "residual_pp": -0.8157906215327628,
+              "start": "2026-11-29T00:00:00Z",
+              "venue": "away",
+              "xga": 3.0201900000000004,
+              "xgf": 1.98501
+            },
+            {
+              "game": 2026020430,
+              "opponent": "NSH",
+              "opponent_prior_n": 26,
+              "opponent_prior_pct": 47.04098866352715,
+              "residual_pp": 6.61773936287107,
+              "start": "2026-11-30T18:00:00Z",
+              "venue": "away",
+              "xga": 1.2095000000000002,
+              "xgf": 1.7825899999999997
+            }
+          ],
+          "regulation_last10": [
+            {
+              "ga": 3,
+              "game": 2026020301,
+              "gf": 3,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 1,
+              "game": 2026020317,
+              "gf": 4,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 1,
+              "game": 2026020341,
+              "gf": 2,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 5,
+              "game": 2026020348,
+              "gf": 5,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020366,
+              "gf": 4,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 1,
+              "game": 2026020380,
+              "gf": 2,
+              "venue": "homeTeam"
+            },
+            {
+              "ga": 5,
+              "game": 2026020389,
+              "gf": 3,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020404,
+              "gf": 6,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 3,
+              "game": 2026020421,
+              "gf": 2,
+              "venue": "awayTeam"
+            },
+            {
+              "ga": 2,
+              "game": 2026020430,
+              "gf": 3,
+              "venue": "awayTeam"
+            }
+          ],
+          "full_game_special_last10": {
+            "pk_goals_against": 6,
+            "pk_opportunities": 32,
+            "pk_pct": 81.25,
+            "pp_goals": 3,
+            "pp_opportunities": 32,
+            "pp_pct": 9.375
+          },
+          "h2h": {
+            "games": [
+              {
+                "game": 2026020088,
+                "opponent": "NJD",
+                "opponent_prior_n": 4,
+                "opponent_prior_pct": null,
+                "residual_pp": null,
+                "start": "2026-10-12T23:00:00Z",
+                "venue": "away",
+                "xga": 2.0816800000000004,
+                "xgf": 2.02405
+              }
+            ],
+            "missing_game_ids": [],
+            "opponent": "NJD",
+            "summary": {
+              "adjustment_n": 0,
+              "n": 1,
+              "opponent_residual_pp": null,
+              "xga": 2.0816800000000004,
+              "xgf": 2.02405,
+              "xgf_pct": 49.2981759638359
+            }
+          },
+          "previous_venue": "NSH",
+          "start_to_start_hours": 78,
+          "projection_asof_utc": "2026-12-02T19:12:34.532Z",
+          "projected_units": {
+            "d1": [
+              "Jake Sanderson",
+              "Artem Zub"
+            ],
+            "d2": [
+              "Thomas Chabot",
+              "Jordan Spence"
+            ],
+            "d3": [
+              "Tyler Kleven",
+              "Nikolas Matinpalo"
+            ],
+            "f1": [
+              "Fabian Zetterlund",
+              "Tim Stützle",
+              "Dylan Cozens"
+            ],
+            "f2": [
+              "Philip Tomasino",
+              "Shane Pinto",
+              "Drake Batherson"
+            ],
+            "f3": [
+              "Michael Amadio",
+              "Ridly Greig",
+              "Claude Giroux"
+            ],
+            "f4": [
+              "Andre Burakovsky",
+              "Stephen Halliday",
+              "Nick Cousins"
+            ],
+            "pk1": [
+              "Shane Pinto",
+              "Ridly Greig",
+              "Jake Sanderson",
+              "Artem Zub"
+            ],
+            "pk2": [
+              "Tim Stützle",
+              "Michael Amadio",
+              "Thomas Chabot",
+              "Jordan Spence"
+            ],
+            "pp1": [
+              "Dylan Cozens",
+              "Shane Pinto",
+              "Tim Stützle",
+              "Drake Batherson",
+              "Jake Sanderson"
+            ],
+            "pp2": [
+              "Andre Burakovsky",
+              "Stephen Halliday",
+              "Claude Giroux",
+              "Thomas Chabot",
+              "Fabian Zetterlund"
+            ]
+          },
+          "recent_exact_units": {
+            "d1": {
+              "seconds": 2981,
+              "games": 4,
+              "xgf": 1.2313100000000001,
+              "xga": 0.93967,
+              "state": "DERIVED_PARTIAL"
+            },
+            "d2": {
+              "seconds": 3911,
+              "games": 4,
+              "xgf": 3.16561,
+              "xga": 2.67676,
+              "state": "DERIVED_PARTIAL"
+            },
+            "d3": {
+              "seconds": 2661,
+              "games": 4,
+              "xgf": 1.9357,
+              "xga": 1.50783,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f1": {
+              "seconds": 2150,
+              "games": 4,
+              "xgf": 1.36361,
+              "xga": 1.30604,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f2": {
+              "seconds": 1373,
+              "games": 3,
+              "xgf": 0.57025,
+              "xga": 0.62091,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f3": {
+              "seconds": 2414,
+              "games": 4,
+              "xgf": 1.25308,
+              "xga": 1.27903,
+              "state": "DERIVED_PARTIAL"
+            },
+            "f4": {
+              "seconds": 757,
+              "games": 2,
+              "xgf": 0.6468,
+              "xga": 0.05591,
+              "state": "DERIVED_PARTIAL"
+            }
+          },
+          "goalie_candidate": {
+            "game_id": 2026020449,
+            "identity_state": "VERIFIED_ROSTER_NAME",
+            "name": "Linus Ullmark",
+            "nhl_id": 8476999,
+            "provider_id": 2534,
+            "published": null,
+            "source": null,
+            "state": "RETRY_REQUIRED",
+            "status_raw": null,
+            "team": "OTT"
+          },
+          "goalie_starts": {
+            "8476999": [
+              {
+                "id": 2026020389,
+                "name": "L. Ullmark",
+                "saves": 27,
+                "shots": 31,
+                "gsax": null,
+                "state": "CONFLICT"
+              },
+              {
+                "id": 2026020404,
+                "name": "L. Ullmark",
+                "saves": 19,
+                "shots": 21,
+                "gsax": null,
+                "state": "CONFLICT"
+              },
+              {
+                "id": 2026020430,
+                "name": "L. Ullmark",
+                "saves": 26,
+                "shots": 28,
+                "gsax": -0.19097000000000008,
+                "state": "EVENT_RECONCILED_SOURCE_GSAX"
+              }
+            ],
+            "8481035": [
+              {
+                "id": 2026020348,
+                "name": "S. Ersson",
+                "saves": 13,
+                "shots": 19,
+                "gsax": -4.1454699999999995,
+                "state": "EVENT_RECONCILED_SOURCE_GSAX"
+              },
+              {
+                "id": 2026020421,
+                "name": "S. Ersson",
+                "saves": 35,
+                "shots": 38,
+                "gsax": null,
+                "state": "CONFLICT"
+              }
+            ]
+          },
+          "unresolved": "Actual starters/units until game day except TOR starter single-source. xG event clocks only partially checked. Shift/goalie TOI and score-state-specific rates not independently verified."
+        }
+      },
+      "direct_opposing_units_state": "PARTIAL_CLOCK_UNVERIFIED",
+      "historical_simultaneous_only": [
+        {
+          "away_group": "f4",
+          "away_xg": 0.21391,
+          "home_group": "d2",
+          "home_xg": 0.00526,
+          "samples": [
+            {
+              "away_xg": 0.21391,
+              "game_id": 2026020088,
+              "home_xg": 0.00526,
+              "toi_seconds": 153
+            }
+          ],
+          "toi_seconds": 153
+        },
+        {
+          "away_group": "d1",
+          "away_xg": 0.1076,
+          "home_group": "d2",
+          "home_xg": 0.16647,
+          "samples": [
+            {
+              "away_xg": 0.1076,
+              "game_id": 2026020088,
+              "home_xg": 0.16647,
+              "toi_seconds": 180
+            }
+          ],
+          "toi_seconds": 180
+        },
+        {
+          "away_group": "d2",
+          "away_xg": 0,
+          "home_group": "d2",
+          "home_xg": 0,
+          "samples": [
+            {
+              "away_xg": 0,
+              "game_id": 2026020088,
+              "home_xg": 0,
+              "toi_seconds": 138
+            }
+          ],
+          "toi_seconds": 138
+        },
+        {
+          "away_group": "d2",
+          "away_xg": 0,
+          "home_group": "d3",
+          "home_xg": 0,
+          "samples": [
+            {
+              "away_xg": 0,
+              "game_id": 2026020088,
+              "home_xg": 0,
+              "toi_seconds": 1
+            }
+          ],
+          "toi_seconds": 1
+        }
+      ],
+      "sources": [
+        {
+          "id": "turn209378948view0",
+          "url": "https://www.nhl.com/gamecenter/njd-vs-ott/2026/12/03/2026020449",
+          "observed_utc": "2026-12-03T07:12:17.505Z",
+          "published": null
+        },
+        {
+          "id": "turn274084150view0",
+          "url": "https://creasechaos.com/games/2026-12-03-njd-ott/",
+          "observed_utc": "2026-12-03T07:14:25.050Z",
+          "published": null
+        },
+        {
+          "id": "turn958263898view0",
+          "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-03",
+          "observed_utc": "2026-12-03T07:12:57.525Z",
+          "published": null
+        },
+        {
+          "id": "turn215826164view0",
+          "url": "https://www.reuters.com/sports/nhl/devils-sustained-success-faces-challenge-visit-senators--flm-2026-12-02/",
+          "observed_utc": "2026-12-03T07:14:03.285Z",
+          "published": null
+        },
+        {
+          "id": "turn487151947search1",
+          "url": "https://www.gamedaytweets.com/lines?team=NJD",
+          "observed_utc": "2026-12-03T07:15:22.409Z",
+          "published": null
+        },
+        {
+          "id": "turn487151947search3",
+          "url": "https://frontend.d3.nhle.com/news/nhl-status-report-news-and-notes-december-2-2026",
+          "observed_utc": "2026-12-03T07:15:22.409Z",
+          "published": null
+        },
+        {
+          "id": "turn812382565search0",
+          "url": "https://www.nhl.com/devils/news/topic/game-day/njd-vs-sjs/12-01-2026/2026020437/game-story",
+          "observed_utc": "2026-12-03T07:12:17.595Z",
+          "published": null
+        }
+      ],
+      "external": "뉴저지는 직전 PP 3골. 브랫이 하이스틱을 맞아 이탈했고 감독은 오타와전 출전이 어렵다고 설명했다. 훈련에서는 에반젤리스타가 히셔·그리츄크 옆에 섰다. 오타와 직전 0–2를 뒤집은 경기에서 핀토·슈튀츨레가 추격에 관여했다.",
+      "home_path": "슈튀츨레–커즌스 쪽이 진입을 맡고 핀토조가 다음 교대에도 공격을 잇는다. 샌더슨–주브와 샤보–스펜스의 양수 찬스 차이로 상대 두 번째 조를 묶으면 홈 리드 유지가 가능하다.",
+      "away_path": "마이어–휴스–브라운의 42분 xG 2.9–1.4로 첫 리드를 만들고 PP가 추가 득점하는 경로다. 휴스–페시와 두 번째 페어도 연결 xG가 양수다. 헬레바이크 예상이 맞으면 첫 실점 이후에도 버틸 여지가 있다.",
+      "draw_path": "뉴저지 첫 조의 선취점 또는 PP 우위를 오타와의 5대5 두 번째 파동이 상쇄한다. 이전 맞대결 5대5 xG도 2.08–2.02로 한쪽이 벌리기 어려웠다.",
+      "collision": "시즌 NJD 55.5%·OTT 54.7%, 최근 10경기 53.1%·57.6%, 최근 5경기 56.2%·53.5%. 둘 다 찬스를 만든다. 과거 브랫 포함 2조의 36분 2.2–0.9를 대체조에 전부 이식하면 원정 과대평가. 반대로 OTT PP 3/32라 NJD PK 8실점/27회를 그대로 벌점화할 수도 없다.",
+      "first_order": "NJD > OTT > DRAW (브랫 포함 조합이 유지되는 경우의 기초 순서)",
+      "challenge": "출전 불투명 및 대체조 훈련을 적용해 두 팀의 2조를 다시 비교했다. 뉴저지 1조와 PP 반론은 남으나 오타와 홈 55.7%, 78시간 간격, 두 수비 페어가 우세를 60분 유지하는 쪽으로 근소하게 이동한다. 지난 4–1 승리를 반복 근거로 삼지 않았다.",
+      "final_order": "OTT > NJD > DRAW",
+      "final": "HOME_REG",
+      "confidence": "LOW_CONFIDENCE",
+      "trigger": "브랫 정상 출전 및 기존 PP·2조 복구 확인 시 NJD 쪽으로 재검토. 캐시 후보는 양 팀 모두 미확정.",
+      "short": "브랫 이탈 가능성으로 NJD 2조 우위를 낮춰 오타와로 전환. NJD 1조·PP는 유효.",
+      "market": "REG_3WAY_60",
+      "settlement": "Regulation score (P1-P3), excluding OT and SO",
+      "fair_probability": null,
+      "scenario": "CONDITIONAL",
+      "revision": "manual-shadow-v1",
+      "rank_at_checkpoint": "RANK_PENDING_AT_FREEZE",
+      "quote": "NOT_USED"
+    }
+  ]
+}
