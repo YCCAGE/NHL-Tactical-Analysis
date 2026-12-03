@@ -30,7 +30,7 @@ jobs:
         run: |
           python3 tools/rc4_historical_unit_metrics.py &
           u=$!
-          python3 tools/rc4_live_context.py &
+          (python3 tools/rc4_live_context.py && python3 tools/rc4_live_goalie_xg.py) &
           c=$!
           python3 tools/rc4_postgame_recent.py &
           p=$!
