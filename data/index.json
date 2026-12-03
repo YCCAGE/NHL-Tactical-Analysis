@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "state": "TEST_ONLY",
+  "latest_live": null,
+  "verification": {
+    "path": "data/verification/run-46846753070.json",
+    "source_run": 46846753070
+  },
+  "instructions": "Never treat verification data as current pregame evidence. Require live packet with matching fixture dates and cutoff."
+}

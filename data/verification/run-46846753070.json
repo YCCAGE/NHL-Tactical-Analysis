@@ -1,0 +1,322 @@
+{
+  "schema": 1,
+  "state": "TEST_ONLY",
+  "source_run": 46846753070,
+  "observed_log_at": "2026-12-02T09:06:03.8002513Z",
+  "fixture_date": "2026-12-02",
+  "fixture_ids": [
+    2026020445,
+    2026020446,
+    2026020447
+  ],
+  "coverage": {
+    "games": 50,
+    "derived": 44,
+    "unit_rows": 5645
+  },
+  "join": {
+    "elapsed_ms": 15.643667999995614,
+    "result": {
+      "MTL": {
+        "f1": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "f2": {
+          "state": "DERIVED_PARTIAL",
+          "games": 3,
+          "toi_seconds": 698,
+          "xgf": 0.2191,
+          "xga": 0.73358
+        },
+        "f3": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "f4": {
+          "state": "DERIVED_PARTIAL",
+          "games": 3,
+          "toi_seconds": 1151,
+          "xgf": 0.69032,
+          "xga": 0.44913000000000003
+        },
+        "d1": {
+          "state": "DERIVED_PARTIAL",
+          "games": 2,
+          "toi_seconds": 754,
+          "xgf": 0.46911,
+          "xga": 0.0392
+        },
+        "d2": {
+          "state": "DERIVED_PARTIAL",
+          "games": 3,
+          "toi_seconds": 827,
+          "xgf": 0.46048,
+          "xga": 0.4205
+        },
+        "d3": {
+          "state": "DERIVED_PARTIAL",
+          "games": 4,
+          "toi_seconds": 710,
+          "xgf": 0.43955,
+          "xga": 0.4723
+        }
+      },
+      "TBL": {
+        "f1": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "f2": {
+          "state": "DERIVED_PARTIAL",
+          "games": 2,
+          "toi_seconds": 983,
+          "xgf": 0.71095,
+          "xga": 0.14091
+        },
+        "f3": {
+          "state": "RETRY_REQUIRED"
+        },
+        "f4": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "d1": {
+          "state": "DERIVED_PARTIAL",
+          "games": 2,
+          "toi_seconds": 1598,
+          "xgf": 0.8620399999999999,
+          "xga": 0.61602
+        },
+        "d2": {
+          "state": "RETRY_REQUIRED"
+        },
+        "d3": {
+          "state": "DERIVED_PARTIAL",
+          "games": 2,
+          "toi_seconds": 117,
+          "xgf": 0,
+          "xga": 0.07442
+        }
+      },
+      "STL": {
+        "f1": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "f2": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "f3": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "f4": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "d1": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "d2": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "d3": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        }
+      },
+      "PIT": {
+        "f1": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "f2": {
+          "state": "DERIVED_PARTIAL",
+          "games": 3,
+          "toi_seconds": 23,
+          "xgf": 0,
+          "xga": 0.06647
+        },
+        "f3": {
+          "state": "DERIVED_PARTIAL",
+          "games": 5,
+          "toi_seconds": 3005,
+          "xgf": 2.14828,
+          "xga": 1.07408
+        },
+        "f4": {
+          "state": "DERIVED_PARTIAL",
+          "games": 2,
+          "toi_seconds": 981,
+          "xgf": 0.38492000000000004,
+          "xga": 0.42911
+        },
+        "d1": {
+          "state": "DERIVED_PARTIAL",
+          "games": 5,
+          "toi_seconds": 162,
+          "xgf": 0.08919,
+          "xga": 0
+        },
+        "d2": {
+          "state": "DERIVED_PARTIAL",
+          "games": 2,
+          "toi_seconds": 159,
+          "xgf": 0,
+          "xga": 0
+        },
+        "d3": {
+          "state": "DERIVED_PARTIAL",
+          "games": 5,
+          "toi_seconds": 1509,
+          "xgf": 1.12694,
+          "xga": 0.9984200000000001
+        }
+      },
+      "UTA": {
+        "f1": {
+          "state": "DERIVED_PARTIAL",
+          "games": 4,
+          "toi_seconds": 2213,
+          "xgf": 1.86567,
+          "xga": 1.12174
+        },
+        "f2": {
+          "state": "DERIVED_PARTIAL",
+          "games": 4,
+          "toi_seconds": 145,
+          "xgf": 0.10508,
+          "xga": 0
+        },
+        "f3": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "f4": {
+          "state": "RETRY_REQUIRED"
+        },
+        "d1": {
+          "state": "DERIVED_PARTIAL",
+          "games": 5,
+          "toi_seconds": 2375,
+          "xgf": 1.20652,
+          "xga": 0.79134
+        },
+        "d2": {
+          "state": "DERIVED_PARTIAL",
+          "games": 5,
+          "toi_seconds": 1032,
+          "xgf": 0.81298,
+          "xga": 0.20784
+        },
+        "d3": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        }
+      },
+      "WPG": {
+        "f1": {
+          "state": "DERIVED_PARTIAL",
+          "games": 5,
+          "toi_seconds": 4693,
+          "xgf": 3.21656,
+          "xga": 3.30925
+        },
+        "f2": {
+          "state": "DERIVED_PARTIAL",
+          "games": 5,
+          "toi_seconds": 893,
+          "xgf": 0.77881,
+          "xga": 0.64015
+        },
+        "f3": {
+          "state": "DERIVED_PARTIAL",
+          "games": 5,
+          "toi_seconds": 2258,
+          "xgf": 2.51144,
+          "xga": 0.30519
+        },
+        "f4": {
+          "state": "NO_EXACT_SAMPLE",
+          "games": 0,
+          "toi_seconds": 0,
+          "xgf": 0,
+          "xga": 0
+        },
+        "d1": {
+          "state": "DERIVED_PARTIAL",
+          "games": 4,
+          "toi_seconds": 2489,
+          "xgf": 1.5703900000000002,
+          "xga": 1.0252
+        },
+        "d2": {
+          "state": "DERIVED_PARTIAL",
+          "games": 5,
+          "toi_seconds": 3687,
+          "xgf": 1.77122,
+          "xga": 1.82547
+        },
+        "d3": {
+          "state": "DERIVED_PARTIAL",
+          "games": 5,
+          "toi_seconds": 3011,
+          "xgf": 2.30391,
+          "xga": 1.66399
+        }
+      }
+    }
+  },
+  "limitations": [
+    "fixed retrospective historical sample; not current slate",
+    "event clock not independently verified",
+    "not a full pregame packet",
+    "do not use for execution"
+  ]
+}
