@@ -1,0 +1,45 @@
+name: RC4 automatic test data publication
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-auto-publish.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rc4-data-test-publisher
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || (github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'rc4-source-probe')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      RC4_LIVE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: rc4-data-test
+          path: test-store
+      - run: python3 tools/rc4_publish_slate.py restore test-store
+      - run: python3 tools/rc4_live_manifest.py
+      - run: python3 tools/rc4_historical_unit_metrics.py
+      - run: python3 tools/rc4_lineup_extract.py
+      - run: python3 tools/rc4_fast_join.py
+      - run: python3 tools/rc4_publish_slate.py publish test-store
+      - name: Commit test snapshots only
+        run: |
+          cd test-store
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -m "RC4 test snapshot ${GITHUB_RUN_ID}"
+            git push origin HEAD:refs/heads/rc4-data-test
+          fi
+          git fetch origin rc4-data-test
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          git checkout --detach FETCH_HEAD
+      - run: python3 tools/rc4_publish_slate.py verify test-store
