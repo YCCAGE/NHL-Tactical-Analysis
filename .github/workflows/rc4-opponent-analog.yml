@@ -1,0 +1,24 @@
+name: RC4 opponent analog independent test
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-opponent-analog.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: rc4-data-test
+          path: test-store
+      - run: python3 tools/rc4_opponent_analog.py test-store
+      - uses: actions/upload-artifact@v4
+        with:
+          name: opponent-analog-test
+          path: analog-matchups.json
+          retention-days: 7
