@@ -2,6 +2,8 @@ exec(open('tools/rc4_availability_schema.py').read().split('urls=')[0])
 from zoneinfo import ZoneInfo
 now=datetime.datetime.now(datetime.timezone.utc)
 date=now.astimezone(ZoneInfo('America/New_York')).date().isoformat()
+import os
+if os.environ.get('RC4_LIVE')=='1':date=json.loads(Path('live-manifest.json').read_text())['date']
 url='https://www.dailyfaceoff.com/starting-goalies/'+date
 p=Parser();b=get(url);p.feed(b.decode('utf8','replace'))
 data=None
@@ -27,7 +29,7 @@ for d in data:
    try:
     ts=datetime.datetime.fromisoformat(stamp.replace('Z','+00:00'))
     if ts>now or ts>=start:state='TIME_CONFLICT'
-   except ValueError:state='TIME_CONFLICT'
+   except (ValueError,TypeError):state='TIME_CONFLICT'
   elif state=='SOURCE_CONFIRMED':state='RETRY_REQUIRED'
   rows.append({'game_id':g['id'],'team':d.get(side+'TeamAbbreviation'),'name':name,'provider_id':d.get(side+'GoalieId'),'status_raw':status,'state':state,'published':stamp,'source':d.get(side+'NewsSourceUrl')})
   slug=d.get(side+'TeamSlug')
@@ -44,7 +46,7 @@ for row in rows:
  row['nhl_id']=candidates[0] if len(candidates)==1 else None
  row['identity_state']='VERIFIED_ROSTER_NAME' if len(candidates)==1 else 'RETRY_REQUIRED'
 schemas={}
-for slug in sorted(teamlinks)[:4]:
+for slug in ([] if os.environ.get('RC4_LIVE')=='1' else sorted(teamlinks)[:4]):
  try:schemas[slug]=inspect('https://www.dailyfaceoff.com/teams/'+slug+'/line-combinations')
  except Exception as e:schemas[slug]={'state':'RETRY_REQUIRED','error':str(e)}
 r={'observed_at':now.isoformat(),'source_date':date,'source':url,'source_hash':hashlib.sha256(b).hexdigest(),'rows':rows,'issues':issues,'line_schema':schemas,'scope':'provider ID only; NHL player ID and independent source confirmation pending'}
