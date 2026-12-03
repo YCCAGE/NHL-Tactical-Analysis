@@ -1,0 +1,6441 @@
+{
+  "schema": 1,
+  "state": "PARTIAL_TEST_ONLY",
+  "source_run": 47044543190,
+  "observed_at": "2026-12-03T05:42:44.083367+00:00",
+  "slate_et": "2026-12-03",
+  "fixtures": [
+    {
+      "id": 2026020448,
+      "home": "TOR",
+      "away": "FLA",
+      "start": "2026-12-04T00:00:00Z",
+      "teams": {
+        "FLA": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Brady Tkachuk",
+                  "Aleksander Barkov",
+                  "Sam Reinhart"
+                ],
+                "ids": [
+                  8477493,
+                  8477933,
+                  8480801
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Carter Verhaeghe",
+                  "Sam Bennett",
+                  "Matthew Tkachuk"
+                ],
+                "ids": [
+                  8477409,
+                  8477935,
+                  8479314
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Eetu Luostarinen",
+                  "Anton Lundell",
+                  "Brad Marchand"
+                ],
+                "ids": [
+                  8473419,
+                  8480185,
+                  8482113
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Bokondji Imama",
+                  "Lars Eller",
+                  "Sandis Vilmanis"
+                ],
+                "ids": [
+                  8474189,
+                  8478147,
+                  8483771
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Gustav Forsling",
+                  "Aaron Ekblad"
+                ],
+                "ids": [
+                  8477932,
+                  8478055
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Niko Mikkola",
+                  "Seth Jones"
+                ],
+                "ids": [
+                  8477495,
+                  8478859
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Dmitry Kulikov",
+                  "Radko Gudas"
+                ],
+                "ids": [
+                  8475179,
+                  8475462
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Brady Tkachuk",
+                  "Aleksander Barkov",
+                  "Sam Reinhart",
+                  "Seth Jones",
+                  "Matthew Tkachuk"
+                ],
+                "ids": [
+                  8477493,
+                  8477495,
+                  8477933,
+                  8479314,
+                  8480801
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Carter Verhaeghe",
+                  "Sam Bennett",
+                  "Anton Lundell",
+                  "Brad Marchand",
+                  "Aaron Ekblad"
+                ],
+                "ids": [
+                  8473419,
+                  8477409,
+                  8477932,
+                  8477935,
+                  8482113
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Anton Lundell",
+                  "Eetu Luostarinen",
+                  "Gustav Forsling",
+                  "Aaron Ekblad"
+                ],
+                "ids": [
+                  8477932,
+                  8478055,
+                  8480185,
+                  8482113
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Aleksander Barkov",
+                  "Sam Reinhart",
+                  "Niko Mikkola",
+                  "Seth Jones"
+                ],
+                "ids": [
+                  8477493,
+                  8477495,
+                  8477933,
+                  8478859
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 980,
+              "xgf": 0.55219,
+              "xga": 0.64601
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1005,
+              "xgf": 0.60724,
+              "xga": 0.49652
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1778,
+              "xgf": 0.41864999999999997,
+              "xga": 1.64561
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 670,
+              "xgf": 0.18783999999999998,
+              "xga": 0.7161
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3395,
+              "xgf": 2.31914,
+              "xga": 2.24654
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3245,
+              "xgf": 1.62127,
+              "xga": 1.71571
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 2228,
+              "xgf": 0.79066,
+              "xga": 1.1798600000000001
+            }
+          },
+          "source_updated_at": "2026-12-02T14:57:18.890Z",
+          "requested_game_ids": [
+            2026020361,
+            2026020389,
+            2026020406,
+            2026020416,
+            2026020438
+          ]
+        },
+        "TOR": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Nick Paul",
+                  "Auston Matthews",
+                  "Jack Roslovic"
+                ],
+                "ids": [
+                  8477426,
+                  8478458,
+                  8479318
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Easton Cowan",
+                  "John Tavares",
+                  "William Nylander"
+                ],
+                "ids": [
+                  8475166,
+                  8477939,
+                  8484158
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Gavin McKenna",
+                  "Colton Sissons",
+                  "Kirill Marchenko"
+                ],
+                "ids": [
+                  8476925,
+                  8480893,
+                  8486067
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Brandon Duhaime",
+                  "Teddy Blueger",
+                  "Zack MacEwen"
+                ],
+                "ids": [
+                  8476927,
+                  8479520,
+                  8479772
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jake McCabe",
+                  "Darren Raddysh"
+                ],
+                "ids": [
+                  8476931,
+                  8478178
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Morgan Rielly",
+                  "Troy Stecher"
+                ],
+                "ids": [
+                  8476853,
+                  8479442
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Dakota Mermis",
+                  "Oliver Ekman-Larsson"
+                ],
+                "ids": [
+                  8475171,
+                  8477541
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Kirill Marchenko",
+                  "John Tavares",
+                  "Gavin McKenna",
+                  "Darren Raddysh",
+                  "Auston Matthews"
+                ],
+                "ids": [
+                  8475166,
+                  8478178,
+                  8479318,
+                  8480893,
+                  8486067
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Easton Cowan",
+                  "Jack Roslovic",
+                  "William Nylander",
+                  "Morgan Rielly",
+                  "Oliver Ekman-Larsson"
+                ],
+                "ids": [
+                  8475171,
+                  8476853,
+                  8477939,
+                  8478458,
+                  8484158
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Teddy Blueger",
+                  "Colton Sissons",
+                  "Oliver Ekman-Larsson",
+                  "Troy Stecher"
+                ],
+                "ids": [
+                  8475171,
+                  8476925,
+                  8476927,
+                  8479442
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Nick Paul",
+                  "Brandon Duhaime",
+                  "Morgan Rielly",
+                  "Jake McCabe"
+                ],
+                "ids": [
+                  8476853,
+                  8476931,
+                  8477426,
+                  8479520
+                ]
+              }
+            },
+            "unmatched": [
+              "Elvis Merzlikins",
+              "Max Domi"
+            ]
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 666,
+              "xgf": 0.37527,
+              "xga": 0.30048
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 526,
+              "xgf": 0.34524,
+              "xga": 0.13092
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 505,
+              "xgf": 0.33375,
+              "xga": 0.01221
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1001,
+              "xgf": 0.24669,
+              "xga": 0.50547
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 4548,
+              "xgf": 2.41912,
+              "xga": 1.98178
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 2063,
+              "xgf": 1.01789,
+              "xga": 0.6758200000000001
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 318,
+              "xgf": 0.01618,
+              "xga": 0.43313
+            }
+          },
+          "source_updated_at": "2026-12-02T18:02:44.688Z",
+          "requested_game_ids": [
+            2026020364,
+            2026020381,
+            2026020400,
+            2026020420,
+            2026020433
+          ]
+        }
+      }
+    },
+    {
+      "id": 2026020449,
+      "home": "OTT",
+      "away": "NJD",
+      "start": "2026-12-04T00:00:00Z",
+      "teams": {
+        "NJD": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Timo Meier",
+                  "Jack Hughes",
+                  "Connor Brown"
+                ],
+                "ids": [
+                  8477015,
+                  8478414,
+                  8481559
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Arseny Gritsyuk",
+                  "Nico Hischier",
+                  "Jesper Bratt"
+                ],
+                "ids": [
+                  8479407,
+                  8480002,
+                  8481721
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Stefan Noesen",
+                  "Evan Rodrigues",
+                  "Luke Evangelista"
+                ],
+                "ids": [
+                  8476474,
+                  8478542,
+                  8482146
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Amadeus Lombardi",
+                  "Cody Glass",
+                  "Jesper Boqvist"
+                ],
+                "ids": [
+                  8479996,
+                  8480003,
+                  8483695
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Luke Hughes",
+                  "Brett Pesce"
+                ],
+                "ids": [
+                  8477488,
+                  8482684
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jonas Siegenthaler",
+                  "Dougie Hamilton"
+                ],
+                "ids": [
+                  8476462,
+                  8478399
+                ]
+              },
+              "d3": {
+                "state": "RETRY_REQUIRED",
+                "names": [
+                  "Anton Silayev",
+                  "Declan Chisholm"
+                ],
+                "ids": null
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jesper Bratt",
+                  "Nico Hischier",
+                  "Connor Brown",
+                  "Jack Hughes",
+                  "Luke Hughes"
+                ],
+                "ids": [
+                  8477015,
+                  8479407,
+                  8480002,
+                  8481559,
+                  8482684
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Timo Meier",
+                  "Evan Rodrigues",
+                  "Luke Evangelista",
+                  "Arseny Gritsyuk",
+                  "Dougie Hamilton"
+                ],
+                "ids": [
+                  8476462,
+                  8478414,
+                  8478542,
+                  8481721,
+                  8482146
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Cody Glass",
+                  "Connor Brown",
+                  "Jonas Siegenthaler",
+                  "Brett Pesce"
+                ],
+                "ids": [
+                  8477015,
+                  8477488,
+                  8478399,
+                  8479996
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Nico Hischier",
+                  "Evan Rodrigues",
+                  "Declan Chisholm",
+                  "Dougie Hamilton"
+                ],
+                "ids": [
+                  8476462,
+                  8478542,
+                  8480002,
+                  8480990
+                ]
+              }
+            },
+            "unmatched": [
+              "Anton Silayev"
+            ]
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2532,
+              "xgf": 2.86871,
+              "xga": 1.36806
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2164,
+              "xgf": 2.204,
+              "xga": 0.872
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1504,
+              "xgf": 1.13247,
+              "xga": 0.8920399999999999
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1221,
+              "xgf": 0.62375,
+              "xga": 0.57385
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 4003,
+              "xgf": 2.99413,
+              "xga": 1.92926
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3443,
+              "xgf": 3.29513,
+              "xga": 2.45894
+            },
+            "d3": {
+              "state": "RETRY_REQUIRED"
+            }
+          },
+          "source_updated_at": "2026-12-02T14:55:38.627Z",
+          "requested_game_ids": [
+            2026020378,
+            2026020393,
+            2026020401,
+            2026020418,
+            2026020437
+          ]
+        },
+        "OTT": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Fabian Zetterlund",
+                  "Tim Stützle",
+                  "Dylan Cozens"
+                ],
+                "ids": [
+                  8480188,
+                  8481528,
+                  8482116
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Philip Tomasino",
+                  "Shane Pinto",
+                  "Drake Batherson"
+                ],
+                "ids": [
+                  8480208,
+                  8481577,
+                  8481596
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Michael Amadio",
+                  "Ridly Greig",
+                  "Claude Giroux"
+                ],
+                "ids": [
+                  8473512,
+                  8478020,
+                  8482092
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Andre Burakovsky",
+                  "Stephen Halliday",
+                  "Nick Cousins"
+                ],
+                "ids": [
+                  8476393,
+                  8477444,
+                  8483676
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jake Sanderson",
+                  "Artem Zub"
+                ],
+                "ids": [
+                  8482105,
+                  8482245
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Thomas Chabot",
+                  "Jordan Spence"
+                ],
+                "ids": [
+                  8478469,
+                  8481606
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Tyler Kleven",
+                  "Nikolas Matinpalo"
+                ],
+                "ids": [
+                  8482095,
+                  8484321
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Dylan Cozens",
+                  "Shane Pinto",
+                  "Tim Stützle",
+                  "Drake Batherson",
+                  "Jake Sanderson"
+                ],
+                "ids": [
+                  8480208,
+                  8481528,
+                  8481596,
+                  8482105,
+                  8482116
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Andre Burakovsky",
+                  "Stephen Halliday",
+                  "Claude Giroux",
+                  "Thomas Chabot",
+                  "Fabian Zetterlund"
+                ],
+                "ids": [
+                  8473512,
+                  8477444,
+                  8478469,
+                  8480188,
+                  8483676
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Shane Pinto",
+                  "Ridly Greig",
+                  "Jake Sanderson",
+                  "Artem Zub"
+                ],
+                "ids": [
+                  8481596,
+                  8482092,
+                  8482105,
+                  8482245
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Tim Stützle",
+                  "Michael Amadio",
+                  "Thomas Chabot",
+                  "Jordan Spence"
+                ],
+                "ids": [
+                  8478020,
+                  8478469,
+                  8481606,
+                  8482116
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 2640,
+              "xgf": 1.57103,
+              "xga": 1.51502
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 1620,
+              "xgf": 0.7139800000000001,
+              "xga": 0.62091
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 2909,
+              "xgf": 1.80813,
+              "xga": 1.33352
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 757,
+              "xgf": 0.6468,
+              "xga": 0.05591
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 3692,
+              "xgf": 1.42008,
+              "xga": 1.18494
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 4749,
+              "xgf": 3.59234,
+              "xga": 2.87426
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 3477,
+              "xgf": 2.9449300000000003,
+              "xga": 1.75122
+            }
+          },
+          "source_updated_at": "2026-12-02T19:12:34.532Z",
+          "requested_game_ids": [
+            2026020380,
+            2026020389,
+            2026020404,
+            2026020421,
+            2026020430
+          ]
+        }
+      }
+    },
+    {
+      "id": 2026020450,
+      "home": "DET",
+      "away": "COL",
+      "start": "2026-12-04T00:00:00Z",
+      "teams": {
+        "COL": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Artturi Lehkonen",
+                  "Brock Nelson",
+                  "T.J. Hughes"
+                ],
+                "ids": [
+                  8475754,
+                  8477476,
+                  8486171
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Gabriel Landeskog",
+                  "Nazem Kadri",
+                  "Nicolas Roy"
+                ],
+                "ids": [
+                  8475172,
+                  8476455,
+                  8478462
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jaden Schwartz",
+                  "Fedor Svechkov",
+                  "Adam Beckman"
+                ],
+                "ids": [
+                  8475768,
+                  8481550,
+                  8482768
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Taylor Makar",
+                  "Parker Kelly",
+                  "Logan O'Connor"
+                ],
+                "ids": [
+                  8480448,
+                  8481186,
+                  8482953
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Devon Toews",
+                  "Cale Makar"
+                ],
+                "ids": [
+                  8478038,
+                  8480069
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Brett Kulak",
+                  "Sam Malinski"
+                ],
+                "ids": [
+                  8476967,
+                  8484258
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Mike Reilly",
+                  "Brent Burns"
+                ],
+                "ids": [
+                  8470613,
+                  8476422
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Gabriel Landeskog",
+                  "Nazem Kadri",
+                  "Nicolas Roy",
+                  "Cale Makar",
+                  "Sam Malinski"
+                ],
+                "ids": [
+                  8475172,
+                  8476455,
+                  8478462,
+                  8480069,
+                  8484258
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "T.J. Hughes",
+                  "Brock Nelson",
+                  "Artturi Lehkonen",
+                  "Devon Toews",
+                  "Jaden Schwartz"
+                ],
+                "ids": [
+                  8475754,
+                  8475768,
+                  8477476,
+                  8478038,
+                  8486171
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Parker Kelly",
+                  "Logan O'Connor",
+                  "Devon Toews",
+                  "Brent Burns"
+                ],
+                "ids": [
+                  8470613,
+                  8478038,
+                  8480448,
+                  8481186
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Nicolas Roy",
+                  "Artturi Lehkonen",
+                  "Brett Kulak",
+                  "Sam Malinski"
+                ],
+                "ids": [
+                  8476967,
+                  8477476,
+                  8478462,
+                  8484258
+                ]
+              }
+            },
+            "unmatched": [
+              "Gavin Brindley"
+            ]
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1809,
+              "xgf": 1.75209,
+              "xga": 0.53643
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1616,
+              "xgf": 0.7565900000000001,
+              "xga": 0.49079
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1422,
+              "xgf": 1.32813,
+              "xga": 0.93757
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1225,
+              "xgf": 0.49025,
+              "xga": 0.3351
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1515,
+              "xgf": 1.06823,
+              "xga": 0.92091
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 997,
+              "xgf": 0.65973,
+              "xga": 0.30199
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 857,
+              "xgf": 0.63281,
+              "xga": 0.80526
+            }
+          },
+          "source_updated_at": "2026-12-02T15:01:31.598Z",
+          "requested_game_ids": [
+            2026020356,
+            2026020397,
+            2026020408,
+            2026020425,
+            2026020440
+          ]
+        },
+        "DET": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Alex DeBrincat",
+                  "Andrew Copp",
+                  "Lucas Raymond"
+                ],
+                "ids": [
+                  8477429,
+                  8479337,
+                  8482078
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Marco Kasper",
+                  "Emmitt Finnie",
+                  "Viktor Arvidsson"
+                ],
+                "ids": [
+                  8478042,
+                  8483464,
+                  8484471
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Michael Brandsegg-Nygård",
+                  "Kirby Dach",
+                  "J.T. Compher"
+                ],
+                "ids": [
+                  8477456,
+                  8481523,
+                  8484794
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Carter Mazur",
+                  "Michael Rasmussen",
+                  "Keegan Kolesar"
+                ],
+                "ids": [
+                  8478434,
+                  8479992,
+                  8482802
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ben Chiarot",
+                  "Moritz Seider"
+                ],
+                "ids": [
+                  8475279,
+                  8481542
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Albert Johansson",
+                  "Anton Johansson"
+                ],
+                "ids": [
+                  8481607,
+                  8483679
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Andreas Englund",
+                  "Justin Faulk"
+                ],
+                "ids": [
+                  8475753,
+                  8477971
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Viktor Arvidsson",
+                  "Emmitt Finnie",
+                  "Lucas Raymond",
+                  "Alex DeBrincat",
+                  "Moritz Seider"
+                ],
+                "ids": [
+                  8478042,
+                  8479337,
+                  8481542,
+                  8482078,
+                  8484471
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Michael Brandsegg-Nygård",
+                  "J.T. Compher",
+                  "Andrew Copp",
+                  "Kirby Dach",
+                  "Justin Faulk"
+                ],
+                "ids": [
+                  8475753,
+                  8477429,
+                  8477456,
+                  8481523,
+                  8484794
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "J.T. Compher",
+                  "Michael Rasmussen",
+                  "Ben Chiarot",
+                  "Moritz Seider"
+                ],
+                "ids": [
+                  8475279,
+                  8477456,
+                  8479992,
+                  8481542
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Andrew Copp",
+                  "Keegan Kolesar",
+                  "Andreas Englund",
+                  "Justin Faulk"
+                ],
+                "ids": [
+                  8475753,
+                  8477429,
+                  8477971,
+                  8478434
+                ]
+              }
+            },
+            "unmatched": [
+              "Simon Edvinsson",
+              "Sam Montembeault"
+            ]
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3185,
+              "xgf": 2.62834,
+              "xga": 2.11686
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2356,
+              "xgf": 1.85256,
+              "xga": 0.9867900000000001
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1751,
+              "xgf": 1.32379,
+              "xga": 1.0514000000000001
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 370,
+              "xgf": 0.1787,
+              "xga": 0.14654
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 4228,
+              "xgf": 3.01797,
+              "xga": 2.20877
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 567,
+              "xgf": 0.12512,
+              "xga": 0.10003
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 866,
+              "xgf": 1.05135,
+              "xga": 0.27809
+            }
+          },
+          "source_updated_at": "2026-12-02T14:54:15.327Z",
+          "requested_game_ids": [
+            2026020367,
+            2026020394,
+            2026020407,
+            2026020417,
+            2026020436
+          ]
+        }
+      }
+    },
+    {
+      "id": 2026020451,
+      "home": "NYR",
+      "away": "SJS",
+      "start": "2026-12-04T00:00:00Z",
+      "teams": {
+        "SJS": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ivar Stenberg",
+                  "Macklin Celebrini",
+                  "Will Smith"
+                ],
+                "ids": [
+                  8484227,
+                  8484801,
+                  8486103
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Michael Misa",
+                  "Alexander Wennberg",
+                  "Tyler Toffoli"
+                ],
+                "ids": [
+                  8475726,
+                  8477505,
+                  8485402
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Mason Marchment",
+                  "Ty Dellandrea",
+                  "Collin Graf"
+                ],
+                "ids": [
+                  8478975,
+                  8480848,
+                  8484911
+                ]
+              },
+              "f4": {
+                "state": "RETRY_REQUIRED",
+                "names": [
+                  "Adam Gaudette",
+                  "Zack Ostapchuk",
+                  "Cameron Lund"
+                ],
+                "ids": null
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Darnell Nurse",
+                  "Michael Kesselring"
+                ],
+                "ids": [
+                  8477498,
+                  8480891
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Nolan Allan",
+                  "Jacob Trouba"
+                ],
+                "ids": [
+                  8476885,
+                  8482700
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Dmitry Orlov",
+                  "Luca Cagnoni"
+                ],
+                "ids": [
+                  8475200,
+                  8484152
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ivar Stenberg",
+                  "Alexander Wennberg",
+                  "Tyler Toffoli",
+                  "Macklin Celebrini",
+                  "Dmitry Orlov"
+                ],
+                "ids": [
+                  8475200,
+                  8475726,
+                  8477505,
+                  8484801,
+                  8486103
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Mason Marchment",
+                  "Michael Misa",
+                  "Adam Gaudette",
+                  "Luca Cagnoni",
+                  "Will Smith"
+                ],
+                "ids": [
+                  8478874,
+                  8478975,
+                  8484152,
+                  8484227,
+                  8485402
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Alexander Wennberg",
+                  "Ty Dellandrea",
+                  "Darnell Nurse",
+                  "Jacob Trouba"
+                ],
+                "ids": [
+                  8476885,
+                  8477498,
+                  8477505,
+                  8480848
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Adam Gaudette",
+                  "Collin Graf",
+                  "Michael Kesselring",
+                  "Nolan Allan"
+                ],
+                "ids": [
+                  8478874,
+                  8480891,
+                  8482700,
+                  8484911
+                ]
+              }
+            },
+            "unmatched": [
+              "Cameron Lund",
+              "Quentin Musty"
+            ]
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1133,
+              "xgf": 1.0272999999999999,
+              "xga": 0.40842
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2098,
+              "xgf": 1.12767,
+              "xga": 0.71643
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 420,
+              "xgf": 0.23349,
+              "xga": 0.10051
+            },
+            "f4": {
+              "state": "RETRY_REQUIRED"
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3279,
+              "xgf": 0.80569,
+              "xga": 0.84412
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 700,
+              "xgf": 0.55757,
+              "xga": 0.4934
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 2350,
+              "xgf": 2.46626,
+              "xga": 1.18976
+            }
+          },
+          "source_updated_at": "2026-12-02T14:55:06.459Z",
+          "requested_game_ids": [
+            2026020384,
+            2026020398,
+            2026020410,
+            2026020425,
+            2026020437
+          ]
+        },
+        "NYR": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Will Cuylle",
+                  "Mika Zibanejad",
+                  "Pavel Dorofeyev"
+                ],
+                "ids": [
+                  8476459,
+                  8481604,
+                  8482157
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Tye Kartye",
+                  "J.T. Miller",
+                  "Alexis Lafrenière"
+                ],
+                "ids": [
+                  8476468,
+                  8481789,
+                  8482109
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Eeli Tolvanen",
+                  "Noah Laba",
+                  "Jaroslav Chmelar"
+                ],
+                "ids": [
+                  8480009,
+                  8482877,
+                  8483690
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Taylor Raddysh",
+                  "Max Sasson",
+                  "Matt Rempe"
+                ],
+                "ids": [
+                  8479390,
+                  8482460,
+                  8484136
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Vladislav Gavrikov",
+                  "Adam Fox"
+                ],
+                "ids": [
+                  8478882,
+                  8479323
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Marcus Pettersson",
+                  "Sean Durzi"
+                ],
+                "ids": [
+                  8477969,
+                  8480434
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Scott Morrow",
+                  "Braden Schneider"
+                ],
+                "ids": [
+                  8482073,
+                  8482666
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Alexis Lafrenière",
+                  "J.T. Miller",
+                  "Pavel Dorofeyev",
+                  "Mika Zibanejad",
+                  "Adam Fox"
+                ],
+                "ids": [
+                  8476459,
+                  8476468,
+                  8479323,
+                  8481604,
+                  8482109
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Eeli Tolvanen",
+                  "Taylor Raddysh",
+                  "Will Cuylle",
+                  "Sean Durzi",
+                  "Scott Morrow"
+                ],
+                "ids": [
+                  8479390,
+                  8480009,
+                  8480434,
+                  8482157,
+                  8482666
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "J.T. Miller",
+                  "Tye Kartye",
+                  "Vladislav Gavrikov",
+                  "Adam Fox"
+                ],
+                "ids": [
+                  8476468,
+                  8478882,
+                  8479323,
+                  8481789
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Noah Laba",
+                  "Will Cuylle",
+                  "Marcus Pettersson",
+                  "Sean Durzi"
+                ],
+                "ids": [
+                  8477969,
+                  8480434,
+                  8482157,
+                  8483690
+                ]
+              }
+            },
+            "unmatched": [
+              "Joe Veleno",
+              "Gabriel Perreault"
+            ]
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 543,
+              "xgf": 0.42128,
+              "xga": 0.79871
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 694,
+              "xgf": 0.33102,
+              "xga": 0.5895699999999999
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 1191,
+              "xgf": 1.13657,
+              "xga": 0.42777000000000004
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 436,
+              "xgf": 0.60858,
+              "xga": 0.30383
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3345,
+              "xgf": 2.97407,
+              "xga": 1.89562
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2882,
+              "xgf": 2.0276899999999998,
+              "xga": 2.18407
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2180,
+              "xgf": 1.4718499999999999,
+              "xga": 1.25787
+            }
+          },
+          "source_updated_at": "2026-12-01T14:38:15.096Z",
+          "requested_game_ids": [
+            2026020373,
+            2026020387,
+            2026020411,
+            2026020419,
+            2026020431
+          ]
+        }
+      }
+    },
+    {
+      "id": 2026020453,
+      "home": "CAR",
+      "away": "CBJ",
+      "start": "2026-12-04T00:00:00Z",
+      "teams": {
+        "CBJ": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Matthew Knies",
+                  "Luca Del Bel Belluz",
+                  "Kent Johnson"
+                ],
+                "ids": [
+                  8482660,
+                  8482720,
+                  8483432
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Valeri Nichushkin",
+                  "Adam Fantilli",
+                  "Dmitri Voronkov"
+                ],
+                "ids": [
+                  8477501,
+                  8481716,
+                  8484166
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Sean Monahan",
+                  "Charlie Coyle",
+                  "Cole Sillinger"
+                ],
+                "ids": [
+                  8475745,
+                  8477497,
+                  8482705
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Mikael Pyyhtia",
+                  "Isac Lundestrom",
+                  "Jack Williams"
+                ],
+                "ids": [
+                  8480806,
+                  8482451,
+                  8485469
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Zach Werenski",
+                  "Damon Severson"
+                ],
+                "ids": [
+                  8476923,
+                  8478460
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ivan Provorov",
+                  "Dante Fabbro"
+                ],
+                "ids": [
+                  8478500,
+                  8479371
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jake Christiansen",
+                  "Erik Gudbranson"
+                ],
+                "ids": [
+                  8475790,
+                  8481161
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Matthew Knies",
+                  "Adam Fantilli",
+                  "Charlie Coyle",
+                  "Zach Werenski",
+                  "Kent Johnson"
+                ],
+                "ids": [
+                  8475745,
+                  8478460,
+                  8482660,
+                  8482720,
+                  8484166
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Valeri Nichushkin",
+                  "Sean Monahan",
+                  "Luca Del Bel Belluz",
+                  "Ivan Provorov",
+                  "Damon Severson"
+                ],
+                "ids": [
+                  8476923,
+                  8477497,
+                  8477501,
+                  8478500,
+                  8483432
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Charlie Coyle",
+                  "Valeri Nichushkin",
+                  "Jake Christiansen",
+                  "Ivan Provorov"
+                ],
+                "ids": [
+                  8475745,
+                  8477501,
+                  8478500,
+                  8481161
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Cole Sillinger",
+                  "Mikael Pyyhtia",
+                  "Zach Werenski",
+                  "Erik Gudbranson"
+                ],
+                "ids": [
+                  8475790,
+                  8478460,
+                  8482451,
+                  8482705
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2829,
+              "xgf": 2.04731,
+              "xga": 1.76309
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 648,
+              "xgf": 0.66232,
+              "xga": 0.28804
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 734,
+              "xgf": 0.33843,
+              "xga": 0.47287
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 483,
+              "xgf": 0.48273,
+              "xga": 0.2573
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 4019,
+              "xgf": 3.0455300000000003,
+              "xga": 2.17406
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2054,
+              "xgf": 0.49581,
+              "xga": 1.3935199999999999
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1382,
+              "xgf": 0.85953,
+              "xga": 0.42705000000000004
+            }
+          },
+          "source_updated_at": "2026-12-02T18:01:42.473Z",
+          "requested_game_ids": [
+            2026020364,
+            2026020378,
+            2026020393,
+            2026020407,
+            2026020432
+          ]
+        },
+        "CAR": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "William Carrier",
+                  "Sebastian Aho",
+                  "Andrei Svechnikov"
+                ],
+                "ids": [
+                  8477478,
+                  8478427,
+                  8480830
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Taylor Hall",
+                  "Logan Stankoven",
+                  "Jackson Blake"
+                ],
+                "ids": [
+                  8475791,
+                  8482702,
+                  8482809
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Nikolaj Ehlers",
+                  "Jordan Staal",
+                  "Seth Jarvis"
+                ],
+                "ids": [
+                  8473533,
+                  8477940,
+                  8482093
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jordan Martinook",
+                  "Mark Jankowski",
+                  "Eric Robinson"
+                ],
+                "ids": [
+                  8476873,
+                  8476921,
+                  8480762
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jaccob Slavin",
+                  "Jalen Chatfield"
+                ],
+                "ids": [
+                  8476958,
+                  8478970
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "K'Andre Miller",
+                  "Sean Walker"
+                ],
+                "ids": [
+                  8480336,
+                  8480817
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Shayne Gostisbehere",
+                  "Alexander Nikishin"
+                ],
+                "ids": [
+                  8476906,
+                  8482100
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Andrei Svechnikov",
+                  "Sebastian Aho",
+                  "Jackson Blake",
+                  "Nikolaj Ehlers",
+                  "Shayne Gostisbehere"
+                ],
+                "ids": [
+                  8476906,
+                  8477940,
+                  8478427,
+                  8480830,
+                  8482809
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Taylor Hall",
+                  "Logan Stankoven",
+                  "Seth Jarvis",
+                  "Sean Walker",
+                  "Alexander Nikishin"
+                ],
+                "ids": [
+                  8475791,
+                  8480336,
+                  8482093,
+                  8482100,
+                  8482702
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jordan Staal",
+                  "Jordan Martinook",
+                  "Jaccob Slavin",
+                  "Jalen Chatfield"
+                ],
+                "ids": [
+                  8473533,
+                  8476921,
+                  8476958,
+                  8478970
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Mark Jankowski",
+                  "Seth Jarvis",
+                  "K'Andre Miller",
+                  "Sean Walker"
+                ],
+                "ids": [
+                  8476873,
+                  8480336,
+                  8480817,
+                  8482093
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2024,
+              "xgf": 1.33853,
+              "xga": 1.24931
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1320,
+              "xgf": 1.19221,
+              "xga": 0.9032399999999999
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 22,
+              "xgf": 0,
+              "xga": 0
+            },
+            "f4": {
+              "state": "NO_EXACT_SAMPLE",
+              "games": 0,
+              "toi_seconds": 0,
+              "xgf": 0,
+              "xga": 0
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3346,
+              "xgf": 3.0141,
+              "xga": 2.76432
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3341,
+              "xgf": 2.00974,
+              "xga": 1.47701
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2774,
+              "xgf": 2.8746199999999997,
+              "xga": 1.12167
+            }
+          },
+          "source_updated_at": "2026-12-02T16:11:13.047Z",
+          "requested_game_ids": [
+            2026020359,
+            2026020373,
+            2026020388,
+            2026020421,
+            2026020431
+          ]
+        }
+      }
+    },
+    {
+      "id": 2026020452,
+      "home": "PHI",
+      "away": "NYI",
+      "start": "2026-12-04T00:30:00Z",
+      "teams": {
+        "NYI": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Brayden Schenn",
+                  "Bo Horvat",
+                  "Victor Eklund"
+                ],
+                "ids": [
+                  8475170,
+                  8477500,
+                  8485388
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Emil Heineman",
+                  "Mathew Barzal",
+                  "Simon Holmstrom"
+                ],
+                "ids": [
+                  8478445,
+                  8481601,
+                  8482476
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Matias Maccelli",
+                  "Jean-Gabriel Pageau",
+                  "Calum Ritchie"
+                ],
+                "ids": [
+                  8476419,
+                  8481711,
+                  8484221
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ondrej Palat",
+                  "Casey Cizikas",
+                  "Mitchell Chaffee"
+                ],
+                "ids": [
+                  8475231,
+                  8476292,
+                  8482070
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Logan Stanley",
+                  "Matthew Schaefer"
+                ],
+                "ids": [
+                  8479378,
+                  8485366
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Adam Pelech",
+                  "Matthew Kessel"
+                ],
+                "ids": [
+                  8476917,
+                  8482516
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ben Hutton",
+                  "Tony DeAngelo"
+                ],
+                "ids": [
+                  8477018,
+                  8477950
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Brayden Schenn",
+                  "Bo Horvat",
+                  "Matias Maccelli",
+                  "Mathew Barzal",
+                  "Matthew Schaefer"
+                ],
+                "ids": [
+                  8475170,
+                  8477500,
+                  8478445,
+                  8481711,
+                  8485366
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ondrej Palat",
+                  "Calum Ritchie",
+                  "Victor Eklund",
+                  "Tony DeAngelo",
+                  "Simon Holmstrom"
+                ],
+                "ids": [
+                  8476292,
+                  8477950,
+                  8481601,
+                  8484221,
+                  8485388
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Bo Horvat",
+                  "Simon Holmstrom",
+                  "Adam Pelech",
+                  "Matthew Schaefer"
+                ],
+                "ids": [
+                  8476917,
+                  8477500,
+                  8481601,
+                  8485366
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Casey Cizikas",
+                  "Emil Heineman",
+                  "Ben Hutton",
+                  "Logan Stanley"
+                ],
+                "ids": [
+                  8475231,
+                  8477018,
+                  8479378,
+                  8482476
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 1307,
+              "xgf": 0.6341300000000001,
+              "xga": 1.2358099999999999
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 1288,
+              "xgf": 0.61647,
+              "xga": 0.37475
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 642,
+              "xgf": 0.2628,
+              "xga": 0.43424
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 630,
+              "xgf": 0.71204,
+              "xga": 0.30879
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 3493,
+              "xgf": 1.85188,
+              "xga": 2.48564
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 1604,
+              "xgf": 0.7467499999999999,
+              "xga": 0.84616
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 1732,
+              "xgf": 0.95069,
+              "xga": 1.30894
+            }
+          },
+          "source_updated_at": "2026-12-02T14:58:18.811Z",
+          "requested_game_ids": [
+            2026020381,
+            2026020390,
+            2026020412,
+            2026020423,
+            2026020438
+          ]
+        },
+        "PHI": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Travis Konecny",
+                  "Noah Cates",
+                  "Matvei Michkov"
+                ],
+                "ids": [
+                  8478439,
+                  8480220,
+                  8484387
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Trevor Zegras",
+                  "Denver Barkey",
+                  "Owen Tippett"
+                ],
+                "ids": [
+                  8480015,
+                  8481533,
+                  8484142
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Michael Bunting",
+                  "Christian Dvorak",
+                  "Tyson Foerster"
+                ],
+                "ids": [
+                  8477989,
+                  8478047,
+                  8482159
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Porter Martone",
+                  "Sean Couturier",
+                  "Noel Acciari"
+                ],
+                "ids": [
+                  8476461,
+                  8478569,
+                  8485406
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Travis Sanheim",
+                  "Rasmus Ristolainen"
+                ],
+                "ids": [
+                  8477499,
+                  8477948
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Cam York",
+                  "Jamie Drysdale"
+                ],
+                "ids": [
+                  8481546,
+                  8482142
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Nick Seeler",
+                  "Oliver Bonk"
+                ],
+                "ids": [
+                  8476372,
+                  8484148
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Matvei Michkov",
+                  "Denver Barkey",
+                  "Porter Martone",
+                  "Trevor Zegras",
+                  "Jamie Drysdale"
+                ],
+                "ids": [
+                  8481533,
+                  8482142,
+                  8484142,
+                  8484387,
+                  8485406
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Owen Tippett",
+                  "Christian Dvorak",
+                  "Travis Konecny",
+                  "Oliver Bonk",
+                  "Tyson Foerster"
+                ],
+                "ids": [
+                  8477989,
+                  8478439,
+                  8480015,
+                  8482159,
+                  8484148
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Sean Couturier",
+                  "Noah Cates",
+                  "Travis Sanheim",
+                  "Cam York"
+                ],
+                "ids": [
+                  8476461,
+                  8477948,
+                  8480220,
+                  8481546
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Tyson Foerster",
+                  "Christian Dvorak",
+                  "Nick Seeler",
+                  "Rasmus Ristolainen"
+                ],
+                "ids": [
+                  8476372,
+                  8477499,
+                  8477989,
+                  8482159
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 216,
+              "xgf": 0.17428,
+              "xga": 0.05815
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 330,
+              "xgf": 0.11214,
+              "xga": 0.01635
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 236,
+              "xgf": 0.061,
+              "xga": 0
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 121,
+              "xgf": 0.1279,
+              "xga": 0.11812
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3714,
+              "xgf": 2.6788600000000002,
+              "xga": 1.69593
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3639,
+              "xgf": 1.87128,
+              "xga": 1.2681
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1961,
+              "xgf": 1.3827399999999999,
+              "xga": 1.38445
+            }
+          },
+          "source_updated_at": "2026-12-02T19:11:38.423Z",
+          "requested_game_ids": [
+            2026020365,
+            2026020392,
+            2026020405,
+            2026020423,
+            2026020433
+          ]
+        }
+      }
+    },
+    {
+      "id": 2026020454,
+      "home": "NSH",
+      "away": "CHI",
+      "start": "2026-12-04T01:00:00Z",
+      "teams": {
+        "CHI": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Teuvo Teravainen",
+                  "Roman Kantserov",
+                  "Anton Frondell"
+                ],
+                "ids": [
+                  8476882,
+                  8484390,
+                  8485391
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Oliver Moore",
+                  "Frank Nazar",
+                  "Ryan Donato"
+                ],
+                "ids": [
+                  8477987,
+                  8483493,
+                  8484197
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Dillon Boucher",
+                  "Ryan Greene",
+                  "Jordan Greenway"
+                ],
+                "ids": [
+                  8478413,
+                  8483450,
+                  8485554
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Cole Smith",
+                  "Luke Glendening",
+                  "Andrew Mangiapane"
+                ],
+                "ids": [
+                  8476822,
+                  8478233,
+                  8482062
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Wyatt Kaiser",
+                  "Sam Rinzel"
+                ],
+                "ids": [
+                  8482176,
+                  8483506
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ian Cole",
+                  "Alex Vlasic"
+                ],
+                "ids": [
+                  8474013,
+                  8481568
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Artyom Levshunov",
+                  "Ethan Del Mastro"
+                ],
+                "ids": [
+                  8482807,
+                  8484783
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Roman Kantserov",
+                  "Frank Nazar",
+                  "Ryan Greene",
+                  "Sam Rinzel",
+                  "Anton Frondell"
+                ],
+                "ids": [
+                  8483450,
+                  8483493,
+                  8483506,
+                  8484390,
+                  8485391
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ryan Donato",
+                  "Oliver Moore",
+                  "Andrew Mangiapane",
+                  "Artyom Levshunov",
+                  "Teuvo Teravainen"
+                ],
+                "ids": [
+                  8476882,
+                  8477987,
+                  8478233,
+                  8484197,
+                  8484783
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Frank Nazar",
+                  "Cole Smith",
+                  "Alex Vlasic",
+                  "Ian Cole"
+                ],
+                "ids": [
+                  8474013,
+                  8481568,
+                  8482062,
+                  8483493
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ryan Greene",
+                  "Teuvo Teravainen",
+                  "Ethan Del Mastro",
+                  "Artyom Levshunov"
+                ],
+                "ids": [
+                  8476882,
+                  8482807,
+                  8483450,
+                  8484783
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 1193,
+              "xgf": 0.4054,
+              "xga": 0.3655
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1267,
+              "xgf": 0.77806,
+              "xga": 0.83785
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 224,
+              "xgf": 0.14787,
+              "xga": 0.36916
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1410,
+              "xgf": 0.30884,
+              "xga": 1.09839
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 633,
+              "xgf": 0.08648,
+              "xga": 0.36388
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 1019,
+              "xgf": 0.28815999999999997,
+              "xga": 0.94716
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 634,
+              "xgf": 0.5346500000000001,
+              "xga": 0.48725
+            }
+          },
+          "source_updated_at": "2026-12-01T14:44:31.088Z",
+          "requested_game_ids": [
+            2026020377,
+            2026020399,
+            2026020411,
+            2026020428,
+            2026020434
+          ]
+        },
+        "NSH": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Steven Stamkos",
+                  "Ryan O'Reilly",
+                  "Mavrik Bourque"
+                ],
+                "ids": [
+                  8474564,
+                  8475158,
+                  8482145
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Filip Forsberg",
+                  "Shane Wright",
+                  "Nils Hoglander"
+                ],
+                "ids": [
+                  8476887,
+                  8481535,
+                  8483524
+                ]
+              },
+              "f3": {
+                "state": "RETRY_REQUIRED",
+                "names": [
+                  "Reid Schaefer",
+                  "Alex Kerfoot",
+                  "Jonathan Marchessault"
+                ],
+                "ids": null
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ross Colton",
+                  "Jack Drury",
+                  "Adam Edstrom"
+                ],
+                "ids": [
+                  8479525,
+                  8480835,
+                  8481726
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Roman Josi",
+                  "Adam Wilsby"
+                ],
+                "ids": [
+                  8474600,
+                  8482482
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Brady Skjei",
+                  "Nick Perbix"
+                ],
+                "ids": [
+                  8476869,
+                  8480246
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Nicolas Hague",
+                  "Jayden Struble"
+                ],
+                "ids": [
+                  8479980,
+                  8481593
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Filip Forsberg",
+                  "Ryan O'Reilly",
+                  "Jonathan Marchessault",
+                  "Steven Stamkos",
+                  "Roman Josi"
+                ],
+                "ids": [
+                  8474564,
+                  8474600,
+                  8475158,
+                  8476539,
+                  8476887
+                ]
+              },
+              "pp2": {
+                "state": "RETRY_REQUIRED",
+                "names": [
+                  "Alex Kerfoot",
+                  "Shane Wright",
+                  "Ross Colton",
+                  "Brady Skjei",
+                  "Mavrik Bourque"
+                ],
+                "ids": null
+              },
+              "pk1": {
+                "state": "RETRY_REQUIRED",
+                "names": [
+                  "Jack Drury",
+                  "Alex Kerfoot",
+                  "Brady Skjei",
+                  "Roman Josi"
+                ],
+                "ids": null
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ryan O'Reilly",
+                  "Adam Edstrom",
+                  "Adam Wilsby",
+                  "Nick Perbix"
+                ],
+                "ids": [
+                  8475158,
+                  8480246,
+                  8481726,
+                  8482482
+                ]
+              }
+            },
+            "unmatched": [
+              "Alex Kerfoot",
+              "Alex Kerfoot",
+              "Alex Kerfoot"
+            ]
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2631,
+              "xgf": 1.38415,
+              "xga": 2.25528
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2361,
+              "xgf": 1.31762,
+              "xga": 1.22928
+            },
+            "f3": {
+              "state": "RETRY_REQUIRED"
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2378,
+              "xgf": 1.37305,
+              "xga": 1.3170199999999999
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3866,
+              "xgf": 2.12233,
+              "xga": 1.86317
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3532,
+              "xgf": 1.18568,
+              "xga": 2.87479
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3605,
+              "xgf": 2.13815,
+              "xga": 2.3183599999999998
+            }
+          },
+          "source_updated_at": "2026-12-01T14:36:44.993Z",
+          "requested_game_ids": [
+            2026020362,
+            2026020395,
+            2026020402,
+            2026020417,
+            2026020430
+          ]
+        }
+      }
+    },
+    {
+      "id": 2026020455,
+      "home": "CGY",
+      "away": "BUF",
+      "start": "2026-12-04T01:00:00Z",
+      "teams": {
+        "BUF": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Peyton Krebs",
+                  "Jiri Kulich",
+                  "Tage Thompson"
+                ],
+                "ids": [
+                  8479420,
+                  8481522,
+                  8483468
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Josh Norris",
+                  "Konsta Helenius",
+                  "Jack Quinn"
+                ],
+                "ids": [
+                  8480064,
+                  8482097,
+                  8484797
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jason Zucker",
+                  "Ryan McLeod",
+                  "Josh Doan"
+                ],
+                "ids": [
+                  8475722,
+                  8480802,
+                  8482659
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Beck Malenstyn",
+                  "Justin Danforth",
+                  "Sam Carrick"
+                ],
+                "ids": [
+                  8475842,
+                  8479359,
+                  8479941
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Mattias Samuelsson",
+                  "Rasmus Dahlin"
+                ],
+                "ids": [
+                  8480807,
+                  8480839
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Owen Power",
+                  "Conor Timmins"
+                ],
+                "ids": [
+                  8479982,
+                  8482671
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Olen Zellweger",
+                  "Louis Crevier"
+                ],
+                "ids": [
+                  8481806,
+                  8482803
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Josh Doan",
+                  "Jiri Kulich",
+                  "Jack Quinn",
+                  "Tage Thompson",
+                  "Rasmus Dahlin"
+                ],
+                "ids": [
+                  8479420,
+                  8480839,
+                  8482097,
+                  8482659,
+                  8483468
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jason Zucker",
+                  "Ryan McLeod",
+                  "Konsta Helenius",
+                  "Owen Power",
+                  "Josh Norris"
+                ],
+                "ids": [
+                  8475722,
+                  8480064,
+                  8480802,
+                  8482671,
+                  8484797
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ryan McLeod",
+                  "Beck Malenstyn",
+                  "Mattias Samuelsson",
+                  "Conor Timmins"
+                ],
+                "ids": [
+                  8479359,
+                  8479982,
+                  8480802,
+                  8480807
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Josh Norris",
+                  "Justin Danforth",
+                  "Owen Power",
+                  "Louis Crevier"
+                ],
+                "ids": [
+                  8479941,
+                  8480064,
+                  8481806,
+                  8482671
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 972,
+              "xgf": 0.37157999999999997,
+              "xga": 0.5356799999999999
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 799,
+              "xgf": 0.30362,
+              "xga": 0.95692
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 556,
+              "xgf": 0.59503,
+              "xga": 0.06163
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 1015,
+              "xgf": 0.36412999999999995,
+              "xga": 0.38134
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3464,
+              "xgf": 2.51594,
+              "xga": 1.80606
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3180,
+              "xgf": 1.4092,
+              "xga": 1.68094
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1743,
+              "xgf": 0.5000899999999999,
+              "xga": 0.87645
+            }
+          },
+          "source_updated_at": "2026-12-02T15:03:30.739Z",
+          "requested_game_ids": [
+            2026020361,
+            2026020374,
+            2026020387,
+            2026020413,
+            2026020441
+          ]
+        },
+        "CGY": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Yegor Sharangovich",
+                  "Mikael Backlund",
+                  "Matt Coronato"
+                ],
+                "ids": [
+                  8474150,
+                  8481068,
+                  8482679
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Joel Farabee",
+                  "Martin Pospisil",
+                  "Ryan Strome"
+                ],
+                "ids": [
+                  8476458,
+                  8480797,
+                  8481028
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Matvei Gridin",
+                  "Morgan Frost",
+                  "Adam Klapka"
+                ],
+                "ids": [
+                  8480028,
+                  8483609,
+                  8484860
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Maxim Tsyplakov",
+                  "Jonathan Castagna",
+                  "Aydar Suniev"
+                ],
+                "ids": [
+                  8484154,
+                  8484234,
+                  8484958
+                ]
+              },
+              "d1": {
+                "state": "RETRY_REQUIRED",
+                "names": [
+                  "Jacob Middleton",
+                  "Zach Whitecloud"
+                ],
+                "ids": null
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Joel Hanley",
+                  "Simon Nemec"
+                ],
+                "ids": [
+                  8477810,
+                  8483495
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Yan Kuznetsov",
+                  "Zayne Parekh"
+                ],
+                "ids": [
+                  8482165,
+                  8484768
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Joel Farabee",
+                  "Morgan Frost",
+                  "Matt Coronato",
+                  "Matvei Gridin",
+                  "Zayne Parekh"
+                ],
+                "ids": [
+                  8480028,
+                  8480797,
+                  8482679,
+                  8484768,
+                  8484860
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Adam Klapka",
+                  "Ryan Strome",
+                  "Aydar Suniev",
+                  "Simon Nemec",
+                  "Yegor Sharangovich"
+                ],
+                "ids": [
+                  8476458,
+                  8481068,
+                  8483495,
+                  8483609,
+                  8484234
+                ]
+              },
+              "pk1": {
+                "state": "RETRY_REQUIRED",
+                "names": [
+                  "Mikael Backlund",
+                  "Yegor Sharangovich",
+                  "Jacob Middleton",
+                  "Zach Whitecloud"
+                ],
+                "ids": null
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jonathan Castagna",
+                  "Joel Farabee",
+                  "Yan Kuznetsov",
+                  "Simon Nemec"
+                ],
+                "ids": [
+                  8480797,
+                  8482165,
+                  8483495,
+                  8484154
+                ]
+              }
+            },
+            "unmatched": [
+              "Jacob Middleton",
+              "Jacob Middleton"
+            ]
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2523,
+              "xgf": 1.19928,
+              "xga": 1.95161
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 1004,
+              "xgf": 0.38970000000000005,
+              "xga": 1.01334
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 721,
+              "xgf": 0.03726,
+              "xga": 0.23929999999999998
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 603,
+              "xgf": 0.33866,
+              "xga": 0.11001
+            },
+            "d1": {
+              "state": "RETRY_REQUIRED"
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3186,
+              "xgf": 0.9313,
+              "xga": 3.56884
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3250,
+              "xgf": 2.04827,
+              "xga": 2.01889
+            }
+          },
+          "source_updated_at": "2026-12-02T14:52:09.662Z",
+          "requested_game_ids": [
+            2026020380,
+            2026020391,
+            2026020401,
+            2026020419,
+            2026020436
+          ]
+        }
+      }
+    },
+    {
+      "id": 2026020456,
+      "home": "EDM",
+      "away": "WSH",
+      "start": "2026-12-04T01:00:00Z",
+      "teams": {
+        "WSH": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Aliaksei Protas",
+                  "Pierre-Luc Dubois",
+                  "Tom Wilson"
+                ],
+                "ids": [
+                  8476880,
+                  8479400,
+                  8481656
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ryan Leonard",
+                  "Ilya Protas",
+                  "Alex Tuch"
+                ],
+                "ids": [
+                  8477949,
+                  8484186,
+                  8484999
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Alex Ovechkin",
+                  "Dylan Strome",
+                  "Anthony Beauvillier"
+                ],
+                "ids": [
+                  8471214,
+                  8478440,
+                  8478463
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ivan Miroshnichenko",
+                  "Boone Jenner",
+                  "Justin Sourdif"
+                ],
+                "ids": [
+                  8476432,
+                  8482088,
+                  8483491
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Martin Fehervary",
+                  "Matt Roy"
+                ],
+                "ids": [
+                  8478911,
+                  8480796
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Cole Hutson",
+                  "Jack St. Ivany"
+                ],
+                "ids": [
+                  8481030,
+                  8484873
+                ]
+              },
+              "d3": {
+                "state": "RETRY_REQUIRED",
+                "names": [
+                  "Justin Holl",
+                  "Timothy Liljegren"
+                ],
+                "ids": null
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ilya Protas",
+                  "Pierre-Luc Dubois",
+                  "Alex Tuch",
+                  "Ryan Leonard",
+                  "Cole Hutson"
+                ],
+                "ids": [
+                  8477949,
+                  8479400,
+                  8484186,
+                  8484873,
+                  8484999
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Tom Wilson",
+                  "Justin Sourdif",
+                  "Dylan Strome",
+                  "Alex Ovechkin",
+                  "Timothy Liljegren"
+                ],
+                "ids": [
+                  8471214,
+                  8476880,
+                  8478440,
+                  8480043,
+                  8482088
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Boone Jenner",
+                  "Tom Wilson",
+                  "Martin Fehervary",
+                  "Matt Roy"
+                ],
+                "ids": [
+                  8476432,
+                  8476880,
+                  8478911,
+                  8480796
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Aliaksei Protas",
+                  "Alex Tuch",
+                  "Timothy Liljegren",
+                  "Jack St. Ivany"
+                ],
+                "ids": [
+                  8477949,
+                  8480043,
+                  8481030,
+                  8481656
+                ]
+              }
+            },
+            "unmatched": [
+              "Justin Holl"
+            ]
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 1869,
+              "xgf": 1.36361,
+              "xga": 1.19491
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1753,
+              "xgf": 0.73645,
+              "xga": 0.51868
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1060,
+              "xgf": 0.55169,
+              "xga": 0.70428
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1369,
+              "xgf": 1.80395,
+              "xga": 0.41262
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 1434,
+              "xgf": 1.2845,
+              "xga": 0.92967
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1752,
+              "xgf": 0.46921,
+              "xga": 1.25719
+            },
+            "d3": {
+              "state": "RETRY_REQUIRED"
+            }
+          },
+          "source_updated_at": "2026-12-02T15:00:19.121Z",
+          "requested_game_ids": [
+            2026020363,
+            2026020392,
+            2026020406,
+            2026020422,
+            2026020439
+          ]
+        },
+        "EDM": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Vasily Podkolzin",
+                  "Connor McDavid",
+                  "Leon Draisaitl"
+                ],
+                "ids": [
+                  8477934,
+                  8478402,
+                  8481617
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Colton Dach",
+                  "Ryan Nugent-Hopkins",
+                  "Kasperi Kapanen"
+                ],
+                "ids": [
+                  8476454,
+                  8477953,
+                  8482703
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Alex Formenton",
+                  "Owen Michaels",
+                  "Mathieu Joseph"
+                ],
+                "ids": [
+                  8478472,
+                  8480029,
+                  8486161
+                ]
+              },
+              "f4": {
+                "state": "RETRY_REQUIRED",
+                "names": [
+                  "Isaac Howard",
+                  "Trent Frederic"
+                ],
+                "ids": null
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Mattias Ekholm",
+                  "Evan Bouchard"
+                ],
+                "ids": [
+                  8475218,
+                  8480803
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ryan Shea",
+                  "Connor Murphy"
+                ],
+                "ids": [
+                  8476473,
+                  8478854
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Shakir Mukhamadullin",
+                  "Ty Emberson"
+                ],
+                "ids": [
+                  8480834,
+                  8482166
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Kasperi Kapanen",
+                  "Ryan Nugent-Hopkins",
+                  "Leon Draisaitl",
+                  "Connor McDavid",
+                  "Evan Bouchard"
+                ],
+                "ids": [
+                  8476454,
+                  8477934,
+                  8477953,
+                  8478402,
+                  8480803
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Vasily Podkolzin",
+                  "Isaac Howard",
+                  "Trent Frederic",
+                  "Mattias Ekholm",
+                  "Ryan Shea"
+                ],
+                "ids": [
+                  8475218,
+                  8478854,
+                  8479365,
+                  8481617,
+                  8483455
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Kasperi Kapanen",
+                  "Mathieu Joseph",
+                  "Evan Bouchard",
+                  "Ty Emberson"
+                ],
+                "ids": [
+                  8477953,
+                  8478472,
+                  8480803,
+                  8480834
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Connor McDavid",
+                  "Alex Formenton",
+                  "Ryan Shea",
+                  "Connor Murphy"
+                ],
+                "ids": [
+                  8476473,
+                  8478402,
+                  8478854,
+                  8480029
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 2810,
+              "xgf": 1.17328,
+              "xga": 1.51872
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 901,
+              "xgf": 0.1167,
+              "xga": 0.49691
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 285,
+              "xgf": 0.03069,
+              "xga": 0
+            },
+            "f4": {
+              "state": "RETRY_REQUIRED"
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 3908,
+              "xgf": 2.96126,
+              "xga": 1.7034
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 3951,
+              "xgf": 1.371,
+              "xga": 1.96466
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1497,
+              "xgf": 0.88782,
+              "xga": 0.89836
+            }
+          },
+          "source_updated_at": "2026-12-02T15:04:02.261Z",
+          "requested_game_ids": [
+            2026020375,
+            2026020385,
+            2026020414,
+            2026020427,
+            2026020441
+          ]
+        }
+      }
+    },
+    {
+      "id": 2026020457,
+      "home": "SEA",
+      "away": "DAL",
+      "start": "2026-12-04T03:00:00Z",
+      "teams": {
+        "DAL": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jason Robertson",
+                  "Roope Hintz",
+                  "Arttu Hyry"
+                ],
+                "ids": [
+                  8478449,
+                  8480027,
+                  8484938
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Justin Hryckowian",
+                  "Wyatt Johnston",
+                  "Mikko Rantanen"
+                ],
+                "ids": [
+                  8478420,
+                  8482740,
+                  8484829
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jamie Benn",
+                  "Sam Steel",
+                  "Tyler Seguin"
+                ],
+                "ids": [
+                  8473994,
+                  8475794,
+                  8479351
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Oskar Back",
+                  "Radek Faksa",
+                  "David Perron"
+                ],
+                "ids": [
+                  8474102,
+                  8476889,
+                  8480840
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Esa Lindell",
+                  "Miro Heiskanen"
+                ],
+                "ids": [
+                  8476902,
+                  8480036
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Thomas Harley",
+                  "Nils Lundkvist"
+                ],
+                "ids": [
+                  8480878,
+                  8481581
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Kyle Burroughs",
+                  "Tyler Myers"
+                ],
+                "ids": [
+                  8474574,
+                  8477335
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Wyatt Johnston",
+                  "Roope Hintz",
+                  "Mikko Rantanen",
+                  "Miro Heiskanen",
+                  "Jason Robertson"
+                ],
+                "ids": [
+                  8478420,
+                  8478449,
+                  8480027,
+                  8480036,
+                  8482740
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jamie Benn",
+                  "Justin Hryckowian",
+                  "David Perron",
+                  "Thomas Harley",
+                  "Tyler Seguin"
+                ],
+                "ids": [
+                  8473994,
+                  8474102,
+                  8475794,
+                  8481581,
+                  8484829
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Arttu Hyry",
+                  "Sam Steel",
+                  "Esa Lindell",
+                  "Miro Heiskanen"
+                ],
+                "ids": [
+                  8476902,
+                  8479351,
+                  8480036,
+                  8484938
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Radek Faksa",
+                  "Justin Hryckowian",
+                  "Thomas Harley",
+                  "Tyler Myers"
+                ],
+                "ids": [
+                  8474574,
+                  8476889,
+                  8481581,
+                  8484829
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 1448,
+              "xgf": 0.63714,
+              "xga": 1.3256700000000001
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 440,
+              "xgf": 0.44341,
+              "xga": 0.30118999999999996
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 396,
+              "xgf": 0.41541999999999996,
+              "xga": 0.07042
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 216,
+              "xgf": 0.18243,
+              "xga": 0.00637
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2977,
+              "xgf": 1.9509,
+              "xga": 1.55338
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3240,
+              "xgf": 1.90235,
+              "xga": 2.49434
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1422,
+              "xgf": 0.65218,
+              "xga": 0.67756
+            }
+          },
+          "source_updated_at": "2026-12-02T15:05:06.412Z",
+          "requested_game_ids": [
+            2026020376,
+            2026020395,
+            2026020403,
+            2026020424,
+            2026020442
+          ]
+        },
+        "SEA": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Kaapo Kakko",
+                  "Matty Beniers",
+                  "Mackie Samoskevich"
+                ],
+                "ids": [
+                  8481554,
+                  8482665,
+                  8482713
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ryan Winterton",
+                  "Chandler Stephenson",
+                  "Jordan Eberle"
+                ],
+                "ids": [
+                  8474586,
+                  8476905,
+                  8482751
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Matthew Wood",
+                  "Frederick Gaudreau",
+                  "Jani Nyman"
+                ],
+                "ids": [
+                  8477919,
+                  8483497,
+                  8484241
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jacob Melanson",
+                  "Ben Meyers",
+                  "Curtis Douglas"
+                ],
+                "ids": [
+                  8480876,
+                  8482874,
+                  8483570
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Vince Dunn",
+                  "Adam Larsson"
+                ],
+                "ids": [
+                  8476457,
+                  8478407
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ryker Evans",
+                  "Brandon Montour"
+                ],
+                "ids": [
+                  8477986,
+                  8482858
+                ]
+              },
+              "d3": {
+                "state": "RETRY_REQUIRED",
+                "names": [
+                  "Ryan Lindgren",
+                  "Joshua Mahura"
+                ],
+                "ids": null
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Kaapo Kakko",
+                  "Matty Beniers",
+                  "Jordan Eberle",
+                  "Chandler Stephenson",
+                  "Vince Dunn"
+                ],
+                "ids": [
+                  8474586,
+                  8476905,
+                  8478407,
+                  8481554,
+                  8482665
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Mackie Samoskevich",
+                  "Frederick Gaudreau",
+                  "Matthew Wood",
+                  "Brandon Montour",
+                  "Jani Nyman"
+                ],
+                "ids": [
+                  8477919,
+                  8477986,
+                  8482713,
+                  8483497,
+                  8484241
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Frederick Gaudreau",
+                  "Ben Meyers",
+                  "Ryan Lindgren",
+                  "Adam Larsson"
+                ],
+                "ids": [
+                  8476457,
+                  8477919,
+                  8479324,
+                  8483570
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Chandler Stephenson",
+                  "Ryan Winterton",
+                  "Vince Dunn",
+                  "Brandon Montour"
+                ],
+                "ids": [
+                  8476905,
+                  8477986,
+                  8478407,
+                  8482751
+                ]
+              }
+            },
+            "unmatched": [
+              "Joshua Mahura"
+            ]
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2540,
+              "xgf": 1.19662,
+              "xga": 1.52147
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 482,
+              "xgf": 0.02284,
+              "xga": 0.11728
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 179,
+              "xgf": 0,
+              "xga": 0.43004
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 83,
+              "xgf": 0.05605,
+              "xga": 0
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3376,
+              "xgf": 1.00122,
+              "xga": 0.93924
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3582,
+              "xgf": 1.5741800000000001,
+              "xga": 2.521
+            },
+            "d3": {
+              "state": "RETRY_REQUIRED"
+            }
+          },
+          "source_updated_at": "2026-12-02T15:06:05.828Z",
+          "requested_game_ids": [
+            2026020383,
+            2026020399,
+            2026020414,
+            2026020427,
+            2026020442
+          ]
+        }
+      }
+    },
+    {
+      "id": 2026020458,
+      "home": "VGK",
+      "away": "UTA",
+      "start": "2026-12-04T03:00:00Z",
+      "teams": {
+        "UTA": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Clayton Keller",
+                  "Vincent Trocheck",
+                  "Lawson Crouse"
+                ],
+                "ids": [
+                  8476389,
+                  8478474,
+                  8479343
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Anders Lee",
+                  "Logan Cooley",
+                  "Dylan Guenther"
+                ],
+                "ids": [
+                  8475314,
+                  8482699,
+                  8483431
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jack McBain",
+                  "Barrett Hayton",
+                  "Daniil But"
+                ],
+                "ids": [
+                  8480849,
+                  8480855,
+                  8484388
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Liam O'Brien",
+                  "Kevin Stenlund",
+                  "Yegor Borikov"
+                ],
+                "ids": [
+                  8477070,
+                  8478831,
+                  8485594
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Dmitri Simashev",
+                  "MacKenzie Weegar"
+                ],
+                "ids": [
+                  8477346,
+                  8484386
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Zac Jones",
+                  "Andrew Peeke"
+                ],
+                "ids": [
+                  8479369,
+                  8481708
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Gregor Biber",
+                  "Nick DeSimone"
+                ],
+                "ids": [
+                  8480084,
+                  8485010
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Dylan Guenther",
+                  "Logan Cooley",
+                  "Vincent Trocheck",
+                  "Clayton Keller",
+                  "Zac Jones"
+                ],
+                "ids": [
+                  8476389,
+                  8479343,
+                  8481708,
+                  8482699,
+                  8483431
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Yegor Borikov",
+                  "Barrett Hayton",
+                  "Anders Lee",
+                  "Dmitri Simashev",
+                  "MacKenzie Weegar"
+                ],
+                "ids": [
+                  8475314,
+                  8477346,
+                  8480849,
+                  8484386,
+                  8485594
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Kevin Stenlund",
+                  "Lawson Crouse",
+                  "Dmitri Simashev",
+                  "MacKenzie Weegar"
+                ],
+                "ids": [
+                  8477346,
+                  8478474,
+                  8478831,
+                  8484386
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Vincent Trocheck",
+                  "Jack McBain",
+                  "Nick DeSimone",
+                  "Andrew Peeke"
+                ],
+                "ids": [
+                  8476389,
+                  8479369,
+                  8480084,
+                  8480855
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2293,
+              "xgf": 1.51045,
+              "xga": 1.47913
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 1409,
+              "xgf": 0.96514,
+              "xga": 0.6913400000000001
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 54,
+              "xgf": 0,
+              "xga": 0.08638
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 61,
+              "xgf": 0,
+              "xga": 0
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2336,
+              "xgf": 1.1362100000000002,
+              "xga": 1.11015
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 1183,
+              "xgf": 1.31148,
+              "xga": 0.37844
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 416,
+              "xgf": 0.18023,
+              "xga": 0.43002
+            }
+          },
+          "source_updated_at": "2026-12-02T17:47:34.178Z",
+          "requested_game_ids": [
+            2026020382,
+            2026020396,
+            2026020402,
+            2026020424,
+            2026020435
+          ]
+        },
+        "VGK": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ivan Barbashev",
+                  "Jack Eichel",
+                  "Braeden Bowman"
+                ],
+                "ids": [
+                  8477964,
+                  8478403,
+                  8483890
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Trevor Connelly",
+                  "William Karlsson",
+                  "Mitch Marner"
+                ],
+                "ids": [
+                  8476448,
+                  8478483,
+                  8484803
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Brett Howden",
+                  "Tomas Hertl",
+                  "Victor Olofsson"
+                ],
+                "ids": [
+                  8476881,
+                  8478109,
+                  8479353
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Raphael Lavoie",
+                  "Nic Dowd",
+                  "Marc Gatcomb"
+                ],
+                "ids": [
+                  8475343,
+                  8481534,
+                  8483553
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Brayden McNabb",
+                  "Shea Theodore"
+                ],
+                "ids": [
+                  8475188,
+                  8477447
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Parker Wotherspoon",
+                  "Rasmus Andersson"
+                ],
+                "ids": [
+                  8478397,
+                  8478450
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jeremy Lauzon",
+                  "Dylan Coghlan"
+                ],
+                "ids": [
+                  8478468,
+                  8479639
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Tomas Hertl",
+                  "Jack Eichel",
+                  "Victor Olofsson",
+                  "Shea Theodore",
+                  "Mitch Marner"
+                ],
+                "ids": [
+                  8476881,
+                  8477447,
+                  8478109,
+                  8478403,
+                  8478483
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Ivan Barbashev",
+                  "William Karlsson",
+                  "Braeden Bowman",
+                  "Rasmus Andersson",
+                  "Trevor Connelly"
+                ],
+                "ids": [
+                  8476448,
+                  8477964,
+                  8478397,
+                  8483890,
+                  8484803
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jack Eichel",
+                  "Brett Howden",
+                  "Jeremy Lauzon",
+                  "Brayden McNabb"
+                ],
+                "ids": [
+                  8475188,
+                  8478403,
+                  8478468,
+                  8479353
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "William Karlsson",
+                  "Mitch Marner",
+                  "Parker Wotherspoon",
+                  "Rasmus Andersson"
+                ],
+                "ids": [
+                  8476448,
+                  8478397,
+                  8478450,
+                  8478483
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 994,
+              "xgf": 0.05735,
+              "xga": 0.8021499999999999
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 1839,
+              "xgf": 0.94745,
+              "xga": 0.55764
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 601,
+              "xgf": 0.2695,
+              "xga": 0.23116
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 673,
+              "xgf": 0.11208,
+              "xga": 0.22085
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3626,
+              "xgf": 1.97717,
+              "xga": 1.59429
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 1855,
+              "xgf": 0.34524,
+              "xga": 1.34245
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 1544,
+              "xgf": 0.62525,
+              "xga": 0.79989
+            }
+          },
+          "source_updated_at": "2026-12-02T15:09:07.311Z",
+          "requested_game_ids": [
+            2026020369,
+            2026020385,
+            2026020410,
+            2026020415,
+            2026020444
+          ]
+        }
+      }
+    },
+    {
+      "id": 2026020459,
+      "home": "LAK",
+      "away": "MIN",
+      "start": "2026-12-04T03:00:00Z",
+      "teams": {
+        "MIN": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Kirill Kaprizov",
+                  "Joel Eriksson Ek",
+                  "Matt Boldy"
+                ],
+                "ids": [
+                  8478493,
+                  8478864,
+                  8481557
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Blake Coleman",
+                  "Ryan Hartman",
+                  "Maxim Shabanov"
+                ],
+                "ids": [
+                  8476399,
+                  8477451,
+                  8485702
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Marcus Foligno",
+                  "Michael McCarron",
+                  "Bobby Brink"
+                ],
+                "ids": [
+                  8475220,
+                  8477446,
+                  8481553
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Yakov Trenin",
+                  "Nico Sturm",
+                  "Nick Foligno"
+                ],
+                "ids": [
+                  8473422,
+                  8478508,
+                  8481477
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Jonas Brodin",
+                  "Brock Faber"
+                ],
+                "ids": [
+                  8476463,
+                  8482122
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Matt Kiersted",
+                  "Jared Spurgeon"
+                ],
+                "ids": [
+                  8474716,
+                  8482641
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Zach Bogosian",
+                  "David Spacek"
+                ],
+                "ids": [
+                  8474567,
+                  8483766
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Maxim Shabanov",
+                  "Joel Eriksson Ek",
+                  "Kirill Kaprizov",
+                  "Brock Faber",
+                  "Matt Boldy"
+                ],
+                "ids": [
+                  8478493,
+                  8478864,
+                  8481557,
+                  8482122,
+                  8485702
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Blake Coleman",
+                  "Ryan Hartman",
+                  "Michael McCarron",
+                  "Bobby Brink",
+                  "Jared Spurgeon"
+                ],
+                "ids": [
+                  8474716,
+                  8476399,
+                  8477446,
+                  8477451,
+                  8481553
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Michael McCarron",
+                  "Yakov Trenin",
+                  "Brock Faber",
+                  "Matt Kiersted"
+                ],
+                "ids": [
+                  8477446,
+                  8478508,
+                  8482122,
+                  8482641
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Matt Boldy",
+                  "Joel Eriksson Ek",
+                  "Jared Spurgeon",
+                  "Zach Bogosian"
+                ],
+                "ids": [
+                  8474567,
+                  8474716,
+                  8478493,
+                  8481557
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2398,
+              "xgf": 0.7898400000000001,
+              "xga": 1.04424
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 570,
+              "xgf": 0.18926,
+              "xga": 0.13327
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 3,
+              "toi_seconds": 48,
+              "xgf": 0,
+              "xga": 0.16195
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 2,
+              "toi_seconds": 28,
+              "xgf": 0,
+              "xga": 0.01935
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3829,
+              "xgf": 1.12416,
+              "xga": 1.40864
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2995,
+              "xgf": 0.74342,
+              "xga": 1.37682
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2325,
+              "xgf": 1.05565,
+              "xga": 1.41113
+            }
+          },
+          "source_updated_at": "2026-12-02T15:07:14.238Z",
+          "requested_game_ids": [
+            2026020384,
+            2026020396,
+            2026020408,
+            2026020428,
+            2026020443
+          ]
+        },
+        "LAK": {
+          "projected_units": {
+            "groups": {
+              "f1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Artemi Panarin",
+                  "Alex Laferriere",
+                  "Adrian Kempe"
+                ],
+                "ids": [
+                  8477960,
+                  8478550,
+                  8482155
+                ]
+              },
+              "f2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Kevin Fiala",
+                  "Quinton Byfield",
+                  "Mats Zuccarello"
+                ],
+                "ids": [
+                  8475692,
+                  8477942,
+                  8482124
+                ]
+              },
+              "f3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Trevor Moore",
+                  "Erik Haula",
+                  "Joel Armia"
+                ],
+                "ids": [
+                  8475287,
+                  8476469,
+                  8479675
+                ]
+              },
+              "f4": {
+                "state": "PROJECTED",
+                "names": [
+                  "Andre Lee",
+                  "Scott Laughton",
+                  "Corey Perry"
+                ],
+                "ids": [
+                  8470621,
+                  8476872,
+                  8481732
+                ]
+              },
+              "d1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Mikey Anderson",
+                  "Drew Doughty"
+                ],
+                "ids": [
+                  8474563,
+                  8479998
+                ]
+              },
+              "d2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Brian Dumoulin",
+                  "Brandt Clarke"
+                ],
+                "ids": [
+                  8475208,
+                  8482730
+                ]
+              },
+              "d3": {
+                "state": "PROJECTED",
+                "names": [
+                  "Joel Edmundson",
+                  "Cody Ceci"
+                ],
+                "ids": [
+                  8476441,
+                  8476879
+                ]
+              },
+              "pp1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Adrian Kempe",
+                  "Quinton Byfield",
+                  "Alex Laferriere",
+                  "Artemi Panarin",
+                  "Brandt Clarke"
+                ],
+                "ids": [
+                  8477960,
+                  8478550,
+                  8482124,
+                  8482155,
+                  8482730
+                ]
+              },
+              "pp2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Mats Zuccarello",
+                  "Erik Haula",
+                  "Corey Perry",
+                  "Kevin Fiala",
+                  "Drew Doughty"
+                ],
+                "ids": [
+                  8470621,
+                  8474563,
+                  8475287,
+                  8475692,
+                  8477942
+                ]
+              },
+              "pk1": {
+                "state": "PROJECTED",
+                "names": [
+                  "Erik Haula",
+                  "Joel Armia",
+                  "Mikey Anderson",
+                  "Drew Doughty"
+                ],
+                "ids": [
+                  8474563,
+                  8475287,
+                  8476469,
+                  8479998
+                ]
+              },
+              "pk2": {
+                "state": "PROJECTED",
+                "names": [
+                  "Quinton Byfield",
+                  "Trevor Moore",
+                  "Joel Edmundson",
+                  "Brian Dumoulin"
+                ],
+                "ids": [
+                  8475208,
+                  8476441,
+                  8479675,
+                  8482124
+                ]
+              }
+            },
+            "unmatched": []
+          },
+          "historical_unit_metrics": {
+            "f1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 3232,
+              "xgf": 2.24326,
+              "xga": 0.89855
+            },
+            "f2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 2818,
+              "xgf": 1.33992,
+              "xga": 1.27658
+            },
+            "f3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2438,
+              "xgf": 1.02185,
+              "xga": 0.8671099999999999
+            },
+            "f4": {
+              "state": "DERIVED_PARTIAL",
+              "games": 1,
+              "toi_seconds": 403,
+              "xgf": 0.16127,
+              "xga": 0.04163
+            },
+            "d1": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 4586,
+              "xgf": 2.52165,
+              "xga": 2.2871699999999997
+            },
+            "d2": {
+              "state": "DERIVED_PARTIAL",
+              "games": 5,
+              "toi_seconds": 3655,
+              "xgf": 1.47579,
+              "xga": 0.8468600000000001
+            },
+            "d3": {
+              "state": "DERIVED_PARTIAL",
+              "games": 4,
+              "toi_seconds": 2759,
+              "xgf": 1.02098,
+              "xga": 1.3708799999999999
+            }
+          },
+          "source_updated_at": "2026-12-02T15:09:57.627Z",
+          "requested_game_ids": [
+            2026020366,
+            2026020379,
+            2026020409,
+            2026020426,
+            2026020444
+          ]
+        }
+      }
+    }
+  ],
+  "historical_game_coverage": [
+    {
+      "id": 2026020356,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020359,
+      "status": "DERIVED",
+      "eligible": 60,
+      "linked": 52,
+      "ambiguous": 8,
+      "conservation": "PASS",
+      "units_with_events": 129,
+      "toi_units": 129,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8712,
+        0.9445
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020361,
+      "status": "DERIVED",
+      "eligible": 66,
+      "linked": 57,
+      "ambiguous": 9,
+      "conservation": "PASS",
+      "units_with_events": 120,
+      "toi_units": 120,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7107,
+        0.8086
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020362,
+      "status": "DERIVED",
+      "eligible": 63,
+      "linked": 53,
+      "ambiguous": 10,
+      "conservation": "PASS",
+      "units_with_events": 120,
+      "toi_units": 120,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7274,
+        0.7477
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020363,
+      "status": "DERIVED",
+      "eligible": 67,
+      "linked": 53,
+      "ambiguous": 14,
+      "conservation": "PASS",
+      "units_with_events": 118,
+      "toi_units": 118,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.579,
+        0.827
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020364,
+      "status": "DERIVED",
+      "eligible": 57,
+      "linked": 50,
+      "ambiguous": 7,
+      "conservation": "PASS",
+      "units_with_events": 142,
+      "toi_units": 142,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7585,
+        0.6797
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020365,
+      "status": "DERIVED",
+      "eligible": 62,
+      "linked": 52,
+      "ambiguous": 10,
+      "conservation": "PASS",
+      "units_with_events": 125,
+      "toi_units": 125,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8417,
+        0.6545
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020366,
+      "status": "DERIVED",
+      "eligible": 52,
+      "linked": 46,
+      "ambiguous": 6,
+      "conservation": "PASS",
+      "units_with_events": 139,
+      "toi_units": 139,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8451,
+        0.7704
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020367,
+      "status": "DERIVED",
+      "eligible": 74,
+      "linked": 64,
+      "ambiguous": 10,
+      "conservation": "PASS",
+      "units_with_events": 131,
+      "toi_units": 131,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8427,
+        0.7015
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020369,
+      "status": "DERIVED",
+      "eligible": 70,
+      "linked": 55,
+      "ambiguous": 15,
+      "conservation": "PASS",
+      "units_with_events": 120,
+      "toi_units": 120,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7518,
+        0.7688
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020373,
+      "status": "DERIVED",
+      "eligible": 67,
+      "linked": 61,
+      "ambiguous": 6,
+      "conservation": "PASS",
+      "units_with_events": 121,
+      "toi_units": 121,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        1,
+        0.7752
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020374,
+      "status": "DERIVED",
+      "eligible": 72,
+      "linked": 60,
+      "ambiguous": 12,
+      "conservation": "PASS",
+      "units_with_events": 123,
+      "toi_units": 123,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8199,
+        0.7537
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020375,
+      "status": "DERIVED",
+      "eligible": 70,
+      "linked": 58,
+      "ambiguous": 12,
+      "conservation": "PASS",
+      "units_with_events": 135,
+      "toi_units": 135,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.4367,
+        0.6045
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020376,
+      "status": "DERIVED",
+      "eligible": 62,
+      "linked": 54,
+      "ambiguous": 8,
+      "conservation": "PASS",
+      "units_with_events": 141,
+      "toi_units": 141,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8935,
+        0.9171
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020377,
+      "status": "DERIVED",
+      "eligible": 71,
+      "linked": 63,
+      "ambiguous": 8,
+      "conservation": "PASS",
+      "units_with_events": 114,
+      "toi_units": 114,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.9316,
+        0.8493
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020378,
+      "status": "DERIVED",
+      "eligible": 59,
+      "linked": 53,
+      "ambiguous": 6,
+      "conservation": "PASS",
+      "units_with_events": 117,
+      "toi_units": 117,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.824,
+        0.8361
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020379,
+      "status": "DERIVED",
+      "eligible": 66,
+      "linked": 60,
+      "ambiguous": 6,
+      "conservation": "PASS",
+      "units_with_events": 115,
+      "toi_units": 115,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7348,
+        0.9354
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020380,
+      "status": "DERIVED",
+      "eligible": 72,
+      "linked": 65,
+      "ambiguous": 7,
+      "conservation": "PASS",
+      "units_with_events": 138,
+      "toi_units": 138,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8812,
+        0.8984
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020381,
+      "status": "DERIVED",
+      "eligible": 74,
+      "linked": 66,
+      "ambiguous": 8,
+      "conservation": "PASS",
+      "units_with_events": 135,
+      "toi_units": 135,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7131,
+        0.8544
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020382,
+      "status": "DERIVED",
+      "eligible": 67,
+      "linked": 57,
+      "ambiguous": 10,
+      "conservation": "PASS",
+      "units_with_events": 113,
+      "toi_units": 113,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8299,
+        0.6941
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020383,
+      "status": "DERIVED",
+      "eligible": 62,
+      "linked": 53,
+      "ambiguous": 9,
+      "conservation": "PASS",
+      "units_with_events": 114,
+      "toi_units": 114,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7268,
+        0.8921
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020384,
+      "status": "DERIVED",
+      "eligible": 57,
+      "linked": 53,
+      "ambiguous": 4,
+      "conservation": "PASS",
+      "units_with_events": 112,
+      "toi_units": 112,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.9156,
+        0.8268
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020385,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020387,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020388,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020389,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020390,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020391,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020392,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020393,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020394,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020395,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020396,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020397,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020398,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020399,
+      "status": "RETRY_REQUIRED",
+      "reason": "empty official shifts",
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020400,
+      "status": "DERIVED",
+      "eligible": 55,
+      "linked": 52,
+      "ambiguous": 3,
+      "conservation": "PASS",
+      "units_with_events": 132,
+      "toi_units": 132,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        1,
+        0.8294
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020401,
+      "status": "DERIVED",
+      "eligible": 78,
+      "linked": 70,
+      "ambiguous": 8,
+      "conservation": "PASS",
+      "units_with_events": 118,
+      "toi_units": 118,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7875,
+        0.8916
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020402,
+      "status": "DERIVED",
+      "eligible": 82,
+      "linked": 69,
+      "ambiguous": 13,
+      "conservation": "PASS",
+      "units_with_events": 124,
+      "toi_units": 124,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7242,
+        0.7137
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020403,
+      "status": "DERIVED",
+      "eligible": 52,
+      "linked": 44,
+      "ambiguous": 8,
+      "conservation": "PASS",
+      "units_with_events": 129,
+      "toi_units": 129,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7175,
+        0.8938
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020404,
+      "status": "DERIVED",
+      "eligible": 59,
+      "linked": 48,
+      "ambiguous": 11,
+      "conservation": "PASS",
+      "units_with_events": 136,
+      "toi_units": 136,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7382,
+        0.6473
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020405,
+      "status": "DERIVED",
+      "eligible": 49,
+      "linked": 43,
+      "ambiguous": 6,
+      "conservation": "PASS",
+      "units_with_events": 137,
+      "toi_units": 137,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8436,
+        0.7229
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020406,
+      "status": "DERIVED",
+      "eligible": 65,
+      "linked": 58,
+      "ambiguous": 7,
+      "conservation": "PASS",
+      "units_with_events": 128,
+      "toi_units": 128,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8042,
+        0.8033
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020407,
+      "status": "DERIVED",
+      "eligible": 68,
+      "linked": 64,
+      "ambiguous": 4,
+      "conservation": "PASS",
+      "units_with_events": 113,
+      "toi_units": 113,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.9246,
+        0.8569
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020408,
+      "status": "DERIVED",
+      "eligible": 44,
+      "linked": 37,
+      "ambiguous": 7,
+      "conservation": "PASS",
+      "units_with_events": 118,
+      "toi_units": 118,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7008,
+        1
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020409,
+      "status": "DERIVED",
+      "eligible": 57,
+      "linked": 48,
+      "ambiguous": 9,
+      "conservation": "PASS",
+      "units_with_events": 127,
+      "toi_units": 127,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7113,
+        0.5942
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020410,
+      "status": "DERIVED",
+      "eligible": 54,
+      "linked": 45,
+      "ambiguous": 9,
+      "conservation": "PASS",
+      "units_with_events": 132,
+      "toi_units": 132,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.5974,
+        0.9133
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020411,
+      "status": "DERIVED",
+      "eligible": 57,
+      "linked": 53,
+      "ambiguous": 4,
+      "conservation": "PASS",
+      "units_with_events": 140,
+      "toi_units": 140,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8744,
+        0.9407
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020412,
+      "status": "DERIVED",
+      "eligible": 67,
+      "linked": 52,
+      "ambiguous": 15,
+      "conservation": "PASS",
+      "units_with_events": 114,
+      "toi_units": 114,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7034,
+        0.7549
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020413,
+      "status": "DERIVED",
+      "eligible": 54,
+      "linked": 46,
+      "ambiguous": 8,
+      "conservation": "PASS",
+      "units_with_events": 131,
+      "toi_units": 131,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.5101,
+        0.6937
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020414,
+      "status": "DERIVED",
+      "eligible": 44,
+      "linked": 36,
+      "ambiguous": 8,
+      "conservation": "PASS",
+      "units_with_events": 129,
+      "toi_units": 129,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8749,
+        0.6135
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020415,
+      "status": "DERIVED",
+      "eligible": 48,
+      "linked": 42,
+      "ambiguous": 6,
+      "conservation": "PASS",
+      "units_with_events": 121,
+      "toi_units": 121,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.6777,
+        0.9055
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020416,
+      "status": "DERIVED",
+      "eligible": 41,
+      "linked": 36,
+      "ambiguous": 5,
+      "conservation": "PASS",
+      "units_with_events": 122,
+      "toi_units": 122,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        1,
+        0.7788
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020417,
+      "status": "DERIVED",
+      "eligible": 80,
+      "linked": 74,
+      "ambiguous": 6,
+      "conservation": "PASS",
+      "units_with_events": 119,
+      "toi_units": 119,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8336,
+        0.7449
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020418,
+      "status": "DERIVED",
+      "eligible": 75,
+      "linked": 67,
+      "ambiguous": 8,
+      "conservation": "PASS",
+      "units_with_events": 117,
+      "toi_units": 117,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.9131,
+        0.7588
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020419,
+      "status": "DERIVED",
+      "eligible": 68,
+      "linked": 59,
+      "ambiguous": 9,
+      "conservation": "PASS",
+      "units_with_events": 134,
+      "toi_units": 134,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8448,
+        0.9111
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020420,
+      "status": "DERIVED",
+      "eligible": 68,
+      "linked": 61,
+      "ambiguous": 7,
+      "conservation": "PASS",
+      "units_with_events": 139,
+      "toi_units": 139,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8393,
+        1
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020421,
+      "status": "DERIVED",
+      "eligible": 67,
+      "linked": 52,
+      "ambiguous": 15,
+      "conservation": "PASS",
+      "units_with_events": 141,
+      "toi_units": 141,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7362,
+        0.6256
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020422,
+      "status": "DERIVED",
+      "eligible": 78,
+      "linked": 71,
+      "ambiguous": 7,
+      "conservation": "PASS",
+      "units_with_events": 136,
+      "toi_units": 136,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7105,
+        0.7792
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020423,
+      "status": "DERIVED",
+      "eligible": 63,
+      "linked": 55,
+      "ambiguous": 8,
+      "conservation": "PASS",
+      "units_with_events": 135,
+      "toi_units": 135,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.935,
+        0.7277
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020424,
+      "status": "DERIVED",
+      "eligible": 74,
+      "linked": 64,
+      "ambiguous": 10,
+      "conservation": "PASS",
+      "units_with_events": 137,
+      "toi_units": 137,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.6739,
+        0.7038
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020425,
+      "status": "DERIVED",
+      "eligible": 67,
+      "linked": 56,
+      "ambiguous": 11,
+      "conservation": "PASS",
+      "units_with_events": 122,
+      "toi_units": 122,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.5341,
+        0.6052
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020426,
+      "status": "DERIVED",
+      "eligible": 71,
+      "linked": 61,
+      "ambiguous": 10,
+      "conservation": "PASS",
+      "units_with_events": 122,
+      "toi_units": 122,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7858,
+        0.7362
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020427,
+      "status": "DERIVED",
+      "eligible": 74,
+      "linked": 62,
+      "ambiguous": 12,
+      "conservation": "PASS",
+      "units_with_events": 148,
+      "toi_units": 148,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.6968,
+        0.8489
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020428,
+      "status": "DERIVED",
+      "eligible": 62,
+      "linked": 51,
+      "ambiguous": 11,
+      "conservation": "PASS",
+      "units_with_events": 140,
+      "toi_units": 140,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8804,
+        0.7769
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020430,
+      "status": "DERIVED",
+      "eligible": 62,
+      "linked": 53,
+      "ambiguous": 9,
+      "conservation": "PASS",
+      "units_with_events": 119,
+      "toi_units": 119,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8242,
+        0.7609
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020431,
+      "status": "DERIVED",
+      "eligible": 70,
+      "linked": 64,
+      "ambiguous": 6,
+      "conservation": "PASS",
+      "units_with_events": 120,
+      "toi_units": 120,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.9424,
+        0.814
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020432,
+      "status": "DERIVED",
+      "eligible": 70,
+      "linked": 60,
+      "ambiguous": 10,
+      "conservation": "PASS",
+      "units_with_events": 123,
+      "toi_units": 123,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.6706,
+        0.8213
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020433,
+      "status": "DERIVED",
+      "eligible": 67,
+      "linked": 61,
+      "ambiguous": 6,
+      "conservation": "PASS",
+      "units_with_events": 140,
+      "toi_units": 140,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.7528,
+        0.7021
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020434,
+      "status": "DERIVED",
+      "eligible": 57,
+      "linked": 43,
+      "ambiguous": 14,
+      "conservation": "PASS",
+      "units_with_events": 116,
+      "toi_units": 116,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8601,
+        0.6986
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020435,
+      "status": "DERIVED",
+      "eligible": 73,
+      "linked": 71,
+      "ambiguous": 2,
+      "conservation": "PASS",
+      "units_with_events": 133,
+      "toi_units": 133,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.9567,
+        0.977
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020436,
+      "status": "DERIVED",
+      "eligible": 56,
+      "linked": 53,
+      "ambiguous": 3,
+      "conservation": "PASS",
+      "units_with_events": 126,
+      "toi_units": 126,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.9723,
+        0.7979
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020437,
+      "status": "DERIVED",
+      "eligible": 63,
+      "linked": 58,
+      "ambiguous": 5,
+      "conservation": "PASS",
+      "units_with_events": 140,
+      "toi_units": 140,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8776,
+        0.9226
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020438,
+      "status": "DERIVED",
+      "eligible": 81,
+      "linked": 70,
+      "ambiguous": 11,
+      "conservation": "PASS",
+      "units_with_events": 119,
+      "toi_units": 119,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.9636,
+        0.5516
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020439,
+      "status": "DERIVED",
+      "eligible": 47,
+      "linked": 40,
+      "ambiguous": 7,
+      "conservation": "PASS",
+      "units_with_events": 125,
+      "toi_units": 125,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.9312,
+        0.8333
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020440,
+      "status": "DERIVED",
+      "eligible": 67,
+      "linked": 58,
+      "ambiguous": 9,
+      "conservation": "PASS",
+      "units_with_events": 130,
+      "toi_units": 130,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.6487,
+        0.8369
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020441,
+      "status": "DERIVED",
+      "eligible": 63,
+      "linked": 55,
+      "ambiguous": 8,
+      "conservation": "PASS",
+      "units_with_events": 159,
+      "toi_units": 159,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8404,
+        0.893
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020442,
+      "status": "DERIVED",
+      "eligible": 56,
+      "linked": 47,
+      "ambiguous": 9,
+      "conservation": "PASS",
+      "units_with_events": 137,
+      "toi_units": 137,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.9274,
+        0.7848
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020443,
+      "status": "DERIVED",
+      "eligible": 70,
+      "linked": 59,
+      "ambiguous": 11,
+      "conservation": "PASS",
+      "units_with_events": 123,
+      "toi_units": 123,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.755,
+        0.5987
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    },
+    {
+      "id": 2026020444,
+      "status": "DERIVED",
+      "eligible": 58,
+      "linked": 54,
+      "ambiguous": 4,
+      "conservation": "PASS",
+      "units_with_events": 144,
+      "toi_units": 144,
+      "clock_assumption": "cumulative game seconds; requires independent event match",
+      "xg_coverage": [
+        0.8445,
+        0.8761
+      ],
+      "observed_at": "2026-12-03T05:42:44.083367+00:00",
+      "shot_source_sha256": "cfdc7650feb390f700511d4b92998a55b27156e92695f574626468ce9f6b9e51"
+    }
+  ],
+  "limitations": [
+    "partial historical xG linkage; independent event clock unverified",
+    "lineup projections not confirmed",
+    "team/goalie/special teams/recent opponent/rest fields not yet integrated",
+    "not a current execution packet"
+  ]
+}
