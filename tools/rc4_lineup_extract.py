@@ -11,9 +11,13 @@ def props(url):
   except (ValueError,AttributeError):pass
  raise ValueError('pageProps missing')
 now=datetime.datetime.now(datetime.timezone.utc);date=now.astimezone(ZoneInfo('America/New_York')).date().isoformat()
+import os
+manifest=json.loads(Path('live-manifest.json').read_text()) if os.environ.get('RC4_LIVE')=='1' else None
+if manifest:date=manifest['date']
 d,_=props('https://www.dailyfaceoff.com/starting-goalies/'+date)
 schedule=json.loads(get('https://api-web.nhle.com/v1/schedule/'+date))
 fixtures=[g for day in schedule['gameWeek'] if day['date']==date for g in day['games'] if g['gameState'] in ('FUT','PRE') and datetime.datetime.fromisoformat(g['startTimeUTC'].replace('Z','+00:00'))>now]
+if manifest:fixtures=[g for g in fixtures if g['id'] in {x['id'] for x in manifest['fixtures']}]
 teams={}
 for g in fixtures:
  for side in ('home','away'):

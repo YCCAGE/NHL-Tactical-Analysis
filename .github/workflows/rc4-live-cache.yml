@@ -1,0 +1,32 @@
+name: RC4 dynamic slate incremental cache
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-live-cache.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      RC4_LIVE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_live_manifest.py
+      - run: python3 tools/rc4_historical_unit_metrics.py
+      - run: python3 tools/rc4_lineup_extract.py
+      - run: python3 tools/rc4_fast_join.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-cache-test
+          path: |
+            live-manifest.json
+            live-unit-cache.json
+            historical-unit-metrics.json
+            lineup-normalized.json
+            joined-units.json
+          retention-days: 7
