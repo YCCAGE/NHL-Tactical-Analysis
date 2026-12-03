@@ -1,0 +1,227 @@
+{
+  "target_kst": "2026-12-04",
+  "rules": "286d94bd9cbbfe6a76efe63925f758fd0ae37da3",
+  "snapshot": {
+    "bytes": 528290,
+    "path": "data/snapshots/slates/2026-12-03/e70c278dd89fe768b9e462b476a602d966e125a22ec0f1960818137d558e8f34.json",
+    "sha256": "e70c278dd89fe768b9e462b476a602d966e125a22ec0f1960818137d558e8f34",
+    "slate_et": "2026-12-03",
+    "source_run": 47118012662,
+    "state": "INTEGRATED_TEST_ONLY"
+  },
+  "baseline": "86762fb715ef070064f8aaa7bc29f015dfa50fab",
+  "analysis_start_utc": "2026-12-03T23:19:26.371Z",
+  "cutoff_utc": "2026-12-03T23:25:41.443Z",
+  "official_source_run": 47118012662,
+  "eligibility": "12 game IDs/teams/starts agree with NHL collection, current NHL Gamecenters and public schedule. Direct official API state code timed out. All deadlines in future.",
+  "goalie_status": "18 reported confirmed, 5 likely, 1 unconfirmed (not actual puck-drop starters)",
+  "limitations": "Actual game sheets, shift deployment, PP/PK usage at game time not available. Historical exact unit evidence only with available shifts, partial xG coverage. Toronto duplicate fourth-line listing excluded. Goalie xG model event-level reconciled 88/140. No synthetic data.",
+  "checkpoints": [
+    {
+      "n": "01-0448-0449.json",
+      "sha": "f1cefa454ff7a5bfed9b0f31f5de8fc33b0ca402",
+      "at": "2026-12-03T23:23:17Z",
+      "verified": true
+    },
+    {
+      "n": "02-0450-0451.json",
+      "sha": "1fa4391671e7a98138138129e1c3c4b752f49400",
+      "at": "2026-12-03T23:23:33Z",
+      "verified": true
+    },
+    {
+      "n": "03-0453-0452.json",
+      "sha": "2d7dbf731b7eea1260e949d64a07d398f4dd83d3",
+      "at": "2026-12-03T23:23:50Z",
+      "verified": true
+    },
+    {
+      "n": "04-0454-0455.json",
+      "sha": "bd489acfc96eb2592a703da6d8a478679cfbaabd",
+      "at": "2026-12-03T23:24:12Z",
+      "verified": true
+    },
+    {
+      "n": "05-0456-0457.json",
+      "sha": "eb37a01091c31d8cb361faaf70582dcd69709437",
+      "at": "2026-12-03T23:24:29Z",
+      "verified": true
+    },
+    {
+      "n": "06-0458-0459.json",
+      "sha": "4abbdfbf7e7dc28df1770d5bc37634d1d170397f",
+      "at": "2026-12-03T23:24:47Z",
+      "verified": true
+    }
+  ],
+  "rows": [
+    {
+      "game": 2026020457,
+      "rank": 1,
+      "away": "DAL",
+      "home": "SEA",
+      "start": "2026-12-04T03:00:00Z",
+      "pick": "DAL",
+      "market": "REG_3WAY_60",
+      "side": "AWAY_REG",
+      "main": true,
+      "old_rank": 3,
+      "old_pick": "DAL",
+      "why": "팩사 결장과 양측 골리 교체를 반영해 지난 4–2를 재현할 필요 없이 검토. 직전 맞대결 5대5 2.35–1.25, 시애틀 최근 5경기 7.1 xGF 및 댈러스 PK 33회 중 4실점. 홈 탈압박과 공격 뎁스 공백이 여전히 겹쳐 3→1위. 코코의 NHL 소표본을 능력 열세로 단정하지 않았다."
+    },
+    {
+      "game": 2026020453,
+      "rank": 2,
+      "away": "CBJ",
+      "home": "CAR",
+      "start": "2026-12-04T00:00:00Z",
+      "pick": "CAR",
+      "market": "REG_3WAY_60",
+      "side": "HOME_REG",
+      "main": true,
+      "old_rank": 1,
+      "old_pick": "CAR",
+      "why": "엘러스 결장, 스베치니코프와 홀 모두 당일 결정, 스탄코벤 복귀 보도. CBJ도 갈런드·메이트척 결장. 홈의 5대5·페어 우위는 유효하나 두 윙이 함께 빠질 위험이 1차보다 커져 1→2위."
+    },
+    {
+      "game": 2026020450,
+      "rank": 3,
+      "away": "COL",
+      "home": "DET",
+      "start": "2026-12-04T00:00:00Z",
+      "pick": "COL",
+      "market": "REG_3WAY_60",
+      "side": "AWAY_REG",
+      "main": true,
+      "old_rank": 2,
+      "old_pick": "COL",
+      "why": "스베치코프 결장으로 11F/7D, 웨지우드 선발. 기존 1·2조의 공동 xG는 각각 1.75–0.54, 0.76–0.49. 바뀐 쿨락–마카도 18분 0.67–0.03이지만 짧다. 3조 부담과 디트로이트 홈 찬스 회복으로 2→3위."
+    },
+    {
+      "game": 2026020455,
+      "rank": 4,
+      "away": "BUF",
+      "home": "CGY",
+      "start": "2026-12-04T01:00:00Z",
+      "pick": "BUF",
+      "market": "REG_3WAY_60",
+      "side": "AWAY_REG",
+      "main": false,
+      "old_rank": 4,
+      "old_pick": "BUF",
+      "why": "벤슨은 스케이트 참가, 정규 라인 러시 없이 당일 결정. 복귀 가점 제외. 캘거리도 11F/7D 가능. 쿨리가 아닌 울프 선발이나 캘거리의 허용과 버펄로 원정 득점 불안 모두 남아 4위 유지, 메인 제외."
+    },
+    {
+      "game": 2026020448,
+      "rank": 5,
+      "away": "FLA",
+      "home": "TOR",
+      "start": "2026-12-04T00:00:00Z",
+      "pick": "FLA",
+      "market": "REG_3WAY_60",
+      "side": "AWAY_REG",
+      "main": false,
+      "old_rank": 5,
+      "old_pick": "FLA",
+      "why": "NHL 예상 베르헤게–바르코프–라인하트 18.3분 1.08–0.47, 트카척 형제–베넷 16.9분 0.64–0.20. 전날 예상과 왼쪽 윙이 달라도 득점 경로가 두 개 남는다. 토론토 4조 명단에 동일 선수 중복이 있어 제외. 선발 보도 양쪽 확인, 5위 유지."
+    },
+    {
+      "game": 2026020449,
+      "rank": 6,
+      "away": "NJD",
+      "home": "OTT",
+      "start": "2026-12-04T00:00:00Z",
+      "pick": "OTT",
+      "market": "REG_3WAY_60",
+      "side": "HOME_REG",
+      "main": false,
+      "old_rank": 8,
+      "old_pick": "OTT",
+      "why": "브랫 결장 확정. 에반젤리스타 대체 2조는 최근 4.8분 0.15–0.23이다. 포겔레 복귀로 홈 2조도 재편되어 토마시노 포함 값을 그대로 쓰지 않았다. 홈 최근 10경기 57.6%와 78시간의 시작 간격이 남아 8→6위."
+    },
+    {
+      "game": 2026020454,
+      "rank": 7,
+      "away": "CHI",
+      "home": "NSH",
+      "start": "2026-12-04T01:00:00Z",
+      "pick": "CHI",
+      "market": "REG_3WAY_60",
+      "side": "AWAY_REG",
+      "main": false,
+      "old_rank": 7,
+      "old_pick": "CHI",
+      "why": "시카고 최근 PP 15/28 대 내슈빌 PK 1실점/17회. 직전 결승골 당시 테라바이넨과 프론델의 연결을 오늘 그대로 쓰지 않았다. 내슈빌의 반대 PP가 1/25에 그쳐 근소 원정 7위 유지."
+    },
+    {
+      "game": 2026020456,
+      "rank": 8,
+      "away": "WSH",
+      "home": "EDM",
+      "start": "2026-12-04T01:00:00Z",
+      "pick": "EDM",
+      "market": "REG_3WAY_60",
+      "side": "HOME_REG",
+      "main": false,
+      "old_rank": 10,
+      "old_pick": "EDM",
+      "why": "톰프슨–리바이 선발 보도. 워싱턴의 치크런·샌딘 부재와 3페어 재편, 홈 하위진 보강을 함께 적용해 10→8위. 하이먼 결장과 홈 최근 정규무 위험으로 하위 유지."
+    },
+    {
+      "game": 2026020459,
+      "rank": 9,
+      "away": "MIN",
+      "home": "LAK",
+      "start": "2026-12-04T03:00:00Z",
+      "pick": "MIN",
+      "market": "REG_3WAY_60",
+      "side": "AWAY_REG",
+      "main": false,
+      "old_rank": 6,
+      "old_pick": "LAK",
+      "why": "휴스 복귀는 공식 보도, 스퍼전 페어와 PP1은 예상. 복귀 후 실제 출전시간은 미확정이다. MIN의 최근 5경기 52.4% 대 48.4% 및 실점 억제에 퍽 운반·PP 진입까지 더해져 LAK→MIN. LA 상위조의 검증된 창출 때문에 9위."
+    },
+    {
+      "game": 2026020452,
+      "rank": 10,
+      "away": "NYI",
+      "home": "PHI",
+      "start": "2026-12-04T00:30:00Z",
+      "pick": "PHI",
+      "market": "REG_3WAY_60",
+      "side": "HOME_REG",
+      "main": false,
+      "old_rank": 11,
+      "old_pick": "PHI",
+      "why": "리스톨라이넨 출전 보도, NYI 허턴–셰이퍼 가용 공동 표본 약 4분. PHI 최근 5경기 50.7% 대 NYI 45.9%로 홈 유지. 소로킨은 직전 직접 대결에서 22개 중 21개 선방, PHI 상위 두 공격조는 3.6·5.5분뿐이라 10위."
+    },
+    {
+      "game": 2026020458,
+      "rank": 11,
+      "away": "UTA",
+      "home": "VGK",
+      "start": "2026-12-04T03:00:00Z",
+      "pick": "UTA",
+      "market": "REG_3WAY_60",
+      "side": "AWAY_REG",
+      "main": false,
+      "old_rank": 12,
+      "old_pick": "VGK",
+      "why": "누락된 WPG전 5대5 xG 2.77–1.79 복원. 최근 5경기 55.9% 대 42.3%. 쿨리는 2조·PP1에 예상되고 스톤 결장 VGK의 하우든–아이켈–보먼은 최근 공동 1분. 직전 경기·실제 조합을 합쳐 저페널티 시 원정의 다중 경로가 앞서 VGK→UTA. 세르가초프·슈몰츠 결장과 연전, 홈 PP 반론이 커 11위."
+    },
+    {
+      "game": 2026020451,
+      "rank": 12,
+      "away": "SJS",
+      "home": "NYR",
+      "start": "2026-12-04T00:00:00Z",
+      "pick": "NYR",
+      "market": "REG_3WAY_60",
+      "side": "HOME_REG",
+      "main": false,
+      "old_rank": 9,
+      "old_pick": "SJS",
+      "why": "1차의 두 번째 독립 공격 근거인 미사–웬버그–토폴리가 분리됐다. 새 토폴리–웬버그–그라프는 가용 최근 표본 공동 1초. 산호세 PK 34회 12실점, 네델코비치 최근 두 선발 57슈팅 12실점이 동시에 작용. 골리만으로 뒤집지 않았다. NYR 자체 1·2조 찬스 차가 음수라 최하위."
+    }
+  ]
+}
