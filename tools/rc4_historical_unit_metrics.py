@@ -5,6 +5,7 @@ src=Path('tools/rc4_units.py').read_text().split('games=json.loads')[0]
 exec(src)
 import os
 live=os.environ.get('RC4_LIVE')=='1'
+matchups=os.environ.get('RC4_MATCHUPS')=='1'
 cache_path=Path('live-unit-cache.json')
 cache={}
 if live:
@@ -20,7 +21,10 @@ wanted=set()
 for team in sorted({g[k] for g in fixtures for k in ('home','away')}):
  seq=sorted((i for i,g in history.items() if team in (g['home'],g['away'])),key=lambda i:history[i]['start'])
  wanted.update(seq[-5:])
-reused={i:cache[i] for i in wanted if i in cache and cache[i].get('status')=='DERIVED'}
+if matchups:
+ for fixture in fixtures:
+  wanted.update(i for i,g in history.items() if {g['home'],g['away']}=={fixture['home'],fixture['away']})
+reused={i:cache[i] for i in wanted if i in cache and cache[i].get('status')=='DERIVED' and (not matchups or 'matchups' in cache[i])}
 games=[dict(history[i],id=i) for i in sorted(wanted-set(reused))]
 b=get('https://peter-tanner.com/moneypuck/downloads/shots_2026.zip',60000000)
 shot_hash=hashlib.sha256(b).hexdigest()
@@ -68,12 +72,16 @@ for g in games:
     result.append((fw,df))
    return result
   toi=collections.Counter();metrics=collections.defaultdict(lambda:[0.,0.,0,0])
+  matchup_toi=collections.Counter();matchup_xg=collections.defaultdict(lambda:[0.,0.])
+  def pairs(u):
+   return [(hk,hi,ak,ai) for hk,hi in zip(('F','D'),u[0]) for ak,ai in zip(('F','D'),u[1])]
   for period in (1,2,3):
    for t in range(1200):
     u=units(period,t)
     if u:
      for team,(fw,df) in zip(teams,u):
       for kind,ids in [('F',fw),('D',df)]:toi[(team,kind,ids)]+=1
+     if matchups:matchup_toi.update(pairs(u))
   total=[0.,0.];matched=[0.,0.];eligible=linked=0;ambiguous=0
   for r in rows[str(gid)[-5:]]:
    if r['game_id'] not in (str(gid),str(gid)[-5:]):continue
@@ -87,6 +95,8 @@ for g in games:
    u=units(int(r['period']),t);prev=units(int(r['period']),t-1)
    if not u or u!=prev:ambiguous+=1;continue
    linked+=1;matched[side]+=x
+   if matchups:
+    for k in pairs(u):matchup_xg[k][side]+=x
    for i,(fw,df) in enumerate(u):
     for kind,ids in [('F',fw),('D',df)]:
      m=metrics[(teams[i],kind,ids)];idx=0 if i==side else 1;m[idx]+=x;m[idx+2]+=1
@@ -94,7 +104,15 @@ for g in games:
    for kind in ('F','D'):
     assert abs(sum(v[0] for k,v in metrics.items() if k[:2]==(team,kind))-matched[i])<1e-7
     assert abs(sum(v[1] for k,v in metrics.items() if k[:2]==(team,kind))-matched[1-i])<1e-7
+  if matchups:
+   for hk in ('F','D'):
+    for ak in ('F','D'):
+     for side in (0,1):
+      assert abs(sum(v[side] for k,v in matchup_xg.items() if k[0]==hk and k[2]==ak)-matched[side])<1e-7
+     assert sum(v for k,v in matchup_toi.items() if k[0]==hk and k[2]==ak)==sum(v for k,v in toi.items() if k[0]==teams[0] and k[1]==hk)
   out.append({'id':gid,'status':'DERIVED','units':[{'team':k[0],'team_abbrev':g['home'] if k[0]==teams[0] else g['away'],'kind':k[1],'players':k[2],'toi_seconds':v,'xgf':round(metrics[k][0],5),'xga':round(metrics[k][1],5)} for k,v in toi.items()],'eligible':eligible,'linked':linked,'ambiguous':ambiguous,'conservation':'PASS','units_with_events':len(metrics),'toi_units':len(toi),'clock_assumption':'cumulative game seconds; requires independent event match','xg_coverage':[round(matched[i]/total[i],4) if total[i] else None for i in range(2)]})
+  if matchups:
+   out[-1].update({'home':g['home'],'away':g['away'],'matchup_conservation':'PASS','matchups':[{'home_kind':k[0],'home_players':k[1],'away_kind':k[2],'away_players':k[3],'toi_seconds':v,'home_xg':round(matchup_xg[k][0],5),'away_xg':round(matchup_xg[k][1],5)} for k,v in matchup_toi.items()]})
  except Exception as e:
   out.append({'id':gid,'status':'RETRY_REQUIRED','reason':str(e)[:300]})
 if live:
@@ -108,5 +126,5 @@ if live:
  print('RC4_INCREMENTAL '+json.dumps({'wanted':len(wanted),'reused':len(reused),'attempted':len(games),'cache_records':len(cache),'retry_required':sum(g['status']!='DERIVED' for g in out)}))
 report={'games':out,'source':'MoneyPuck.com and NHL','scope':'coverage and conservation test only; no raw xG redistribution'}
 Path('historical-unit-metrics.json').write_text(json.dumps(report))
-print('RC4_HIST_METRICS '+json.dumps({'games':[{k:v for k,v in g.items() if k!='units'} for g in out],'unit_rows':sum(len(g.get('units',[])) for g in out)}))
+print('RC4_HIST_METRICS '+json.dumps({'games':[{k:v for k,v in g.items() if k not in ('units','matchups')} for g in out],'unit_rows':sum(len(g.get('units',[])) for g in out),'matchup_rows':sum(len(g.get('matchups',[])) for g in out)}))
 assert live or any(g.get('linked',0)>0 for g in out)
