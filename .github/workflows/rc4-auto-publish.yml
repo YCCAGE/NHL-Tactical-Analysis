@@ -45,6 +45,7 @@ jobs:
           gr=0; wait "$g" || gr=$?
           echo "lineup_exit=$lr goalie_exit=$gr"
           test "$lr" -eq 0
+      - run: PYTHONPATH=tools python3 tools/rc4_recent_scope_test.py
       - run: python3 tools/rc4_fast_join.py
       - run: python3 tools/rc4_publish_slate.py publish test-store
       - name: Commit test snapshots only
