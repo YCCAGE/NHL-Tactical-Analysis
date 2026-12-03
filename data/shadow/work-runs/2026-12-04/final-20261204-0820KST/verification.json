@@ -1,0 +1,60 @@
+{
+  "verified_at": "2026-12-03T23:25:57.462Z",
+  "start_utc": "2026-12-03T23:19:26.371Z",
+  "elapsed_seconds": 391,
+  "files": [
+    {
+      "n": "01-0448-0449.json",
+      "sha": "f1cefa454ff7a5bfed9b0f31f5de8fc33b0ca402",
+      "at": "2026-12-03T23:23:17Z",
+      "verified": true
+    },
+    {
+      "n": "02-0450-0451.json",
+      "sha": "1fa4391671e7a98138138129e1c3c4b752f49400",
+      "at": "2026-12-03T23:23:33Z",
+      "verified": true
+    },
+    {
+      "n": "03-0453-0452.json",
+      "sha": "2d7dbf731b7eea1260e949d64a07d398f4dd83d3",
+      "at": "2026-12-03T23:23:50Z",
+      "verified": true
+    },
+    {
+      "n": "04-0454-0455.json",
+      "sha": "bd489acfc96eb2592a703da6d8a478679cfbaabd",
+      "at": "2026-12-03T23:24:12Z",
+      "verified": true
+    },
+    {
+      "n": "05-0456-0457.json",
+      "sha": "eb37a01091c31d8cb361faaf70582dcd69709437",
+      "at": "2026-12-03T23:24:29Z",
+      "verified": true
+    },
+    {
+      "n": "06-0458-0459.json",
+      "sha": "4abbdfbf7e7dc28df1770d5bc37634d1d170397f",
+      "at": "2026-12-03T23:24:47Z",
+      "verified": true
+    },
+    {
+      "n": "final-rank.json",
+      "sha": "64d5a8b0931f619b7082ba2c48ae1ea6c7c533e2",
+      "at": "2026-12-03T23:25:41Z",
+      "verified": true
+    },
+    {
+      "n": "final-report.md",
+      "sha": "03b78e66ff2a627b8f96ff500e2c1e484b250673",
+      "at": "2026-12-03T23:25:43Z",
+      "verified": true
+    }
+  ],
+  "readback_ref": "03b78e66ff2a627b8f96ff500e2c1e484b250673",
+  "sha256": "e70c278dd89fe768b9e462b476a602d966e125a22ec0f1960818137d558e8f34",
+  "rank_and_evidence": 12,
+  "all_commits_before_deadlines": true,
+  "limitations": "Actual game sheets, shift deployment, PP/PK usage at game time not available. Historical exact unit evidence only with available shifts, partial xG coverage. Toronto duplicate fourth-line listing excluded. Goalie xG model event-level reconciled 88/140. No synthetic data."
+}
