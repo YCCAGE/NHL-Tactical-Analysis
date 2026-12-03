@@ -11,8 +11,8 @@ week=schedule(today)
 future=[(d['date'],g) for d in week for g in d['games'] if g['gameType']==2 and g['gameState'] in ('FUT','PRE') and dt(g['startTimeUTC'])>now]
 assert future,'no upcoming regular season fixture in schedule window'
 date=min(future,key=lambda x:dt(x[1]['startTimeUTC']))[0]
-def row(g):return {'id':g['id'],'home':g['homeTeam']['abbrev'],'away':g['awayTeam']['abbrev'],'start':g['startTimeUTC']}
-fixtures=[row(g) for d,g in future if d==date]
+def row(g):return {'id':g['id'],'home':g['homeTeam']['abbrev'],'away':g['awayTeam']['abbrev'],'start':g['startTimeUTC'],'official_state':g['gameState'],'official_source':'https://api-web.nhle.com/v1/schedule/'+str(dt(g['startTimeUTC']).astimezone(ZoneInfo('America/New_York')).date())}
+fixtures=[dict(row(g),official_state_observed_at=now.isoformat()) for d,g in future if d==date]
 history={}
 day=datetime.date(today.year if today.month>=9 else today.year-1,9,1)
 while day<=today:

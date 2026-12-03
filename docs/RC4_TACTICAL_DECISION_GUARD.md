@@ -18,3 +18,5 @@ Final report records first direction, strongest opposing case, conflict resoluti
 
 ## Dual-source requirement
 Apply docs/RC4_DUAL_SOURCE_RESEARCH.md to every matchup before final decision. Keep current external facts and cached historical evidence separately attributed. Reopen the decision if new verified facts materially contradict the first direction.
+
+For deep evidence verification, apply docs/RC4_DEEP_EVIDENCE_REPAIR.md. Maintain strict audit, distinguish absent prior matchup and not-yet-announced lineup from retrieval failure. Do not upgrade strict deep status from automated data checks.
