@@ -20,6 +20,7 @@ jobs:
       RC4_LIVE: '1'
       RC4_MATCHUPS: '1'
       RC4_CLOCK_CHECK: '1'
+      RC4_INTEGRATION_CANDIDATE: '1'
       TARGET_KST: ${{ inputs.target_kst || '' }}
     steps:
       - uses: actions/checkout@v4
@@ -33,6 +34,7 @@ jobs:
           for pid in "$u" "$c" "$l" "$g"; do wait "$pid" || echo "collector failed: $pid"; done
       - name: Join current units and construct base
         run: |
+          python3 tools/rc4_candidate_assemble.py prepare
           python3 tools/rc4_fast_join.py || echo 'unit join incomplete'
           python3 tools/rc4_direct_matchups.py || echo 'direct matchup incomplete'
           python3 tools/rc4_candidate_assemble.py assemble
@@ -48,5 +50,6 @@ jobs:
           path: |
             candidate-work/
             candidate-scope.json
+            candidate-final-scope.json
             goalie-personal-audit.json
           retention-days: 7

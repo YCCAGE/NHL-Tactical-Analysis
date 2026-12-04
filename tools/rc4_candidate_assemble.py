@@ -15,7 +15,13 @@ def stamp():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def save(name,obj):atomic(Path(name),canonical(obj))
 mode=sys.argv[1]
 m=load('live-manifest.json');ids={f['id'] for f in m['fixtures']}
-if mode=='assemble':
+if mode=='prepare':
+ h=load('historical-unit-metrics.json',{'games':[]})
+ for r in h['games']:
+  if r.get('status')=='DERIVED' and (not r.get('linked') or r.get('clock_verification')!='PARTIAL_EVENT_IDENTITY_RECONCILED'):
+   r['status']='RETRY_REQUIRED';r['reason']='no verified shot linkage; do not use zero xG as observed'
+ save('historical-unit-metrics.json',h)
+elif mode=='assemble':
  l=load('lineup-normalized.json',{});u=load('joined-units.json',{});h=load('historical-unit-metrics.json',{'games':[]});c=load('live-context.json',{});g=load('goalie-extract.json',{});d=load('direct-matchups.json',{})
  if set(c.get('fixtures',[]))!=ids:c={}
  if g.get('source_date')!=m['date']:g={}
@@ -37,6 +43,9 @@ if mode=='assemble':
  print('RC4_CANDIDATE_BASE '+json.dumps({'fixtures':len(fixtures),'sides':sum(len(f['teams']) for f in fixtures),'context_sides':sum(v['team_context'] is not None for f in fixtures for v in f['teams'].values()),'lineup_sides':sum(v['projected_lineup'] is not None for f in fixtures for v in f['teams'].values()),'clock_games':sum(r.get('clock_verification')=='PARTIAL_EVENT_IDENTITY_RECONCILED' for r in h['games'])}))
 elif mode=='finalize':
  p=load('candidate-base.json');h=load('historical-unit-metrics.json',{'games':[]});audit=load('goalie-personal-audit.json',{});scope=load('candidate-scope.json')
+ from rc4_source_fallback import route
+ fresh=route(datetime.date.fromisoformat(p['target_kst']),p['fixtures'],'normal')
+ save('candidate-final-scope.json',fresh)
  pids={f['id'] for f in p['fixtures']};assert pids<=ids
  gp={(s['game_id'],s['team']):s for s in audit.get('sides',[])}
  # Personal goalie records replace the team-window candidates only when audited.
@@ -69,19 +78,23 @@ elif mode=='finalize':
  for f in p['fixtures']:
   i=f['id'];r=checked.get(i)
   # Current dossier excludes season aggregates. Missing current form stays explicit, never hide original source.
-  current=r['current_dossier'] if r else None
+  current=r['current_dossier'] if r else {}
+  if not r:
+   for t,v in f['teams'].items():
+    c=v.get('team_context') or {}
+    current[t]={'recent_game_five_on_five':c.get('recent_game_five_on_five'),'requested_game_ids':v['requested_game_ids'],'requested_last10_ids':v['requested_last10_ids'],'projected_lineup':v.get('projected_lineup'),'historical_unit_metrics':v.get('historical_unit_metrics'),'regulation_last10':c.get('regulation_last10'),'special_last10':c.get('special_last10'),'goalie_candidate':v.get('goalie_candidate'),'direct_h2h':c.get('current_opponent_season_h2h'),'availability_state':'FRESH_EXTERNAL_CHECK_REQUIRED','state':'PARTIAL_RESEARCH_REQUIRED'}
   if current:
    for t,v in f['teams'].items():
     current[t]['personal_goalie_audit']=v['personal_goalie_audit'];current[t]['opponent_shot_profile']=v['opponent_shot_profile'];current[t]['historical_coverage']=v['historical_coverage']
-  status='CURRENT_DOSSIER_AVAILABLE' if current else 'PARTIAL_RESEARCH_REQUIRED'
-  current_record={'id':i,'home':f['home'],'away':f['away'],'start':f['start'],'status':status,'current_dossier':current,'direct_opposing_units':f.get('direct_opposing_units'),'analog_candidates':analog.get(str(i)),'scope_state':next((x for x in scope['scope']['fixtures'] if x['id']==i),None),'deep_verified':False,'fresh_external_required':True,'reason':'machine evidence only; independent Work judgement and current evidence needed','missing_current_context':[t for t,v in f['teams'].items() if v['team_context'] is None],'form_error':f.get('current_form_error')}
-  baseline={'id':i,'baseline_review_only':r['baseline_review_only'] if r else None,'diagnostic':r['diagnostic'] if r else None}
+  status='CURRENT_DOSSIER_AVAILABLE' if r else 'PARTIAL_RESEARCH_REQUIRED'
+  current_record={'id':i,'home':f['home'],'away':f['away'],'start':f['start'],'status':status,'current_dossier':current,'direct_opposing_units':f.get('direct_opposing_units'),'analog_candidates':analog.get(str(i)),'scope_state':next((x for x in fresh['fixtures'] if x['id']==i),None),'deep_verified':False,'fresh_external_required':True,'reason':'machine evidence only; independent Work judgement and current evidence needed','missing_current_context':[t for t,v in f['teams'].items() if v['team_context'] is None],'form_error':f.get('current_form_error')}
+  baseline={'id':i,'baseline_review_only':r['baseline_review_only'] if r else {t:{k:(v.get('team_context') or {}).get('five_on_five',{}).get(k) for k in ('season','home','away')} for t,v in f['teams'].items()},'diagnostic':r['diagnostic'] if r else None}
   for suffix,obj in [('current',current_record),('baseline',baseline),('raw-evidence',f)]:
    name=str(i)+'-'+suffix+'.json';b=canonical(obj);atomic(out/name,b);assert json.loads((out/name).read_bytes())==obj
    receipts.append({'id':i,'file':name,'sha256':digest(b),'bytes':len(b)})
  assert len(receipts)==3*len(pids)
  n=challenge_test()
- summary={'state':'INTEGRATED_CANDIDATE_ONLY','target_kst':p['target_kst'],'fixtures':len(pids),'current_form_ready':len(checked),'partial_research_required':len(pids)-len(checked),'analog_fixtures':len(analog),'personal_goalie_sides':len(gp),'historical_dependencies':len(dependencies),'source_scope_rows':len(scope['scope']['fixtures']),'locked_during_collection':p['locked_during_collection'],'decision_validator_synthetic_cases':n,'deep_verified':0,'predictions_generated':0,'actual_independent_model_reassessments':0,'source_observations':p['source_observations'],'receipts':receipts,'dependencies':dependencies,'limitations':['not a production packet; artifact only','source fallback live scope only; other fields retain missing','clock checked xG and TOI partial, no independently validated model','cold recompute avoids stale cache; live correction-aware reuse not yet implemented','goalie same ET-date historical embargo can omit completed earlier games','no genuine blind inference or Work integration proven']}
+ summary={'state':'INTEGRATED_CANDIDATE_ONLY','target_kst':p['target_kst'],'fixtures':len(pids),'current_form_ready':len(checked),'partial_research_required':len(pids)-len(checked),'analog_fixtures':len(analog),'personal_goalie_sides':len(gp),'historical_dependencies':len(dependencies),'source_scope_rows':len(scope['scope']['fixtures']),'final_scope_states':dict(collections.Counter(x['state'] for x in fresh['fixtures'])),'final_scope_unlisted_ids':fresh['unlisted_official_ids'],'final_scope_unmatched_external':len(fresh['unmatched_external']),'locked_during_collection':p['locked_during_collection'],'decision_validator_synthetic_cases':n,'deep_verified':0,'predictions_generated':0,'actual_independent_model_reassessments':0,'source_observations':p['source_observations'],'receipts':receipts,'dependencies':dependencies,'limitations':['not a production packet; artifact only','source fallback live scope only; other fields retain missing','clock checked xG and TOI partial, no independently validated model','cold recompute avoids stale cache; live correction-aware reuse not yet implemented','goalie same ET-date historical embargo can omit completed earlier games','no genuine blind inference or Work integration proven']}
  atomic(out/'manifest.json',canonical(summary))
  print('RC4_INTEGRATED_CANDIDATE '+json.dumps({k:v for k,v in summary.items() if k not in ('receipts','dependencies','limitations','source_observations')}))
 else:raise ValueError(mode)

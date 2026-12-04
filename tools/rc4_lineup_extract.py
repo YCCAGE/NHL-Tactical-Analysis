@@ -15,8 +15,11 @@ import os
 manifest=json.loads(Path('live-manifest.json').read_text()) if os.environ.get('RC4_LIVE')=='1' else None
 if manifest:date=manifest['date']
 d,_=props('https://www.dailyfaceoff.com/starting-goalies/'+date)
-schedule=json.loads(get('https://api-web.nhle.com/v1/schedule/'+date))
-fixtures=[g for day in schedule['gameWeek'] if day['date']==date for g in day['games'] if g['gameState'] in ('FUT','PRE') and datetime.datetime.fromisoformat(g['startTimeUTC'].replace('Z','+00:00'))>now]
+if manifest and os.environ.get('RC4_INTEGRATION_CANDIDATE')=='1':
+ fixtures=[{'id':g['id'],'homeTeam':{'abbrev':g['home']},'awayTeam':{'abbrev':g['away']}} for g in manifest['fixtures'] if datetime.datetime.fromisoformat(g['start'].replace('Z','+00:00'))>now]
+else:
+ schedule=json.loads(get('https://api-web.nhle.com/v1/schedule/'+date))
+ fixtures=[g for day in schedule['gameWeek'] if day['date']==date for g in day['games'] if g['gameState'] in ('FUT','PRE') and datetime.datetime.fromisoformat(g['startTimeUTC'].replace('Z','+00:00'))>now]
 if manifest:fixtures=[g for g in fixtures if g['id'] in {x['id'] for x in manifest['fixtures']}]
 teams={}
 for g in fixtures:
@@ -56,6 +59,15 @@ for t,v in out.items():
   ids=[p['nhl_id'] for p in members]
   ok=len(ids)==expected and None not in ids and len(set(ids))==expected
   groups[key]={'state':'PROJECTED' if ok else 'RETRY_REQUIRED','members':members,'expected':expected,'unit_key':sorted(ids) if ok else None}
- normalized[t]={'groups':groups,'updated_at':v['updated_at'],'unmatched':[p for p in v['players'] if p['nhl_id'] is None]}
+ # A player in two even-strength groups is a source conflict, not two valid units.
+ if os.environ.get('RC4_INTEGRATION_CANDIDATE')=='1':
+  counts={}
+  for k,g in groups.items():
+   if k.startswith(('f','d')):
+    for pid in g.get('unit_key') or []:counts[pid]=counts.get(pid,0)+1
+  for k,g in groups.items():
+   if k.startswith(('f','d')) and any(counts.get(pid,0)>1 for pid in g.get('unit_key') or []):
+    g['state']='CONFLICT_DUPLICATE_EVEN_STRENGTH_PLAYER';g['unit_key']=None
+ normalized[t]={'source':v['source'],'source_hash':v['source_hash'],'groups':groups,'updated_at':v['updated_at'],'unmatched':[p for p in v['players'] if p['nhl_id'] is None]}
 Path('lineup-normalized.json').write_text(json.dumps({'observed_at':now.isoformat(),'teams':normalized,'fixtures':r['fixtures']}))
 print('RC4_NORMALIZED '+json.dumps({t:{'groups':{k:{'state':g['state'],'names':[p['name'] for p in g['members']],'ids':g['unit_key']} for k,g in v['groups'].items()},'unmatched':[p['name'] for p in v['unmatched']]} for t,v in normalized.items()}))

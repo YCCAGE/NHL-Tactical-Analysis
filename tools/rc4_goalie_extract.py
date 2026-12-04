@@ -13,8 +13,12 @@ for s in p.scripts:
   if isinstance(x,list):data=x;break
  except (ValueError,AttributeError):pass
 assert data is not None
-schedule=json.loads(get('https://api-web.nhle.com/v1/schedule/'+date))
-games=[dict(g, schedule_date=day['date']) for day in schedule['gameWeek'] for g in day['games']]
+if os.environ.get('RC4_INTEGRATION_CANDIDATE')=='1':
+ m=json.loads(Path('live-manifest.json').read_text())
+ games=[{'id':g['id'],'homeTeam':{'abbrev':g['home']},'awayTeam':{'abbrev':g['away']},'startTimeUTC':g['start'],'gameState':g['official_state'],'schedule_date':date} for g in m['fixtures']]
+else:
+ schedule=json.loads(get('https://api-web.nhle.com/v1/schedule/'+date))
+ games=[dict(g, schedule_date=day['date']) for day in schedule['gameWeek'] for g in day['games']]
 rows=[];issues=[];teamlinks=set()
 for d in data:
  h=d.get('homeTeamAbbreviation');a=d.get('awayTeamAbbreviation')
