@@ -41,6 +41,9 @@ def build(p):
    assert not {x['game'] for x in r}&targets
    assert all(dt(x['start'])<cutoff and x['xgf']>=0 and x['xga']>=0 for x in r)
    t=trend(r,req)
+   if v.get('requested_last10_ids') is not None:
+    allids=v['requested_last10_ids'];assert set(req)<=set(allids) and {x['game'] for x in r}<=set(allids)
+    t['requested_last10_ids']=allids;t['missing_last10_ids']=sorted(set(allids)-{x['game'] for x in r})
    for window in ('last5','last10'):
     original=c['five_on_five'][window];s=t[window]
     assert original['n']==s['observed']

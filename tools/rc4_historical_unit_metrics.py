@@ -160,7 +160,8 @@ for g in games:
 if live:
  for g in out:
   if g['id'] not in reused:
-   g['observed_at']=manifest['observed_at'];g['shot_source_sha256']=shot_hash
+   import datetime
+   g['observed_at']=datetime.datetime.now(datetime.timezone.utc).isoformat();g['shot_source_sha256']=shot_hash
   previous=cache.get(g['id'])
   if previous and previous.get('status')=='DERIVED' and g.get('status')!='DERIVED':continue
   cache[g['id']]=g

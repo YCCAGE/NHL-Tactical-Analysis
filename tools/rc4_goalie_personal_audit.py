@@ -14,7 +14,9 @@ def sec(s):
  a,b=map(int,s.split(':'));return a*60+b
 root=Path(sys.argv[1])
 entry={'path':'data/snapshots/slates/2026-12-03/e70c278dd89fe768b9e462b476a602d966e125a22ec0f1960818137d558e8f34.json','sha256':'e70c278dd89fe768b9e462b476a602d966e125a22ec0f1960818137d558e8f34','bytes':528290}
-p=verify(root,entry)
+p=verify(root,entry) if not __import__('os').environ.get('RC4_CANDIDATE_PACKET') else json.loads(Path(__import__('os').environ['RC4_CANDIDATE_PACKET']).read_text())
+live_candidate=bool(__import__('os').environ.get('RC4_CANDIDATE_PACKET'))
+if live_candidate:entry={'candidate_packet_sha256':hashlib.sha256(Path(__import__('os').environ['RC4_CANDIDATE_PACKET']).read_bytes()).hexdigest()}
 cutoff=dt(p['published_at']);target_ids={g['id'] for g in p['fixtures']}
 # Conservative calendar embargo: only games dated before target ET date.
 date=min(dt(g['start']).astimezone(ET).date().isoformat() for g in p['fixtures'])
@@ -78,8 +80,7 @@ for pid,l in logs.items():
 opponent_games={}
 for f in p['fixtures']:
  for team,v in f['teams'].items():
-  rows=v['team_context']['recent_game_five_on_five']
-  opponent_games[team]=[r['game'] for r in sorted(rows,key=lambda r:r['start'])[-5:]]
+  opponent_games[team]=v['requested_game_ids']
 assert not set(i for v in opponent_games.values() for i in v)&target_ids
 lookup={str(i)[-5:]:i for i in ({i for i,pid in wanted}|{i for v in opponent_games.values() for i in v})}
 lookup.update({str(i):i for i in list(lookup.values())})
@@ -140,8 +141,8 @@ for s in sides:
  s['opponent_5v5_model_shot_profile']=dict(distribution(xs),game_ids=[i for i in opponent_games.get(t,[]) if attack[(t,i)]],requested_ids=opponent_games.get(t,[]))
  s['changed_start_windows']=[pid for pid in s['ids'] if set(s['old_starts'].get(str(pid),[]))!={r['game'] for r in hist[pid]['starts']}]
  assert all(r['game'] not in target_ids and r['date']<date for pid in s['ids'] for r in hist[pid]['starts'])
-report={'state':'HISTORICAL_INPUT_TEST_ONLY','snapshot':entry,'cutoff':cutoff.isoformat(),'date_embargo':date,'shot_source_sha256':shot_hash,'sides':sides,'players':hist,'limitations':['later retrieval of historical games, not evidence of pregame publication availability','snapshot candidate pool only, not all morning lineup revisions','xG bins are descriptive model probabilities, not observed shot types or calibrated predictive weights','linked five-on-five exposure partial; do not compare as complete','no independent xG model validation','no automatic direction change']}
+report={'state':'CANDIDATE_LIVE_INPUT_TEST_ONLY' if live_candidate else 'HISTORICAL_INPUT_TEST_ONLY','snapshot':entry,'cutoff':cutoff.isoformat(),'date_embargo':date,'shot_source_sha256':shot_hash,'sides':sides,'players':hist,'limitations':['later retrieval of historical games, not evidence of pregame publication availability','snapshot candidate pool only, not all morning lineup revisions','xG bins are descriptive model probabilities, not observed shot types or calibrated predictive weights','linked five-on-five exposure partial; do not compare as complete','no independent xG model validation','no automatic direction change']}
 Path('goalie-personal-audit.json').write_text(json.dumps(report))
 print('RC4_GOALIE_PERSONAL_AUDIT '+json.dumps({'sides':len(sides),'players':len(hist),'log_success':sum('error' not in v['log'] for v in hist.values()),'last3_windows':sum(v['window_state']=='LAST3_STARTS_VERIFIED' for v in hist.values()),'starts':len(wanted),'official_count_matches':sum(v['official_pbp_counts_match'] and not v['log_conflicts'] for v in wanted.values()),'full_gsax_windows':sum(v['summary']['last3_gsax'] is not None for v in hist.values()),'exact_gsax_starts':sum(v['source_gsax'] is not None for v in wanted.values()),'changed_windows':len({pid for s in sides for pid in s['changed_start_windows']}),'opponent_profiles':sum(s['opponent_5v5_model_shot_profile']['attempts']>0 for s in sides),'target_outcomes_used':False}))
-assert len(sides)==24 and wanted
+assert len(sides)==2*len(p['fixtures']) and wanted
 assert all((v['summary']['last3_gsax'] is None) or v['summary']['gsax_exact_n']==3 for v in hist.values())
