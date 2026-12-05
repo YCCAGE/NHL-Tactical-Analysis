@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/rc4-integrated-candidate.yml'
+      - 'docs/RC4_TEST_2026-12-06.md'
   workflow_dispatch:
     inputs:
       target_kst:
