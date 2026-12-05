@@ -1,0 +1,17 @@
+name: RC4 historical goalie context
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  context:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_historical_context.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-context
+          path: historical-context.json
+          retention-days: 7

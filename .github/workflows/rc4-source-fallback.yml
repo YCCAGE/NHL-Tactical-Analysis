@@ -1,0 +1,26 @@
+name: RC4 official source fallback independent test
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-source-fallback.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: rc4-data-test
+          path: test-store
+      - run: python3 tools/rc4_source_fallback.py test-store
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: source-fallback-test
+          path: source-fallback-test.json
+          retention-days: 7

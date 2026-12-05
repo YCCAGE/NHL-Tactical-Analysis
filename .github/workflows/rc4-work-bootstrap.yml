@@ -1,0 +1,24 @@
+name: RC4 fresh Work packet validation
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-work-bootstrap.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: rc4-data-test
+          path: test-store
+      - run: python3 tools/rc4_work_packet.py test-store
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixed-shadow-work-packet
+          path: work-test-packet
+          retention-days: 7

@@ -1,0 +1,46 @@
+name: RC4 durable Work entrypoint test
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-durable-entrypoint.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  write-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: rc4-data-test
+          path: test-store
+      - run: python3 tools/rc4_durable_store.py test-store test-store/data/verification/run-46846753070.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: durable-test-store
+          path: test-store/data
+          retention-days: 7
+  read-test:
+    needs: write-test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: durable-test-store
+          path: restored/data
+      - run: |
+          PYTHONPATH=tools python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from rc4_durable_store import verify
+          root=Path('restored')
+          i=json.loads((root/'data/index.json').read_text())
+          assert i['latest_live'] is None
+          p=verify(root,i['latest_test'])
+          assert p['state']=='TEST_ONLY' and p['source_run']==46846753070
+          assert len(list((root/'data/snapshots/test').glob('*.json')))==2
+          print('RC4_DURABLE_RESTORE PASS')
+          PY

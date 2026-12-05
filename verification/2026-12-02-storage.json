@@ -1,0 +1,29 @@
+{
+  "run_id": 46782490002,
+  "sources": {
+    "schedule": {
+      "status": "VERIFIED_LOCAL",
+      "url": "https://api-web.nhle.com/v1/schedule/2026-12-02",
+      "sha256": "70cc4ebf4970886adabdd5dfc520a92ced5b72cc442c3f0de64e51025cec260e",
+      "bytes": 97504,
+      "records": 7,
+      "last_modified": null,
+      "fetched_at": "2026-12-02T00:52:02.807534+00:00",
+      "attempts": []
+    },
+    "teams": {
+      "status": "VERIFIED_LOCAL",
+      "url": "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv",
+      "sha256": "3117e286fe95270a0bf6f63cb89601d26132dbe705acb80eace860c0d3749580",
+      "bytes": 93117,
+      "records": 160,
+      "last_modified": "Tue, 01 Dec 2026 11:43:39 GMT",
+      "fetched_at": "2026-12-02T00:52:02.892223+00:00",
+      "attempts": []
+    }
+  },
+  "derived_count": 32,
+  "formula": "100*xGoalsFor/(xGoalsFor+xGoalsAgainst)",
+  "attribution": "MoneyPuck.com",
+  "note": "Raw data and team values retained only on runner; no redistribution. This is a storage integrity test, not a pregame snapshot."
+}

@@ -1,0 +1,23 @@
+name: RC4 lineup player extraction
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'tools/rc4_lineup_extract.py'
+      - '.github/workflows/rc4-lineup-extract.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_lineup_extract.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lineup-extract
+          path: |
+            lineup-extract.json
+            lineup-normalized.json
+          retention-days: 7

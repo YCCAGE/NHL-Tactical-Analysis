@@ -1,0 +1,30 @@
+name: RC4 direct opposing unit test
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-direct-matchups.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      RC4_LIVE: '1'
+      RC4_MATCHUPS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_live_manifest.py
+      - run: python3 tools/rc4_historical_unit_metrics.py
+      - run: python3 tools/rc4_lineup_extract.py
+      - run: python3 tools/rc4_direct_matchups.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: direct-matchup-test
+          path: |
+            direct-matchups.json
+            historical-unit-metrics.json
+          retention-days: 7

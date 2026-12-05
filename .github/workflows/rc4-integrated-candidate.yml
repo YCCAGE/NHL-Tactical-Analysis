@@ -1,0 +1,56 @@
+name: RC4 integrated accuracy-first candidate
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-integrated-candidate.yml'
+      - 'docs/RC4_TEST_2026-12-06.md'
+  workflow_dispatch:
+    inputs:
+      target_kst:
+        description: 'Target date YYYY-MM-DD KST; blank uses next KST date'
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      RC4_LIVE: '1'
+      RC4_MATCHUPS: '1'
+      RC4_CLOCK_CHECK: '1'
+      RC4_INTEGRATION_CANDIDATE: '1'
+      TARGET_KST: ${{ inputs.target_kst || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_candidate_manifest.py "$TARGET_KST"
+      - name: Collect current evidence without stale cache reuse
+        run: |
+          python3 tools/rc4_historical_unit_metrics.py & u=$!
+          python3 tools/rc4_live_context.py & c=$!
+          python3 tools/rc4_lineup_extract.py & l=$!
+          python3 tools/rc4_goalie_extract.py & g=$!
+          for pid in "$u" "$c" "$l" "$g"; do wait "$pid" || echo "collector failed: $pid"; done
+      - name: Join current units and construct base
+        run: |
+          python3 tools/rc4_candidate_assemble.py prepare
+          python3 tools/rc4_fast_join.py || echo 'unit join incomplete'
+          python3 tools/rc4_direct_matchups.py || echo 'direct matchup incomplete'
+          python3 tools/rc4_candidate_assemble.py assemble
+      - name: Personal goalie evidence
+        env:
+          RC4_CANDIDATE_PACKET: candidate-base.json
+        run: python3 tools/rc4_goalie_personal_audit.py . || echo 'personal goalie audit incomplete'
+      - run: python3 tools/rc4_candidate_assemble.py finalize
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rc4-integrated-candidate
+          path: |
+            candidate-work/
+            candidate-scope.json
+            candidate-final-scope.json
+            goalie-personal-audit.json
+          retention-days: 7

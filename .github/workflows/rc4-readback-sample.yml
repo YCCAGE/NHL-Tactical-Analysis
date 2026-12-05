@@ -1,0 +1,17 @@
+name: RC4 factual readback sample
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_readback_sample.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: factual-sample
+          path: sample.json
+          retention-days: 7

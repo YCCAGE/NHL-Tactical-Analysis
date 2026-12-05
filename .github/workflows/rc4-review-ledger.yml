@@ -1,0 +1,20 @@
+name: RC4 review ledger smoke test
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-review-ledger.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_review_ledger.py ledger-test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-review-ledger
+          path: ledger-test/data
+          retention-days: 7

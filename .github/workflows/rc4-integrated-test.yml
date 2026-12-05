@@ -1,0 +1,31 @@
+name: RC4 integrated single run test
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'tools/rc4_integrated_test.py'
+      - 'tools/rc4_quality_audit.py'
+      - '.github/workflows/rc4-integrated-test.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: rc4-integrated-test
+  cancel-in-progress: false
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_integrated_test.py
+      - run: python3 tools/rc4_quality_audit.py
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: integrated-test
+          path: |
+            integrated-test.json
+            quality-audit.json
+          retention-days: 7

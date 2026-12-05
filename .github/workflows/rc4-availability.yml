@@ -1,0 +1,21 @@
+name: RC4 lineup availability source probe
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'tools/rc4_availability_probe.py'
+      - '.github/workflows/rc4-availability.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_availability_probe.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: availability-probe
+          path: availability-probe.json
+          retention-days: 7

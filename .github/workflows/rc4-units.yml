@@ -1,0 +1,18 @@
+name: RC4 units and xG source test
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  units:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_units.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: units-report
+          path: units.json
+          retention-days: 7

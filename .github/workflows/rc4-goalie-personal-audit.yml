@@ -1,0 +1,26 @@
+name: RC4 personal goalie and shot quality independent test
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-goalie-personal-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: rc4-data-test
+          path: test-store
+      - run: python3 tools/rc4_goalie_personal_audit.py test-store
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: goalie-personal-audit
+          path: goalie-personal-audit.json
+          retention-days: 7
