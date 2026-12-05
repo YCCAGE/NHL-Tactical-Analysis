@@ -1,0 +1,613 @@
+{
+ "status": "RUNNING",
+ "market": "REG_3WAY_60",
+ "target_kst": "2026-12-06",
+ "first_measured_utc": "2026-12-05T16:35:14Z",
+ "rules": "a21041cd97c1232cc40b869b95b93ffdaaf3430d",
+ "data_parent": "1980388540b2b7f5c69b4108fef507d409ef4a50",
+ "run": 47493215491,
+ "artifact_id": 15921352154,
+ "zip_sha256": "f708aed88023f2bb3583938b87d0e8f4fa2db27f13836be2265aa866e2e3baa4",
+ "files": [
+  {
+   "file": "candidate-work/2026020464-baseline.json",
+   "sha256": "a974b31286a6dbe359fbcd0d0b502f7e73b0a8857eff4d2ebff0a97a79924420",
+   "bytes": 1089
+  },
+  {
+   "file": "candidate-work/2026020464-current.json",
+   "sha256": "c3686b42e2ccf805125d1af99c2a68aa8cd1cf29d4cc4d13a717499c6cb4a2f9",
+   "bytes": 96497
+  },
+  {
+   "file": "candidate-work/2026020464-raw-evidence.json",
+   "sha256": "0ff4f391188e89634d107c1fb402caf0b512fea329183cad6d43c50a5fb3d450",
+   "bytes": 66059
+  },
+  {
+   "file": "candidate-work/2026020465-baseline.json",
+   "sha256": "b73be931ccd29230945e6fe2d77a4d2cc2c63dfa1feba4f8ca1aa615e8a3c884",
+   "bytes": 1145
+  },
+  {
+   "file": "candidate-work/2026020465-current.json",
+   "sha256": "dc285eb047a65c409e4acfaf561fb04cc70fa72e31a9b2dc882b9915c3dcf06d",
+   "bytes": 169255
+  },
+  {
+   "file": "candidate-work/2026020465-raw-evidence.json",
+   "sha256": "e45de4968f5df95512d6fc54a3fe84503d15a4f7810475a0f2d3028aa0a548d9",
+   "bytes": 67373
+  },
+  {
+   "file": "candidate-work/2026020466-baseline.json",
+   "sha256": "7612e9892cff0a0fac243fa81d6a1f7487650a7a10aea056547d7f4fb9b9b356",
+   "bytes": 1126
+  },
+  {
+   "file": "candidate-work/2026020466-current.json",
+   "sha256": "9c6e444c8dd6b54297b6261a7b3191249cd7a05e3fadb797b251f297baa21f5f",
+   "bytes": 182142
+  },
+  {
+   "file": "candidate-work/2026020466-raw-evidence.json",
+   "sha256": "b4c3b5bf25cb161216b690c55a28765baeaf17600e1ae058e107ddb78bd7036d",
+   "bytes": 66535
+  },
+  {
+   "file": "candidate-work/2026020467-baseline.json",
+   "sha256": "445db3b20675370f907064736ddf4f9192c3e9a4d1faf0b638a913bd7f8504fa",
+   "bytes": 1078
+  },
+  {
+   "file": "candidate-work/2026020467-current.json",
+   "sha256": "bb05a18a6dee83bafd33bbcc9e49036ee25dd148271a8f663fa60f0a1020c21a",
+   "bytes": 128635
+  },
+  {
+   "file": "candidate-work/2026020467-raw-evidence.json",
+   "sha256": "3f4ca0c57e5d8bae299d52f670d9a0a932c96f0852601f9cdfa523808918b6a8",
+   "bytes": 66028
+  },
+  {
+   "file": "candidate-work/2026020468-baseline.json",
+   "sha256": "ae9f22f08b13988dc6e206f1b9bb4f73590033604fb4a0d05feb6c92f02ffcfb",
+   "bytes": 1121
+  },
+  {
+   "file": "candidate-work/2026020468-current.json",
+   "sha256": "c4eff6d177e812fcc3113ba614dff2e1df3245727cc88475a3b80c72f2f667f7",
+   "bytes": 101608
+  },
+  {
+   "file": "candidate-work/2026020468-raw-evidence.json",
+   "sha256": "814bdc60a2b1214aca7ad8731995abcf5bc86308c2001f8443d2b1c1e6c7b5c3",
+   "bytes": 71960
+  },
+  {
+   "file": "candidate-work/2026020469-baseline.json",
+   "sha256": "f3a4c8c2496bbbc724b9fa58ece7a20908fd21ecda1e7fa183d7dcba96fe00c7",
+   "bytes": 1111
+  },
+  {
+   "file": "candidate-work/2026020469-current.json",
+   "sha256": "e5855c3c5d35b66f820071e1026d12541e2fcf827dfcf55f135d5e9d992d9186",
+   "bytes": 145931
+  },
+  {
+   "file": "candidate-work/2026020469-raw-evidence.json",
+   "sha256": "6724c69a732bbf1de03a8068fa8a63b43b7b851dc3df3e9fcc067e5fbdb28596",
+   "bytes": 66437
+  },
+  {
+   "file": "candidate-work/2026020470-baseline.json",
+   "sha256": "6617d364bdac9bdcd970b0bda581d4972ed5f315f66c77d53e209723fe27314c",
+   "bytes": 1120
+  },
+  {
+   "file": "candidate-work/2026020470-current.json",
+   "sha256": "9312f306fb4496f309dc87b0f397374832751706f13a6713b106002e9f8bcb23",
+   "bytes": 149537
+  },
+  {
+   "file": "candidate-work/2026020470-raw-evidence.json",
+   "sha256": "f3ee2e1a8dab610c121c23516d68bfedd1abb110c4c3492210027b79c44ab656",
+   "bytes": 66337
+  },
+  {
+   "file": "candidate-work/2026020471-baseline.json",
+   "sha256": "949093d45bee851a7effe3f08d0067f2e98efb944cca8cc6f021b0189c4c9356",
+   "bytes": 1119
+  },
+  {
+   "file": "candidate-work/2026020471-current.json",
+   "sha256": "06fb2e48b8d173cec504205caab3c0f8381a5dadb054d88118010dc87667c817",
+   "bytes": 149332
+  },
+  {
+   "file": "candidate-work/2026020471-raw-evidence.json",
+   "sha256": "ef75ca6de8bed0fa4898ef253dbd1fff9f2d7a73f2b89a0743547f7240af6944",
+   "bytes": 67856
+  },
+  {
+   "file": "candidate-work/2026020472-baseline.json",
+   "sha256": "7fb8a6afadf3a4a2a530ab03b93d702425ad9b263c5dfac29166ad0ccac0227f",
+   "bytes": 1084
+  },
+  {
+   "file": "candidate-work/2026020472-current.json",
+   "sha256": "4f615a5179466048d5baa25d2b8cde7179bea15520d28b4d463f2047fa2a7372",
+   "bytes": 187874
+  },
+  {
+   "file": "candidate-work/2026020472-raw-evidence.json",
+   "sha256": "2b64e67a586bd1cdf78f06bb2988aa4e2fe35b21333c48e5316774f230d82bfd",
+   "bytes": 69449
+  },
+  {
+   "file": "candidate-work/2026020473-baseline.json",
+   "sha256": "39acae84829504a2393b343aa58531ee06f61bfc8d20cb5dcd566b9f78e06353",
+   "bytes": 1099
+  },
+  {
+   "file": "candidate-work/2026020473-current.json",
+   "sha256": "f4bc2b2f2a4d7395382b90d14aeb3647366c52caab561466b625fb2e317ccf9e",
+   "bytes": 177785
+  },
+  {
+   "file": "candidate-work/2026020473-raw-evidence.json",
+   "sha256": "d9fd9ef1591f39a4dbf995ab366f1b9dc94d96cba2a7b2a2b8ebf683a1bfffab",
+   "bytes": 64909
+  },
+  {
+   "file": "candidate-work/2026020474-baseline.json",
+   "sha256": "c6048b00b412469dc573984b4da28fe92c96fca197ef40a190a8dc446d2a3751",
+   "bytes": 1090
+  },
+  {
+   "file": "candidate-work/2026020474-current.json",
+   "sha256": "6204716d203c4fbcdee3922f07db4e29a011d0df4a911afdbdfb69e6f1caea8c",
+   "bytes": 177539
+  },
+  {
+   "file": "candidate-work/2026020474-raw-evidence.json",
+   "sha256": "9d28bfec08c4dcdb3c73c6c62830c7ea6860b512f3990256a1186a6f4d249b54",
+   "bytes": 67750
+  },
+  {
+   "file": "candidate-work/2026020475-baseline.json",
+   "sha256": "c6bd4d56ea8a254465867b86328492843a902517f058e63e99c39977765eeafc",
+   "bytes": 1136
+  },
+  {
+   "file": "candidate-work/2026020475-current.json",
+   "sha256": "c1aac80ccc71952ba1e5d4b819a7a6373b6474f252b8000604f94eca77f1dd70",
+   "bytes": 98203
+  },
+  {
+   "file": "candidate-work/2026020475-raw-evidence.json",
+   "sha256": "9c64e809202f3bbb3d6eb5a1be4d243daba2ed9475d9ee8764b9f7125dcd7baf",
+   "bytes": 69499
+  },
+  {
+   "file": "candidate-work/manifest.json",
+   "sha256": "54a012dc1eec3366b651a52386f380107927050405d47c57b3261c1a95e18702",
+   "bytes": 29000
+  },
+  {
+   "file": "candidate-scope.json",
+   "sha256": "f3dd5cf76a3c50e5488b5d2c64fc4e993d20215d63864f0263cb3ce8244b0c16",
+   "bytes": 17921
+  },
+  {
+   "file": "candidate-final-scope.json",
+   "sha256": "c07fe118787805818b312a8adf62293b8f4f4323485ace21ac9fe9a24b6f2604",
+   "bytes": 16697
+  },
+  {
+   "file": "goalie-personal-audit.json",
+   "sha256": "084090820361abf7d221e56c67f5f73360ffd64ab9a33b536ecfde279c33c01f",
+   "bytes": 206603
+  }
+ ],
+ "matched_manifest_receipts": 36,
+ "zip_integrity_members": 40,
+ "scope": [
+  {
+   "id": 2026020464,
+   "away": "DET",
+   "home": "BOS",
+   "start": "2026-12-05T18:00:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020464",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020464/landing",
+     "at": "2026-12-05T16:37:28.913994+00:00",
+     "sha256": "c6a0f52bfcb09171d4b641310b85c6409608164d3e373d6968ab91813d87a0f4",
+     "bytes": 21445
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892859",
+   "landing_state": "FUT"
+  },
+  {
+   "id": 2026020465,
+   "away": "FLA",
+   "home": "MTL",
+   "start": "2026-12-05T18:00:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020465",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020465/landing",
+     "at": "2026-12-05T16:37:28.881423+00:00",
+     "sha256": "eac579bc52f8608c5fe9888eae991e071563dfdc4cb23795f55b88c4613cd9f2",
+     "bytes": 21650
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892860",
+   "landing_state": "FUT"
+  },
+  {
+   "id": 2026020466,
+   "away": "CBJ",
+   "home": "NSH",
+   "start": "2026-12-05T19:00:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020466",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020466/landing",
+     "at": "2026-12-05T16:37:28.926261+00:00",
+     "sha256": "06472eeb3cf32d8670755d38da2addcd74211bdcea87518cd7f5554a63521e56",
+     "bytes": 21341
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892861",
+   "landing_state": "FUT"
+  },
+  {
+   "id": 2026020467,
+   "away": "NJD",
+   "home": "PIT",
+   "start": "2026-12-05T20:00:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020467",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020467/landing",
+     "at": "2026-12-05T16:37:28.922627+00:00",
+     "sha256": "a7c449bea759e829688608ec4fe11e0b94b7ec0b5c95b61d49af2e70c7323b31",
+     "bytes": 22158
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892862",
+   "landing_state": "FUT"
+  },
+  {
+   "id": 2026020468,
+   "away": "WSH",
+   "home": "CGY",
+   "start": "2026-12-05T20:30:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020468",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020468/landing",
+     "at": "2026-12-05T16:37:28.933332+00:00",
+     "sha256": "9b466ea9ce27929433e04d5b50b441f860f4583f985e8e0dc4ba13b577fa7c4a",
+     "bytes": 21605
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892863",
+   "landing_state": "FUT"
+  },
+  {
+   "id": 2026020469,
+   "away": "TBL",
+   "home": "OTT",
+   "start": "2026-12-06T00:00:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020469",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020469/landing",
+     "at": "2026-12-05T16:37:28.914131+00:00",
+     "sha256": "dbd54045bf560c8e6f3c15c10f30db0cfaa47cbf86ead72ad2b940c4e5700448",
+     "bytes": 21896
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892864",
+   "landing_state": "FUT"
+  },
+  {
+   "id": 2026020470,
+   "away": "COL",
+   "home": "NYR",
+   "start": "2026-12-06T00:00:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020470",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020470/landing",
+     "at": "2026-12-05T16:37:28.922189+00:00",
+     "sha256": "43fd1bae96153ae2bbc608234027a5bfc2f2781e947212430f12b3fcdcae81fa",
+     "bytes": 22963
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892865",
+   "landing_state": "FUT"
+  },
+  {
+   "id": 2026020471,
+   "away": "TOR",
+   "home": "CAR",
+   "start": "2026-12-06T00:00:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020471",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020471/landing",
+     "at": "2026-12-05T16:37:28.929329+00:00",
+     "sha256": "7aa52f49ae055a9db09744d386c19d63c82b0c29ca663e8622c962e454933fc1",
+     "bytes": 22150
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892866",
+   "landing_state": "FUT"
+  },
+  {
+   "id": 2026020472,
+   "away": "WPG",
+   "home": "VGK",
+   "start": "2026-12-06T00:00:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020472",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020472/landing",
+     "at": "2026-12-05T16:37:28.937174+00:00",
+     "sha256": "479d28a53a27e4a57ff88bccdeac053ad3c3a591bc62852f0bee395f7413f143",
+     "bytes": 21181
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892867",
+   "landing_state": "FUT"
+  },
+  {
+   "id": 2026020473,
+   "away": "PHI",
+   "home": "MIN",
+   "start": "2026-12-06T01:00:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020473",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020473/landing",
+     "at": "2026-12-05T16:37:28.925493+00:00",
+     "sha256": "813a56cdf0a20702062f91c80d7d7e87359a972c046e6f09fa0ba77ff8c804f8",
+     "bytes": 21001
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892868",
+   "landing_state": "FUT"
+  },
+  {
+   "id": 2026020474,
+   "away": "UTA",
+   "home": "LAK",
+   "start": "2026-12-06T03:00:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020474",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020474/landing",
+     "at": "2026-12-05T16:37:28.926481+00:00",
+     "sha256": "61cd4d41715e118474d4aaa69a2a2cb5497fbaf7f292cebe5a9c6b4be85e6654",
+     "bytes": 21941
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892869",
+   "landing_state": "FUT"
+  },
+  {
+   "id": 2026020475,
+   "away": "DAL",
+   "home": "VAN",
+   "start": "2026-12-06T03:00:00+00:00",
+   "state": "FUT",
+   "sources": [
+    {
+     "key": "boot-nhlschedule",
+     "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+     "at": "2026-12-05T16:37:28.914263+00:00",
+     "sha256": "b4708ecc7f3633e64497620df24de9dd917caddbd0d37aab17808b8304091351",
+     "bytes": 95581
+    },
+    {
+     "key": "boot-espn",
+     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=100",
+     "at": "2026-12-05T16:37:26.622069+00:00",
+     "sha256": "d929a4dee94b7727aca1d5731207a06a18194d86bd8e86c691e6019cb5f2d424",
+     "bytes": 247561
+    },
+    {
+     "key": "boot-2026020475",
+     "url": "https://api-web.nhle.com/v1/gamecenter/2026020475/landing",
+     "at": "2026-12-05T16:37:28.877312+00:00",
+     "sha256": "2a0fd57a297290ec7aafaa227865f87ae4533fc527b7f591487bad33c327dd21",
+     "bytes": 23126
+    }
+   ],
+   "espn": "STATUS_SCHEDULED",
+   "espn_id": "401892870",
+   "landing_state": "FUT"
+  }
+ ]
+}
