@@ -1,0 +1,204 @@
+{
+  "date_kst": "2026-12-08",
+  "market": "REG_3WAY_60",
+  "state": "PARTIAL",
+  "first_external_observation_utc": "2026-12-07T22:56:03.222517+00:00",
+  "qc_asof_utc": "2026-12-07T23:08:28.930804+00:00",
+  "measured_seconds_first_observation_through_qc_preparation": 746,
+  "elapsed_to_last_pick_commit_s": 514,
+  "input_code": "a21041cd97c1232cc40b869b95b93ffdaaf3430d",
+  "input_data": "cfdcd244c655a8bb7b34f88a38914d0ea445b9cf",
+  "morning": {
+    "manifest": "404",
+    "first-report": "404",
+    "tree_untruncated": true,
+    "date_path_entries": 0,
+    "checkpoint_and_hashes_verified": 0,
+    "old_picks_reused": 0
+  },
+  "official_scope": [
+    {
+      "game_id": 2026020482,
+      "state": "OFF",
+      "away": "COL",
+      "home": "NYI",
+      "starts": "2026-12-07T18:00:00Z",
+      "receipt": {
+        "key": "qc2026020482",
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020482/landing",
+        "at": "2026-12-07T23:08:25.585825+00:00",
+        "sha": "8b927350f945139b697fce746cce3cb54512c3e08ccd9dc79c6f0228c2c03bd8"
+      }
+    },
+    {
+      "game_id": 2026020483,
+      "state": "FUT",
+      "away": "CBJ",
+      "home": "TBL",
+      "starts": "2026-12-08T00:00:00Z",
+      "receipt": {
+        "key": "qc2026020483",
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020483/landing",
+        "at": "2026-12-07T23:08:25.593880+00:00",
+        "sha": "01c96b8dbdd3655f6f3f89463379024088cd442ed16231e7413c8c8ab29d54b9"
+      }
+    },
+    {
+      "game_id": 2026020484,
+      "state": "FUT",
+      "away": "NJD",
+      "home": "NYR",
+      "starts": "2026-12-08T00:00:00Z",
+      "receipt": {
+        "key": "qc2026020484",
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020484/landing",
+        "at": "2026-12-07T23:08:25.626805+00:00",
+        "sha": "d0745caa9bd3da145f753aa27adcdcdd2126f2288e2105f8c791bcf830983b6c"
+      }
+    },
+    {
+      "game_id": 2026020485,
+      "state": "FUT",
+      "away": "WSH",
+      "home": "VAN",
+      "starts": "2026-12-08T02:00:00Z",
+      "receipt": {
+        "key": "qc2026020485",
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020485/landing",
+        "at": "2026-12-07T23:08:25.626660+00:00",
+        "sha": "37d96cadc6b0e32f7acc66916829467b7075fdcd4381d1d85cd06f0af1ce77fa"
+      }
+    }
+  ],
+  "espn_kst_scope": [
+    [
+      "2026-12-07T18:00Z",
+      "COL @ NYI",
+      "post"
+    ],
+    [
+      "2026-12-08T00:00Z",
+      "CBJ @ TB",
+      "pre"
+    ],
+    [
+      "2026-12-08T00:00Z",
+      "NJ @ NYR",
+      "pre"
+    ],
+    [
+      "2026-12-08T02:00Z",
+      "WSH @ VAN",
+      "pre"
+    ]
+  ],
+  "goal_status_at_freeze": "5 beat/club confirmed, 1 likely TBL; puck-drop actual unknown",
+  "history_games_for_units": 56,
+  "window_coverage": "6 teams x 10/10 recent, nonoverlap prior 5/5 and recent 5/5; pregame history only",
+  "goalie_history": "6 identified starters x 3/3 official starts; all 18 box/PBP official counts agree; exact 3-match GSAx only Greaves",
+  "source_receipt_file_checks": {
+    "pass_count": 362,
+    "failed": []
+  },
+  "storage": [
+    {
+      "file": "2026020483.json",
+      "commit": "5e1821ec427391b67a06df06a64ea30a1c77ab96",
+      "server_utc": "2026-12-07T23:04:30Z",
+      "readback": true,
+      "sha256": "7a6b7bea253feeb96bac48d289a6d156b86606b68211069edaff2f5d25c624ff",
+      "immutable_url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/5e1821ec427391b67a06df06a64ea30a1c77ab96/data/shadow/work-runs/2026-12-08/final-0800KST/2026020483.json",
+      "verified_fields": {
+        "game_id": 2026020483,
+        "rank": 3,
+        "direction": "HOME_REG",
+        "label": "탬파베이 라이트닝 홈승",
+        "market": "REG_3WAY_60",
+        "main": false,
+        "confidence": "LOW_CONFIDENCE"
+      },
+      "before_scheduled_start": true
+    },
+    {
+      "file": "2026020484.json",
+      "commit": "46b1e8fcc90698a621799f2e27a5efdcfedd3737",
+      "server_utc": "2026-12-07T23:04:35Z",
+      "readback": true,
+      "sha256": "a3b62ff8b4ac7bc654c728149c5afb479293c2703243dfb04eb648d4a277dbc5",
+      "immutable_url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/46b1e8fcc90698a621799f2e27a5efdcfedd3737/data/shadow/work-runs/2026-12-08/final-0800KST/2026020484.json",
+      "verified_fields": {
+        "game_id": 2026020484,
+        "rank": 2,
+        "direction": "AWAY_REG",
+        "label": "뉴저지 데블스 원정승",
+        "market": "REG_3WAY_60",
+        "main": false,
+        "confidence": "CONDITIONAL"
+      },
+      "before_scheduled_start": true
+    },
+    {
+      "file": "2026020485.json",
+      "commit": "3985015360a0548cba689443a98b53ae0d48468a",
+      "server_utc": "2026-12-07T23:04:37Z",
+      "readback": true,
+      "sha256": "5525dff788e0fc0c8453f55b4d1ea6a2755804adea990ead5c6142f9f506eac3",
+      "immutable_url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/3985015360a0548cba689443a98b53ae0d48468a/data/shadow/work-runs/2026-12-08/final-0800KST/2026020485.json",
+      "verified_fields": {
+        "game_id": 2026020485,
+        "rank": 1,
+        "direction": "AWAY_REG",
+        "label": "워싱턴 캐피털스 원정승",
+        "market": "REG_3WAY_60",
+        "main": true,
+        "confidence": "SUPPORTED"
+      },
+      "before_scheduled_start": true
+    },
+    {
+      "file": "final-report.md",
+      "commit": "81c79893f59cd0d2527cf74c44cb32c468572653",
+      "server_utc": "2026-12-07T23:07:02Z",
+      "readback": true,
+      "sha256": "cf51086da166db36671bc45b2204a9caacc1b57dd1ae6379dd822e7d37922f9f",
+      "immutable_url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/81c79893f59cd0d2527cf74c44cb32c468572653/data/shadow/work-runs/2026-12-08/final-0800KST/final-report.md"
+    },
+    {
+      "file": "source-ledger.json",
+      "commit": "77ff357dfa362fefc7539ccb363584615ba4b301",
+      "server_utc": "2026-12-07T23:06:59Z",
+      "readback": true,
+      "sha256": "4005cbe6489fb8b5115f6136a81e21d2e229cb0f9866b822fff7d8dca453c840",
+      "immutable_url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/77ff357dfa362fefc7539ccb363584615ba4b301/data/shadow/work-runs/2026-12-08/final-0800KST/source-ledger.json"
+    }
+  ],
+  "eligible_games": 3,
+  "frozen_games": 3,
+  "main": 1,
+  "pass_count": 0,
+  "locked_excluded": 1,
+  "strict_deep_pass_games": 0,
+  "judgment_coverage": "3/3 three paths, strongest countercases and nonblind reassessment; no isolated reasoning; 3/3 HOLD within run; no first-pass ranking comparison",
+  "validator_failures": {
+    "2026020483": [
+      "FIRST_FACTS_LOCK",
+      "INDEPENDENT_REASSESSMENT_NOT_RECORDED"
+    ],
+    "2026020484": [
+      "FIRST_FACTS_LOCK",
+      "INDEPENDENT_REASSESSMENT_NOT_RECORDED"
+    ],
+    "2026020485": [
+      "FIRST_FACTS_LOCK",
+      "INDEPENDENT_REASSESSMENT_NOT_RECORDED"
+    ]
+  },
+  "missing": [
+    "No morning checkpoint or raw SHA to verify. Prior integrated run artifact belongs to another day.",
+    "Independent alternate xG model unavailable (NST 403); shared event xG only partially linked.",
+    "First provisional fact bundle was not hash-locked and true blind reassessment was unavailable.",
+    "WSH forward placement conflict; both reports evaluated. TBL goalie likely. Small or absent exact unit samples.",
+    "Status verified at freeze and report time. Future warm-up/start check is pending. Scheduling a separate check from inside the running automation returned unavailable; no future execution established."
+  ],
+  "verified_model_effort": null
+}
