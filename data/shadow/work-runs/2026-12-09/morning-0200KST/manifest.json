@@ -1,0 +1,114 @@
+{
+  "analysis_date_kst": "2026-12-09",
+  "status": "PARTIAL",
+  "market": "REG_3WAY_60",
+  "source_run_id": "aed93409-ece8-832e-9522-d98bf39a2b99",
+  "original_started_at": "2026-12-08T17:02:26.670393Z",
+  "original_completed_at": "2026-12-08T17:03:00.375018Z",
+  "record_type": "recovery_from_published_02h_result",
+  "original_remote_checkpoint_count": 0,
+  "original_official_ids_verified": 0,
+  "original_deep_coverage": 0,
+  "provisional_direction_count": 10,
+  "eligible_games": 10,
+  "first_report": {
+    "path": "data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+    "verified_commit_sha": "c7b800fabf72834e73d02530b7d359c5c69f4aa0",
+    "blob_sha": "9de1a213eb1ef229ede0b46c4bc1a355247892a5",
+    "verified_against_original_with_recovery_header": true
+  },
+  "input_snapshot": null,
+  "raw_source_sha": null,
+  "recovery_schedule_source": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-8-2026",
+  "recovery_schedule_check": "All 10 matchups and start times agree with the NHL Dec 8 ET schedule, independently checked during recovery. Official game IDs not verified in the original run.",
+  "missing": [
+    "recent 5/10 and previous 5",
+    "actual line TOI/xG",
+    "goalie last 3 starts",
+    "direct/similar opponents",
+    "all-game counterevidence",
+    "original source and input hashes"
+  ],
+  "games": [
+    {
+      "rank": 1,
+      "start_kst": "09:00",
+      "away": "NYR",
+      "home": "CAR",
+      "preliminary_pick": "CAR",
+      "reported_confidence": "중상"
+    },
+    {
+      "rank": 2,
+      "start_kst": "09:00",
+      "away": "ANA",
+      "home": "OTT",
+      "preliminary_pick": "OTT",
+      "reported_confidence": "중"
+    },
+    {
+      "rank": 3,
+      "start_kst": "10:00",
+      "away": "COL",
+      "home": "STL",
+      "preliminary_pick": "COL",
+      "reported_confidence": "중"
+    },
+    {
+      "rank": 4,
+      "start_kst": "09:30",
+      "away": "CHI",
+      "home": "PIT",
+      "preliminary_pick": "PIT",
+      "reported_confidence": "중하"
+    },
+    {
+      "rank": 5,
+      "start_kst": "10:00",
+      "away": "NSH",
+      "home": "CGY",
+      "preliminary_pick": "NSH",
+      "reported_confidence": "중하"
+    },
+    {
+      "rank": 6,
+      "start_kst": "09:00",
+      "away": "PHI",
+      "home": "WPG",
+      "preliminary_pick": "WPG",
+      "reported_confidence": "중하"
+    },
+    {
+      "rank": 7,
+      "start_kst": "10:00",
+      "away": "EDM",
+      "home": "MIN",
+      "preliminary_pick": "MIN",
+      "reported_confidence": "하"
+    },
+    {
+      "rank": 8,
+      "start_kst": "09:00",
+      "away": "BOS",
+      "home": "FLA",
+      "preliminary_pick": "FLA",
+      "reported_confidence": "하"
+    },
+    {
+      "rank": 9,
+      "start_kst": "09:00",
+      "away": "VGK",
+      "home": "MTL",
+      "preliminary_pick": "MTL",
+      "reported_confidence": "하"
+    },
+    {
+      "rank": 10,
+      "start_kst": "12:00",
+      "away": "SEA",
+      "home": "SJS",
+      "preliminary_pick": "SEA",
+      "reported_confidence": "하"
+    }
+  ]
+}
