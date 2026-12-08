@@ -1,0 +1,2571 @@
+{
+ "record_type": "Supplement to 02:00 report, researched after 08:00 KST",
+ "observed_at_utc": "2026-12-08T23:07:01.510775+00:00",
+ "rules_commit": "a21041cd97c1232cc40b869b95b93ffdaaf3430d",
+ "market": "REG_3WAY_60",
+ "sources": {
+  "shots.zip": {
+   "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+   "sha256": "fde8c6d9858a4f872d881cd0d398d4411b41ee83df5fcaf6ac010a86f1197754"
+  },
+  "scores": {
+   "url": "https://api-web.nhle.com/v1/score/2026-12-08",
+   "sha256": "b3e0968646040b22b48f8c5782464d51a4d6985ca0353c871ea8f565a3146451"
+  }
+ },
+ "source_schedules": {
+  "MTL": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/MTL/20262027",
+   "sha256": "7314f48bb9a4c294b8a5b6e994ad63b232bd8db17695d594ce9b06291c3fc28a"
+  },
+  "VGK": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/VGK/20262027",
+   "sha256": "48684ea2802a8ca19178c8433516d10bff01ff36ef598b58c06fa9e210e4e125"
+  },
+  "OTT": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/OTT/20262027",
+   "sha256": "160b162f97b9467709a424f02442ec41121bc62332a92a307f5503098294f093"
+  },
+  "ANA": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/ANA/20262027",
+   "sha256": "7bb75e5481361ada8231f7d7cad0b6ab17347186ff52f774ee8d804a014df62f"
+  },
+  "FLA": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/FLA/20262027",
+   "sha256": "5e28e1ce367d58be591caac7a40adbade1389123139acb2df995ba19d954653a"
+  },
+  "BOS": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/BOS/20262027",
+   "sha256": "4d241cb00bf7ca740bfb4c5f497aacb5e9ec15ac1730b616316f1c81fba10589"
+  },
+  "CAR": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/CAR/20262027",
+   "sha256": "89f59bc2e45fbd4b90e450036b25405d55011d9ae78fcd39f3bb49f3e3686b22"
+  },
+  "NYR": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027",
+   "sha256": "f67976b8731ddcdf16f185c3bf58cdfadfc4f0d8df2d2a5542190ee64e0e802f"
+  },
+  "WPG": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/WPG/20262027",
+   "sha256": "6ade99194a22499397fa88ed1bb1793eaf5706a7aa1d5f16ef0ded7f4f904d73"
+  },
+  "PHI": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/PHI/20262027",
+   "sha256": "d7805be14e46564d3f317729193651a7455bd84609f5450f059d4e083f1719bb"
+  },
+  "PIT": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/PIT/20262027",
+   "sha256": "71edb409d0ad5ed437e7b3ce887604566e6f2417a202c1da16b211b53a7e94d4"
+  },
+  "CHI": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/CHI/20262027",
+   "sha256": "c86f5aa2b06508a3cf2b67441834f670468971e590f50341acb68167ae5b6320"
+  },
+  "STL": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/STL/20262027",
+   "sha256": "e2228140597da39d69d36e808f00c85692a0963d2770544142538663b0d121e9"
+  },
+  "COL": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/COL/20262027",
+   "sha256": "5dea65add72857a23eb39f23da72982b10925ddbd79457d9e5def92aa51cf3ca"
+  },
+  "CGY": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/CGY/20262027",
+   "sha256": "27e2252d2f659561cdd970d03bbf1b4495ba0985d82ee0f9adc32c1b2c2c5dc5"
+  },
+  "NSH": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/NSH/20262027",
+   "sha256": "8396d11294cf7d92a9c44eba5b9546e82aec90536a987f9e511799358ad8551a"
+  },
+  "MIN": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/MIN/20262027",
+   "sha256": "086741f78b8c443d76216d16210c50bd07c46ea412b60fb7c92f7575e4f02053"
+  },
+  "EDM": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/EDM/20262027",
+   "sha256": "9e18554f6d91ddd433c349a388db2c6bb65d47bafcc7179e2d1a48e6da63d1cc"
+  },
+  "SJS": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/SJS/20262027",
+   "sha256": "01935c0ae22bb3f0cddf5b5931190fd4245f4ff96eae4161d54005af05ef5af7"
+  },
+  "SEA": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/SEA/20262027",
+   "sha256": "bdbf75860a9383767fec38bbb7cf26b955448088391413d41d635d3b603514cb"
+  }
+ },
+ "fixtures": [
+  {
+   "id": 2026020486,
+   "startTimeUTC": "2026-12-09T00:00:00Z",
+   "gameState": "FUT",
+   "home": "MTL",
+   "away": "VGK"
+  },
+  {
+   "id": 2026020487,
+   "startTimeUTC": "2026-12-09T00:00:00Z",
+   "gameState": "FUT",
+   "home": "OTT",
+   "away": "ANA"
+  },
+  {
+   "id": 2026020488,
+   "startTimeUTC": "2026-12-09T00:00:00Z",
+   "gameState": "FUT",
+   "home": "FLA",
+   "away": "BOS"
+  },
+  {
+   "id": 2026020490,
+   "startTimeUTC": "2026-12-09T00:00:00Z",
+   "gameState": "FUT",
+   "home": "CAR",
+   "away": "NYR"
+  },
+  {
+   "id": 2026020492,
+   "startTimeUTC": "2026-12-09T00:00:00Z",
+   "gameState": "FUT",
+   "home": "WPG",
+   "away": "PHI"
+  },
+  {
+   "id": 2026020489,
+   "startTimeUTC": "2026-12-09T00:30:00Z",
+   "gameState": "FUT",
+   "home": "PIT",
+   "away": "CHI"
+  },
+  {
+   "id": 2026020491,
+   "startTimeUTC": "2026-12-09T01:00:00Z",
+   "gameState": "FUT",
+   "home": "STL",
+   "away": "COL"
+  },
+  {
+   "id": 2026020493,
+   "startTimeUTC": "2026-12-09T01:00:00Z",
+   "gameState": "FUT",
+   "home": "CGY",
+   "away": "NSH"
+  },
+  {
+   "id": 2026020494,
+   "startTimeUTC": "2026-12-09T01:00:00Z",
+   "gameState": "FUT",
+   "home": "MIN",
+   "away": "EDM"
+  },
+  {
+   "id": 2026020495,
+   "startTimeUTC": "2026-12-09T03:00:00Z",
+   "gameState": "FUT",
+   "home": "SJS",
+   "away": "SEA"
+  }
+ ],
+ "definition": "5v5 both goalies present periods 1-3; xG per scheduled completed regular-season game; triples are number of observed games, xGF/game, xGA/game. prev is the five games before the last five. hours is time between scheduled starts.",
+ "teams": {
+  "MTL": {
+   "5": [
+    5,
+    2.403,
+    1.58
+   ],
+   "prev": [
+    5,
+    2.244,
+    2.243
+   ],
+   "10": [
+    10,
+    2.323,
+    1.912
+   ],
+   "recent": [
+    {
+     "game": 2026020345,
+     "date": "2026-11-18",
+     "venue": "NJD",
+     "opponent": "NJD",
+     "start": "2026-11-19T00:30:00Z",
+     "xgf": 2.3434,
+     "xga": 1.9501
+    },
+    {
+     "game": 2026020352,
+     "date": "2026-11-19",
+     "venue": "CAR",
+     "opponent": "CAR",
+     "start": "2026-11-20T00:00:00Z",
+     "xgf": 2.786,
+     "xga": 2.535
+    },
+    {
+     "game": 2026020365,
+     "date": "2026-11-21",
+     "venue": "MTL",
+     "opponent": "PHI",
+     "start": "2026-11-22T00:00:00Z",
+     "xgf": 1.7237,
+     "xga": 2.2183
+    },
+    {
+     "game": 2026020379,
+     "date": "2026-11-23",
+     "venue": "MTL",
+     "opponent": "LAK",
+     "start": "2026-11-24T00:30:00Z",
+     "xgf": 2.3065,
+     "xga": 1.3737
+    },
+    {
+     "game": 2026020397,
+     "date": "2026-11-25",
+     "venue": "COL",
+     "opponent": "COL",
+     "start": "2026-11-26T02:30:00Z",
+     "xgf": 2.0605,
+     "xga": 3.1393
+    },
+    {
+     "game": 2026020415,
+     "date": "2026-11-28",
+     "venue": "VGK",
+     "opponent": "VGK",
+     "start": "2026-11-28T21:00:00Z",
+     "xgf": 1.1217,
+     "xga": 1.2593
+    },
+    {
+     "game": 2026020435,
+     "date": "2026-11-30",
+     "venue": "UTA",
+     "opponent": "UTA",
+     "start": "2026-12-01T02:30:00Z",
+     "xgf": 2.7413,
+     "xga": 1.6664
+    },
+    {
+     "game": 2026020445,
+     "date": "2026-12-02",
+     "venue": "MTL",
+     "opponent": "TBL",
+     "start": "2026-12-03T00:30:00Z",
+     "xgf": 1.4686,
+     "xga": 1.9243
+    },
+    {
+     "game": 2026020465,
+     "date": "2026-12-05",
+     "venue": "MTL",
+     "opponent": "FLA",
+     "start": "2026-12-05T18:00:00Z",
+     "xgf": 4.2839,
+     "xga": 1.3922
+    },
+    {
+     "game": 2026020478,
+     "date": "2026-12-06",
+     "venue": "MTL",
+     "opponent": "OTT",
+     "start": "2026-12-07T00:00:00Z",
+     "xgf": 2.3988,
+     "xga": 1.6565
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020415,
+     "date": "2026-11-28",
+     "venue": "VGK",
+     "opponent": "VGK",
+     "start": "2026-11-28T21:00:00Z",
+     "xgf": 1.1217,
+     "xga": 1.2593
+    }
+   ],
+   "hours": 48
+  },
+  "VGK": {
+   "5": [
+    5,
+    1.715,
+    1.765
+   ],
+   "prev": [
+    5,
+    2.308,
+    1.86
+   ],
+   "10": [
+    10,
+    2.012,
+    1.813
+   ],
+   "recent": [
+    {
+     "game": 2026020329,
+     "date": "2026-11-15",
+     "venue": "VGK",
+     "opponent": "VAN",
+     "start": "2026-11-16T02:00:00Z",
+     "xgf": 2.6396,
+     "xga": 2.1187
+    },
+    {
+     "game": 2026020342,
+     "date": "2026-11-17",
+     "venue": "VGK",
+     "opponent": "DAL",
+     "start": "2026-11-18T03:00:00Z",
+     "xgf": 1.9476,
+     "xga": 1.3446
+    },
+    {
+     "game": 2026020358,
+     "date": "2026-11-19",
+     "venue": "VGK",
+     "opponent": "DAL",
+     "start": "2026-11-20T03:00:00Z",
+     "xgf": 2.2974,
+     "xga": 1.2243
+    },
+    {
+     "game": 2026020369,
+     "date": "2026-11-21",
+     "venue": "WPG",
+     "opponent": "WPG",
+     "start": "2026-11-22T00:00:00Z",
+     "xgf": 2.4793,
+     "xga": 2.631
+    },
+    {
+     "game": 2026020385,
+     "date": "2026-11-24",
+     "venue": "EDM",
+     "opponent": "EDM",
+     "start": "2026-11-25T01:00:00Z",
+     "xgf": 2.1748,
+     "xga": 1.982
+    },
+    {
+     "game": 2026020410,
+     "date": "2026-11-27",
+     "venue": "SJS",
+     "opponent": "SJS",
+     "start": "2026-11-27T21:00:00Z",
+     "xgf": 0.7518,
+     "xga": 2.662
+    },
+    {
+     "game": 2026020415,
+     "date": "2026-11-28",
+     "venue": "VGK",
+     "opponent": "MTL",
+     "start": "2026-11-28T21:00:00Z",
+     "xgf": 1.2593,
+     "xga": 1.1217
+    },
+    {
+     "game": 2026020444,
+     "date": "2026-12-01",
+     "venue": "LAK",
+     "opponent": "LAK",
+     "start": "2026-12-02T03:00:00Z",
+     "xgf": 1.0915,
+     "xga": 2.1918
+    },
+    {
+     "game": 2026020458,
+     "date": "2026-12-03",
+     "venue": "VGK",
+     "opponent": "UTA",
+     "start": "2026-12-04T03:00:00Z",
+     "xgf": 2.3626,
+     "xga": 1.711
+    },
+    {
+     "game": 2026020472,
+     "date": "2026-12-05",
+     "venue": "VGK",
+     "opponent": "WPG",
+     "start": "2026-12-06T00:00:00Z",
+     "xgf": 3.1114,
+     "xga": 1.1391
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020415,
+     "date": "2026-11-28",
+     "venue": "VGK",
+     "opponent": "MTL",
+     "start": "2026-11-28T21:00:00Z",
+     "xgf": 1.2593,
+     "xga": 1.1217
+    }
+   ],
+   "hours": 72
+  },
+  "OTT": {
+   "5": [
+    5,
+    1.968,
+    2.025
+   ],
+   "prev": [
+    5,
+    2.449,
+    1.517
+   ],
+   "10": [
+    10,
+    2.208,
+    1.771
+   ],
+   "recent": [
+    {
+     "game": 2026020348,
+     "date": "2026-11-19",
+     "venue": "OTT",
+     "opponent": "PHI",
+     "start": "2026-11-20T00:00:00Z",
+     "xgf": 2.3084,
+     "xga": 0.7434
+    },
+    {
+     "game": 2026020366,
+     "date": "2026-11-21",
+     "venue": "OTT",
+     "opponent": "LAK",
+     "start": "2026-11-22T00:00:00Z",
+     "xgf": 1.9819,
+     "xga": 0.8907
+    },
+    {
+     "game": 2026020380,
+     "date": "2026-11-23",
+     "venue": "OTT",
+     "opponent": "CGY",
+     "start": "2026-11-24T00:30:00Z",
+     "xgf": 3.1459,
+     "xga": 1.6463
+    },
+    {
+     "game": 2026020389,
+     "date": "2026-11-25",
+     "venue": "FLA",
+     "opponent": "FLA",
+     "start": "2026-11-26T00:00:00Z",
+     "xgf": 2.5876,
+     "xga": 2.6318
+    },
+    {
+     "game": 2026020404,
+     "date": "2026-11-27",
+     "venue": "TBL",
+     "opponent": "TBL",
+     "start": "2026-11-27T20:00:00Z",
+     "xgf": 2.2224,
+     "xga": 1.6747
+    },
+    {
+     "game": 2026020421,
+     "date": "2026-11-28",
+     "venue": "CAR",
+     "opponent": "CAR",
+     "start": "2026-11-29T00:00:00Z",
+     "xgf": 1.985,
+     "xga": 3.0202
+    },
+    {
+     "game": 2026020430,
+     "date": "2026-11-30",
+     "venue": "NSH",
+     "opponent": "NSH",
+     "start": "2026-11-30T18:00:00Z",
+     "xgf": 1.7826,
+     "xga": 1.2095
+    },
+    {
+     "game": 2026020449,
+     "date": "2026-12-03",
+     "venue": "OTT",
+     "opponent": "NJD",
+     "start": "2026-12-04T00:00:00Z",
+     "xgf": 2.3704,
+     "xga": 1.8609
+    },
+    {
+     "game": 2026020469,
+     "date": "2026-12-05",
+     "venue": "OTT",
+     "opponent": "TBL",
+     "start": "2026-12-06T00:00:00Z",
+     "xgf": 2.0431,
+     "xga": 1.6332
+    },
+    {
+     "game": 2026020478,
+     "date": "2026-12-06",
+     "venue": "MTL",
+     "opponent": "MTL",
+     "start": "2026-12-07T00:00:00Z",
+     "xgf": 1.6565,
+     "xga": 2.3988
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020231,
+     "date": "2026-11-01",
+     "venue": "ANA",
+     "opponent": "ANA",
+     "start": "2026-11-02T01:00:00Z",
+     "xgf": 2.3066,
+     "xga": 1.336
+    }
+   ],
+   "hours": 48
+  },
+  "ANA": {
+   "5": [
+    5,
+    2.09,
+    2.114
+   ],
+   "prev": [
+    5,
+    2.012,
+    2.495
+   ],
+   "10": [
+    10,
+    2.051,
+    2.305
+   ],
+   "recent": [
+    {
+     "game": 2026020339,
+     "date": "2026-11-17",
+     "venue": "STL",
+     "opponent": "STL",
+     "start": "2026-11-18T01:00:00Z",
+     "xgf": 1.7636,
+     "xga": 4.3497
+    },
+    {
+     "game": 2026020356,
+     "date": "2026-11-19",
+     "venue": "COL",
+     "opponent": "COL",
+     "start": "2026-11-20T02:00:00Z",
+     "xgf": 2.3215,
+     "xga": 2.4632
+    },
+    {
+     "game": 2026020370,
+     "date": "2026-11-21",
+     "venue": "UTA",
+     "opponent": "UTA",
+     "start": "2026-11-22T02:00:00Z",
+     "xgf": 1.8424,
+     "xga": 2.069
+    },
+    {
+     "game": 2026020383,
+     "date": "2026-11-23",
+     "venue": "SEA",
+     "opponent": "SEA",
+     "start": "2026-11-24T02:40:00Z",
+     "xgf": 2.1282,
+     "xga": 1.494
+    },
+    {
+     "game": 2026020398,
+     "date": "2026-11-25",
+     "venue": "ANA",
+     "opponent": "SJS",
+     "start": "2026-11-26T03:00:00Z",
+     "xgf": 2.0022,
+     "xga": 2.1007
+    },
+    {
+     "game": 2026020409,
+     "date": "2026-11-27",
+     "venue": "ANA",
+     "opponent": "LAK",
+     "start": "2026-11-27T21:00:00Z",
+     "xgf": 1.2297,
+     "xga": 1.5365
+    },
+    {
+     "game": 2026020426,
+     "date": "2026-11-28",
+     "venue": "LAK",
+     "opponent": "LAK",
+     "start": "2026-11-29T02:00:00Z",
+     "xgf": 1.9402,
+     "xga": 2.0284
+    },
+    {
+     "game": 2026020443,
+     "date": "2026-12-01",
+     "venue": "ANA",
+     "opponent": "MIN",
+     "start": "2026-12-02T03:00:00Z",
+     "xgf": 1.9489,
+     "xga": 2.6246
+    },
+    {
+     "game": 2026020463,
+     "date": "2026-12-04",
+     "venue": "ANA",
+     "opponent": "SEA",
+     "start": "2026-12-05T03:00:00Z",
+     "xgf": 2.495,
+     "xga": 2.0961
+    },
+    {
+     "game": 2026020480,
+     "date": "2026-12-06",
+     "venue": "ANA",
+     "opponent": "WPG",
+     "start": "2026-12-07T01:00:00Z",
+     "xgf": 2.8384,
+     "xga": 2.2858
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020231,
+     "date": "2026-11-01",
+     "venue": "ANA",
+     "opponent": "OTT",
+     "start": "2026-11-02T01:00:00Z",
+     "xgf": 1.336,
+     "xga": 2.3066
+    }
+   ],
+   "hours": 47
+  },
+  "FLA": {
+   "5": [
+    5,
+    1.793,
+    2.444
+   ],
+   "prev": [
+    5,
+    1.689,
+    1.95
+   ],
+   "10": [
+    10,
+    1.741,
+    2.197
+   ],
+   "recent": [
+    {
+     "game": 2026020320,
+     "date": "2026-11-14",
+     "venue": "STL",
+     "opponent": "STL",
+     "start": "2026-11-15T00:00:00Z",
+     "xgf": 1.5566,
+     "xga": 1.8755
+    },
+    {
+     "game": 2026020327,
+     "date": "2026-11-15",
+     "venue": "DAL",
+     "opponent": "DAL",
+     "start": "2026-11-16T01:00:00Z",
+     "xgf": 1.0223,
+     "xga": 1.7936
+    },
+    {
+     "game": 2026020335,
+     "date": "2026-11-17",
+     "venue": "FLA",
+     "opponent": "EDM",
+     "start": "2026-11-18T00:00:00Z",
+     "xgf": 1.3799,
+     "xga": 1.0947
+    },
+    {
+     "game": 2026020361,
+     "date": "2026-11-21",
+     "venue": "FLA",
+     "opponent": "BUF",
+     "start": "2026-11-21T23:00:00Z",
+     "xgf": 1.8539,
+     "xga": 2.3998
+    },
+    {
+     "game": 2026020389,
+     "date": "2026-11-25",
+     "venue": "FLA",
+     "opponent": "OTT",
+     "start": "2026-11-26T00:00:00Z",
+     "xgf": 2.6318,
+     "xga": 2.5876
+    },
+    {
+     "game": 2026020406,
+     "date": "2026-11-27",
+     "venue": "WSH",
+     "opponent": "WSH",
+     "start": "2026-11-27T20:00:00Z",
+     "xgf": 2.3264,
+     "xga": 1.7365
+    },
+    {
+     "game": 2026020416,
+     "date": "2026-11-28",
+     "venue": "FLA",
+     "opponent": "TBL",
+     "start": "2026-11-28T23:00:00Z",
+     "xgf": 0.6847,
+     "xga": 1.8902
+    },
+    {
+     "game": 2026020438,
+     "date": "2026-12-01",
+     "venue": "NYI",
+     "opponent": "NYI",
+     "start": "2026-12-02T00:00:00Z",
+     "xgf": 2.8788,
+     "xga": 2.2942
+    },
+    {
+     "game": 2026020448,
+     "date": "2026-12-03",
+     "venue": "TOR",
+     "opponent": "TOR",
+     "start": "2026-12-04T00:00:00Z",
+     "xgf": 1.6846,
+     "xga": 2.0145
+    },
+    {
+     "game": 2026020465,
+     "date": "2026-12-05",
+     "venue": "MTL",
+     "opponent": "MTL",
+     "start": "2026-12-05T18:00:00Z",
+     "xgf": 1.3922,
+     "xga": 4.2839
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020277,
+     "date": "2026-11-08",
+     "venue": "BOS",
+     "opponent": "BOS",
+     "start": "2026-11-08T18:00:00Z",
+     "xgf": 1.5223,
+     "xga": 1.9673
+    }
+   ],
+   "hours": 78
+  },
+  "BOS": {
+   "5": [
+    5,
+    1.677,
+    2.079
+   ],
+   "prev": [
+    5,
+    2.505,
+    1.863
+   ],
+   "10": [
+    10,
+    2.091,
+    1.971
+   ],
+   "recent": [
+    {
+     "game": 2026020299,
+     "date": "2026-11-12",
+     "venue": "BOS",
+     "opponent": "MTL",
+     "start": "2026-11-13T00:00:00Z",
+     "xgf": 3.2921,
+     "xga": 2.1225
+    },
+    {
+     "game": 2026020313,
+     "date": "2026-11-14",
+     "venue": "BOS",
+     "opponent": "MIN",
+     "start": "2026-11-15T00:00:00Z",
+     "xgf": 2.5829,
+     "xga": 1.6146
+    },
+    {
+     "game": 2026020333,
+     "date": "2026-11-17",
+     "venue": "BOS",
+     "opponent": "LAK",
+     "start": "2026-11-18T00:00:00Z",
+     "xgf": 1.5112,
+     "xga": 1.751
+    },
+    {
+     "game": 2026020344,
+     "date": "2026-11-18",
+     "venue": "DET",
+     "opponent": "DET",
+     "start": "2026-11-19T00:30:00Z",
+     "xgf": 2.2304,
+     "xga": 1.5289
+    },
+    {
+     "game": 2026020363,
+     "date": "2026-11-21",
+     "venue": "BOS",
+     "opponent": "WSH",
+     "start": "2026-11-22T00:00:00Z",
+     "xgf": 2.9064,
+     "xga": 2.2984
+    },
+    {
+     "game": 2026020386,
+     "date": "2026-11-25",
+     "venue": "BOS",
+     "opponent": "WPG",
+     "start": "2026-11-26T00:00:00Z",
+     "xgf": 2.1417,
+     "xga": 2.4196
+    },
+    {
+     "game": 2026020400,
+     "date": "2026-11-27",
+     "venue": "BOS",
+     "opponent": "TOR",
+     "start": "2026-11-27T18:00:00Z",
+     "xgf": 1.118,
+     "xga": 1.249
+    },
+    {
+     "game": 2026020429,
+     "date": "2026-11-29",
+     "venue": "BOS",
+     "opponent": "VAN",
+     "start": "2026-11-29T22:00:00Z",
+     "xgf": 2.1067,
+     "xga": 1.0246
+    },
+    {
+     "game": 2026020440,
+     "date": "2026-12-01",
+     "venue": "BOS",
+     "opponent": "COL",
+     "start": "2026-12-02T01:00:00Z",
+     "xgf": 1.3547,
+     "xga": 3.724
+    },
+    {
+     "game": 2026020464,
+     "date": "2026-12-05",
+     "venue": "BOS",
+     "opponent": "DET",
+     "start": "2026-12-05T18:00:00Z",
+     "xgf": 1.6655,
+     "xga": 1.9791
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020277,
+     "date": "2026-11-08",
+     "venue": "BOS",
+     "opponent": "FLA",
+     "start": "2026-11-08T18:00:00Z",
+     "xgf": 1.9673,
+     "xga": 1.5223
+    }
+   ],
+   "hours": 78
+  },
+  "CAR": {
+   "5": [
+    5,
+    2.942,
+    2.276
+   ],
+   "prev": [
+    5,
+    2.637,
+    1.522
+   ],
+   "10": [
+    10,
+    2.79,
+    1.899
+   ],
+   "recent": [
+    {
+     "game": 2026020309,
+     "date": "2026-11-12",
+     "venue": "SEA",
+     "opponent": "SEA",
+     "start": "2026-11-12T17:00:00Z",
+     "xgf": 2.2671,
+     "xga": 1.515
+    },
+    {
+     "game": 2026020321,
+     "date": "2026-11-14",
+     "venue": "CAR",
+     "opponent": "SEA",
+     "start": "2026-11-14T18:00:00Z",
+     "xgf": 3.3068,
+     "xga": 0.7934
+    },
+    {
+     "game": 2026020352,
+     "date": "2026-11-19",
+     "venue": "CAR",
+     "opponent": "MTL",
+     "start": "2026-11-20T00:00:00Z",
+     "xgf": 2.535,
+     "xga": 2.786
+    },
+    {
+     "game": 2026020359,
+     "date": "2026-11-21",
+     "venue": "CAR",
+     "opponent": "EDM",
+     "start": "2026-11-21T18:00:00Z",
+     "xgf": 2.694,
+     "xga": 0.7492
+    },
+    {
+     "game": 2026020373,
+     "date": "2026-11-22",
+     "venue": "NYR",
+     "opponent": "NYR",
+     "start": "2026-11-22T17:30:00Z",
+     "xgf": 2.3814,
+     "xga": 1.7648
+    },
+    {
+     "game": 2026020388,
+     "date": "2026-11-25",
+     "venue": "TBL",
+     "opponent": "TBL",
+     "start": "2026-11-26T00:00:00Z",
+     "xgf": 2.3701,
+     "xga": 2.0466
+    },
+    {
+     "game": 2026020421,
+     "date": "2026-11-28",
+     "venue": "CAR",
+     "opponent": "OTT",
+     "start": "2026-11-29T00:00:00Z",
+     "xgf": 3.0202,
+     "xga": 1.985
+    },
+    {
+     "game": 2026020431,
+     "date": "2026-11-30",
+     "venue": "NYR",
+     "opponent": "NYR",
+     "start": "2026-12-01T00:00:00Z",
+     "xgf": 3.1573,
+     "xga": 2.3714
+    },
+    {
+     "game": 2026020453,
+     "date": "2026-12-03",
+     "venue": "CAR",
+     "opponent": "CBJ",
+     "start": "2026-12-04T00:00:00Z",
+     "xgf": 3.5034,
+     "xga": 2.8416
+    },
+    {
+     "game": 2026020471,
+     "date": "2026-12-05",
+     "venue": "CAR",
+     "opponent": "TOR",
+     "start": "2026-12-06T00:00:00Z",
+     "xgf": 2.6599,
+     "xga": 2.1332
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020373,
+     "date": "2026-11-22",
+     "venue": "NYR",
+     "opponent": "NYR",
+     "start": "2026-11-22T17:30:00Z",
+     "xgf": 2.3814,
+     "xga": 1.7648
+    },
+    {
+     "game": 2026020431,
+     "date": "2026-11-30",
+     "venue": "NYR",
+     "opponent": "NYR",
+     "start": "2026-12-01T00:00:00Z",
+     "xgf": 3.1573,
+     "xga": 2.3714
+    }
+   ],
+   "hours": 72
+  },
+  "NYR": {
+   "5": [
+    5,
+    2.282,
+    2.496
+   ],
+   "prev": [
+    5,
+    2.161,
+    1.703
+   ],
+   "10": [
+    10,
+    2.222,
+    2.1
+   ],
+   "recent": [
+    {
+     "game": 2026020310,
+     "date": "2026-11-13",
+     "venue": "VAN",
+     "opponent": "VAN",
+     "start": "2026-11-14T02:00:00Z",
+     "xgf": 3.2767,
+     "xga": 1.7164
+    },
+    {
+     "game": 2026020331,
+     "date": "2026-11-16",
+     "venue": "NYR",
+     "opponent": "MTL",
+     "start": "2026-11-17T00:30:00Z",
+     "xgf": 1.5857,
+     "xga": 1.1974
+    },
+    {
+     "game": 2026020373,
+     "date": "2026-11-22",
+     "venue": "NYR",
+     "opponent": "CAR",
+     "start": "2026-11-22T17:30:00Z",
+     "xgf": 1.7648,
+     "xga": 2.3814
+    },
+    {
+     "game": 2026020387,
+     "date": "2026-11-25",
+     "venue": "BUF",
+     "opponent": "BUF",
+     "start": "2026-11-26T00:00:00Z",
+     "xgf": 1.7753,
+     "xga": 2.1641
+    },
+    {
+     "game": 2026020411,
+     "date": "2026-11-27",
+     "venue": "CHI",
+     "opponent": "CHI",
+     "start": "2026-11-27T22:30:00Z",
+     "xgf": 2.4044,
+     "xga": 1.0565
+    },
+    {
+     "game": 2026020419,
+     "date": "2026-11-28",
+     "venue": "NYR",
+     "opponent": "CGY",
+     "start": "2026-11-29T00:00:00Z",
+     "xgf": 2.2606,
+     "xga": 1.4023
+    },
+    {
+     "game": 2026020431,
+     "date": "2026-11-30",
+     "venue": "NYR",
+     "opponent": "CAR",
+     "start": "2026-12-01T00:00:00Z",
+     "xgf": 2.3714,
+     "xga": 3.1573
+    },
+    {
+     "game": 2026020451,
+     "date": "2026-12-03",
+     "venue": "NYR",
+     "opponent": "SJS",
+     "start": "2026-12-04T00:00:00Z",
+     "xgf": 2.7052,
+     "xga": 1.9016
+    },
+    {
+     "game": 2026020470,
+     "date": "2026-12-05",
+     "venue": "NYR",
+     "opponent": "COL",
+     "start": "2026-12-06T00:00:00Z",
+     "xgf": 1.9468,
+     "xga": 3.0513
+    },
+    {
+     "game": 2026020484,
+     "date": "2026-12-07",
+     "venue": "NYR",
+     "opponent": "NJD",
+     "start": "2026-12-08T00:00:00Z",
+     "xgf": 2.1256,
+     "xga": 2.9692
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020373,
+     "date": "2026-11-22",
+     "venue": "NYR",
+     "opponent": "CAR",
+     "start": "2026-11-22T17:30:00Z",
+     "xgf": 1.7648,
+     "xga": 2.3814
+    },
+    {
+     "game": 2026020431,
+     "date": "2026-11-30",
+     "venue": "NYR",
+     "opponent": "CAR",
+     "start": "2026-12-01T00:00:00Z",
+     "xgf": 2.3714,
+     "xga": 3.1573
+    }
+   ],
+   "hours": 24
+  },
+  "WPG": {
+   "5": [
+    5,
+    1.945,
+    2.362
+   ],
+   "prev": [
+    5,
+    2.432,
+    2.24
+   ],
+   "10": [
+    10,
+    2.188,
+    2.301
+   ],
+   "recent": [
+    {
+     "game": 2026020354,
+     "date": "2026-11-19",
+     "venue": "WPG",
+     "opponent": "NYI",
+     "start": "2026-11-20T00:00:00Z",
+     "xgf": 2.1573,
+     "xga": 2.8308
+    },
+    {
+     "game": 2026020369,
+     "date": "2026-11-21",
+     "venue": "WPG",
+     "opponent": "VGK",
+     "start": "2026-11-22T00:00:00Z",
+     "xgf": 2.631,
+     "xga": 2.4793
+    },
+    {
+     "game": 2026020382,
+     "date": "2026-11-23",
+     "venue": "WPG",
+     "opponent": "UTA",
+     "start": "2026-11-24T00:30:00Z",
+     "xgf": 1.7562,
+     "xga": 2.1303
+    },
+    {
+     "game": 2026020386,
+     "date": "2026-11-25",
+     "venue": "BOS",
+     "opponent": "BOS",
+     "start": "2026-11-26T00:00:00Z",
+     "xgf": 2.4196,
+     "xga": 2.1417
+    },
+    {
+     "game": 2026020412,
+     "date": "2026-11-27",
+     "venue": "NYI",
+     "opponent": "NYI",
+     "start": "2026-11-28T00:30:00Z",
+     "xgf": 3.194,
+     "xga": 1.6188
+    },
+    {
+     "game": 2026020418,
+     "date": "2026-11-28",
+     "venue": "NJD",
+     "opponent": "NJD",
+     "start": "2026-11-29T00:00:00Z",
+     "xgf": 2.0115,
+     "xga": 1.9558
+    },
+    {
+     "game": 2026020434,
+     "date": "2026-11-30",
+     "venue": "WPG",
+     "opponent": "CHI",
+     "start": "2026-12-01T00:30:00Z",
+     "xgf": 2.4939,
+     "xga": 1.1332
+    },
+    {
+     "game": 2026020447,
+     "date": "2026-12-02",
+     "venue": "UTA",
+     "opponent": "UTA",
+     "start": "2026-12-03T02:30:00Z",
+     "xgf": 1.7941,
+     "xga": 2.7715
+    },
+    {
+     "game": 2026020472,
+     "date": "2026-12-05",
+     "venue": "VGK",
+     "opponent": "VGK",
+     "start": "2026-12-06T00:00:00Z",
+     "xgf": 1.1391,
+     "xga": 3.1114
+    },
+    {
+     "game": 2026020480,
+     "date": "2026-12-06",
+     "venue": "ANA",
+     "opponent": "ANA",
+     "start": "2026-12-07T01:00:00Z",
+     "xgf": 2.2858,
+     "xga": 2.8384
+    }
+   ],
+   "h2h": [],
+   "hours": 47
+  },
+  "PHI": {
+   "5": [
+    5,
+    2.159,
+    1.926
+   ],
+   "prev": [
+    5,
+    1.644,
+    1.911
+   ],
+   "10": [
+    10,
+    1.901,
+    1.918
+   ],
+   "recent": [
+    {
+     "game": 2026020326,
+     "date": "2026-11-15",
+     "venue": "PHI",
+     "opponent": "EDM",
+     "start": "2026-11-16T00:30:00Z",
+     "xgf": 2.196,
+     "xga": 0.9821
+    },
+    {
+     "game": 2026020337,
+     "date": "2026-11-17",
+     "venue": "PHI",
+     "opponent": "BUF",
+     "start": "2026-11-18T00:00:00Z",
+     "xgf": 1.5721,
+     "xga": 1.84
+    },
+    {
+     "game": 2026020348,
+     "date": "2026-11-19",
+     "venue": "OTT",
+     "opponent": "OTT",
+     "start": "2026-11-20T00:00:00Z",
+     "xgf": 0.7434,
+     "xga": 2.3084
+    },
+    {
+     "game": 2026020365,
+     "date": "2026-11-21",
+     "venue": "MTL",
+     "opponent": "MTL",
+     "start": "2026-11-22T00:00:00Z",
+     "xgf": 2.2183,
+     "xga": 1.7237
+    },
+    {
+     "game": 2026020392,
+     "date": "2026-11-25",
+     "venue": "WSH",
+     "opponent": "WSH",
+     "start": "2026-11-26T00:00:00Z",
+     "xgf": 1.4878,
+     "xga": 2.6996
+    },
+    {
+     "game": 2026020405,
+     "date": "2026-11-27",
+     "venue": "PHI",
+     "opponent": "VAN",
+     "start": "2026-11-27T20:00:00Z",
+     "xgf": 1.8577,
+     "xga": 1.0858
+    },
+    {
+     "game": 2026020423,
+     "date": "2026-11-28",
+     "venue": "PHI",
+     "opponent": "NYI",
+     "start": "2026-11-29T00:30:00Z",
+     "xgf": 2.096,
+     "xga": 1.8601
+    },
+    {
+     "game": 2026020433,
+     "date": "2026-11-30",
+     "venue": "TOR",
+     "opponent": "TOR",
+     "start": "2026-12-01T00:30:00Z",
+     "xgf": 2.077,
+     "xga": 2.092
+    },
+    {
+     "game": 2026020452,
+     "date": "2026-12-03",
+     "venue": "PHI",
+     "opponent": "NYI",
+     "start": "2026-12-04T00:30:00Z",
+     "xgf": 2.7975,
+     "xga": 1.8255
+    },
+    {
+     "game": 2026020473,
+     "date": "2026-12-05",
+     "venue": "MIN",
+     "opponent": "MIN",
+     "start": "2026-12-06T01:00:00Z",
+     "xgf": 1.9686,
+     "xga": 2.7671
+    }
+   ],
+   "h2h": [],
+   "hours": 71
+  },
+  "PIT": {
+   "5": [
+    5,
+    2.592,
+    1.839
+   ],
+   "prev": [
+    5,
+    2.18,
+    2.297
+   ],
+   "10": [
+    10,
+    2.386,
+    2.068
+   ],
+   "recent": [
+    {
+     "game": 2026020350,
+     "date": "2026-11-19",
+     "venue": "PIT",
+     "opponent": "STL",
+     "start": "2026-11-20T00:00:00Z",
+     "xgf": 3.5013,
+     "xga": 3.3626
+    },
+    {
+     "game": 2026020362,
+     "date": "2026-11-21",
+     "venue": "NSH",
+     "opponent": "NSH",
+     "start": "2026-11-21T23:00:00Z",
+     "xgf": 1.3548,
+     "xga": 2.175
+    },
+    {
+     "game": 2026020376,
+     "date": "2026-11-22",
+     "venue": "DAL",
+     "opponent": "DAL",
+     "start": "2026-11-23T00:00:00Z",
+     "xgf": 2.5522,
+     "xga": 1.6909
+    },
+    {
+     "game": 2026020391,
+     "date": "2026-11-25",
+     "venue": "PIT",
+     "opponent": "CGY",
+     "start": "2026-11-26T00:00:00Z",
+     "xgf": 1.811,
+     "xga": 2.3918
+    },
+    {
+     "game": 2026020413,
+     "date": "2026-11-27",
+     "venue": "BUF",
+     "opponent": "BUF",
+     "start": "2026-11-28T01:00:00Z",
+     "xgf": 1.6793,
+     "xga": 1.8666
+    },
+    {
+     "game": 2026020420,
+     "date": "2026-11-28",
+     "venue": "PIT",
+     "opponent": "TOR",
+     "start": "2026-11-29T00:00:00Z",
+     "xgf": 2.7277,
+     "xga": 1.2041
+    },
+    {
+     "game": 2026020432,
+     "date": "2026-11-30",
+     "venue": "PIT",
+     "opponent": "CBJ",
+     "start": "2026-12-01T00:00:00Z",
+     "xgf": 3.2221,
+     "xga": 2.0121
+    },
+    {
+     "game": 2026020446,
+     "date": "2026-12-02",
+     "venue": "STL",
+     "opponent": "STL",
+     "start": "2026-12-03T01:00:00Z",
+     "xgf": 1.9628,
+     "xga": 1.4957
+    },
+    {
+     "game": 2026020467,
+     "date": "2026-12-05",
+     "venue": "PIT",
+     "opponent": "NJD",
+     "start": "2026-12-05T20:00:00Z",
+     "xgf": 2.2272,
+     "xga": 1.8559
+    },
+    {
+     "game": 2026020476,
+     "date": "2026-12-06",
+     "venue": "PIT",
+     "opponent": "SJS",
+     "start": "2026-12-06T20:00:00Z",
+     "xgf": 2.8192,
+     "xga": 2.6297
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020098,
+     "date": "2026-10-13",
+     "venue": "CHI",
+     "opponent": "CHI",
+     "start": "2026-10-14T00:00:00Z",
+     "xgf": 2.6672,
+     "xga": 1.5399
+    }
+   ],
+   "hours": 52
+  },
+  "CHI": {
+   "5": [
+    5,
+    1.649,
+    2.431
+   ],
+   "prev": [
+    5,
+    1.926,
+    2.025
+   ],
+   "10": [
+    10,
+    1.787,
+    2.228
+   ],
+   "recent": [
+    {
+     "game": 2026020353,
+     "date": "2026-11-19",
+     "venue": "CHI",
+     "opponent": "CBJ",
+     "start": "2026-11-20T01:00:00Z",
+     "xgf": 2.0696,
+     "xga": 1.8588
+    },
+    {
+     "game": 2026020360,
+     "date": "2026-11-21",
+     "venue": "CGY",
+     "opponent": "CGY",
+     "start": "2026-11-21T20:30:00Z",
+     "xgf": 1.4348,
+     "xga": 1.9793
+    },
+    {
+     "game": 2026020377,
+     "date": "2026-11-22",
+     "venue": "VAN",
+     "opponent": "VAN",
+     "start": "2026-11-23T01:00:00Z",
+     "xgf": 2.8187,
+     "xga": 2.1466
+    },
+    {
+     "game": 2026020399,
+     "date": "2026-11-25",
+     "venue": "SEA",
+     "opponent": "SEA",
+     "start": "2026-11-26T02:40:00Z",
+     "xgf": 2.2488,
+     "xga": 1.7383
+    },
+    {
+     "game": 2026020411,
+     "date": "2026-11-27",
+     "venue": "CHI",
+     "opponent": "NYR",
+     "start": "2026-11-27T22:30:00Z",
+     "xgf": 1.0565,
+     "xga": 2.4044
+    },
+    {
+     "game": 2026020428,
+     "date": "2026-11-29",
+     "venue": "CHI",
+     "opponent": "MIN",
+     "start": "2026-11-29T19:00:00Z",
+     "xgf": 1.4598,
+     "xga": 1.9611
+    },
+    {
+     "game": 2026020434,
+     "date": "2026-11-30",
+     "venue": "WPG",
+     "opponent": "WPG",
+     "start": "2026-12-01T00:30:00Z",
+     "xgf": 1.1332,
+     "xga": 2.4939
+    },
+    {
+     "game": 2026020454,
+     "date": "2026-12-03",
+     "venue": "NSH",
+     "opponent": "NSH",
+     "start": "2026-12-04T01:00:00Z",
+     "xgf": 0.8742,
+     "xga": 2.3201
+    },
+    {
+     "game": 2026020461,
+     "date": "2026-12-04",
+     "venue": "STL",
+     "opponent": "STL",
+     "start": "2026-12-05T01:00:00Z",
+     "xgf": 2.8117,
+     "xga": 3.1206
+    },
+    {
+     "game": 2026020479,
+     "date": "2026-12-06",
+     "venue": "CHI",
+     "opponent": "EDM",
+     "start": "2026-12-07T00:00:00Z",
+     "xgf": 1.9666,
+     "xga": 2.2617
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020098,
+     "date": "2026-10-13",
+     "venue": "CHI",
+     "opponent": "PIT",
+     "start": "2026-10-14T00:00:00Z",
+     "xgf": 1.5399,
+     "xga": 2.6672
+    }
+   ],
+   "hours": 48
+  },
+  "STL": {
+   "5": [
+    5,
+    2.033,
+    2.395
+   ],
+   "prev": [
+    5,
+    2.801,
+    2.786
+   ],
+   "10": [
+    10,
+    2.417,
+    2.591
+   ],
+   "recent": [
+    {
+     "game": 2026020339,
+     "date": "2026-11-17",
+     "venue": "STL",
+     "opponent": "ANA",
+     "start": "2026-11-18T01:00:00Z",
+     "xgf": 4.3497,
+     "xga": 1.7636
+    },
+    {
+     "game": 2026020350,
+     "date": "2026-11-19",
+     "venue": "PIT",
+     "opponent": "PIT",
+     "start": "2026-11-20T00:00:00Z",
+     "xgf": 3.3626,
+     "xga": 3.5013
+    },
+    {
+     "game": 2026020368,
+     "date": "2026-11-21",
+     "venue": "STL",
+     "opponent": "NJD",
+     "start": "2026-11-22T00:00:00Z",
+     "xgf": 2.0688,
+     "xga": 3.2223
+    },
+    {
+     "game": 2026020375,
+     "date": "2026-11-22",
+     "venue": "STL",
+     "opponent": "EDM",
+     "start": "2026-11-23T00:00:00Z",
+     "xgf": 2.2985,
+     "xga": 2.7077
+    },
+    {
+     "game": 2026020390,
+     "date": "2026-11-25",
+     "venue": "NYI",
+     "opponent": "NYI",
+     "start": "2026-11-26T00:00:00Z",
+     "xgf": 1.9274,
+     "xga": 2.7363
+    },
+    {
+     "game": 2026020403,
+     "date": "2026-11-27",
+     "venue": "STL",
+     "opponent": "DAL",
+     "start": "2026-11-27T19:00:00Z",
+     "xgf": 1.7619,
+     "xga": 1.6624
+    },
+    {
+     "game": 2026020422,
+     "date": "2026-11-28",
+     "venue": "STL",
+     "opponent": "WSH",
+     "start": "2026-11-29T00:00:00Z",
+     "xgf": 1.6195,
+     "xga": 2.9209
+    },
+    {
+     "game": 2026020446,
+     "date": "2026-12-02",
+     "venue": "STL",
+     "opponent": "PIT",
+     "start": "2026-12-03T01:00:00Z",
+     "xgf": 1.4957,
+     "xga": 1.9628
+    },
+    {
+     "game": 2026020461,
+     "date": "2026-12-04",
+     "venue": "STL",
+     "opponent": "CHI",
+     "start": "2026-12-05T01:00:00Z",
+     "xgf": 3.1206,
+     "xga": 2.8117
+    },
+    {
+     "game": 2026020477,
+     "date": "2026-12-06",
+     "venue": "STL",
+     "opponent": "NSH",
+     "start": "2026-12-06T22:00:00Z",
+     "xgf": 2.1658,
+     "xga": 2.6162
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020032,
+     "date": "2026-10-03",
+     "venue": "COL",
+     "opponent": "COL",
+     "start": "2026-10-04T01:00:00Z",
+     "xgf": 1.7534,
+     "xga": 2.8476
+    }
+   ],
+   "hours": 51
+  },
+  "COL": {
+   "5": [
+    5,
+    2.99,
+    1.747
+   ],
+   "prev": [
+    5,
+    2.034,
+    1.612
+   ],
+   "10": [
+    10,
+    2.512,
+    1.68
+   ],
+   "recent": [
+    {
+     "game": 2026020315,
+     "date": "2026-11-14",
+     "venue": "MTL",
+     "opponent": "MTL",
+     "start": "2026-11-15T00:00:00Z",
+     "xgf": 1.7128,
+     "xga": 1.4272
+    },
+    {
+     "game": 2026020346,
+     "date": "2026-11-18",
+     "venue": "UTA",
+     "opponent": "UTA",
+     "start": "2026-11-19T03:00:00Z",
+     "xgf": 1.6574,
+     "xga": 1.1397
+    },
+    {
+     "game": 2026020356,
+     "date": "2026-11-19",
+     "venue": "COL",
+     "opponent": "ANA",
+     "start": "2026-11-20T02:00:00Z",
+     "xgf": 2.4632,
+     "xga": 2.3215
+    },
+    {
+     "game": 2026020397,
+     "date": "2026-11-25",
+     "venue": "COL",
+     "opponent": "MTL",
+     "start": "2026-11-26T02:30:00Z",
+     "xgf": 3.1393,
+     "xga": 2.0605
+    },
+    {
+     "game": 2026020408,
+     "date": "2026-11-27",
+     "venue": "MIN",
+     "opponent": "MIN",
+     "start": "2026-11-27T21:00:00Z",
+     "xgf": 1.1959,
+     "xga": 1.1107
+    },
+    {
+     "game": 2026020425,
+     "date": "2026-11-28",
+     "venue": "COL",
+     "opponent": "SJS",
+     "start": "2026-11-29T02:00:00Z",
+     "xgf": 1.9879,
+     "xga": 2.1001
+    },
+    {
+     "game": 2026020440,
+     "date": "2026-12-01",
+     "venue": "BOS",
+     "opponent": "BOS",
+     "start": "2026-12-02T01:00:00Z",
+     "xgf": 3.724,
+     "xga": 1.3547
+    },
+    {
+     "game": 2026020450,
+     "date": "2026-12-03",
+     "venue": "DET",
+     "opponent": "DET",
+     "start": "2026-12-04T00:00:00Z",
+     "xgf": 3.4457,
+     "xga": 1.311
+    },
+    {
+     "game": 2026020470,
+     "date": "2026-12-05",
+     "venue": "NYR",
+     "opponent": "NYR",
+     "start": "2026-12-06T00:00:00Z",
+     "xgf": 3.0513,
+     "xga": 1.9468
+    },
+    {
+     "game": 2026020482,
+     "date": "2026-12-07",
+     "venue": "NYI",
+     "opponent": "NYI",
+     "start": "2026-12-07T18:00:00Z",
+     "xgf": 2.7406,
+     "xga": 2.0246
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020032,
+     "date": "2026-10-03",
+     "venue": "COL",
+     "opponent": "STL",
+     "start": "2026-10-04T01:00:00Z",
+     "xgf": 2.8476,
+     "xga": 1.7534
+    }
+   ],
+   "hours": 31
+  },
+  "CGY": {
+   "5": [
+    5,
+    2.07,
+    2.832
+   ],
+   "prev": [
+    5,
+    1.999,
+    1.957
+   ],
+   "10": [
+    10,
+    2.035,
+    2.395
+   ],
+   "recent": [
+    {
+     "game": 2026020343,
+     "date": "2026-11-17",
+     "venue": "SJS",
+     "opponent": "SJS",
+     "start": "2026-11-18T03:00:00Z",
+     "xgf": 1.8538,
+     "xga": 1.8674
+    },
+    {
+     "game": 2026020355,
+     "date": "2026-11-19",
+     "venue": "CGY",
+     "opponent": "MIN",
+     "start": "2026-11-20T01:00:00Z",
+     "xgf": 2.122,
+     "xga": 1.5266
+    },
+    {
+     "game": 2026020360,
+     "date": "2026-11-21",
+     "venue": "CGY",
+     "opponent": "CHI",
+     "start": "2026-11-21T20:30:00Z",
+     "xgf": 1.9793,
+     "xga": 1.4348
+    },
+    {
+     "game": 2026020380,
+     "date": "2026-11-23",
+     "venue": "OTT",
+     "opponent": "OTT",
+     "start": "2026-11-24T00:30:00Z",
+     "xgf": 1.6463,
+     "xga": 3.1459
+    },
+    {
+     "game": 2026020391,
+     "date": "2026-11-25",
+     "venue": "PIT",
+     "opponent": "PIT",
+     "start": "2026-11-26T00:00:00Z",
+     "xgf": 2.3918,
+     "xga": 1.811
+    },
+    {
+     "game": 2026020401,
+     "date": "2026-11-27",
+     "venue": "NJD",
+     "opponent": "NJD",
+     "start": "2026-11-27T18:00:00Z",
+     "xgf": 1.7242,
+     "xga": 3.9086
+    },
+    {
+     "game": 2026020419,
+     "date": "2026-11-28",
+     "venue": "NYR",
+     "opponent": "NYR",
+     "start": "2026-11-29T00:00:00Z",
+     "xgf": 1.4023,
+     "xga": 2.2606
+    },
+    {
+     "game": 2026020436,
+     "date": "2026-12-01",
+     "venue": "DET",
+     "opponent": "DET",
+     "start": "2026-12-02T00:00:00Z",
+     "xgf": 0.9602,
+     "xga": 2.3558
+    },
+    {
+     "game": 2026020455,
+     "date": "2026-12-03",
+     "venue": "CGY",
+     "opponent": "BUF",
+     "start": "2026-12-04T01:00:00Z",
+     "xgf": 4.7666,
+     "xga": 2.9225
+    },
+    {
+     "game": 2026020468,
+     "date": "2026-12-05",
+     "venue": "CGY",
+     "opponent": "WSH",
+     "start": "2026-12-05T20:30:00Z",
+     "xgf": 1.499,
+     "xga": 2.7138
+    }
+   ],
+   "h2h": [],
+   "hours": 76
+  },
+  "NSH": {
+   "5": [
+    5,
+    2.062,
+    1.913
+   ],
+   "prev": [
+    5,
+    2.183,
+    2.375
+   ],
+   "10": [
+    10,
+    2.122,
+    2.144
+   ],
+   "recent": [
+    {
+     "game": 2026020330,
+     "date": "2026-11-15",
+     "venue": "SJS",
+     "opponent": "SJS",
+     "start": "2026-11-16T02:00:00Z",
+     "xgf": 2.4547,
+     "xga": 1.7958
+    },
+    {
+     "game": 2026020340,
+     "date": "2026-11-17",
+     "venue": "MIN",
+     "opponent": "MIN",
+     "start": "2026-11-18T01:00:00Z",
+     "xgf": 2.3271,
+     "xga": 3.1443
+    },
+    {
+     "game": 2026020362,
+     "date": "2026-11-21",
+     "venue": "NSH",
+     "opponent": "PIT",
+     "start": "2026-11-21T23:00:00Z",
+     "xgf": 2.175,
+     "xga": 1.3548
+    },
+    {
+     "game": 2026020395,
+     "date": "2026-11-25",
+     "venue": "DAL",
+     "opponent": "DAL",
+     "start": "2026-11-26T01:00:00Z",
+     "xgf": 1.9829,
+     "xga": 1.4652
+    },
+    {
+     "game": 2026020402,
+     "date": "2026-11-27",
+     "venue": "NSH",
+     "opponent": "UTA",
+     "start": "2026-11-27T18:00:00Z",
+     "xgf": 1.9729,
+     "xga": 4.1164
+    },
+    {
+     "game": 2026020417,
+     "date": "2026-11-28",
+     "venue": "DET",
+     "opponent": "DET",
+     "start": "2026-11-29T00:00:00Z",
+     "xgf": 2.3313,
+     "xga": 3.3635
+    },
+    {
+     "game": 2026020430,
+     "date": "2026-11-30",
+     "venue": "NSH",
+     "opponent": "OTT",
+     "start": "2026-11-30T18:00:00Z",
+     "xgf": 1.2095,
+     "xga": 1.7826
+    },
+    {
+     "game": 2026020454,
+     "date": "2026-12-03",
+     "venue": "NSH",
+     "opponent": "CHI",
+     "start": "2026-12-04T01:00:00Z",
+     "xgf": 2.3201,
+     "xga": 0.8742
+    },
+    {
+     "game": 2026020466,
+     "date": "2026-12-05",
+     "venue": "NSH",
+     "opponent": "CBJ",
+     "start": "2026-12-05T19:00:00Z",
+     "xgf": 1.8309,
+     "xga": 1.3811
+    },
+    {
+     "game": 2026020477,
+     "date": "2026-12-06",
+     "venue": "STL",
+     "opponent": "STL",
+     "start": "2026-12-06T22:00:00Z",
+     "xgf": 2.6162,
+     "xga": 2.1658
+    }
+   ],
+   "h2h": [],
+   "hours": 51
+  },
+  "MIN": {
+   "5": [
+    5,
+    2.153,
+    1.574
+   ],
+   "prev": [
+    5,
+    1.834,
+    1.678
+   ],
+   "10": [
+    10,
+    1.994,
+    1.626
+   ],
+   "recent": [
+    {
+     "game": 2026020340,
+     "date": "2026-11-17",
+     "venue": "MIN",
+     "opponent": "NSH",
+     "start": "2026-11-18T01:00:00Z",
+     "xgf": 3.1443,
+     "xga": 2.3271
+    },
+    {
+     "game": 2026020355,
+     "date": "2026-11-19",
+     "venue": "CGY",
+     "opponent": "CGY",
+     "start": "2026-11-20T01:00:00Z",
+     "xgf": 1.5266,
+     "xga": 2.122
+    },
+    {
+     "game": 2026020371,
+     "date": "2026-11-21",
+     "venue": "VAN",
+     "opponent": "VAN",
+     "start": "2026-11-22T03:00:00Z",
+     "xgf": 2.0269,
+     "xga": 1.1258
+    },
+    {
+     "game": 2026020384,
+     "date": "2026-11-23",
+     "venue": "SJS",
+     "opponent": "SJS",
+     "start": "2026-11-24T03:00:00Z",
+     "xgf": 0.8418,
+     "xga": 1.3122
+    },
+    {
+     "game": 2026020396,
+     "date": "2026-11-25",
+     "venue": "MIN",
+     "opponent": "UTA",
+     "start": "2026-11-26T01:00:00Z",
+     "xgf": 1.6327,
+     "xga": 1.5039
+    },
+    {
+     "game": 2026020408,
+     "date": "2026-11-27",
+     "venue": "MIN",
+     "opponent": "COL",
+     "start": "2026-11-27T21:00:00Z",
+     "xgf": 1.1107,
+     "xga": 1.1959
+    },
+    {
+     "game": 2026020428,
+     "date": "2026-11-29",
+     "venue": "CHI",
+     "opponent": "CHI",
+     "start": "2026-11-29T19:00:00Z",
+     "xgf": 1.9611,
+     "xga": 1.4598
+    },
+    {
+     "game": 2026020443,
+     "date": "2026-12-01",
+     "venue": "ANA",
+     "opponent": "ANA",
+     "start": "2026-12-02T03:00:00Z",
+     "xgf": 2.6246,
+     "xga": 1.9489
+    },
+    {
+     "game": 2026020459,
+     "date": "2026-12-03",
+     "venue": "LAK",
+     "opponent": "LAK",
+     "start": "2026-12-04T03:00:00Z",
+     "xgf": 2.3005,
+     "xga": 1.2946
+    },
+    {
+     "game": 2026020473,
+     "date": "2026-12-05",
+     "venue": "MIN",
+     "opponent": "PHI",
+     "start": "2026-12-06T01:00:00Z",
+     "xgf": 2.7671,
+     "xga": 1.9686
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020148,
+     "date": "2026-10-20",
+     "venue": "EDM",
+     "opponent": "EDM",
+     "start": "2026-10-21T01:00:00Z",
+     "xgf": 3.4418,
+     "xga": 2.69
+    }
+   ],
+   "hours": 72
+  },
+  "EDM": {
+   "5": [
+    5,
+    1.944,
+    1.707
+   ],
+   "prev": [
+    5,
+    1.555,
+    2.24
+   ],
+   "10": [
+    10,
+    1.749,
+    1.973
+   ],
+   "recent": [
+    {
+     "game": 2026020335,
+     "date": "2026-11-17",
+     "venue": "FLA",
+     "opponent": "FLA",
+     "start": "2026-11-18T00:00:00Z",
+     "xgf": 1.0947,
+     "xga": 1.3799
+    },
+    {
+     "game": 2026020349,
+     "date": "2026-11-19",
+     "venue": "TBL",
+     "opponent": "TBL",
+     "start": "2026-11-20T00:30:00Z",
+     "xgf": 1.2408,
+     "xga": 2.6521
+    },
+    {
+     "game": 2026020359,
+     "date": "2026-11-21",
+     "venue": "CAR",
+     "opponent": "CAR",
+     "start": "2026-11-21T18:00:00Z",
+     "xgf": 0.7492,
+     "xga": 2.694
+    },
+    {
+     "game": 2026020375,
+     "date": "2026-11-22",
+     "venue": "STL",
+     "opponent": "STL",
+     "start": "2026-11-23T00:00:00Z",
+     "xgf": 2.7077,
+     "xga": 2.2985
+    },
+    {
+     "game": 2026020385,
+     "date": "2026-11-24",
+     "venue": "EDM",
+     "opponent": "VGK",
+     "start": "2026-11-25T01:00:00Z",
+     "xgf": 1.982,
+     "xga": 2.1748
+    },
+    {
+     "game": 2026020414,
+     "date": "2026-11-27",
+     "venue": "EDM",
+     "opponent": "SEA",
+     "start": "2026-11-28T01:00:00Z",
+     "xgf": 0.8031,
+     "xga": 1.0465
+    },
+    {
+     "game": 2026020427,
+     "date": "2026-11-28",
+     "venue": "SEA",
+     "opponent": "SEA",
+     "start": "2026-11-29T03:00:00Z",
+     "xgf": 2.3345,
+     "xga": 1.5358
+    },
+    {
+     "game": 2026020441,
+     "date": "2026-12-01",
+     "venue": "EDM",
+     "opponent": "BUF",
+     "start": "2026-12-02T01:00:00Z",
+     "xgf": 2.2021,
+     "xga": 1.6916
+    },
+    {
+     "game": 2026020456,
+     "date": "2026-12-03",
+     "venue": "EDM",
+     "opponent": "WSH",
+     "start": "2026-12-04T01:00:00Z",
+     "xgf": 2.1168,
+     "xga": 2.2947
+    },
+    {
+     "game": 2026020479,
+     "date": "2026-12-06",
+     "venue": "CHI",
+     "opponent": "CHI",
+     "start": "2026-12-07T00:00:00Z",
+     "xgf": 2.2617,
+     "xga": 1.9666
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020148,
+     "date": "2026-10-20",
+     "venue": "EDM",
+     "opponent": "MIN",
+     "start": "2026-10-21T01:00:00Z",
+     "xgf": 2.69,
+     "xga": 3.4418
+    }
+   ],
+   "hours": 49
+  },
+  "SJS": {
+   "5": [
+    5,
+    2.276,
+    2.157
+   ],
+   "prev": [
+    5,
+    2.004,
+    1.54
+   ],
+   "10": [
+    10,
+    2.14,
+    1.848
+   ],
+   "recent": [
+    {
+     "game": 2026020343,
+     "date": "2026-11-17",
+     "venue": "SJS",
+     "opponent": "CGY",
+     "start": "2026-11-18T03:00:00Z",
+     "xgf": 1.8674,
+     "xga": 1.8538
+    },
+    {
+     "game": 2026020372,
+     "date": "2026-11-21",
+     "venue": "SJS",
+     "opponent": "SEA",
+     "start": "2026-11-22T03:00:00Z",
+     "xgf": 2.079,
+     "xga": 2.251
+    },
+    {
+     "game": 2026020384,
+     "date": "2026-11-23",
+     "venue": "SJS",
+     "opponent": "MIN",
+     "start": "2026-11-24T03:00:00Z",
+     "xgf": 1.3122,
+     "xga": 0.8418
+    },
+    {
+     "game": 2026020398,
+     "date": "2026-11-25",
+     "venue": "ANA",
+     "opponent": "ANA",
+     "start": "2026-11-26T03:00:00Z",
+     "xgf": 2.1007,
+     "xga": 2.0022
+    },
+    {
+     "game": 2026020410,
+     "date": "2026-11-27",
+     "venue": "SJS",
+     "opponent": "VGK",
+     "start": "2026-11-27T21:00:00Z",
+     "xgf": 2.662,
+     "xga": 0.7518
+    },
+    {
+     "game": 2026020425,
+     "date": "2026-11-28",
+     "venue": "COL",
+     "opponent": "COL",
+     "start": "2026-11-29T02:00:00Z",
+     "xgf": 2.1001,
+     "xga": 1.9879
+    },
+    {
+     "game": 2026020437,
+     "date": "2026-12-01",
+     "venue": "NJD",
+     "opponent": "NJD",
+     "start": "2026-12-02T00:30:00Z",
+     "xgf": 2.0096,
+     "xga": 2.0264
+    },
+    {
+     "game": 2026020451,
+     "date": "2026-12-03",
+     "venue": "NYR",
+     "opponent": "NYR",
+     "start": "2026-12-04T00:00:00Z",
+     "xgf": 1.9016,
+     "xga": 2.7052
+    },
+    {
+     "game": 2026020460,
+     "date": "2026-12-04",
+     "venue": "NYI",
+     "opponent": "NYI",
+     "start": "2026-12-05T00:00:00Z",
+     "xgf": 2.7404,
+     "xga": 1.245
+    },
+    {
+     "game": 2026020476,
+     "date": "2026-12-06",
+     "venue": "PIT",
+     "opponent": "PIT",
+     "start": "2026-12-06T20:00:00Z",
+     "xgf": 2.6297,
+     "xga": 2.8192
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020372,
+     "date": "2026-11-21",
+     "venue": "SJS",
+     "opponent": "SEA",
+     "start": "2026-11-22T03:00:00Z",
+     "xgf": 2.079,
+     "xga": 2.251
+    }
+   ],
+   "hours": 55
+  },
+  "SEA": {
+   "5": [
+    5,
+    1.615,
+    2.489
+   ],
+   "prev": [
+    5,
+    2.002,
+    1.762
+   ],
+   "10": [
+    10,
+    1.808,
+    2.126
+   ],
+   "recent": [
+    {
+     "game": 2026020357,
+     "date": "2026-11-19",
+     "venue": "SEA",
+     "opponent": "VAN",
+     "start": "2026-11-20T02:40:00Z",
+     "xgf": 3.4789,
+     "xga": 1.5529
+    },
+    {
+     "game": 2026020372,
+     "date": "2026-11-21",
+     "venue": "SJS",
+     "opponent": "SJS",
+     "start": "2026-11-22T03:00:00Z",
+     "xgf": 2.251,
+     "xga": 2.079
+    },
+    {
+     "game": 2026020383,
+     "date": "2026-11-23",
+     "venue": "SEA",
+     "opponent": "ANA",
+     "start": "2026-11-24T02:40:00Z",
+     "xgf": 1.494,
+     "xga": 2.1282
+    },
+    {
+     "game": 2026020399,
+     "date": "2026-11-25",
+     "venue": "SEA",
+     "opponent": "CHI",
+     "start": "2026-11-26T02:40:00Z",
+     "xgf": 1.7383,
+     "xga": 2.2488
+    },
+    {
+     "game": 2026020414,
+     "date": "2026-11-27",
+     "venue": "EDM",
+     "opponent": "EDM",
+     "start": "2026-11-28T01:00:00Z",
+     "xgf": 1.0465,
+     "xga": 0.8031
+    },
+    {
+     "game": 2026020427,
+     "date": "2026-11-28",
+     "venue": "SEA",
+     "opponent": "EDM",
+     "start": "2026-11-29T03:00:00Z",
+     "xgf": 1.5358,
+     "xga": 2.3345
+    },
+    {
+     "game": 2026020442,
+     "date": "2026-12-01",
+     "venue": "SEA",
+     "opponent": "DAL",
+     "start": "2026-12-02T02:40:00Z",
+     "xgf": 1.2515,
+     "xga": 2.3504
+    },
+    {
+     "game": 2026020457,
+     "date": "2026-12-03",
+     "venue": "SEA",
+     "opponent": "DAL",
+     "start": "2026-12-04T03:00:00Z",
+     "xgf": 1.5718,
+     "xga": 2.4925
+    },
+    {
+     "game": 2026020463,
+     "date": "2026-12-04",
+     "venue": "ANA",
+     "opponent": "ANA",
+     "start": "2026-12-05T03:00:00Z",
+     "xgf": 2.0961,
+     "xga": 2.495
+    },
+    {
+     "game": 2026020481,
+     "date": "2026-12-06",
+     "venue": "SEA",
+     "opponent": "BUF",
+     "start": "2026-12-07T01:00:00Z",
+     "xgf": 1.6195,
+     "xga": 2.7728
+    }
+   ],
+   "h2h": [
+    {
+     "game": 2026020372,
+     "date": "2026-11-21",
+     "venue": "SJS",
+     "opponent": "SJS",
+     "start": "2026-11-22T03:00:00Z",
+     "xgf": 2.251,
+     "xga": 2.079
+    }
+   ],
+   "hours": 50
+  }
+ }
+}
