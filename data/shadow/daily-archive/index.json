@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "purpose": "Pregame lookup of completed historical games. Select only data available by the analysis cutoff. Never load outcomes for the fixture being predicted.",
+  "branch": "rc4-data-test",
+  "history_sources": {
+    "dec09_5v5": {
+      "path": "data/shadow/work-runs/2026-12-09/morning-0200KST/recovery-after-0800-form.json",
+      "commit": "4c1ec96b6773d71d076592b5464f8d3ff2a21f5d",
+      "observed_at": "2026-12-08T23:07:01.510775+00:00",
+      "definition": "5v5 both goalies present periods 1-3; xG per scheduled completed regular-season game; triples are number of observed games, xGF/game, xGA/game. prev is the five games before the last five. hours is time between scheduled starts.",
+      "provider": "MoneyPuck",
+      "source": {
+        "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+        "sha256": "fde8c6d9858a4f872d881cd0d398d4411b41ee83df5fcaf6ac010a86f1197754"
+      }
+    }
+  },
+  "teams": {
+    "MTL": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020478,
+        "latest_game_date_et": "2026-12-06",
+        "recent_game_ids": [
+          2026020345,
+          2026020352,
+          2026020365,
+          2026020379,
+          2026020397,
+          2026020415,
+          2026020435,
+          2026020445,
+          2026020465,
+          2026020478
+        ]
+      }
+    },
+    "VGK": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020472,
+        "latest_game_date_et": "2026-12-05",
+        "recent_game_ids": [
+          2026020329,
+          2026020342,
+          2026020358,
+          2026020369,
+          2026020385,
+          2026020410,
+          2026020415,
+          2026020444,
+          2026020458,
+          2026020472
+        ]
+      }
+    },
+    "OTT": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020478,
+        "latest_game_date_et": "2026-12-06",
+        "recent_game_ids": [
+          2026020348,
+          2026020366,
+          2026020380,
+          2026020389,
+          2026020404,
+          2026020421,
+          2026020430,
+          2026020449,
+          2026020469,
+          2026020478
+        ]
+      }
+    },
+    "ANA": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020480,
+        "latest_game_date_et": "2026-12-06",
+        "recent_game_ids": [
+          2026020339,
+          2026020356,
+          2026020370,
+          2026020383,
+          2026020398,
+          2026020409,
+          2026020426,
+          2026020443,
+          2026020463,
+          2026020480
+        ]
+      }
+    },
+    "FLA": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020465,
+        "latest_game_date_et": "2026-12-05",
+        "recent_game_ids": [
+          2026020320,
+          2026020327,
+          2026020335,
+          2026020361,
+          2026020389,
+          2026020406,
+          2026020416,
+          2026020438,
+          2026020448,
+          2026020465
+        ]
+      }
+    },
+    "BOS": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020464,
+        "latest_game_date_et": "2026-12-05",
+        "recent_game_ids": [
+          2026020299,
+          2026020313,
+          2026020333,
+          2026020344,
+          2026020363,
+          2026020386,
+          2026020400,
+          2026020429,
+          2026020440,
+          2026020464
+        ]
+      }
+    },
+    "CAR": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020471,
+        "latest_game_date_et": "2026-12-05",
+        "recent_game_ids": [
+          2026020309,
+          2026020321,
+          2026020352,
+          2026020359,
+          2026020373,
+          2026020388,
+          2026020421,
+          2026020431,
+          2026020453,
+          2026020471
+        ]
+      }
+    },
+    "NYR": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020484,
+        "latest_game_date_et": "2026-12-07",
+        "recent_game_ids": [
+          2026020310,
+          2026020331,
+          2026020373,
+          2026020387,
+          2026020411,
+          2026020419,
+          2026020431,
+          2026020451,
+          2026020470,
+          2026020484
+        ]
+      }
+    },
+    "WPG": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020480,
+        "latest_game_date_et": "2026-12-06",
+        "recent_game_ids": [
+          2026020354,
+          2026020369,
+          2026020382,
+          2026020386,
+          2026020412,
+          2026020418,
+          2026020434,
+          2026020447,
+          2026020472,
+          2026020480
+        ]
+      }
+    },
+    "PHI": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020473,
+        "latest_game_date_et": "2026-12-05",
+        "recent_game_ids": [
+          2026020326,
+          2026020337,
+          2026020348,
+          2026020365,
+          2026020392,
+          2026020405,
+          2026020423,
+          2026020433,
+          2026020452,
+          2026020473
+        ]
+      }
+    },
+    "PIT": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020476,
+        "latest_game_date_et": "2026-12-06",
+        "recent_game_ids": [
+          2026020350,
+          2026020362,
+          2026020376,
+          2026020391,
+          2026020413,
+          2026020420,
+          2026020432,
+          2026020446,
+          2026020467,
+          2026020476
+        ]
+      }
+    },
+    "CHI": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020479,
+        "latest_game_date_et": "2026-12-06",
+        "recent_game_ids": [
+          2026020353,
+          2026020360,
+          2026020377,
+          2026020399,
+          2026020411,
+          2026020428,
+          2026020434,
+          2026020454,
+          2026020461,
+          2026020479
+        ]
+      }
+    },
+    "STL": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020477,
+        "latest_game_date_et": "2026-12-06",
+        "recent_game_ids": [
+          2026020339,
+          2026020350,
+          2026020368,
+          2026020375,
+          2026020390,
+          2026020403,
+          2026020422,
+          2026020446,
+          2026020461,
+          2026020477
+        ]
+      }
+    },
+    "COL": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020482,
+        "latest_game_date_et": "2026-12-07",
+        "recent_game_ids": [
+          2026020315,
+          2026020346,
+          2026020356,
+          2026020397,
+          2026020408,
+          2026020425,
+          2026020440,
+          2026020450,
+          2026020470,
+          2026020482
+        ]
+      }
+    },
+    "CGY": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020468,
+        "latest_game_date_et": "2026-12-05",
+        "recent_game_ids": [
+          2026020343,
+          2026020355,
+          2026020360,
+          2026020380,
+          2026020391,
+          2026020401,
+          2026020419,
+          2026020436,
+          2026020455,
+          2026020468
+        ]
+      }
+    },
+    "NSH": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020477,
+        "latest_game_date_et": "2026-12-06",
+        "recent_game_ids": [
+          2026020330,
+          2026020340,
+          2026020362,
+          2026020395,
+          2026020402,
+          2026020417,
+          2026020430,
+          2026020454,
+          2026020466,
+          2026020477
+        ]
+      }
+    },
+    "MIN": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020473,
+        "latest_game_date_et": "2026-12-05",
+        "recent_game_ids": [
+          2026020340,
+          2026020355,
+          2026020371,
+          2026020384,
+          2026020396,
+          2026020408,
+          2026020428,
+          2026020443,
+          2026020459,
+          2026020473
+        ]
+      }
+    },
+    "EDM": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020479,
+        "latest_game_date_et": "2026-12-06",
+        "recent_game_ids": [
+          2026020335,
+          2026020349,
+          2026020359,
+          2026020375,
+          2026020385,
+          2026020414,
+          2026020427,
+          2026020441,
+          2026020456,
+          2026020479
+        ]
+      }
+    },
+    "SJS": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020476,
+        "latest_game_date_et": "2026-12-06",
+        "recent_game_ids": [
+          2026020343,
+          2026020372,
+          2026020384,
+          2026020398,
+          2026020410,
+          2026020425,
+          2026020437,
+          2026020451,
+          2026020460,
+          2026020476
+        ]
+      }
+    },
+    "SEA": {
+      "team_5v5": {
+        "source_ref": "dec09_5v5",
+        "latest_game_id": 2026020481,
+        "latest_game_date_et": "2026-12-06",
+        "recent_game_ids": [
+          2026020357,
+          2026020372,
+          2026020383,
+          2026020399,
+          2026020414,
+          2026020427,
+          2026020442,
+          2026020457,
+          2026020463,
+          2026020481
+        ]
+      }
+    }
+  },
+  "archive_intakes": {
+    "2026-12-09": {
+      "path": "data/shadow/daily-archive/2026-12-09/intake-v1.json",
+      "commit": "b9caaf813a284b51dc7a3cef496a26bab7e5faa6",
+      "status": "PARTIAL",
+      "game_ids": [
+        2026020486,
+        2026020487,
+        2026020488,
+        2026020490,
+        2026020492,
+        2026020489,
+        2026020491,
+        2026020493,
+        2026020494,
+        2026020495
+      ]
+    }
+  },
+  "pending_xg_ids": [
+    2026020486,
+    2026020487,
+    2026020488,
+    2026020490,
+    2026020492,
+    2026020489,
+    2026020491,
+    2026020493,
+    2026020494,
+    2026020495
+  ],
+  "coverage_note": "Initial index covers only the 20 teams in the cited historical input. Pending IDs are fixtures absent from this 5v5 source. Reconcile final state and source availability before ingesting. Other metric coverage must be checked independently."
+}
