@@ -1,0 +1,30 @@
+{
+  "slate_kst": "2026-12-10",
+  "status": "RUNNING",
+  "operation": "manual pregame recovery after scheduled run returned PARTIAL",
+  "scheduled_run_id": "76fe15fa-32ec-8326-b71e-af0198699796",
+  "recovery_observed_utc": "2026-12-09T17:31:58.089Z",
+  "games": [
+    {
+      "id": 2026020496,
+      "away": "DET",
+      "home": "NJD",
+      "kst": "09:00"
+    },
+    {
+      "id": 2026020497,
+      "away": "TOR",
+      "home": "DAL",
+      "kst": "09:30"
+    },
+    {
+      "id": 2026020498,
+      "away": "SJS",
+      "home": "LAK",
+      "kst": "11:30"
+    }
+  ],
+  "original_scheduled_analysis_completed": 0,
+  "original_scheduled_saved": 0,
+  "recovery_picks_verified": 0
+}
