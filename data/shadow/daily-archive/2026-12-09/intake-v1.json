@@ -1,0 +1,148 @@
+{
+  "date_kst": "2026-12-09",
+  "date_et": "2026-12-08",
+  "status": "PARTIAL",
+  "purpose": "Daily archive intake. Scores below are source observations pending reconciliation with official period scoring and box scores. Do not grade prospective performance from this file.",
+  "sources": {
+    "scoreboard": "https://www.nhlstandings.org/cgi-bin/DoSched.cgi",
+    "scoreboard_as_of_et": "2026-12-08 23:00:04",
+    "secondary_scoreboard": "https://www.4icehockey.com/scores/nhl/"
+  },
+  "pregame": {
+    "morning_status": "PARTIAL, recovered from 02:03 publication",
+    "morning_report": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c7b800fabf72834e73d02530b7d359c5c69f4aa0/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+    "provisional_directions": 10,
+    "original_remote_checkpoints": 0,
+    "final_0800_run_status": "no_update",
+    "final_0800_report": null
+  },
+  "historical_inputs": {
+    "twenty_team_5v5_supplement": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4c1ec96b6773d71d076592b5464f8d3ff2a21f5d/data/shadow/work-runs/2026-12-09/morning-0200KST/recovery-after-0800-form.json",
+    "available_at_original_0200_run": false
+  },
+  "games": [
+    {
+      "game_id": 2026020486,
+      "away": "VGK",
+      "home": "MTL",
+      "official_gamecenter": "https://www.nhl.com/gamecenter/vgk-vs-mtl/2026/12/08/2026020486",
+      "reported_final_away_home": [
+        5,
+        3
+      ],
+      "official_recap": "https://www.nhl.com/news/vegas-golden-knights-montreal-canadiens-game-recap-december-8-2026",
+      "status": "score_conflict",
+      "discrepancy": "Scoreboard reports VGK 5–3. NHL recap lead reports VGK 4–3. Confirm against the official scoring table."
+    },
+    {
+      "game_id": 2026020487,
+      "away": "ANA",
+      "home": "OTT",
+      "official_gamecenter": "https://www.nhl.com/gamecenter/ana-vs-ott/2026/12/08/2026020487",
+      "reported_final_away_home": [
+        1,
+        6
+      ],
+      "official_recap": "https://www.nhl.com/senators/news/anaheim-ducks-ottawa-senators-game-recap-december-8-2026-x8068",
+      "status": "awaiting_period_boxscore_reconciliation"
+    },
+    {
+      "game_id": 2026020488,
+      "away": "BOS",
+      "home": "FLA",
+      "official_gamecenter": "https://www.nhl.com/gamecenter/bos-vs-fla/2026/12/08/2026020488",
+      "reported_final_away_home": [
+        3,
+        7
+      ],
+      "official_recap": "https://www.nhl.com/news/boston-bruins-florida-panthers-game-recap-december-8-2026",
+      "status": "awaiting_period_boxscore_reconciliation"
+    },
+    {
+      "game_id": 2026020490,
+      "away": "NYR",
+      "home": "CAR",
+      "official_gamecenter": "https://www.nhl.com/gamecenter/nyr-vs-car/2026/12/08/2026020490",
+      "reported_final_away_home": [
+        0,
+        6
+      ],
+      "official_recap": "https://www.nhl.com/news/new-york-rangers-carolina-hurricanes-game-recap-december-8-2026",
+      "status": "awaiting_period_boxscore_reconciliation"
+    },
+    {
+      "game_id": 2026020492,
+      "away": "PHI",
+      "home": "WPG",
+      "official_gamecenter": "https://www.nhl.com/gamecenter/phi-vs-wpg/2026/12/08/2026020492",
+      "reported_final_away_home": [
+        3,
+        4
+      ],
+      "official_recap": "https://www.nhl.com/news/philadelphia-flyers-winnipeg-jets-game-recap-december-8-2026",
+      "status": "awaiting_period_boxscore_reconciliation"
+    },
+    {
+      "game_id": 2026020489,
+      "away": "CHI",
+      "home": "PIT",
+      "official_gamecenter": "https://www.nhl.com/gamecenter/chi-vs-pit/2026/12/08/2026020489",
+      "reported_final_away_home": [
+        3,
+        5
+      ],
+      "official_recap": "https://www.nhl.com/news/chicago-blackhawks-pittsburgh-penguins-game-recap-december-8-2026",
+      "status": "awaiting_period_boxscore_reconciliation"
+    },
+    {
+      "game_id": 2026020491,
+      "away": "COL",
+      "home": "STL",
+      "official_gamecenter": "https://www.nhl.com/gamecenter/col-vs-stl/2026/12/08/2026020491",
+      "reported_final_away_home": [
+        2,
+        5
+      ],
+      "official_recap": "https://www.nhl.com/avalanche/news/game-recap-12-08-26",
+      "status": "awaiting_period_boxscore_reconciliation"
+    },
+    {
+      "game_id": 2026020493,
+      "away": "NSH",
+      "home": "CGY",
+      "official_gamecenter": "https://www.nhl.com/gamecenter/nsh-vs-cgy/2026/12/08/2026020493",
+      "reported_final_away_home": [
+        5,
+        6
+      ],
+      "official_recap": "https://www.nhl.com/news/nashville-predators-calgary-flames-game-recap-december-8-2026",
+      "status": "awaiting_period_boxscore_reconciliation"
+    },
+    {
+      "game_id": 2026020494,
+      "away": "EDM",
+      "home": "MIN",
+      "official_gamecenter": "https://www.nhl.com/gamecenter/edm-vs-min/2026/12/08/2026020494",
+      "reported_final_away_home": [
+        5,
+        1
+      ],
+      "official_recap": null,
+      "status": "awaiting_period_boxscore_reconciliation"
+    },
+    {
+      "game_id": 2026020495,
+      "away": "SEA",
+      "home": "SJS",
+      "official_gamecenter": "https://www.nhl.com/gamecenter/sea-vs-sjs/2026/12/08/2026020495",
+      "reported_final_away_home": null,
+      "official_recap": null,
+      "status": "awaiting_verified_final"
+    }
+  ],
+  "next_review": [
+    "Reconcile each period with the official box score and store verified facts separately by game ID.",
+    "Resolve VGK–MTL source discrepancy and SEA–SJS status.",
+    "Add actual usage, goalie and tactical evidence, then compare against the linked 02:00 provisional analysis."
+  ]
+}
