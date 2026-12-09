@@ -1,0 +1,4075 @@
+{
+ "phase": "manual first pass; prospective test only",
+ "slate_kst": "2026-12-10",
+ "observed_utc": "2026-12-09T11:32:51.713Z",
+ "sources": {
+  "old": {
+   "bytes": 526419,
+   "path": "data/snapshots/slates/2026-12-05/9c7dbc7bacf6b720303d889f8278611481b4d8a7036456ae3a2aba57fbfafc26.json",
+   "sha256": "9c7dbc7bacf6b720303d889f8278611481b4d8a7036456ae3a2aba57fbfafc26",
+   "slate_et": "2026-12-05",
+   "source_run": 47493215685,
+   "state": "INTEGRATED_TEST_ONLY",
+   "commit": "2bb1211fb4b8908a9a52bbc8f4c9a386bb244b4b",
+   "usage": "Historical test fixture evidence only. Verify individual observations, identity, definition and cutoff before reusing."
+  },
+  "sjs": {
+   "path": "data/shadow/work-runs/2026-12-09/morning-0200KST/recovery-after-0800-form.json",
+   "commit": "4c1ec96b6773d71d076592b5464f8d3ff2a21f5d",
+   "observed_at": "2026-12-08T23:07:01.510775+00:00",
+   "definition": "5v5 both goalies present periods 1-3; xG per scheduled completed regular-season game; triples are number of observed games, xGF/game, xGA/game. prev is the five games before the last five. hours is time between scheduled starts.",
+   "provider": "MoneyPuck",
+   "source": {
+    "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+    "sha256": "fde8c6d9858a4f872d881cd0d398d4411b41ee83df5fcaf6ac010a86f1197754"
+   }
+  },
+  "new_by_game": {
+   "2026020464": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020464-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "DET",
+     "BOS"
+    ]
+   },
+   "2026020465": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020465-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "FLA",
+     "MTL"
+    ]
+   },
+   "2026020466": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020466-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "CBJ",
+     "NSH"
+    ]
+   },
+   "2026020467": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020467-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "NJD",
+     "PIT"
+    ]
+   },
+   "2026020468": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020468-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "WSH",
+     "CGY"
+    ]
+   },
+   "2026020469": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020469-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "TBL",
+     "OTT"
+    ]
+   },
+   "2026020470": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020470-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "COL",
+     "NYR"
+    ]
+   },
+   "2026020471": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020471-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "TOR",
+     "CAR"
+    ]
+   },
+   "2026020472": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020472-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "WPG",
+     "VGK"
+    ]
+   },
+   "2026020473": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020473-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "PHI",
+     "MIN"
+    ]
+   },
+   "2026020474": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "UTA",
+     "LAK"
+    ]
+   },
+   "2026020475": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "DAL",
+     "VAN"
+    ]
+   },
+   "2026020476": {
+    "path": "data/shadow/daily-archive/2026-12-07/games/2026020476-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-07",
+    "teams": [
+     "SJS",
+     "PIT"
+    ]
+   },
+   "2026020477": {
+    "path": "data/shadow/daily-archive/2026-12-07/games/2026020477-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-07",
+    "teams": [
+     "NSH",
+     "STL"
+    ]
+   },
+   "2026020478": {
+    "path": "data/shadow/daily-archive/2026-12-07/games/2026020478-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-07",
+    "teams": [
+     "OTT",
+     "MTL"
+    ]
+   },
+   "2026020479": {
+    "path": "data/shadow/daily-archive/2026-12-07/games/2026020479-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-07",
+    "teams": [
+     "EDM",
+     "CHI"
+    ]
+   },
+   "2026020480": {
+    "path": "data/shadow/daily-archive/2026-12-07/games/2026020480-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-07",
+    "teams": [
+     "WPG",
+     "ANA"
+    ]
+   },
+   "2026020481": {
+    "path": "data/shadow/daily-archive/2026-12-07/games/2026020481-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-07",
+    "teams": [
+     "BUF",
+     "SEA"
+    ]
+   },
+   "2026020482": {
+    "path": "data/shadow/daily-archive/2026-12-08/games/2026020482-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-08",
+    "teams": [
+     "COL",
+     "NYI"
+    ]
+   },
+   "2026020483": {
+    "path": "data/shadow/daily-archive/2026-12-08/games/2026020483-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-08",
+    "teams": [
+     "CBJ",
+     "TBL"
+    ]
+   },
+   "2026020484": {
+    "path": "data/shadow/daily-archive/2026-12-08/games/2026020484-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-08",
+    "teams": [
+     "NJD",
+     "NYR"
+    ]
+   },
+   "2026020485": {
+    "path": "data/shadow/daily-archive/2026-12-08/games/2026020485-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-08",
+    "teams": [
+     "WSH",
+     "VAN"
+    ]
+   },
+   "2026020486": {
+    "path": "data/shadow/daily-archive/2026-12-09/games/2026020486-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-09",
+    "teams": [
+     "VGK",
+     "MTL"
+    ]
+   },
+   "2026020487": {
+    "path": "data/shadow/daily-archive/2026-12-09/games/2026020487-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-09",
+    "teams": [
+     "ANA",
+     "OTT"
+    ]
+   },
+   "2026020488": {
+    "path": "data/shadow/daily-archive/2026-12-09/games/2026020488-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-09",
+    "teams": [
+     "BOS",
+     "FLA"
+    ]
+   },
+   "2026020489": {
+    "path": "data/shadow/daily-archive/2026-12-09/games/2026020489-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-09",
+    "teams": [
+     "CHI",
+     "PIT"
+    ]
+   },
+   "2026020490": {
+    "path": "data/shadow/daily-archive/2026-12-09/games/2026020490-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-09",
+    "teams": [
+     "NYR",
+     "CAR"
+    ]
+   },
+   "2026020491": {
+    "path": "data/shadow/daily-archive/2026-12-09/games/2026020491-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-09",
+    "teams": [
+     "COL",
+     "STL"
+    ]
+   },
+   "2026020492": {
+    "path": "data/shadow/daily-archive/2026-12-09/games/2026020492-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-09",
+    "teams": [
+     "PHI",
+     "WPG"
+    ]
+   },
+   "2026020493": {
+    "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-09",
+    "teams": [
+     "NSH",
+     "CGY"
+    ]
+   },
+   "2026020494": {
+    "path": "data/shadow/daily-archive/2026-12-09/games/2026020494-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-09",
+    "teams": [
+     "EDM",
+     "MIN"
+    ]
+   },
+   "2026020495": {
+    "path": "data/shadow/daily-archive/2026-12-09/games/2026020495-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-09",
+    "teams": [
+     "SEA",
+     "SJS"
+    ]
+   }
+  },
+  "live": [
+   "https://www.nhl.com/devils/news/topic/game-day/njd-vs-det/12-08-2026/2026020496/preview-2026020496",
+   "https://www.nhl.com/stars/news/game-day-guide-toronto-maple-leafs-vs-dallas-stars-12926",
+   "https://breakawaystats.com/nhl/lineups",
+   "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-preview-december-8-2026",
+   "https://www.hockeyweights.com/game/2026020498/"
+  ]
+ },
+ "scope": [
+  {
+   "id": 2026020496,
+   "away": "DET",
+   "home": "NJD",
+   "kst": "09:00"
+  },
+  {
+   "id": 2026020497,
+   "away": "TOR",
+   "home": "DAL",
+   "kst": "09:30"
+  },
+  {
+   "id": 2026020498,
+   "away": "SJS",
+   "home": "LAK",
+   "kst": "11:30"
+  }
+ ],
+ "teams": {
+  "DET": {
+   "last5": [
+    2.17,
+    2.3
+   ],
+   "previous5": [
+    1.95,
+    2.82
+   ],
+   "last10": [
+    2.06,
+    2.56
+   ],
+   "ids": [
+    2026020302,
+    2026020316,
+    2026020344,
+    2026020367,
+    2026020394,
+    2026020407,
+    2026020417,
+    2026020436,
+    2026020450,
+    2026020464
+   ],
+   "raw": [
+    [
+     2.2178500000000003,
+     3.7619800000000003
+    ],
+    [
+     1.3065600000000002,
+     2.3269299999999995
+    ],
+    [
+     1.52894,
+     2.2303600000000006
+    ],
+    [
+     1.8715299999999997,
+     2.632369999999999
+    ],
+    [
+     2.8072400000000006,
+     3.15781
+    ],
+    [
+     1.8379999999999996,
+     3.0739
+    ],
+    [
+     3.3634999999999993,
+     2.3312600000000003
+    ],
+    [
+     2.3558399999999997,
+     0.96021
+    ],
+    [
+     1.31096,
+     3.4456799999999994
+    ],
+    [
+     1.97908,
+     1.66554
+    ]
+   ],
+   "outcomes_oldest_first": "LWLLWWLLLL",
+   "prior_start": "2026-12-05T18:00:00Z",
+   "prior_venue": "TD Garden",
+   "last_game_units": [
+    [
+     "A. Copp/L. Raymond/E. Finnie",
+     724,
+     0.7995,
+     0.3337
+    ],
+    [
+     "J. Compher/K. Dach/M. Brandsegg-Nygård",
+     584,
+     0.4419,
+     0.1743
+    ]
+   ],
+   "last_game_pp": {
+    "category": "powerPlay",
+    "awayValue": "1/4",
+    "homeValue": "1/2"
+   },
+   "last_game_away": "DET",
+   "goalies": [
+    [
+     "J. Gibson",
+     true,
+     "15/20"
+    ],
+    [
+     "D. Tarasov",
+     false,
+     "0/0"
+    ]
+   ],
+   "historical_pppk_as_of_packet": {
+    "pk_goals_against": 2,
+    "pk_opportunities": 16,
+    "pk_pct": 87.5,
+    "pp_goals": 2,
+    "pp_opportunities": 11,
+    "pp_pct": 18.181818181818183
+   },
+   "source_ref": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020464-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "DET",
+     "BOS"
+    ]
+   },
+   "last_game_defense": [
+    [
+     [
+      "B. Chiarot",
+      "M. Seider"
+     ],
+     923,
+     0.7998,
+     0.5433
+    ],
+    [
+     [
+      "J. Faulk",
+      "A. Johansson"
+     ],
+     822,
+     0.3903,
+     0.3616
+    ],
+    [
+     [
+      "A. Englund",
+      "A. Johansson"
+     ],
+     719,
+     0.533,
+     0.2587
+    ]
+   ],
+   "goalie_history": {
+    "8476434": [
+     {
+      "gameId": 2026020417,
+      "teamAbbrev": "DET",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-11-28",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Red Wings"
+      },
+      "opponentCommonName": {
+       "default": "Predators"
+      },
+      "gamesStarted": 1,
+      "decision": "L",
+      "shotsAgainst": 21,
+      "goalsAgainst": 3,
+      "savePctg": 0.857143,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "57:51",
+      "opponentAbbrev": "NSH",
+      "source_model": {
+       "state": "verified",
+       "gsax": -0.39788,
+       "model_events": 33,
+       "pbp_events": 33,
+       "pbp_sha256": "53ff5d6d614538d9d3b3dae48a9468bdb5b66523939351bda5f559efa2261631",
+       "box_sha256": "4bbd7faba4bae84b7c3db71cbc1948b3478c7c83070d23aafe9d3fd8510a6a0e",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020417/",
+       "source_observed_utc": "2026-12-09T10:27:14.760189+00:00"
+      }
+     },
+     {
+      "gameId": 2026020407,
+      "teamAbbrev": "DET",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-11-27",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Red Wings"
+      },
+      "opponentCommonName": {
+       "default": "Blue Jackets"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 18,
+      "goalsAgainst": 0,
+      "savePctg": 1,
+      "shutouts": 1,
+      "pim": 0,
+      "toi": "60:00",
+      "opponentAbbrev": "CBJ",
+      "source_model": {
+       "state": "verified",
+       "gsax": 3.32174,
+       "model_events": 40,
+       "pbp_events": 40,
+       "pbp_sha256": "4a30d62ccc59b3c218dd7fb3d643a1e7011cc13980038656e314ad0df1d8b5d0",
+       "box_sha256": "b733722d00124c30d89784abf9e7abcc8fc9195a54920430e7a0302360067758",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020407/",
+       "source_observed_utc": "2026-12-09T10:27:09.289633+00:00"
+      }
+     },
+     {
+      "gameId": 2026020367,
+      "teamAbbrev": "DET",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-11-21",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Red Wings"
+      },
+      "opponentCommonName": {
+       "default": "Islanders"
+      },
+      "gamesStarted": 1,
+      "decision": "L",
+      "shotsAgainst": 22,
+      "goalsAgainst": 3,
+      "savePctg": 0.863636,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "57:47",
+      "opponentAbbrev": "NYI",
+      "source_model": {
+       "state": "event_or_count_conflict",
+       "gsax": null,
+       "model_events": 39,
+       "pbp_events": 39,
+       "pbp_sha256": "6767617a1862e2010e3bc6b8c9b53f5add1b809bdfe714755edb00afd4bb9d1d",
+       "box_sha256": "fa4a9b360c6bccd7cfcf5755f025f495777e01e57e4574f905e2101e5682744f",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020367/",
+       "source_observed_utc": "2026-12-09T10:26:45.749020+00:00"
+      }
+     }
+    ]
+   },
+   "old_goalie_context": {
+    "8476434": [
+     {
+      "ga": 3,
+      "game": 2026020367,
+      "goalie_id": 8476434,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.60469,
+      "matched_attempts": 37,
+      "mp_attempts": 39,
+      "mp_goals": 3,
+      "mp_shots": 20,
+      "name": "J. Gibson",
+      "pbp_attempts": 39,
+      "pbp_goals": 3,
+      "pbp_shots": 22,
+      "saves": 19,
+      "shots": 22,
+      "source_error": null,
+      "source_gsax": null,
+      "source_xga": null,
+      "state": "CONFLICT",
+      "team": "DET"
+     },
+     {
+      "ga": 0,
+      "game": 2026020407,
+      "goalie_id": 8476434,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 3.32174,
+      "matched_attempts": 40,
+      "mp_attempts": 40,
+      "mp_goals": 0,
+      "mp_shots": 18,
+      "name": "J. Gibson",
+      "pbp_attempts": 40,
+      "pbp_goals": 0,
+      "pbp_shots": 18,
+      "saves": 18,
+      "shots": 18,
+      "source_error": null,
+      "source_gsax": 3.32174,
+      "source_xga": 3.32174,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "DET"
+     },
+     {
+      "ga": 3,
+      "game": 2026020417,
+      "goalie_id": 8476434,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.60212,
+      "matched_attempts": 33,
+      "mp_attempts": 33,
+      "mp_goals": 3,
+      "mp_shots": 21,
+      "name": "J. Gibson",
+      "pbp_attempts": 33,
+      "pbp_goals": 3,
+      "pbp_shots": 21,
+      "saves": 18,
+      "shots": 21,
+      "source_error": null,
+      "source_gsax": -0.3978799999999998,
+      "source_xga": 2.60212,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "DET"
+     }
+    ],
+    "8480193": [
+     {
+      "ga": 1,
+      "game": 2026020394,
+      "goalie_id": 8480193,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 3.41758,
+      "matched_attempts": 36,
+      "mp_attempts": 36,
+      "mp_goals": 1,
+      "mp_shots": 26,
+      "name": "D. Tarasov",
+      "pbp_attempts": 36,
+      "pbp_goals": 1,
+      "pbp_shots": 26,
+      "saves": 25,
+      "shots": 26,
+      "source_error": null,
+      "source_gsax": 2.41758,
+      "source_xga": 3.41758,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "DET"
+     },
+     {
+      "ga": 2,
+      "game": 2026020436,
+      "goalie_id": 8480193,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 1.40594,
+      "matched_attempts": 24,
+      "mp_attempts": 24,
+      "mp_goals": 2,
+      "mp_shots": 16,
+      "name": "D. Tarasov",
+      "pbp_attempts": 24,
+      "pbp_goals": 2,
+      "pbp_shots": 16,
+      "saves": 14,
+      "shots": 16,
+      "source_error": null,
+      "source_gsax": -0.59406,
+      "source_xga": 1.40594,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "DET"
+     },
+     {
+      "ga": 4,
+      "game": 2026020450,
+      "goalie_id": 8480193,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 3.68404,
+      "matched_attempts": 41,
+      "mp_attempts": 41,
+      "mp_goals": 4,
+      "mp_shots": 25,
+      "name": "D. Tarasov",
+      "pbp_attempts": 41,
+      "pbp_goals": 4,
+      "pbp_shots": 25,
+      "saves": 21,
+      "shots": 25,
+      "source_error": null,
+      "source_gsax": -0.31596,
+      "source_xga": 3.68404,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "DET"
+     }
+    ]
+   },
+   "roster_changes": {
+    "prior_game_id": 2026020450,
+    "entered": [
+     8484160
+    ],
+    "absent": [
+     8479992
+    ],
+    "reason": "not inferred",
+    "box_sha256": "e3bbe112f5c4debaf2454814f5e583031e71653503841c5fadadc22fee01c7ae",
+    "url": "https://api-web.nhle.com/v1/gamecenter/2026020450/boxscore",
+    "observed_utc": "2026-12-09T10:27:39.555798+00:00"
+   },
+   "pp_pk_key_players": [
+    [
+     "V. Arvidsson",
+     {
+      "PP": 249
+     }
+    ],
+    [
+     "A. DeBrincat",
+     {
+      "PP": 240
+     }
+    ],
+    [
+     "L. Raymond",
+     {
+      "PP": 232
+     }
+    ],
+    [
+     "A. Copp",
+     {
+      "PP": 231,
+      "PK": 54
+     }
+    ],
+    [
+     "M. Seider",
+     {
+      "PP": 227,
+      "PK": 68
+     }
+    ]
+   ],
+   "opponents_prior_results": [
+    {
+     "id": 2026020302,
+     "venue": "Amerant Bank Arena",
+     "home": "FLA",
+     "away": "DET",
+     "date": "2026-11-12",
+     "start": "2026-11-13T00:30:00Z",
+     "last_period": "REG",
+     "final": [
+      4,
+      5
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      0,
+      5
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/FLA/20262027"
+    },
+    {
+     "id": 2026020316,
+     "venue": "Benchmark International Arena",
+     "home": "TBL",
+     "away": "DET",
+     "date": "2026-11-14",
+     "start": "2026-11-15T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      2,
+      0
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      3,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/TBL/20262027"
+    },
+    {
+     "id": 2026020344,
+     "venue": "Little Caesars Arena",
+     "home": "DET",
+     "away": "BOS",
+     "date": "2026-11-18",
+     "start": "2026-11-19T00:30:00Z",
+     "last_period": "REG",
+     "final": [
+      4,
+      1
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      2,
+      5
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/BOS/20262027"
+    },
+    {
+     "id": 2026020367,
+     "venue": "Little Caesars Arena",
+     "home": "DET",
+     "away": "NYI",
+     "date": "2026-11-21",
+     "start": "2026-11-22T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      2
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      5,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/NYI/20262027"
+    },
+    {
+     "id": 2026020394,
+     "venue": "Little Caesars Arena",
+     "home": "DET",
+     "away": "VAN",
+     "date": "2026-11-25",
+     "start": "2026-11-26T00:30:00Z",
+     "last_period": "REG",
+     "final": [
+      1,
+      5
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      2,
+      1,
+      7
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/VAN/20262027"
+    },
+    {
+     "id": 2026020407,
+     "venue": "Nationwide Arena",
+     "home": "CBJ",
+     "away": "DET",
+     "date": "2026-11-27",
+     "start": "2026-11-27T20:00:00Z",
+     "last_period": "REG",
+     "final": [
+      2,
+      0
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      2,
+      2,
+      6
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/CBJ/20262027"
+    },
+    {
+     "id": 2026020417,
+     "venue": "Little Caesars Arena",
+     "home": "DET",
+     "away": "NSH",
+     "date": "2026-11-28",
+     "start": "2026-11-29T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      2
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      3,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/NSH/20262027"
+    },
+    {
+     "id": 2026020436,
+     "venue": "Little Caesars Arena",
+     "home": "DET",
+     "away": "CGY",
+     "date": "2026-12-01",
+     "start": "2026-12-02T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      1
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      1,
+      6
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/CGY/20262027"
+    },
+    {
+     "id": 2026020450,
+     "venue": "Little Caesars Arena",
+     "home": "DET",
+     "away": "COL",
+     "date": "2026-12-03",
+     "start": "2026-12-04T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      4,
+      0
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      7,
+      2,
+      1
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/COL/20262027"
+    }
+   ],
+   "historical_splits": {
+    "away": {
+     "adjustment_n": 11,
+     "n": 12,
+     "opponent_residual_pp": -2.167436940181322,
+     "xga": 25.64603,
+     "xgf": 21.74481,
+     "xgf_pct": 45.883993615643874
+    },
+    "home": {
+     "adjustment_n": 12,
+     "n": 16,
+     "opponent_residual_pp": -3.9887824986594445,
+     "xga": 34.71851,
+     "xgf": 35.4831,
+     "xgf_pct": 50.544567282716166
+    },
+    "last10": {
+     "adjustment_n": 10,
+     "n": 10,
+     "opponent_residual_pp": -7.5255372014884445,
+     "xga": 26.91373,
+     "xgf": 19.98051,
+     "xgf_pct": 42.607599568731686
+    },
+    "last5": {
+     "adjustment_n": 5,
+     "n": 5,
+     "opponent_residual_pp": -4.4966644198924905,
+     "xga": 12.96886,
+     "xgf": 11.67554,
+     "xgf_pct": 47.37603674668485
+    },
+    "missing_game_ids": [],
+    "season": {
+     "adjustment_n": 23,
+     "n": 28,
+     "opponent_residual_pp": -3.117704188082951,
+     "xga": 60.36454,
+     "xgf": 57.22791,
+     "xgf_pct": 48.66631318592308
+    }
+   },
+   "target_specific_analog_evidence": "not verified"
+  },
+  "NJD": {
+   "last5": [
+    2.13,
+    2.15
+   ],
+   "previous5": [
+    2.51,
+    1.85
+   ],
+   "last10": [
+    2.32,
+    2
+   ],
+   "ids": [
+    2026020345,
+    2026020368,
+    2026020378,
+    2026020393,
+    2026020401,
+    2026020418,
+    2026020437,
+    2026020449,
+    2026020467,
+    2026020484
+   ],
+   "raw": [
+    [
+     1.95011,
+     2.34339
+    ],
+    [
+     3.2222600000000003,
+     2.0687699999999998
+    ],
+    [
+     2.21366,
+     1.2441000000000002
+    ],
+    [
+     1.25356,
+     1.8534630000000003
+    ],
+    [
+     3.9086,
+     1.72421
+    ],
+    [
+     1.9558200000000001,
+     2.01148
+    ],
+    [
+     2.0264199999999994,
+     2.00959
+    ],
+    [
+     1.8609,
+     2.3704300000000003
+    ],
+    [
+     1.85587,
+     2.2272
+    ],
+    [
+     2.96917,
+     2.12556
+    ]
+   ],
+   "outcomes_oldest_first": "LLWDWWWWWW",
+   "prior_start": "2026-12-08T00:00:00Z",
+   "prior_venue": "Madison Square Garden",
+   "last_game_units": [
+    [
+     "N. Hischier/A. Gritsyuk/L. Evangelista",
+     696,
+     0.336,
+     0.6265
+    ],
+    [
+     "C. Brown/T. Meier/J. Hughes",
+     594,
+     0.298,
+     0.1109
+    ]
+   ],
+   "last_game_pp": {
+    "category": "powerPlay",
+    "awayValue": "1/3",
+    "homeValue": "1/3"
+   },
+   "last_game_away": "NJD",
+   "goalies": [
+    [
+     "J. Allen",
+     false,
+     "0/0"
+    ],
+    [
+     "C. Hellebuyck",
+     true,
+     "21/23"
+    ]
+   ],
+   "historical_pppk_as_of_packet": {
+    "pk_goals_against": 6,
+    "pk_opportunities": 25,
+    "pk_pct": 76,
+    "pp_goals": 8,
+    "pp_opportunities": 29,
+    "pp_pct": 27.586206896551722
+   },
+   "source_ref": {
+    "path": "data/shadow/daily-archive/2026-12-08/games/2026020484-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-08",
+    "teams": [
+     "NJD",
+     "NYR"
+    ]
+   },
+   "last_game_defense": [
+    [
+     [
+      "J. Siegenthaler",
+      "L. Hughes"
+     ],
+     1055,
+     0.3691,
+     0.8539
+    ],
+    [
+     [
+      "D. Hamilton",
+      "A. Silaev"
+     ],
+     798,
+     0.5954,
+     0.3412
+    ],
+    [
+     [
+      "B. Dillon",
+      "D. Chisholm"
+     ],
+     792,
+     0.3367,
+     0.7281
+    ]
+   ],
+   "goalie_history": {
+    "8476945": [
+     {
+      "gameId": 2026020449,
+      "teamAbbrev": "NJD",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-12-03",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Devils"
+      },
+      "opponentCommonName": {
+       "default": "Senators",
+       "fr": "Sénateurs"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 26,
+      "goalsAgainst": 1,
+      "savePctg": 0.961538,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "60:00",
+      "opponentAbbrev": "OTT",
+      "source_model": {
+       "state": "event_or_count_conflict",
+       "gsax": null,
+       "model_events": 38,
+       "pbp_events": 38,
+       "pbp_sha256": "e3e6d0ed517da4076172f0dff8e08b269fdbb0b0440b8491639ea35163dcb5f2",
+       "box_sha256": "84307816e711b072babf74f457a7238396a84a0980f3b8f65d5d00670e7af97f",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020449/",
+       "source_observed_utc": "2026-12-09T10:27:39.516170+00:00"
+      }
+     },
+     {
+      "gameId": 2026020437,
+      "teamAbbrev": "NJD",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-12-01",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Devils"
+      },
+      "opponentCommonName": {
+       "default": "Sharks"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 23,
+      "goalsAgainst": 2,
+      "savePctg": 0.913043,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "60:00",
+      "opponentAbbrev": "SJS",
+      "source_model": {
+       "state": "event_or_count_conflict",
+       "gsax": null,
+       "model_events": 37,
+       "pbp_events": 37,
+       "pbp_sha256": "31041efa100e3e798ff368b608cb772d7856d75f135e3f9b863613cf16651271",
+       "box_sha256": "f1da9c660a4edb286d28286debc9f406b026aef998c1c5da0bae6d50b2e99095",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020437/",
+       "source_observed_utc": "2026-12-09T10:27:27.318113+00:00"
+      }
+     },
+     {
+      "gameId": 2026020418,
+      "teamAbbrev": "NJD",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-11-28",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Devils"
+      },
+      "opponentCommonName": {
+       "default": "Jets"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 32,
+      "goalsAgainst": 1,
+      "savePctg": 0.96875,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "60:00",
+      "opponentAbbrev": "WPG",
+      "source_model": {
+       "state": "event_or_count_conflict",
+       "gsax": null,
+       "model_events": 43,
+       "pbp_events": 43,
+       "pbp_sha256": "c09be84d23d0f96818e78fe078cb8b9a15514def57397f9aebf198c2ebef1309",
+       "box_sha256": "c0083b03e9455f9b2f730e493769d7a4128814ba4a472e4bceb06ab92ebc4a0a",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020418/",
+       "source_observed_utc": "2026-12-09T10:27:14.764699+00:00"
+      }
+     }
+    ]
+   },
+   "old_goalie_context": {
+    "8474596": [
+     {
+      "ga": 3,
+      "game": 2026020401,
+      "goalie_id": 8474596,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.07417,
+      "matched_attempts": 39,
+      "mp_attempts": 39,
+      "mp_goals": 3,
+      "mp_shots": 29,
+      "name": "J. Allen",
+      "pbp_attempts": 39,
+      "pbp_goals": 3,
+      "pbp_shots": 29,
+      "saves": 26,
+      "shots": 29,
+      "source_error": null,
+      "source_gsax": -0.9258299999999999,
+      "source_xga": 2.07417,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "NJD"
+     }
+    ],
+    "8476945": [
+     {
+      "ga": 1,
+      "game": 2026020418,
+      "goalie_id": 8476945,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.47169,
+      "matched_attempts": 42,
+      "mp_attempts": 43,
+      "mp_goals": 1,
+      "mp_shots": 31,
+      "name": "C. Hellebuyck",
+      "pbp_attempts": 43,
+      "pbp_goals": 1,
+      "pbp_shots": 32,
+      "saves": 31,
+      "shots": 32,
+      "source_error": null,
+      "source_gsax": null,
+      "source_xga": null,
+      "state": "CONFLICT",
+      "team": "NJD"
+     },
+     {
+      "ga": 2,
+      "game": 2026020437,
+      "goalie_id": 8476945,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 3.31874,
+      "matched_attempts": 35,
+      "mp_attempts": 37,
+      "mp_goals": 2,
+      "mp_shots": 22,
+      "name": "C. Hellebuyck",
+      "pbp_attempts": 37,
+      "pbp_goals": 2,
+      "pbp_shots": 23,
+      "saves": 21,
+      "shots": 23,
+      "source_error": null,
+      "source_gsax": null,
+      "source_xga": null,
+      "state": "CONFLICT",
+      "team": "NJD"
+     },
+     {
+      "ga": 1,
+      "game": 2026020449,
+      "goalie_id": 8476945,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.40364,
+      "matched_attempts": 37,
+      "mp_attempts": 38,
+      "mp_goals": 1,
+      "mp_shots": 26,
+      "name": "C. Hellebuyck",
+      "pbp_attempts": 38,
+      "pbp_goals": 1,
+      "pbp_shots": 26,
+      "saves": 25,
+      "shots": 26,
+      "source_error": null,
+      "source_gsax": null,
+      "source_xga": null,
+      "state": "COUNT_MATCH_EVENT_INCOMPLETE",
+      "team": "NJD"
+     }
+    ]
+   },
+   "roster_changes": {
+    "prior_game_id": 2026020467,
+    "entered": [
+     8479362
+    ],
+    "absent": [
+     8477488
+    ],
+    "reason": "not inferred",
+    "box_sha256": "b16a3eb61992e666cb0c2696778ac9d52250096182cf7e93c7b710ebc278245e",
+    "url": "https://api-web.nhle.com/v1/gamecenter/2026020467/boxscore",
+    "observed_utc": "2026-12-09T10:24:13.329000+00:00"
+   },
+   "pp_pk_key_players": [
+    [
+     "T. Meier",
+     {
+      "PP": 131,
+      "PK": 58
+     }
+    ],
+    [
+     "J. Hughes",
+     {
+      "PP": 129,
+      "PK": 63
+     }
+    ],
+    [
+     "L. Hughes",
+     {
+      "PP": 128,
+      "PK": 71
+     }
+    ],
+    [
+     "C. Brown",
+     {
+      "PP": 118,
+      "PK": 112
+     }
+    ],
+    [
+     "N. Hischier",
+     {
+      "PP": 118,
+      "PK": 58
+     }
+    ]
+   ],
+   "opponents_prior_results": [
+    {
+     "id": 2026020345,
+     "venue": "Prudential Center",
+     "home": "NJD",
+     "away": "MTL",
+     "date": "2026-11-18",
+     "start": "2026-11-19T00:30:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      2
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      3,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/MTL/20262027"
+    },
+    {
+     "id": 2026020368,
+     "venue": "Enterprise Center",
+     "home": "STL",
+     "away": "NJD",
+     "date": "2026-11-21",
+     "start": "2026-11-22T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      6,
+      9
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      2,
+      3
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/STL/20262027"
+    },
+    {
+     "id": 2026020378,
+     "venue": "Prudential Center",
+     "home": "NJD",
+     "away": "CBJ",
+     "date": "2026-11-23",
+     "start": "2026-11-24T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      2,
+      3
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      1,
+      6
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/CBJ/20262027"
+    },
+    {
+     "id": 2026020393,
+     "venue": "Nationwide Arena",
+     "home": "CBJ",
+     "away": "NJD",
+     "date": "2026-11-25",
+     "start": "2026-11-26T00:00:00Z",
+     "last_period": "SO",
+     "final": [
+      3,
+      2
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      1,
+      6
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/CBJ/20262027"
+    },
+    {
+     "id": 2026020401,
+     "venue": "Prudential Center",
+     "home": "NJD",
+     "away": "CGY",
+     "date": "2026-11-27",
+     "start": "2026-11-27T18:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      5
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      2,
+      5
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/CGY/20262027"
+    },
+    {
+     "id": 2026020418,
+     "venue": "Prudential Center",
+     "home": "NJD",
+     "away": "WPG",
+     "date": "2026-11-28",
+     "start": "2026-11-29T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      1,
+      2
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      6,
+      3,
+      1
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/WPG/20262027"
+    },
+    {
+     "id": 2026020437,
+     "venue": "Prudential Center",
+     "home": "NJD",
+     "away": "SJS",
+     "date": "2026-12-01",
+     "start": "2026-12-02T00:30:00Z",
+     "last_period": "REG",
+     "final": [
+      2,
+      5
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      3,
+      4
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/SJS/20262027"
+    },
+    {
+     "id": 2026020449,
+     "venue": "Canadian Tire Centre",
+     "home": "OTT",
+     "away": "NJD",
+     "date": "2026-12-03",
+     "start": "2026-12-04T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      5,
+      1
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      6,
+      2,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/OTT/20262027"
+    },
+    {
+     "id": 2026020467,
+     "venue": "PPG Paints Arena",
+     "home": "PIT",
+     "away": "NJD",
+     "date": "2026-12-05",
+     "start": "2026-12-05T20:00:00Z",
+     "last_period": "REG",
+     "final": [
+      7,
+      4
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      2,
+      2,
+      6
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/PIT/20262027"
+    }
+   ],
+   "historical_splits": {
+    "away": {
+     "adjustment_n": 12,
+     "n": 13,
+     "opponent_residual_pp": 1.4500628264584599,
+     "xga": 29.155613,
+     "xgf": 30.7183,
+     "xgf_pct": 51.30498152008204
+    },
+    "home": {
+     "adjustment_n": 14,
+     "n": 16,
+     "opponent_residual_pp": 8.04865637028725,
+     "xga": 27.73104,
+     "xgf": 39.18482,
+     "xgf_pct": 58.558344763109965
+    },
+    "last10": {
+     "adjustment_n": 10,
+     "n": 10,
+     "opponent_residual_pp": 2.4232000600812826,
+     "xga": 21.018073,
+     "xgf": 23.27216,
+     "xgf_pct": 52.54467728810548
+    },
+    "last5": {
+     "adjustment_n": 5,
+     "n": 5,
+     "opponent_residual_pp": -0.5847450724726656,
+     "xga": 9.969173000000001,
+     "xgf": 11.0053,
+     "xgf_pct": 52.46997147437267
+    },
+    "missing_game_ids": [],
+    "season": {
+     "adjustment_n": 26,
+     "n": 29,
+     "opponent_residual_pp": 5.003151657750886,
+     "xga": 56.886653,
+     "xgf": 69.90312,
+     "xgf_pct": 55.133090269039286
+    }
+   },
+   "target_specific_analog_evidence": "not verified"
+  },
+  "TOR": {
+   "last5": [
+    1.74,
+    2.05
+   ],
+   "previous5": [
+    1.7,
+    1.84
+   ],
+   "last10": [
+    1.72,
+    1.95
+   ],
+   "ids": [
+    2026020314,
+    2026020338,
+    2026020347,
+    2026020364,
+    2026020381,
+    2026020400,
+    2026020420,
+    2026020433,
+    2026020448,
+    2026020471
+   ],
+   "raw": [
+    [
+     1.03176,
+     1.0485700000000002
+    ],
+    [
+     2.48409,
+     2.28926
+    ],
+    [
+     1.27479,
+     1.9253499999999997
+    ],
+    [
+     1.4519800000000003,
+     1.9591900000000002
+    ],
+    [
+     2.2553099999999997,
+     1.9689630000000002
+    ],
+    [
+     1.24905,
+     1.11802
+    ],
+    [
+     1.20412,
+     2.7277199999999993
+    ],
+    [
+     2.0919999999999996,
+     2.0769500000000005
+    ],
+    [
+     2.01455,
+     1.6846400000000004
+    ],
+    [
+     2.13316,
+     2.65994
+    ]
+   ],
+   "outcomes_oldest_first": "LLDLWWDWLD",
+   "prior_start": "2026-12-06T00:00:00Z",
+   "prior_venue": "Lenovo Center",
+   "last_game_units": [
+    [
+     "N. Paul/J. Roslovic/A. Matthews",
+     700,
+     0.7879,
+     0.3512
+    ],
+    [
+     "J. Tavares/W. Nylander/D. Joshua",
+     604,
+     0.333,
+     0.1793
+    ]
+   ],
+   "last_game_pp": {
+    "category": "powerPlay",
+    "awayValue": "1/1",
+    "homeValue": "2/3"
+   },
+   "last_game_away": "TOR",
+   "goalies": [
+    [
+     "A. Stolarz",
+     true,
+     "35/39"
+    ],
+    [
+     "S. Bobrovsky",
+     false,
+     "0/0"
+    ]
+   ],
+   "historical_pppk_as_of_packet": {
+    "pk_goals_against": 6,
+    "pk_opportunities": 24,
+    "pk_pct": 75,
+    "pp_goals": 6,
+    "pp_opportunities": 24,
+    "pp_pct": 25
+   },
+   "source_ref": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020471-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "TOR",
+     "CAR"
+    ]
+   },
+   "last_game_defense": [
+    [
+     [
+      "J. McCabe",
+      "D. Raddysh"
+     ],
+     1031,
+     0.5492,
+     1.2041
+    ],
+    [
+     [
+      "O. Ekman-Larsson",
+      "D. Mermis"
+     ],
+     840,
+     0.3456,
+     0.2786
+    ],
+    [
+     [
+      "M. Rielly",
+      "T. Stecher"
+     ],
+     828,
+     0.6968,
+     0.2359
+    ]
+   ],
+   "goalie_history": {
+    "8476932": [
+     {
+      "gameId": 2026020433,
+      "teamAbbrev": "TOR",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-11-30",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Maple Leafs"
+      },
+      "opponentCommonName": {
+       "default": "Flyers"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 21,
+      "goalsAgainst": 2,
+      "savePctg": 0.904762,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "60:00",
+      "opponentAbbrev": "PHI",
+      "source_model": {
+       "state": "verified",
+       "gsax": 0.45282,
+       "model_events": 31,
+       "pbp_events": 31,
+       "pbp_sha256": "537d08ed59856473eb44b01cddb9e14b00cf922e0df813d384502c2d98c6a8ec",
+       "box_sha256": "5419ed6daef1cee73a1ea74e30d578b935f9beb9c0756fd0336f0e972d1436d7",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020433/",
+       "source_observed_utc": "2026-12-09T10:27:27.304852+00:00"
+      }
+     },
+     {
+      "gameId": 2026020400,
+      "teamAbbrev": "TOR",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-11-27",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Maple Leafs"
+      },
+      "opponentCommonName": {
+       "default": "Bruins"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 29,
+      "goalsAgainst": 1,
+      "savePctg": 0.965517,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "60:00",
+      "opponentAbbrev": "BOS",
+      "source_model": {
+       "state": "verified",
+       "gsax": 1.51599,
+       "model_events": 44,
+       "pbp_events": 44,
+       "pbp_sha256": "1482f8f52396eb2a6031b25906de42828aa28e4c177d2c9174d05917b4954adb",
+       "box_sha256": "f884d60e66f65449999da4041d9e03584a65de96a9806093c9655396239fb644",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020400/",
+       "source_observed_utc": "2026-12-09T10:27:03.094143+00:00"
+      }
+     },
+     {
+      "gameId": 2026020381,
+      "teamAbbrev": "TOR",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-11-23",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Maple Leafs"
+      },
+      "opponentCommonName": {
+       "default": "Islanders"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 22,
+      "goalsAgainst": 2,
+      "savePctg": 0.909091,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "59:10",
+      "opponentAbbrev": "NYI",
+      "source_model": {
+       "state": "event_or_count_conflict",
+       "gsax": null,
+       "model_events": 30,
+       "pbp_events": 29,
+       "pbp_sha256": "aa814541c060729ff485a2e6738dc5916145a7d159901e2f8465602f72804c66",
+       "box_sha256": "95ce4b44e638828b904548a5defb3c9514ef7b267434aa1b6484eb3a2e23b7a0",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020381/",
+       "source_observed_utc": "2026-12-09T10:26:51.728594+00:00"
+      }
+     }
+    ]
+   },
+   "old_goalie_context": {
+    "8475683": [
+     {
+      "ga": 6,
+      "game": 2026020338,
+      "goalie_id": 8475683,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 3.10702,
+      "matched_attempts": 39,
+      "mp_attempts": 40,
+      "mp_goals": 6,
+      "mp_shots": 25,
+      "name": "S. Bobrovsky",
+      "pbp_attempts": 39,
+      "pbp_goals": 6,
+      "pbp_shots": 25,
+      "saves": 19,
+      "shots": 25,
+      "source_error": null,
+      "source_gsax": null,
+      "source_xga": null,
+      "state": "COUNT_MATCH_EVENT_INCOMPLETE",
+      "team": "TOR"
+     },
+     {
+      "ga": 3,
+      "game": 2026020420,
+      "goalie_id": 8475683,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 4.64588,
+      "matched_attempts": 56,
+      "mp_attempts": 58,
+      "mp_goals": 3,
+      "mp_shots": 41,
+      "name": "S. Bobrovsky",
+      "pbp_attempts": 56,
+      "pbp_goals": 3,
+      "pbp_shots": 41,
+      "saves": 38,
+      "shots": 41,
+      "source_error": null,
+      "source_gsax": null,
+      "source_xga": null,
+      "state": "COUNT_MATCH_EVENT_INCOMPLETE",
+      "team": "TOR"
+     },
+     {
+      "ga": 2,
+      "game": 2026020448,
+      "goalie_id": 8475683,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.33838,
+      "matched_attempts": 39,
+      "mp_attempts": 39,
+      "mp_goals": 2,
+      "mp_shots": 24,
+      "name": "S. Bobrovsky",
+      "pbp_attempts": 39,
+      "pbp_goals": 2,
+      "pbp_shots": 24,
+      "saves": 22,
+      "shots": 24,
+      "source_error": null,
+      "source_gsax": 0.3383799999999999,
+      "source_xga": 2.33838,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "TOR"
+     }
+    ],
+    "8476932": [
+     {
+      "ga": 2,
+      "game": 2026020381,
+      "goalie_id": 8476932,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 1.8364800000000001,
+      "matched_attempts": 28,
+      "mp_attempts": 30,
+      "mp_goals": 2,
+      "mp_shots": 22,
+      "name": "A. Stolarz",
+      "pbp_attempts": 29,
+      "pbp_goals": 2,
+      "pbp_shots": 22,
+      "saves": 20,
+      "shots": 22,
+      "source_error": null,
+      "source_gsax": null,
+      "source_xga": null,
+      "state": "COUNT_MATCH_EVENT_INCOMPLETE",
+      "team": "TOR"
+     },
+     {
+      "ga": 1,
+      "game": 2026020400,
+      "goalie_id": 8476932,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.51599,
+      "matched_attempts": 44,
+      "mp_attempts": 44,
+      "mp_goals": 1,
+      "mp_shots": 29,
+      "name": "A. Stolarz",
+      "pbp_attempts": 44,
+      "pbp_goals": 1,
+      "pbp_shots": 29,
+      "saves": 28,
+      "shots": 29,
+      "source_error": null,
+      "source_gsax": 1.51599,
+      "source_xga": 2.51599,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "TOR"
+     },
+     {
+      "ga": 2,
+      "game": 2026020433,
+      "goalie_id": 8476932,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.45282,
+      "matched_attempts": 31,
+      "mp_attempts": 31,
+      "mp_goals": 2,
+      "mp_shots": 21,
+      "name": "A. Stolarz",
+      "pbp_attempts": 31,
+      "pbp_goals": 2,
+      "pbp_shots": 21,
+      "saves": 19,
+      "shots": 21,
+      "source_error": null,
+      "source_gsax": 0.45282,
+      "source_xga": 2.45282,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "TOR"
+     }
+    ]
+   },
+   "roster_changes": {
+    "prior_game_id": 2026020448,
+    "entered": [
+     8479772
+    ],
+    "absent": [
+     8486067
+    ],
+    "reason": "not inferred",
+    "box_sha256": "e1924e7b71ea2b2a5cdb40f8778492abe87d16c1cde921499c527070101f49ba",
+    "url": "https://api-web.nhle.com/v1/gamecenter/2026020448/boxscore",
+    "observed_utc": "2026-12-09T10:27:33.247957+00:00"
+   },
+   "pp_pk_key_players": [
+    [
+     "D. Raddysh",
+     {
+      "PP": 61
+     }
+    ],
+    [
+     "W. Nylander",
+     {
+      "PP": 55
+     }
+    ],
+    [
+     "A. Matthews",
+     {
+      "PP": 55,
+      "PK": 2
+     }
+    ],
+    [
+     "J. Roslovic",
+     {
+      "PP": 54,
+      "PK": 2
+     }
+    ],
+    [
+     "N. Paul",
+     {
+      "PP": 53,
+      "PK": 51
+     }
+    ]
+   ],
+   "opponents_prior_results": [
+    {
+     "id": 2026020314,
+     "venue": "Scotiabank Arena",
+     "home": "TOR",
+     "away": "EDM",
+     "date": "2026-11-14",
+     "start": "2026-11-15T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      1,
+      0
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      3,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/EDM/20262027"
+    },
+    {
+     "id": 2026020338,
+     "venue": "United Center",
+     "home": "CHI",
+     "away": "TOR",
+     "date": "2026-11-17",
+     "start": "2026-11-18T00:30:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      6
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      1,
+      3,
+      6
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/CHI/20262027"
+    },
+    {
+     "id": 2026020347,
+     "venue": "Scotiabank Arena",
+     "home": "TOR",
+     "away": "LAK",
+     "date": "2026-11-19",
+     "start": "2026-11-20T00:00:00Z",
+     "last_period": "SO",
+     "final": [
+      4,
+      3
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      1,
+      6
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/LAK/20262027"
+    },
+    {
+     "id": 2026020364,
+     "venue": "Scotiabank Arena",
+     "home": "TOR",
+     "away": "CBJ",
+     "date": "2026-11-21",
+     "start": "2026-11-22T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      4,
+      3
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      2,
+      1,
+      7
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/CBJ/20262027"
+    },
+    {
+     "id": 2026020381,
+     "venue": "UBS Arena",
+     "home": "NYI",
+     "away": "TOR",
+     "date": "2026-11-23",
+     "start": "2026-11-24T00:30:00Z",
+     "last_period": "REG",
+     "final": [
+      4,
+      2
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      4,
+      4,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/NYI/20262027"
+    },
+    {
+     "id": 2026020400,
+     "venue": "TD Garden",
+     "home": "BOS",
+     "away": "TOR",
+     "date": "2026-11-27",
+     "start": "2026-11-27T18:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      1
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      4,
+      2,
+      4
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/BOS/20262027"
+    },
+    {
+     "id": 2026020420,
+     "venue": "PPG Paints Arena",
+     "home": "PIT",
+     "away": "TOR",
+     "date": "2026-11-28",
+     "start": "2026-11-29T00:00:00Z",
+     "last_period": "OT",
+     "final": [
+      2,
+      3
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      2,
+      1,
+      7
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/PIT/20262027"
+    },
+    {
+     "id": 2026020433,
+     "venue": "Scotiabank Arena",
+     "home": "TOR",
+     "away": "PHI",
+     "date": "2026-11-30",
+     "start": "2026-12-01T00:30:00Z",
+     "last_period": "REG",
+     "final": [
+      2,
+      3
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      2,
+      3
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/PHI/20262027"
+    },
+    {
+     "id": 2026020448,
+     "venue": "Scotiabank Arena",
+     "home": "TOR",
+     "away": "FLA",
+     "date": "2026-12-03",
+     "start": "2026-12-04T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      2,
+      1
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      7,
+      1,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/FLA/20262027"
+    }
+   ],
+   "historical_splits": {
+    "away": {
+     "adjustment_n": 10,
+     "n": 12,
+     "opponent_residual_pp": -4.756715417927455,
+     "xga": 23.854753,
+     "xgf": 19.54191,
+     "xgf_pct": 45.03090479560606
+    },
+    "home": {
+     "adjustment_n": 14,
+     "n": 18,
+     "opponent_residual_pp": -1.1180984463066141,
+     "xga": 37.490080000000006,
+     "xgf": 33.848639999999996,
+     "xgf_pct": 47.44778151332123
+    },
+    "last10": {
+     "adjustment_n": 10,
+     "n": 10,
+     "opponent_residual_pp": -3.594605243577077,
+     "xga": 18.965713,
+     "xgf": 16.90639,
+     "xgf_pct": 47.1296316248869
+    },
+    "last5": {
+     "adjustment_n": 5,
+     "n": 5,
+     "opponent_residual_pp": -1.4353803479037424,
+     "xga": 9.576293,
+     "xgf": 8.81503,
+     "xgf_pct": 47.930374557610676
+    },
+    "missing_game_ids": [],
+    "season": {
+     "adjustment_n": 24,
+     "n": 30,
+     "opponent_residual_pp": -2.634188851148631,
+     "xga": 61.344833,
+     "xgf": 53.39055,
+     "xgf_pct": 46.533639932155886
+    }
+   },
+   "target_specific_analog_evidence": "not verified"
+  },
+  "DAL": {
+   "last5": [
+    2.27,
+    1.73
+   ],
+   "previous5": [
+    1.5,
+    1.96
+   ],
+   "last10": [
+    1.89,
+    1.85
+   ],
+   "ids": [
+    2026020327,
+    2026020342,
+    2026020358,
+    2026020376,
+    2026020395,
+    2026020403,
+    2026020424,
+    2026020442,
+    2026020457,
+    2026020475
+   ],
+   "raw": [
+    [
+     1.7936300000000003,
+     1.0223
+    ],
+    [
+     1.3445799999999999,
+     1.9475600000000002
+    ],
+    [
+     1.2243400000000002,
+     2.29739
+    ],
+    [
+     1.6909400000000003,
+     2.55218
+    ],
+    [
+     1.4652300000000003,
+     1.98287
+    ],
+    [
+     1.6624299999999999,
+     1.76189
+    ],
+    [
+     2.40622,
+     3.32052
+    ],
+    [
+     2.3503899999999995,
+     1.2515100000000001
+    ],
+    [
+     2.4924799999999996,
+     1.5717600000000003
+    ],
+    [
+     2.43948,
+     0.76158
+    ]
+   ],
+   "outcomes_oldest_first": "DDDWLLWWLW",
+   "prior_start": "2026-12-06T03:00:00Z",
+   "prior_venue": "Rogers Arena",
+   "last_game_units": [
+    [
+     "M. Rantanen/W. Johnston/J. Hryckowian",
+     653,
+     0.5294,
+     0.1968
+    ],
+    [
+     "J. Benn/T. Seguin/S. Steel",
+     623,
+     0.5994,
+     0.139
+    ]
+   ],
+   "last_game_pp": {
+    "category": "powerPlay",
+    "awayValue": "1/3",
+    "homeValue": "2/3"
+   },
+   "last_game_away": "DAL",
+   "goalies": [
+    [
+     "C. DeSmith",
+     false,
+     "0/0"
+    ],
+    [
+     "J. Oettinger",
+     true,
+     "10/12"
+    ]
+   ],
+   "historical_pppk_as_of_packet": {
+    "pk_goals_against": 3,
+    "pk_opportunities": 31,
+    "pk_pct": 90.32258064516128,
+    "pp_goals": 5,
+    "pp_opportunities": 29,
+    "pp_pct": 17.24137931034483
+   },
+   "source_ref": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "DAL",
+     "VAN"
+    ]
+   },
+   "last_game_defense": [
+    [
+     [
+      "N. Lundkvist",
+      "T. Harley"
+     ],
+     870,
+     0.6267,
+     0.4878
+    ],
+    [
+     [
+      "E. Lindell",
+      "M. Heiskanen"
+     ],
+     808,
+     0.5571,
+     0.0726
+    ],
+    [
+     [
+      "T. Myers",
+      "K. Burroughs"
+     ],
+     806,
+     0.1736,
+     0.1513
+    ]
+   ],
+   "goalie_history": {
+    "8479979": [
+     {
+      "gameId": 2026020442,
+      "teamAbbrev": "DAL",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-12-01",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Stars"
+      },
+      "opponentCommonName": {
+       "default": "Kraken"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 16,
+      "goalsAgainst": 2,
+      "savePctg": 0.875,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "60:00",
+      "opponentAbbrev": "SEA",
+      "source_model": {
+       "state": "verified",
+       "gsax": -0.03667,
+       "model_events": 30,
+       "pbp_events": 30,
+       "pbp_sha256": "a939e8fbd9609c48125e22b1255b6b11e3c69c3e1b7743c52a0a18a0e36e926b",
+       "box_sha256": "a68205529acd3834ab5722029df07be906975168e81d4fb5d2f6cff8df40e875",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020442/",
+       "source_observed_utc": "2026-12-09T10:27:33.431966+00:00"
+      }
+     },
+     {
+      "gameId": 2026020424,
+      "teamAbbrev": "DAL",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-11-28",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Stars"
+      },
+      "opponentCommonName": {
+       "default": "Mammoth"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 39,
+      "goalsAgainst": 4,
+      "savePctg": 0.897436,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "59:58",
+      "opponentAbbrev": "UTA",
+      "source_model": {
+       "state": "verified",
+       "gsax": -0.37139,
+       "model_events": 48,
+       "pbp_events": 48,
+       "pbp_sha256": "569fad2bba400d254d8dea8860347736b539375ef945b1dd61da7f36adb4477b",
+       "box_sha256": "2e51d269d319e72352f70e856d0da257e52546f5c970e83f332ed2b8a009b4a7",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020424/",
+       "source_observed_utc": "2026-12-09T10:27:14.768903+00:00"
+      }
+     },
+     {
+      "gameId": 2026020395,
+      "teamAbbrev": "DAL",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-11-25",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Stars"
+      },
+      "opponentCommonName": {
+       "default": "Predators"
+      },
+      "gamesStarted": 1,
+      "decision": "L",
+      "shotsAgainst": 25,
+      "goalsAgainst": 1,
+      "savePctg": 0.96,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "58:41",
+      "opponentAbbrev": "NSH",
+      "source_model": {
+       "state": "verified",
+       "gsax": 1.49148,
+       "model_events": 40,
+       "pbp_events": 40,
+       "pbp_sha256": "4d2f9ef8384b61803c395f167a5ed778d55009f0716b8c73b7e30280c5f8e57a",
+       "box_sha256": "f5f514228960989a284fba09ea49516771edbac671113a7986847aace4832a85",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020395/",
+       "source_observed_utc": "2026-12-09T10:26:57.497279+00:00"
+      }
+     }
+    ]
+   },
+   "old_goalie_context": {
+    "8479193": [
+     {
+      "ga": 1,
+      "game": 2026020327,
+      "goalie_id": 8479193,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 1.86741,
+      "matched_attempts": 35,
+      "mp_attempts": 35,
+      "mp_goals": 1,
+      "mp_shots": 26,
+      "name": "C. DeSmith",
+      "pbp_attempts": 35,
+      "pbp_goals": 1,
+      "pbp_shots": 26,
+      "saves": 25,
+      "shots": 26,
+      "source_error": null,
+      "source_gsax": 0.86741,
+      "source_xga": 1.86741,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "DAL"
+     },
+     {
+      "ga": 4,
+      "game": 2026020403,
+      "goalie_id": 8479193,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.58971,
+      "matched_attempts": 36,
+      "mp_attempts": 36,
+      "mp_goals": 4,
+      "mp_shots": 19,
+      "name": "C. DeSmith",
+      "pbp_attempts": 36,
+      "pbp_goals": 4,
+      "pbp_shots": 19,
+      "saves": 15,
+      "shots": 19,
+      "source_error": null,
+      "source_gsax": -1.4102899999999998,
+      "source_xga": 2.58971,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "DAL"
+     },
+     {
+      "ga": 4,
+      "game": 2026020457,
+      "goalie_id": 8479193,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 0.8073,
+      "matched_attempts": 12,
+      "mp_attempts": 12,
+      "mp_goals": 4,
+      "mp_shots": 10,
+      "name": "C. DeSmith",
+      "pbp_attempts": 12,
+      "pbp_goals": 4,
+      "pbp_shots": 10,
+      "saves": 6,
+      "shots": 10,
+      "source_error": null,
+      "source_gsax": -3.1927,
+      "source_xga": 0.8073,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "DAL"
+     }
+    ],
+    "8479979": [
+     {
+      "ga": 1,
+      "game": 2026020395,
+      "goalie_id": 8479979,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.49148,
+      "matched_attempts": 40,
+      "mp_attempts": 40,
+      "mp_goals": 1,
+      "mp_shots": 25,
+      "name": "J. Oettinger",
+      "pbp_attempts": 40,
+      "pbp_goals": 1,
+      "pbp_shots": 25,
+      "saves": 24,
+      "shots": 25,
+      "source_error": null,
+      "source_gsax": 1.4914800000000001,
+      "source_xga": 2.49148,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "DAL"
+     },
+     {
+      "ga": 4,
+      "game": 2026020424,
+      "goalie_id": 8479979,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 3.62861,
+      "matched_attempts": 48,
+      "mp_attempts": 48,
+      "mp_goals": 4,
+      "mp_shots": 39,
+      "name": "J. Oettinger",
+      "pbp_attempts": 48,
+      "pbp_goals": 4,
+      "pbp_shots": 39,
+      "saves": 35,
+      "shots": 39,
+      "source_error": null,
+      "source_gsax": -0.3713899999999999,
+      "source_xga": 3.62861,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "DAL"
+     },
+     {
+      "ga": 2,
+      "game": 2026020442,
+      "goalie_id": 8479979,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 1.96333,
+      "matched_attempts": 30,
+      "mp_attempts": 30,
+      "mp_goals": 2,
+      "mp_shots": 16,
+      "name": "J. Oettinger",
+      "pbp_attempts": 30,
+      "pbp_goals": 2,
+      "pbp_shots": 16,
+      "saves": 14,
+      "shots": 16,
+      "source_error": null,
+      "source_gsax": -0.03666999999999998,
+      "source_xga": 1.96333,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "DAL"
+     }
+    ]
+   },
+   "roster_changes": {
+    "prior_game_id": 2026020457,
+    "entered": [
+     8476278
+    ],
+    "absent": [
+     8474102
+    ],
+    "reason": "not inferred",
+    "box_sha256": "0846384be3fbda1ab38c80d82089b1b839852930415f82b33573837249e30dc4",
+    "url": "https://api-web.nhle.com/v1/gamecenter/2026020457/boxscore",
+    "observed_utc": "2026-12-09T10:27:45.473402+00:00"
+   },
+   "pp_pk_key_players": [
+    [
+     "M. Rantanen",
+     {
+      "PP": 280
+     }
+    ],
+    [
+     "J. Robertson",
+     {
+      "PP": 265
+     }
+    ],
+    [
+     "W. Johnston",
+     {
+      "PP": 219
+     }
+    ],
+    [
+     "R. Hintz",
+     {
+      "PP": 203
+     }
+    ],
+    [
+     "M. Heiskanen",
+     {
+      "PK": 200,
+      "PP": 197
+     }
+    ]
+   ],
+   "opponents_prior_results": [
+    {
+     "id": 2026020327,
+     "venue": "American Airlines Center",
+     "home": "DAL",
+     "away": "FLA",
+     "date": "2026-11-15",
+     "start": "2026-11-16T01:00:00Z",
+     "last_period": "OT",
+     "final": [
+      1,
+      2
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      7,
+      0,
+      3
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/FLA/20262027"
+    },
+    {
+     "id": 2026020342,
+     "venue": "T-Mobile Arena",
+     "home": "VGK",
+     "away": "DAL",
+     "date": "2026-11-17",
+     "start": "2026-11-18T03:00:00Z",
+     "last_period": "OT",
+     "final": [
+      4,
+      3
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      3,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/VGK/20262027"
+    },
+    {
+     "id": 2026020358,
+     "venue": "T-Mobile Arena",
+     "home": "VGK",
+     "away": "DAL",
+     "date": "2026-11-19",
+     "start": "2026-11-20T03:00:00Z",
+     "last_period": "SO",
+     "final": [
+      4,
+      3
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      3,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/VGK/20262027"
+    },
+    {
+     "id": 2026020376,
+     "venue": "American Airlines Center",
+     "home": "DAL",
+     "away": "PIT",
+     "date": "2026-11-22",
+     "start": "2026-11-23T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      0,
+      1
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      1,
+      2,
+      7
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/PIT/20262027"
+    },
+    {
+     "id": 2026020395,
+     "venue": "American Airlines Center",
+     "home": "DAL",
+     "away": "NSH",
+     "date": "2026-11-25",
+     "start": "2026-11-26T01:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      1
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      3,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/NSH/20262027"
+    },
+    {
+     "id": 2026020403,
+     "venue": "Enterprise Center",
+     "home": "STL",
+     "away": "DAL",
+     "date": "2026-11-27",
+     "start": "2026-11-27T19:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      5
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      4,
+      4,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/STL/20262027"
+    },
+    {
+     "id": 2026020424,
+     "venue": "American Airlines Center",
+     "home": "DAL",
+     "away": "UTA",
+     "date": "2026-11-28",
+     "start": "2026-11-29T01:00:00Z",
+     "last_period": "REG",
+     "final": [
+      4,
+      7
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      3,
+      4
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/UTA/20262027"
+    },
+    {
+     "id": 2026020442,
+     "venue": "Climate Pledge Arena",
+     "home": "SEA",
+     "away": "DAL",
+     "date": "2026-12-01",
+     "start": "2026-12-02T02:40:00Z",
+     "last_period": "REG",
+     "final": [
+      4,
+      2
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      2,
+      5
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/SEA/20262027"
+    },
+    {
+     "id": 2026020457,
+     "venue": "Climate Pledge Arena",
+     "home": "SEA",
+     "away": "DAL",
+     "date": "2026-12-03",
+     "start": "2026-12-04T03:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      4
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      1,
+      6
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/SEA/20262027"
+    }
+   ],
+   "historical_splits": {
+    "away": {
+     "adjustment_n": 10,
+     "n": 12,
+     "opponent_residual_pp": -3.951861319521366,
+     "xga": 23.12621,
+     "xgf": 20.400399999999998,
+     "xgf_pct": 46.86880048779356
+    },
+    "home": {
+     "adjustment_n": 14,
+     "n": 16,
+     "opponent_residual_pp": 2.8503327682628083,
+     "xga": 29.523970000000002,
+     "xgf": 33.165,
+     "xgf_pct": 52.904043566196734
+    },
+    "last10": {
+     "adjustment_n": 10,
+     "n": 10,
+     "opponent_residual_pp": 1.478164532622659,
+     "xga": 18.80855,
+     "xgf": 18.95017,
+     "xgf_pct": 50.18753284009628
+    },
+    "last5": {
+     "adjustment_n": 5,
+     "n": 5,
+     "opponent_residual_pp": 0.880575382307103,
+     "xga": 9.88855,
+     "xgf": 10.37675,
+     "xgf_pct": 51.20452201546485
+    },
+    "missing_game_ids": [],
+    "season": {
+     "adjustment_n": 24,
+     "n": 28,
+     "opponent_residual_pp": 0.0160852316860689,
+     "xga": 52.650180000000006,
+     "xgf": 53.5654,
+     "xgf_pct": 50.43083133378361
+    }
+   },
+   "target_specific_analog_evidence": "not verified"
+  },
+  "SJS": {
+   "last5": [
+    2.31,
+    2.02
+   ],
+   "previous5": [
+    2.05,
+    1.57
+   ],
+   "last10": [
+    2.18,
+    1.8
+   ],
+   "ids": [
+    2026020372,
+    2026020384,
+    2026020398,
+    2026020410,
+    2026020425,
+    2026020437,
+    2026020451,
+    2026020460,
+    2026020476,
+    2026020495
+   ],
+   "raw": [
+    [
+     2.079,
+     2.251
+    ],
+    [
+     1.3122,
+     0.8418
+    ],
+    [
+     2.1007,
+     2.0022
+    ],
+    [
+     2.662,
+     0.7518
+    ],
+    [
+     2.1001,
+     1.9879
+    ],
+    [
+     2.0096,
+     2.0264
+    ],
+    [
+     1.9016,
+     2.7052
+    ],
+    [
+     2.7404,
+     1.245
+    ],
+    [
+     2.6297,
+     2.81924
+    ],
+    [
+     2.25853,
+     1.32756
+    ]
+   ],
+   "outcomes_oldest_first": "WLLWLLLWDD",
+   "prior_start": "2026-12-09T03:00:00Z",
+   "prior_venue": "SAP Center at San Jose",
+   "last_game_units": [
+    [
+     "K. Sherwood/C. Lund/M. Misa",
+     674,
+     0.3835,
+     0.1237
+    ],
+    [
+     "W. Smith/M. Celebrini/I. Stenberg",
+     623,
+     0.9191,
+     0.1325
+    ]
+   ],
+   "last_game_pp": {
+    "category": "powerPlay",
+    "awayValue": "1/3",
+    "homeValue": "1/4"
+   },
+   "last_game_away": "SEA",
+   "goalies": [
+    [
+     "Y. Askarov",
+     true,
+     "2/5"
+    ],
+    [
+     "A. Nedeljkovic",
+     false,
+     "14/15"
+    ]
+   ],
+   "source_ref": {
+    "path": "data/shadow/daily-archive/2026-12-09/games/2026020495-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-09",
+    "teams": [
+     "SEA",
+     "SJS"
+    ]
+   },
+   "last_game_defense": [
+    [
+     [
+      "J. Trouba",
+      "S. Dickinson"
+     ],
+     843,
+     0.4707,
+     0.1761
+    ],
+    [
+     [
+      "D. Nurse",
+      "M. Kesselring"
+     ],
+     843,
+     0.4523,
+     0.0755
+    ],
+    [
+     [
+      "D. Orlov",
+      "L. Cagnoni"
+     ],
+     707,
+     0.191,
+     0.129
+    ]
+   ],
+   "goalie_history": {
+    "8482137": [
+     {
+      "gameId": 2026020476,
+      "teamAbbrev": "SJS",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-12-06",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Sharks"
+      },
+      "opponentCommonName": {
+       "default": "Penguins"
+      },
+      "gamesStarted": 1,
+      "decision": "O",
+      "shotsAgainst": 33,
+      "goalsAgainst": 3,
+      "savePctg": 0.909091,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "63:05",
+      "opponentAbbrev": "PIT",
+      "source_model": {
+       "state": "verified",
+       "gsax": 0.33336,
+       "model_events": 47,
+       "pbp_events": 47,
+       "pbp_sha256": "2d266f511e06c0951a5972863a7b5f002522603ae89ad89afd5b1817ece302b9",
+       "box_sha256": "9f716f0db0e97994d9ce99be15c9ebc6febf076f60776281b586d6f1b8ce22bf",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020476/",
+       "source_observed_utc": "2026-12-09T10:24:23.732289+00:00"
+      }
+     },
+     {
+      "gameId": 2026020460,
+      "teamAbbrev": "SJS",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-12-04",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Sharks"
+      },
+      "opponentCommonName": {
+       "default": "Islanders"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 29,
+      "goalsAgainst": 2,
+      "savePctg": 0.931034,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "60:00",
+      "opponentAbbrev": "NYI",
+      "source_model": {
+       "state": "verified",
+       "gsax": 0.35434,
+       "model_events": 41,
+       "pbp_events": 41,
+       "pbp_sha256": "d80c36d50444f739ef0398adda8f3a7cfaa48e69420b78b40efd2c415eafef76",
+       "box_sha256": "1e1e5eef1226e48f6c1a55c2ec7ed794795c3659659eb6208f71d0c901d66ad9",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020460/",
+       "source_observed_utc": "2026-12-09T10:27:45.482807+00:00"
+      }
+     },
+     {
+      "gameId": 2026020437,
+      "teamAbbrev": "SJS",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-12-01",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Sharks"
+      },
+      "opponentCommonName": {
+       "default": "Devils"
+      },
+      "gamesStarted": 1,
+      "decision": "L",
+      "shotsAgainst": 32,
+      "goalsAgainst": 4,
+      "savePctg": 0.875,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "57:35",
+      "opponentAbbrev": "NJD",
+      "source_model": {
+       "state": "event_or_count_conflict",
+       "gsax": null,
+       "model_events": 45,
+       "pbp_events": 45,
+       "pbp_sha256": "31041efa100e3e798ff368b608cb772d7856d75f135e3f9b863613cf16651271",
+       "box_sha256": "f1da9c660a4edb286d28286debc9f406b026aef998c1c5da0bae6d50b2e99095",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020437/",
+       "source_observed_utc": "2026-12-09T10:27:27.318113+00:00"
+      }
+     }
+    ]
+   },
+   "roster_changes": {
+    "prior_game_id": 2026020476,
+    "entered": [
+     8482859
+    ],
+    "absent": [
+     8480848
+    ],
+    "reason": "not inferred",
+    "box_sha256": "9f716f0db0e97994d9ce99be15c9ebc6febf076f60776281b586d6f1b8ce22bf",
+    "url": "https://api-web.nhle.com/v1/gamecenter/2026020476/boxscore",
+    "observed_utc": "2026-12-09T10:24:23.732289+00:00"
+   },
+   "pp_pk_key_players": [
+    [
+     "M. Celebrini",
+     {
+      "PP": 334,
+      "PK": 13
+     }
+    ],
+    [
+     "A. Wennberg",
+     {
+      "PP": 288,
+      "PK": 193
+     }
+    ],
+    [
+     "L. Cagnoni",
+     {
+      "PP": 256
+     }
+    ],
+    [
+     "T. Toffoli",
+     {
+      "PP": 226
+     }
+    ],
+    [
+     "I. Stenberg",
+     {
+      "PP": 218,
+      "PK": 7
+     }
+    ]
+   ],
+   "opponents_prior_results": [
+    {
+     "id": 2026020372,
+     "venue": "SAP Center at San Jose",
+     "home": "SJS",
+     "away": "SEA",
+     "date": "2026-11-21",
+     "start": "2026-11-22T03:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      4
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      2,
+      5
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/SEA/20262027"
+    },
+    {
+     "id": 2026020384,
+     "venue": "SAP Center at San Jose",
+     "home": "SJS",
+     "away": "MIN",
+     "date": "2026-11-23",
+     "start": "2026-11-24T03:00:00Z",
+     "last_period": "REG",
+     "final": [
+      5,
+      2
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      7,
+      3,
+      0
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/MIN/20262027"
+    },
+    {
+     "id": 2026020398,
+     "venue": "Honda Center",
+     "home": "ANA",
+     "away": "SJS",
+     "date": "2026-11-25",
+     "start": "2026-11-26T03:00:00Z",
+     "last_period": "REG",
+     "final": [
+      0,
+      7
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      4,
+      0,
+      6
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/ANA/20262027"
+    },
+    {
+     "id": 2026020410,
+     "venue": "SAP Center at San Jose",
+     "home": "SJS",
+     "away": "VGK",
+     "date": "2026-11-27",
+     "start": "2026-11-27T21:00:00Z",
+     "last_period": "REG",
+     "final": [
+      1,
+      4
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      4,
+      1
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/VGK/20262027"
+    },
+    {
+     "id": 2026020425,
+     "venue": "Ball Arena",
+     "home": "COL",
+     "away": "SJS",
+     "date": "2026-11-28",
+     "start": "2026-11-29T02:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      6
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      3,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/COL/20262027"
+    },
+    {
+     "id": 2026020437,
+     "venue": "Prudential Center",
+     "home": "NJD",
+     "away": "SJS",
+     "date": "2026-12-01",
+     "start": "2026-12-02T00:30:00Z",
+     "last_period": "REG",
+     "final": [
+      2,
+      5
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      6,
+      1,
+      3
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027"
+    },
+    {
+     "id": 2026020451,
+     "venue": "Madison Square Garden",
+     "home": "NYR",
+     "away": "SJS",
+     "date": "2026-12-03",
+     "start": "2026-12-04T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      10
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      0,
+      5
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+    },
+    {
+     "id": 2026020460,
+     "venue": "UBS Arena",
+     "home": "NYI",
+     "away": "SJS",
+     "date": "2026-12-04",
+     "start": "2026-12-05T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      2
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      2,
+      3
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/NYI/20262027"
+    },
+    {
+     "id": 2026020476,
+     "venue": "PPG Paints Arena",
+     "home": "PIT",
+     "away": "SJS",
+     "date": "2026-12-06",
+     "start": "2026-12-06T20:00:00Z",
+     "last_period": "OT",
+     "final": [
+      2,
+      3
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      2,
+      1,
+      7
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/PIT/20262027"
+    }
+   ],
+   "target_specific_analog_evidence": "not verified"
+  },
+  "LAK": {
+   "last5": [
+    1.88,
+    1.67
+   ],
+   "previous5": [
+    1.68,
+    1.81
+   ],
+   "last10": [
+    1.78,
+    1.74
+   ],
+   "ids": [
+    2026020325,
+    2026020333,
+    2026020347,
+    2026020366,
+    2026020379,
+    2026020409,
+    2026020426,
+    2026020444,
+    2026020459,
+    2026020474
+   ],
+   "raw": [
+    [
+     2.46427,
+     1.9758899999999997
+    ],
+    [
+     1.75099,
+     1.51119
+    ],
+    [
+     1.9253499999999997,
+     1.27479
+    ],
+    [
+     0.8906599999999999,
+     1.9819199999999997
+    ],
+    [
+     1.37365,
+     2.3065399999999987
+    ],
+    [
+     1.53648,
+     1.2297299999999995
+    ],
+    [
+     2.0283600000000006,
+     1.9402499999999996
+    ],
+    [
+     2.19183,
+     1.0915100000000002
+    ],
+    [
+     1.2946100000000003,
+     2.3004700000000002
+    ],
+    [
+     2.33212,
+     1.77432
+    ]
+   ],
+   "outcomes_oldest_first": "LWDLWWWDLW",
+   "prior_start": "2026-12-06T03:00:00Z",
+   "prior_venue": "Crypto.com Arena",
+   "last_game_units": [
+    [
+     "M. Zuccarello/K. Fiala/Q. Byfield",
+     676,
+     0.2855,
+     0.5628
+    ],
+    [
+     "A. Kempe/A. Panarin/A. Laferriere",
+     620,
+     0.3517,
+     0.2271
+    ]
+   ],
+   "last_game_pp": {
+    "category": "powerPlay",
+    "awayValue": "0/3",
+    "homeValue": "1/5"
+   },
+   "last_game_away": "UTA",
+   "goalies": [
+    [
+     "A. Forsberg",
+     true,
+     "23/24"
+    ],
+    [
+     "D. Kuemper",
+     false,
+     "0/0"
+    ]
+   ],
+   "historical_pppk_as_of_packet": {
+    "pk_goals_against": 6,
+    "pk_opportunities": 30,
+    "pk_pct": 80,
+    "pp_goals": 6,
+    "pp_opportunities": 25,
+    "pp_pct": 24
+   },
+   "source_ref": {
+    "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+    "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+    "date_kst": "2026-12-06",
+    "teams": [
+     "UTA",
+     "LAK"
+    ]
+   },
+   "last_game_defense": [
+    [
+     [
+      "D. Doughty",
+      "M. Anderson"
+     ],
+     952,
+     0.2596,
+     0.7825
+    ],
+    [
+     [
+      "J. Edmundson",
+      "C. Ceci"
+     ],
+     917,
+     0.5064,
+     0.4164
+    ],
+    [
+     [
+      "B. Dumoulin",
+      "B. Clarke"
+     ],
+     778,
+     0.533,
+     0.1521
+    ]
+   ],
+   "goalie_history": {
+    "8476341": [
+     {
+      "gameId": 2026020426,
+      "teamAbbrev": "LAK",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-11-28",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Kings"
+      },
+      "opponentCommonName": {
+       "default": "Ducks"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 35,
+      "goalsAgainst": 4,
+      "savePctg": 0.885714,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "60:00",
+      "opponentAbbrev": "ANA",
+      "source_model": {
+       "state": "event_or_count_conflict",
+       "gsax": null,
+       "model_events": 48,
+       "pbp_events": 48,
+       "pbp_sha256": "ff77253e0132c463e488d3b05e601c8c1d7eab483ff1d141fc1f54ec1b579621",
+       "box_sha256": "daf8324744a15332b4627a5e273fb954d17ca1191050299e6b4b64287caf746b",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020426/",
+       "source_observed_utc": "2026-12-09T10:27:21.089946+00:00"
+      }
+     },
+     {
+      "gameId": 2026020366,
+      "teamAbbrev": "LAK",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-11-21",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Kings"
+      },
+      "opponentCommonName": {
+       "default": "Senators",
+       "fr": "Sénateurs"
+      },
+      "gamesStarted": 1,
+      "decision": "L",
+      "shotsAgainst": 28,
+      "goalsAgainst": 4,
+      "savePctg": 0.857143,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "57:18",
+      "opponentAbbrev": "OTT",
+      "source_model": {
+       "state": "verified",
+       "gsax": -1.05296,
+       "model_events": 41,
+       "pbp_events": 41,
+       "pbp_sha256": "c5b373a662fc633e181b537dfe6140da0398549c0e652b1d1c8af47d9caa6699",
+       "box_sha256": "63ef92394d4bdc6961cbf47b2a7ceb68e4ac73d6b66e56972ac19682ab3078c8",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020366/",
+       "source_observed_utc": "2026-12-09T10:26:45.761647+00:00"
+      }
+     },
+     {
+      "gameId": 2026020325,
+      "teamAbbrev": "LAK",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-11-14",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Kings"
+      },
+      "opponentCommonName": {
+       "default": "Flames"
+      },
+      "gamesStarted": 1,
+      "decision": "L",
+      "shotsAgainst": 23,
+      "goalsAgainst": 2,
+      "savePctg": 0.913043,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "57:49",
+      "opponentAbbrev": "CGY",
+      "source_model": {
+       "state": "verified",
+       "gsax": 0.40356,
+       "model_events": 38,
+       "pbp_events": 38,
+       "pbp_sha256": "74cbf6e2eb8223d2fc70e5dbb6a600f9955ed908decf273687427318214d8880",
+       "box_sha256": "d824ba187815dfb4e0e3a997f3880e5f9b1c977e3f005eb6ee16530f7cd4ed35",
+       "source_base": "https://api-web.nhle.com/v1/gamecenter/2026020325/",
+       "source_observed_utc": "2026-12-09T10:27:52.320420+00:00"
+      }
+     }
+    ]
+   },
+   "old_goalie_context": {
+    "8475311": [
+     {
+      "ga": 3,
+      "game": 2026020409,
+      "goalie_id": 8475311,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.41165,
+      "matched_attempts": 44,
+      "mp_attempts": 44,
+      "mp_goals": 3,
+      "mp_shots": 28,
+      "name": "D. Kuemper",
+      "pbp_attempts": 44,
+      "pbp_goals": 3,
+      "pbp_shots": 28,
+      "saves": 25,
+      "shots": 28,
+      "source_error": null,
+      "source_gsax": -0.5883500000000002,
+      "source_xga": 2.41165,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "LAK"
+     },
+     {
+      "ga": 3,
+      "game": 2026020444,
+      "goalie_id": 8475311,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.18027,
+      "matched_attempts": 40,
+      "mp_attempts": 40,
+      "mp_goals": 3,
+      "mp_shots": 25,
+      "name": "D. Kuemper",
+      "pbp_attempts": 40,
+      "pbp_goals": 3,
+      "pbp_shots": 25,
+      "saves": 22,
+      "shots": 25,
+      "source_error": null,
+      "source_gsax": -0.8197299999999998,
+      "source_xga": 2.18027,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "LAK"
+     },
+     {
+      "ga": 4,
+      "game": 2026020459,
+      "goalie_id": 8475311,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 3.08331,
+      "matched_attempts": 42,
+      "mp_attempts": 43,
+      "mp_goals": 4,
+      "mp_shots": 29,
+      "name": "D. Kuemper",
+      "pbp_attempts": 43,
+      "pbp_goals": 4,
+      "pbp_shots": 28,
+      "saves": 24,
+      "shots": 28,
+      "source_error": null,
+      "source_gsax": null,
+      "source_xga": null,
+      "state": "CONFLICT",
+      "team": "LAK"
+     }
+    ],
+    "8476341": [
+     {
+      "ga": 2,
+      "game": 2026020325,
+      "goalie_id": 8476341,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.40356,
+      "matched_attempts": 38,
+      "mp_attempts": 38,
+      "mp_goals": 2,
+      "mp_shots": 23,
+      "name": "A. Forsberg",
+      "pbp_attempts": 38,
+      "pbp_goals": 2,
+      "pbp_shots": 23,
+      "saves": 21,
+      "shots": 23,
+      "source_error": null,
+      "source_gsax": 0.40356000000000014,
+      "source_xga": 2.40356,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "LAK"
+     },
+     {
+      "ga": 4,
+      "game": 2026020366,
+      "goalie_id": 8476341,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.94704,
+      "matched_attempts": 41,
+      "mp_attempts": 41,
+      "mp_goals": 4,
+      "mp_shots": 28,
+      "name": "A. Forsberg",
+      "pbp_attempts": 41,
+      "pbp_goals": 4,
+      "pbp_shots": 28,
+      "saves": 24,
+      "shots": 28,
+      "source_error": null,
+      "source_gsax": -1.0529600000000001,
+      "source_xga": 2.94704,
+      "state": "EVENT_RECONCILED_SOURCE_GSAX",
+      "team": "LAK"
+     },
+     {
+      "ga": 4,
+      "game": 2026020426,
+      "goalie_id": 8476341,
+      "invalid_source_rows_in_game": 0,
+      "linked_attempt_xg_partial": 2.44792,
+      "matched_attempts": 47,
+      "mp_attempts": 48,
+      "mp_goals": 4,
+      "mp_shots": 34,
+      "name": "A. Forsberg",
+      "pbp_attempts": 48,
+      "pbp_goals": 4,
+      "pbp_shots": 35,
+      "saves": 31,
+      "shots": 35,
+      "source_error": null,
+      "source_gsax": null,
+      "source_xga": null,
+      "state": "CONFLICT",
+      "team": "LAK"
+     }
+    ]
+   },
+   "roster_changes": {
+    "prior_game_id": 2026020459,
+    "entered": [
+     8481532
+    ],
+    "absent": [
+     8470621
+    ],
+    "reason": "not inferred",
+    "box_sha256": "31cf6cae04e1a56e03cf52ccec84534fe9d751bbd5ff5215ae3da7d8bc9b92a2",
+    "url": "https://api-web.nhle.com/v1/gamecenter/2026020459/boxscore",
+    "observed_utc": "2026-12-09T10:27:45.423573+00:00"
+   },
+   "pp_pk_key_players": [
+    [
+     "A. Panarin",
+     {
+      "PP": 258
+     }
+    ],
+    [
+     "A. Kempe",
+     {
+      "PP": 251
+     }
+    ],
+    [
+     "Q. Byfield",
+     {
+      "PP": 250,
+      "PK": 159
+     }
+    ],
+    [
+     "A. Laferriere",
+     {
+      "PP": 248,
+      "PK": 7
+     }
+    ],
+    [
+     "K. Fiala",
+     {
+      "PP": 231
+     }
+    ]
+   ],
+   "opponents_prior_results": [
+    {
+     "id": 2026020325,
+     "venue": "Crypto.com Arena",
+     "home": "LAK",
+     "away": "CGY",
+     "date": "2026-11-14",
+     "start": "2026-11-15T03:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      2
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      4,
+      2,
+      4
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/CGY/20262027"
+    },
+    {
+     "id": 2026020333,
+     "venue": "TD Garden",
+     "home": "BOS",
+     "away": "LAK",
+     "date": "2026-11-17",
+     "start": "2026-11-18T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      3,
+      0
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      4,
+      2,
+      4
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/BOS/20262027"
+    },
+    {
+     "id": 2026020347,
+     "venue": "Scotiabank Arena",
+     "home": "TOR",
+     "away": "LAK",
+     "date": "2026-11-19",
+     "start": "2026-11-20T00:00:00Z",
+     "last_period": "SO",
+     "final": [
+      4,
+      3
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      1,
+      0,
+      9
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20262027"
+    },
+    {
+     "id": 2026020366,
+     "venue": "Canadian Tire Centre",
+     "home": "OTT",
+     "away": "LAK",
+     "date": "2026-11-21",
+     "start": "2026-11-22T00:00:00Z",
+     "last_period": "REG",
+     "final": [
+      2,
+      4
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      4,
+      1
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/OTT/20262027"
+    },
+    {
+     "id": 2026020379,
+     "venue": "Centre Bell",
+     "home": "MTL",
+     "away": "LAK",
+     "date": "2026-11-23",
+     "start": "2026-11-24T00:30:00Z",
+     "last_period": "REG",
+     "final": [
+      2,
+      1
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      4,
+      3
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/MTL/20262027"
+    },
+    {
+     "id": 2026020409,
+     "venue": "Honda Center",
+     "home": "ANA",
+     "away": "LAK",
+     "date": "2026-11-27",
+     "start": "2026-11-27T21:00:00Z",
+     "last_period": "REG",
+     "final": [
+      5,
+      3
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      4,
+      0,
+      6
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/ANA/20262027"
+    },
+    {
+     "id": 2026020426,
+     "venue": "Crypto.com Arena",
+     "home": "LAK",
+     "away": "ANA",
+     "date": "2026-11-28",
+     "start": "2026-11-29T02:00:00Z",
+     "last_period": "REG",
+     "final": [
+      4,
+      5
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      3,
+      0,
+      7
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/ANA/20262027"
+    },
+    {
+     "id": 2026020444,
+     "venue": "Crypto.com Arena",
+     "home": "LAK",
+     "away": "VGK",
+     "date": "2026-12-01",
+     "start": "2026-12-02T03:00:00Z",
+     "last_period": "SO",
+     "final": [
+      3,
+      4
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      4,
+      4,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/VGK/20262027"
+    },
+    {
+     "id": 2026020459,
+     "venue": "Crypto.com Arena",
+     "home": "LAK",
+     "away": "MIN",
+     "date": "2026-12-03",
+     "start": "2026-12-04T03:00:00Z",
+     "last_period": "REG",
+     "final": [
+      5,
+      3
+     ],
+     "opponent_prior_last10_reg_w_d_l": [
+      5,
+      3,
+      2
+     ],
+     "opponent_schedule_url": "https://api-web.nhle.com/v1/club-schedule-season/MIN/20262027"
+    }
+   ],
+   "historical_splits": {
+    "away": {
+     "adjustment_n": 11,
+     "n": 13,
+     "opponent_residual_pp": -5.383762273347053,
+     "xga": 27.20666,
+     "xgf": 22.81746,
+     "xgf_pct": 45.612916329162815
+    },
+    "home": {
+     "adjustment_n": 12,
+     "n": 13,
+     "opponent_residual_pp": 6.357072525381544,
+     "xga": 20.80428,
+     "xgf": 25.311960000000003,
+     "xgf_pct": 54.88730217381122
+    },
+    "last10": {
+     "adjustment_n": 10,
+     "n": 10,
+     "opponent_residual_pp": 0.9356578032210379,
+     "xga": 16.981799999999996,
+     "xgf": 17.63631,
+     "xgf_pct": 50.94532890443759
+    },
+    "last5": {
+     "adjustment_n": 5,
+     "n": 5,
+     "opponent_residual_pp": -0.9157500669647988,
+     "xga": 8.868499999999997,
+     "xgf": 8.424930000000002,
+     "xgf_pct": 48.71751873399321
+    },
+    "missing_game_ids": [],
+    "season": {
+     "adjustment_n": 23,
+     "n": 26,
+     "opponent_residual_pp": 0.7418906651200412,
+     "xga": 48.01094,
+     "xgf": 48.12942,
+     "xgf_pct": 50.061618242328194
+    }
+   },
+   "target_specific_analog_evidence": "not verified"
+  }
+ },
+ "definitions": "xG is 5v5 per regulation game, both goalies present. last5 and previous5 are disjoint. Trio and pair seconds from last completed game; linked xG excludes boundary events. Older PP/PK and goalie packet is dated; not a fresh 10-game special teams window or new goalie confirmation.",
+ "initial": [
+  {
+   "id": 2026020497,
+   "rank": 1,
+   "pick": "DAL",
+   "main": true,
+   "home": "DAL suppresses chances, generates through multiple units",
+   "away": "TOR Matthews unit and power play can create the lead",
+   "draw": "TOR keeps game at one goal and equalizes on PP"
+  },
+  {
+   "id": 2026020496,
+   "rank": 2,
+   "pick": "NJD",
+   "main": false,
+   "home": "two scoring units sustain attack after gaining lead",
+   "away": "Copp/Raymond unit attacks depleted NJD defense while Tarasov protects lead",
+   "draw": "similar recent 5v5 and prior regulation tie"
+  },
+  {
+   "id": 2026020498,
+   "rank": 3,
+   "pick": "LAK",
+   "main": false,
+   "home": "rested home side suppresses chances and tests depleted rotation",
+   "away": "Celebrini unit can seize lead against recent LA offense",
+   "draw": "LA limits pace, SJS can erase late deficit"
+  }
+ ],
+ "live_status": "Future schedule corroborated. Direct NHL API game state unavailable in this environment; no final freeze receipt."
+}
