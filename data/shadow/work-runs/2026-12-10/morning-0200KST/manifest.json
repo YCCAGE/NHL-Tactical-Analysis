@@ -1,6 +1,6 @@
 {
   "slate_kst": "2026-12-10",
-  "status": "RUNNING",
+  "status": "PARTIAL",
   "operation": "manual pregame recovery after scheduled run returned PARTIAL",
   "scheduled_run_id": "76fe15fa-32ec-8326-b71e-af0198699796",
   "recovery_observed_utc": "2026-12-09T17:31:58.089Z",
@@ -26,5 +26,41 @@
   ],
   "original_scheduled_analysis_completed": 0,
   "original_scheduled_saved": 0,
-  "recovery_picks_verified": 0
+  "recovery_picks_verified": 3,
+  "recovery_picks_total": 3,
+  "official_game_ids_verified": 3,
+  "recent_team_windows_verified": 6,
+  "window_size": 10,
+  "market": "REG_3WAY_60",
+  "checkpoints": [
+    {
+      "id": 2026020497,
+      "sha": "a0531c425aa128db3c4f6466402b8ba058ee5d5a",
+      "path": "data/shadow/work-runs/2026-12-10/morning-0200KST/2026020497.json"
+    },
+    {
+      "id": 2026020496,
+      "sha": "d01c82679030b4ec4df445b7bee8a0e74ebb703c",
+      "path": "data/shadow/work-runs/2026-12-10/morning-0200KST/2026020496.json"
+    },
+    {
+      "id": 2026020498,
+      "sha": "39c3230279c4f2c4040d9f98d57654085c8ecc92",
+      "path": "data/shadow/work-runs/2026-12-10/morning-0200KST/2026020498.json"
+    }
+  ],
+  "report": {
+    "path": "data/shadow/work-runs/2026-12-10/morning-0200KST/first-report.md",
+    "commit": "7ce7f8157048b8e3f08d1044a37eaa520f683c06"
+  },
+  "input_snapshot": {
+    "path": "data/shadow/work-runs/2026-12-10/morning-0200KST/input-snapshot.json",
+    "commit": "9a087cfb09b42181183452882c03792aa77bc8e0"
+  },
+  "unresolved": [
+    "starter and same-day lineup confirmation",
+    "full line-on-line history, analogs and full goalie shot-quality reconciliation",
+    "isolated independent assessment"
+  ],
+  "verified_before_start_utc": "2026-12-09T17:34:15.770Z"
 }
