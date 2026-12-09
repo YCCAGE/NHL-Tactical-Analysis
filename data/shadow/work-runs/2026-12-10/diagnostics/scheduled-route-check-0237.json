@@ -1,0 +1,51 @@
+{
+  "check": "scheduled-route-check-0237",
+  "date_kst": "2026-12-10",
+  "direct_get": {
+    "url": "https://api-web.nhle.com/v1/score/2026-12-09",
+    "requested_at_utc": "2026-12-09T17:43:08.201117+00:00",
+    "method": "GET",
+    "tool": "Python urllib via shell",
+    "http_status": 200,
+    "observed_at_utc": "2026-12-09T17:43:12.995892+00:00",
+    "sha256": "fec1d9edf46bcde2bcdab4bf6612e515e6dda7cab5685b3aedeb3d1c96e2368c",
+    "response_date": "2026-12-09",
+    "games": [
+      {
+        "id": 2026020496,
+        "away": "DET",
+        "home": "NJD",
+        "start_utc": "2026-12-10T00:00:00Z",
+        "gameState": "FUT"
+      },
+      {
+        "id": 2026020497,
+        "away": "TOR",
+        "home": "DAL",
+        "start_utc": "2026-12-10T00:30:00Z",
+        "gameState": "FUT"
+      },
+      {
+        "id": 2026020498,
+        "away": "SJS",
+        "home": "LAK",
+        "start_utc": "2026-12-10T02:30:00Z",
+        "gameState": "FUT"
+      }
+    ]
+  },
+  "web_open": {
+    "url": "https://api-web.nhle.com/v1/score/2026-12-09",
+    "result": "URL is not accessible via this tool",
+    "http_status": null
+  },
+  "github_index": {
+    "repository": "YCCAGE/NHL-Tactical-Analysis",
+    "ref": "rc4-data-test",
+    "blob_sha": "118bd81a759b0a44c45c63b19141ee83cedfec2c",
+    "schema_version": 1,
+    "path": "data/shadow/daily-archive/index.json"
+  },
+  "diagnostic_path": "data/shadow/work-runs/2026-12-10/diagnostics/scheduled-route-check-0237.json",
+  "prior_path_check": "404 Not Found"
+}
