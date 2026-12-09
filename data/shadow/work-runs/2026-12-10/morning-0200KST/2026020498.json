@@ -1,0 +1,15 @@
+{
+  "id": 2026020498,
+  "rank": 3,
+  "match": "SJS @ LAK",
+  "pick": "LAK",
+  "time": "11:30",
+  "main": false,
+  "case": "LA는 최근 5경기 경기당 5대5 xGA가 1.67이다. 산호세는 연장까지 치른 뒤 이동하는 연전이고 최근 10경기 열세 상황 32회에서 13실점했다. LA가 5대5에서 실점을 줄이고 파워플레이를 얻으면 근소하게 앞설 경로가 있다.",
+  "reverse": "산호세의 최근 5경기 5대5 생성은 2.31로 LA의 1.88보다 높다. 셀레브리니·스미스·스텐베리 조는 직전 경기 10분 23초 동안 연결 xG 0.92–0.13이었다. 반칙이 적고 이 조가 홈팀의 수비 매치업을 이기면 산호세 승, LA가 속도를 낮추지만 추가골을 못 내면 정규무다.",
+  "market": "REG_3WAY_60",
+  "stage": "manual recovered preliminary",
+  "evidence_commit": "9a087cfb09b42181183452882c03792aa77bc8e0",
+  "goalies_status": "projected",
+  "time_zone": "Asia/Seoul"
+}
