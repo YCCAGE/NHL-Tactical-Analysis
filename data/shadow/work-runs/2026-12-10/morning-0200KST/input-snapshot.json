@@ -1,0 +1,1797 @@
+{
+  "slate": "2026-12-10 KST",
+  "phase": "manual recovery after the 02:00 scheduled run",
+  "at_utc": "2026-12-09T17:33:19.082Z",
+  "states": "NHL official score lists FUT for all 3; NHL last ten IDs exactly match the earlier research for all six teams",
+  "scope": [
+    {
+      "id": 2026020496,
+      "away": "DET",
+      "home": "NJD",
+      "kst": "09:00"
+    },
+    {
+      "id": 2026020497,
+      "away": "TOR",
+      "home": "DAL",
+      "kst": "09:30"
+    },
+    {
+      "id": 2026020498,
+      "away": "SJS",
+      "home": "LAK",
+      "kst": "11:30"
+    }
+  ],
+  "teams": {
+    "DET": {
+      "five": [
+        2.17,
+        2.3
+      ],
+      "previous_five": [
+        1.95,
+        2.82
+      ],
+      "ten": [
+        2.06,
+        2.56
+      ],
+      "scope": "5v5 xGF and xGA per game, periods 1–3 with both goalies present",
+      "latest_actual_units_seconds_xgf_xga": [
+        [
+          "A. Copp/L. Raymond/E. Finnie",
+          724,
+          0.7995,
+          0.3337
+        ],
+        [
+          "J. Compher/K. Dach/M. Brandsegg-Nygård",
+          584,
+          0.4419,
+          0.1743
+        ]
+      ],
+      "latest_defense": [
+        [
+          [
+            "B. Chiarot",
+            "M. Seider"
+          ],
+          923,
+          0.7998,
+          0.5433
+        ],
+        [
+          [
+            "J. Faulk",
+            "A. Johansson"
+          ],
+          822,
+          0.3903,
+          0.3616
+        ],
+        [
+          [
+            "A. Englund",
+            "A. Johansson"
+          ],
+          719,
+          0.533,
+          0.2587
+        ]
+      ],
+      "latest_source": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020464-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DET",
+          "BOS"
+        ]
+      },
+      "latest_chance_against_for_scope": "last archived game only",
+      "hd_for_against": [
+        0,
+        0
+      ],
+      "cf": 47,
+      "pp": [
+        3,
+        14
+      ],
+      "pk_against": [
+        3,
+        17
+      ],
+      "special_n": 10,
+      "leading_2p": {
+        "w": 3,
+        "d": 0,
+        "l": 1
+      },
+      "tied_2p": {
+        "w": 0,
+        "d": 0,
+        "l": 1
+      },
+      "trailing_2p": {
+        "w": 0,
+        "d": 0,
+        "l": 5
+      },
+      "reg_last10": {
+        "w": 3,
+        "d": 0,
+        "l": 7
+      },
+      "period_n": 10,
+      "ids": [
+        2026020302,
+        2026020316,
+        2026020344,
+        2026020367,
+        2026020394,
+        2026020407,
+        2026020417,
+        2026020436,
+        2026020450,
+        2026020464
+      ]
+    },
+    "NJD": {
+      "five": [
+        2.13,
+        2.15
+      ],
+      "previous_five": [
+        2.51,
+        1.85
+      ],
+      "ten": [
+        2.32,
+        2
+      ],
+      "scope": "5v5 xGF and xGA per game, periods 1–3 with both goalies present",
+      "latest_actual_units_seconds_xgf_xga": [
+        [
+          "N. Hischier/A. Gritsyuk/L. Evangelista",
+          696,
+          0.336,
+          0.6265
+        ],
+        [
+          "C. Brown/T. Meier/J. Hughes",
+          594,
+          0.298,
+          0.1109
+        ]
+      ],
+      "latest_defense": [
+        [
+          [
+            "J. Siegenthaler",
+            "L. Hughes"
+          ],
+          1055,
+          0.3691,
+          0.8539
+        ],
+        [
+          [
+            "D. Hamilton",
+            "A. Silaev"
+          ],
+          798,
+          0.5954,
+          0.3412
+        ],
+        [
+          [
+            "B. Dillon",
+            "D. Chisholm"
+          ],
+          792,
+          0.3367,
+          0.7281
+        ]
+      ],
+      "latest_source": {
+        "path": "data/shadow/daily-archive/2026-12-08/games/2026020484-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-08",
+        "teams": [
+          "NJD",
+          "NYR"
+        ]
+      },
+      "latest_chance_against_for_scope": "last archived game only",
+      "hd_for_against": [
+        2,
+        1
+      ],
+      "cf": 50,
+      "pp": [
+        7,
+        29
+      ],
+      "pk_against": [
+        5,
+        25
+      ],
+      "special_n": 10,
+      "leading_2p": {
+        "w": 6,
+        "d": 1,
+        "l": 0
+      },
+      "tied_2p": {
+        "w": 0,
+        "d": 0,
+        "l": 1
+      },
+      "trailing_2p": {
+        "w": 1,
+        "d": 0,
+        "l": 1
+      },
+      "reg_last10": {
+        "w": 7,
+        "d": 1,
+        "l": 2
+      },
+      "period_n": 10,
+      "ids": [
+        2026020345,
+        2026020368,
+        2026020378,
+        2026020393,
+        2026020401,
+        2026020418,
+        2026020437,
+        2026020449,
+        2026020467,
+        2026020484
+      ]
+    },
+    "TOR": {
+      "five": [
+        1.74,
+        2.05
+      ],
+      "previous_five": [
+        1.7,
+        1.84
+      ],
+      "ten": [
+        1.72,
+        1.95
+      ],
+      "scope": "5v5 xGF and xGA per game, periods 1–3 with both goalies present",
+      "latest_actual_units_seconds_xgf_xga": [
+        [
+          "N. Paul/J. Roslovic/A. Matthews",
+          700,
+          0.7879,
+          0.3512
+        ],
+        [
+          "J. Tavares/W. Nylander/D. Joshua",
+          604,
+          0.333,
+          0.1793
+        ]
+      ],
+      "latest_defense": [
+        [
+          [
+            "J. McCabe",
+            "D. Raddysh"
+          ],
+          1031,
+          0.5492,
+          1.2041
+        ],
+        [
+          [
+            "O. Ekman-Larsson",
+            "D. Mermis"
+          ],
+          840,
+          0.3456,
+          0.2786
+        ],
+        [
+          [
+            "M. Rielly",
+            "T. Stecher"
+          ],
+          828,
+          0.6968,
+          0.2359
+        ]
+      ],
+      "latest_source": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020471-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "TOR",
+          "CAR"
+        ]
+      },
+      "latest_chance_against_for_scope": "last archived game only",
+      "hd_for_against": [
+        0,
+        0
+      ],
+      "cf": 46,
+      "pp": [
+        7,
+        23
+      ],
+      "pk_against": [
+        7,
+        24
+      ],
+      "special_n": 10,
+      "leading_2p": {
+        "w": 2,
+        "d": 0,
+        "l": 1
+      },
+      "tied_2p": {
+        "w": 0,
+        "d": 3,
+        "l": 0
+      },
+      "trailing_2p": {
+        "w": 1,
+        "d": 0,
+        "l": 3
+      },
+      "reg_last10": {
+        "w": 3,
+        "d": 3,
+        "l": 4
+      },
+      "period_n": 10,
+      "ids": [
+        2026020314,
+        2026020338,
+        2026020347,
+        2026020364,
+        2026020381,
+        2026020400,
+        2026020420,
+        2026020433,
+        2026020448,
+        2026020471
+      ]
+    },
+    "DAL": {
+      "five": [
+        2.27,
+        1.73
+      ],
+      "previous_five": [
+        1.5,
+        1.96
+      ],
+      "ten": [
+        1.89,
+        1.85
+      ],
+      "scope": "5v5 xGF and xGA per game, periods 1–3 with both goalies present",
+      "latest_actual_units_seconds_xgf_xga": [
+        [
+          "M. Rantanen/W. Johnston/J. Hryckowian",
+          653,
+          0.5294,
+          0.1968
+        ],
+        [
+          "J. Benn/T. Seguin/S. Steel",
+          623,
+          0.5994,
+          0.139
+        ]
+      ],
+      "latest_defense": [
+        [
+          [
+            "N. Lundkvist",
+            "T. Harley"
+          ],
+          870,
+          0.6267,
+          0.4878
+        ],
+        [
+          [
+            "E. Lindell",
+            "M. Heiskanen"
+          ],
+          808,
+          0.5571,
+          0.0726
+        ],
+        [
+          [
+            "T. Myers",
+            "K. Burroughs"
+          ],
+          806,
+          0.1736,
+          0.1513
+        ]
+      ],
+      "latest_source": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      },
+      "latest_chance_against_for_scope": "last archived game only",
+      "hd_for_against": [
+        2,
+        1
+      ],
+      "cf": 38,
+      "pp": [
+        5,
+        27
+      ],
+      "pk_against": [
+        5,
+        29
+      ],
+      "special_n": 10,
+      "leading_2p": {
+        "w": 4,
+        "d": 0,
+        "l": 0
+      },
+      "tied_2p": {
+        "w": 0,
+        "d": 2,
+        "l": 1
+      },
+      "trailing_2p": {
+        "w": 0,
+        "d": 1,
+        "l": 2
+      },
+      "reg_last10": {
+        "w": 4,
+        "d": 3,
+        "l": 3
+      },
+      "period_n": 10,
+      "ids": [
+        2026020327,
+        2026020342,
+        2026020358,
+        2026020376,
+        2026020395,
+        2026020403,
+        2026020424,
+        2026020442,
+        2026020457,
+        2026020475
+      ]
+    },
+    "SJS": {
+      "five": [
+        2.31,
+        2.02
+      ],
+      "previous_five": [
+        2.05,
+        1.57
+      ],
+      "ten": [
+        2.18,
+        1.8
+      ],
+      "scope": "5v5 xGF and xGA per game, periods 1–3 with both goalies present",
+      "latest_actual_units_seconds_xgf_xga": [
+        [
+          "K. Sherwood/C. Lund/M. Misa",
+          674,
+          0.3835,
+          0.1237
+        ],
+        [
+          "W. Smith/M. Celebrini/I. Stenberg",
+          623,
+          0.9191,
+          0.1325
+        ]
+      ],
+      "latest_defense": [
+        [
+          [
+            "J. Trouba",
+            "S. Dickinson"
+          ],
+          843,
+          0.4707,
+          0.1761
+        ],
+        [
+          [
+            "D. Nurse",
+            "M. Kesselring"
+          ],
+          843,
+          0.4523,
+          0.0755
+        ],
+        [
+          [
+            "D. Orlov",
+            "L. Cagnoni"
+          ],
+          707,
+          0.191,
+          0.129
+        ]
+      ],
+      "latest_source": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020495-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "SEA",
+          "SJS"
+        ]
+      },
+      "latest_chance_against_for_scope": "last archived game only",
+      "hd_for_against": [
+        0,
+        1
+      ],
+      "cf": 61,
+      "pp": [
+        8,
+        29
+      ],
+      "pk_against": [
+        13,
+        32
+      ],
+      "special_n": 10,
+      "leading_2p": {
+        "w": 3,
+        "d": 1,
+        "l": 0
+      },
+      "tied_2p": {
+        "w": 0,
+        "d": 0,
+        "l": 1
+      },
+      "trailing_2p": {
+        "w": 0,
+        "d": 1,
+        "l": 4
+      },
+      "reg_last10": {
+        "w": 3,
+        "d": 2,
+        "l": 5
+      },
+      "period_n": 10,
+      "ids": [
+        2026020372,
+        2026020384,
+        2026020398,
+        2026020410,
+        2026020425,
+        2026020437,
+        2026020451,
+        2026020460,
+        2026020476,
+        2026020495
+      ]
+    },
+    "LAK": {
+      "five": [
+        1.88,
+        1.67
+      ],
+      "previous_five": [
+        1.68,
+        1.81
+      ],
+      "ten": [
+        1.78,
+        1.74
+      ],
+      "scope": "5v5 xGF and xGA per game, periods 1–3 with both goalies present",
+      "latest_actual_units_seconds_xgf_xga": [
+        [
+          "M. Zuccarello/K. Fiala/Q. Byfield",
+          676,
+          0.2855,
+          0.5628
+        ],
+        [
+          "A. Kempe/A. Panarin/A. Laferriere",
+          620,
+          0.3517,
+          0.2271
+        ]
+      ],
+      "latest_defense": [
+        [
+          [
+            "D. Doughty",
+            "M. Anderson"
+          ],
+          952,
+          0.2596,
+          0.7825
+        ],
+        [
+          [
+            "J. Edmundson",
+            "C. Ceci"
+          ],
+          917,
+          0.5064,
+          0.4164
+        ],
+        [
+          [
+            "B. Dumoulin",
+            "B. Clarke"
+          ],
+          778,
+          0.533,
+          0.1521
+        ]
+      ],
+      "latest_source": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "UTA",
+          "LAK"
+        ]
+      },
+      "latest_chance_against_for_scope": "last archived game only",
+      "hd_for_against": [
+        3,
+        1
+      ],
+      "cf": 41,
+      "pp": [
+        6,
+        27
+      ],
+      "pk_against": [
+        5,
+        30
+      ],
+      "special_n": 10,
+      "leading_2p": {
+        "w": 4,
+        "d": 1,
+        "l": 0
+      },
+      "tied_2p": {
+        "w": 1,
+        "d": 1,
+        "l": 1
+      },
+      "trailing_2p": {
+        "w": 0,
+        "d": 0,
+        "l": 2
+      },
+      "reg_last10": {
+        "w": 5,
+        "d": 2,
+        "l": 3
+      },
+      "period_n": 10,
+      "ids": [
+        2026020325,
+        2026020333,
+        2026020347,
+        2026020366,
+        2026020379,
+        2026020409,
+        2026020426,
+        2026020444,
+        2026020459,
+        2026020474
+      ]
+    }
+  },
+  "goalie_individual_last_three_official_starts": {
+    "Gibson": {
+      "team": "DET",
+      "id": 8476434,
+      "starts": [
+        {
+          "gameId": 2026020464,
+          "opponentAbbrev": "BOS",
+          "gameDate": "2026-12-05",
+          "shotsAgainst": 20,
+          "goalsAgainst": 5,
+          "toi": "57:56"
+        },
+        {
+          "gameId": 2026020417,
+          "opponentAbbrev": "NSH",
+          "gameDate": "2026-11-28",
+          "shotsAgainst": 21,
+          "goalsAgainst": 3,
+          "toi": "57:51"
+        },
+        {
+          "gameId": 2026020407,
+          "opponentAbbrev": "CBJ",
+          "gameDate": "2026-11-27",
+          "shotsAgainst": 18,
+          "goalsAgainst": 0,
+          "toi": "60:00"
+        }
+      ]
+    },
+    "Tarasov": {
+      "team": "DET",
+      "id": 8480193,
+      "starts": [
+        {
+          "gameId": 2026020450,
+          "opponentAbbrev": "COL",
+          "gameDate": "2026-12-03",
+          "shotsAgainst": 26,
+          "goalsAgainst": 4,
+          "toi": "59:46"
+        },
+        {
+          "gameId": 2026020436,
+          "opponentAbbrev": "CGY",
+          "gameDate": "2026-12-01",
+          "shotsAgainst": 16,
+          "goalsAgainst": 2,
+          "toi": "58:30"
+        },
+        {
+          "gameId": 2026020394,
+          "opponentAbbrev": "VAN",
+          "gameDate": "2026-11-25",
+          "shotsAgainst": 26,
+          "goalsAgainst": 1,
+          "toi": "59:41"
+        }
+      ]
+    },
+    "Allen": {
+      "team": "NJD",
+      "id": 8474596,
+      "starts": [
+        {
+          "gameId": 2026020467,
+          "opponentAbbrev": "PIT",
+          "gameDate": "2026-12-05",
+          "shotsAgainst": 33,
+          "goalsAgainst": 4,
+          "toi": "60:00"
+        },
+        {
+          "gameId": 2026020401,
+          "opponentAbbrev": "CGY",
+          "gameDate": "2026-11-27",
+          "shotsAgainst": 29,
+          "goalsAgainst": 3,
+          "toi": "60:00"
+        },
+        {
+          "gameId": 2026020291,
+          "opponentAbbrev": "WPG",
+          "gameDate": "2026-11-10",
+          "shotsAgainst": 24,
+          "goalsAgainst": 3,
+          "toi": "58:52"
+        }
+      ]
+    },
+    "Hellebuyck": {
+      "team": "NJD",
+      "id": 8476945,
+      "starts": [
+        {
+          "gameId": 2026020484,
+          "opponentAbbrev": "NYR",
+          "gameDate": "2026-12-07",
+          "shotsAgainst": 23,
+          "goalsAgainst": 2,
+          "toi": "60:00"
+        },
+        {
+          "gameId": 2026020449,
+          "opponentAbbrev": "OTT",
+          "gameDate": "2026-12-03",
+          "shotsAgainst": 26,
+          "goalsAgainst": 1,
+          "toi": "60:00"
+        },
+        {
+          "gameId": 2026020437,
+          "opponentAbbrev": "SJS",
+          "gameDate": "2026-12-01",
+          "shotsAgainst": 23,
+          "goalsAgainst": 2,
+          "toi": "60:00"
+        }
+      ]
+    },
+    "Stolarz": {
+      "team": "TOR",
+      "id": 8476932,
+      "starts": [
+        {
+          "gameId": 2026020471,
+          "opponentAbbrev": "CAR",
+          "gameDate": "2026-12-05",
+          "shotsAgainst": 39,
+          "goalsAgainst": 4,
+          "toi": "61:49"
+        },
+        {
+          "gameId": 2026020433,
+          "opponentAbbrev": "PHI",
+          "gameDate": "2026-11-30",
+          "shotsAgainst": 21,
+          "goalsAgainst": 2,
+          "toi": "60:00"
+        },
+        {
+          "gameId": 2026020400,
+          "opponentAbbrev": "BOS",
+          "gameDate": "2026-11-27",
+          "shotsAgainst": 29,
+          "goalsAgainst": 1,
+          "toi": "60:00"
+        }
+      ]
+    },
+    "Oettinger": {
+      "team": "DAL",
+      "id": 8479979,
+      "starts": [
+        {
+          "gameId": 2026020475,
+          "opponentAbbrev": "VAN",
+          "gameDate": "2026-12-05",
+          "shotsAgainst": 12,
+          "goalsAgainst": 2,
+          "toi": "60:00"
+        },
+        {
+          "gameId": 2026020442,
+          "opponentAbbrev": "SEA",
+          "gameDate": "2026-12-01",
+          "shotsAgainst": 16,
+          "goalsAgainst": 2,
+          "toi": "60:00"
+        },
+        {
+          "gameId": 2026020424,
+          "opponentAbbrev": "UTA",
+          "gameDate": "2026-11-28",
+          "shotsAgainst": 39,
+          "goalsAgainst": 4,
+          "toi": "59:58"
+        }
+      ]
+    },
+    "Askarov": {
+      "team": "SJS",
+      "id": 8482137,
+      "starts": [
+        {
+          "gameId": 2026020495,
+          "opponentAbbrev": "SEA",
+          "gameDate": "2026-12-08",
+          "shotsAgainst": 5,
+          "goalsAgainst": 3,
+          "toi": "8:39"
+        },
+        {
+          "gameId": 2026020476,
+          "opponentAbbrev": "PIT",
+          "gameDate": "2026-12-06",
+          "shotsAgainst": 33,
+          "goalsAgainst": 3,
+          "toi": "63:05"
+        },
+        {
+          "gameId": 2026020460,
+          "opponentAbbrev": "NYI",
+          "gameDate": "2026-12-04",
+          "shotsAgainst": 29,
+          "goalsAgainst": 2,
+          "toi": "60:00"
+        }
+      ]
+    },
+    "Nedeljkovic": {
+      "team": "SJS",
+      "id": 8477968,
+      "starts": [
+        {
+          "gameId": 2026020451,
+          "opponentAbbrev": "NYR",
+          "gameDate": "2026-12-03",
+          "shotsAgainst": 22,
+          "goalsAgainst": 7,
+          "toi": "36:43"
+        },
+        {
+          "gameId": 2026020425,
+          "opponentAbbrev": "COL",
+          "gameDate": "2026-11-28",
+          "shotsAgainst": 27,
+          "goalsAgainst": 5,
+          "toi": "58:27"
+        },
+        {
+          "gameId": 2026020398,
+          "opponentAbbrev": "ANA",
+          "gameDate": "2026-11-25",
+          "shotsAgainst": 30,
+          "goalsAgainst": 7,
+          "toi": "60:00"
+        }
+      ]
+    },
+    "Forsberg": {
+      "team": "LAK",
+      "id": 8476341,
+      "starts": [
+        {
+          "gameId": 2026020474,
+          "opponentAbbrev": "UTA",
+          "gameDate": "2026-12-05",
+          "shotsAgainst": 24,
+          "goalsAgainst": 1,
+          "toi": "60:00"
+        },
+        {
+          "gameId": 2026020426,
+          "opponentAbbrev": "ANA",
+          "gameDate": "2026-11-28",
+          "shotsAgainst": 35,
+          "goalsAgainst": 4,
+          "toi": "60:00"
+        },
+        {
+          "gameId": 2026020366,
+          "opponentAbbrev": "OTT",
+          "gameDate": "2026-11-21",
+          "shotsAgainst": 28,
+          "goalsAgainst": 4,
+          "toi": "57:18"
+        }
+      ]
+    },
+    "Kuemper": {
+      "team": "LAK",
+      "id": 8475311,
+      "starts": [
+        {
+          "gameId": 2026020459,
+          "opponentAbbrev": "MIN",
+          "gameDate": "2026-12-03",
+          "shotsAgainst": 28,
+          "goalsAgainst": 4,
+          "toi": "58:30"
+        },
+        {
+          "gameId": 2026020444,
+          "opponentAbbrev": "VGK",
+          "gameDate": "2026-12-01",
+          "shotsAgainst": 25,
+          "goalsAgainst": 3,
+          "toi": "65:00"
+        },
+        {
+          "gameId": 2026020409,
+          "opponentAbbrev": "ANA",
+          "gameDate": "2026-11-27",
+          "shotsAgainst": 28,
+          "goalsAgainst": 3,
+          "toi": "60:00"
+        }
+      ]
+    }
+  },
+  "source_sha256": {
+    "2026020347-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020347/right-rail",
+      "eeb34ba1031903e2648219bf7c9cd734fc917d900d9228278b99fd836256329a"
+    ],
+    "2026020347-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020347/play-by-play",
+      "6e4f9a051092502914ad5865a872c442bc49efb7bc4051e3dd5d92ea31b9c631"
+    ],
+    "2026020347-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020347/boxscore",
+      "bfc8cb25bc103dab207bf31fd8da722b169ee7990be5899214820eb1eb1b3150"
+    ],
+    "2026020476-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020476/play-by-play",
+      "2d266f511e06c0951a5972863a7b5f002522603ae89ad89afd5b1817ece302b9"
+    ],
+    "2026020476-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020476/boxscore",
+      "9f716f0db0e97994d9ce99be15c9ebc6febf076f60776281b586d6f1b8ce22bf"
+    ],
+    "2026020476-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020476/right-rail",
+      "45d0bff4f838047a09532f893f7b7f0fe993d30d0c4215fd0e0ebc7ac298add6"
+    ],
+    "2026020345-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020345/right-rail",
+      "3ed9490f1aac2e3a51c446c8418fc98d75aee69c5d1c41a093cdb1553420b4ed"
+    ],
+    "2026020345-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020345/boxscore",
+      "09ca06e9622d52c2c174952c1f4168cf1559272a304a9433712bac1592617fd2"
+    ],
+    "2026020471-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020471/right-rail",
+      "e0a591689cfc0f1384683ee99ba547bffb5d80bd926e7973a6af74181930d419"
+    ],
+    "2026020344-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020344/right-rail",
+      "2183982e5c978a859499e64d8e355aebf44806ee1c6a493e9012eb4ca1edb808"
+    ],
+    "2026020344-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020344/boxscore",
+      "b64734f027736499dc5a8e6af92273f4f428f54779171316b4b1277581503e76"
+    ],
+    "2026020342-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020342/boxscore",
+      "8303bd52104d4a2aa65eb3d5abc5c5a0e8f107894fc2ede0f5b6653d07572667"
+    ],
+    "2026020342-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020342/play-by-play",
+      "a508e963826d70585b3510b2a014857bb11e121c63af080ca3b516d382ab5350"
+    ],
+    "2026020344-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020344/play-by-play",
+      "e7f1938091a0d899985713932a8e7ea4983c09b6976d9d89cea7f5229d56c20d"
+    ],
+    "2026020471-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020471/boxscore",
+      "ca7409f60b93d132641a47e03b9209a4e6587669cc10661477418b7e6221bdba"
+    ],
+    "2026020474-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020474/boxscore",
+      "f549ea6db8cc01ee8c40d4def1408b911e9d1dab34be0ec66d251de2eb095f9f"
+    ],
+    "2026020345-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020345/play-by-play",
+      "cd04be5b62bffd160ebe5a315bc97fd18758980badfae54d88a6773c8b715d51"
+    ],
+    "2026020471-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020471/play-by-play",
+      "b0f4db6afa3bb0478625f9ae56a84bd7dd8bbdc9c04c9b59d1490bda42090012"
+    ],
+    "2026020474-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020474/play-by-play",
+      "dc53a64a8a625bf7d24cd5993dad0eb3ff411fe3db8a3466165b2facd476b32c"
+    ],
+    "2026020474-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020474/right-rail",
+      "79bf08fbefee9b7ac89b8049d7b39b40bd4a722b40d561f20701c2b05607675f"
+    ],
+    "2026020338-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020338/boxscore",
+      "14c00c81134fa3d5af5f6976c6756a313bac020d829f2040e953ad5c2d5cb8ce"
+    ],
+    "2026020333-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020333/boxscore",
+      "fd486afc38850d45e2244c949db9cac582e4296c3aeea138b00cd947368020c7"
+    ],
+    "2026020342-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020342/right-rail",
+      "8e5c200093212099f5450bb0755bed2ac04c5fcae79d1d086c7f7c4a779ca873"
+    ],
+    "2026020338-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020338/right-rail",
+      "59b192874806a1ad99bb13f3e7f6103144cf1672c345795aa6461a1b2c5184a7"
+    ],
+    "2026020333-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020333/play-by-play",
+      "c56a821dcd1fb9805902f75a7dfb5df1e901c04c0dfb65511274489c89a5cb96"
+    ],
+    "2026020338-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020338/play-by-play",
+      "4552b93a18117b1191499fc22c998e9108e76a321c5dfe69775b9a50159888ef"
+    ],
+    "2026020467-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020467/boxscore",
+      "b16a3eb61992e666cb0c2696778ac9d52250096182cf7e93c7b710ebc278245e"
+    ],
+    "2026020460-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020460/play-by-play",
+      "d80c36d50444f739ef0398adda8f3a7cfaa48e69420b78b40efd2c415eafef76"
+    ],
+    "2026020464-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020464/play-by-play",
+      "d502a4d13b860e86d1d4bea9ac94b991185314a21eeb7b1218c05ec27136a5e4"
+    ],
+    "2026020464-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020464/boxscore",
+      "7263bcb7e6a21b1b583b31f9bd7630b5067c1a6cf116f97f3707e127a24df867"
+    ],
+    "2026020467-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020467/right-rail",
+      "8c79da4398ad7350747cc76f8315464b10dfe306fe430eabcd9700fed950e5f2"
+    ],
+    "2026020464-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020464/right-rail",
+      "d96adcbad313e861f85acab01142d549af793fa980c64a7f48f102f34de5f2e0"
+    ],
+    "2026020467-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020467/play-by-play",
+      "1b597cb7333f3bd1d83d02ce2fb9795ba06676e88f95ba68eddf43c0e099dc26"
+    ],
+    "2026020333-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020333/right-rail",
+      "9eed7aa47d619bf836ca2ca8fad55e88cb12a1e12a2ecfd13a97cff70c532e13"
+    ],
+    "2026020327-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020327/right-rail",
+      "2401d744678db30a574c3a7a9121610fb600ab80d654f591d78ebb9f9ff397f4"
+    ],
+    "2026020327-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020327/boxscore",
+      "990929b32959acd9e4d1b32268e9f636a5bdc7ccc6321a45261a76646da38672"
+    ],
+    "2026020459-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020459/boxscore",
+      "31cf6cae04e1a56e03cf52ccec84534fe9d751bbd5ff5215ae3da7d8bc9b92a2"
+    ],
+    "2026020457-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020457/right-rail",
+      "7d0ae0e6795df04ff6164ccfceaf0dd83cffbd597faa93cf12f2dc3d52f8a889"
+    ],
+    "2026020325-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020325/play-by-play",
+      "74cbf6e2eb8223d2fc70e5dbb6a600f9955ed908decf273687427318214d8880"
+    ],
+    "2026020325-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020325/boxscore",
+      "d824ba187815dfb4e0e3a997f3880e5f9b1c977e3f005eb6ee16530f7cd4ed35"
+    ],
+    "2026020457-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020457/play-by-play",
+      "8253409bab4e1a9e7a8a86af2d7ffbc2c3c6a907e31bdf2d45851531cf2f12eb"
+    ],
+    "2026020460-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020460/boxscore",
+      "1e1e5eef1226e48f6c1a55c2ec7ed794795c3659659eb6208f71d0c901d66ad9"
+    ],
+    "2026020459-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020459/play-by-play",
+      "66d946f746df3526fe7b1359fe968eb76f6c31cf0b620d49a2058a219163f019"
+    ],
+    "2026020457-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020457/boxscore",
+      "0846384be3fbda1ab38c80d82089b1b839852930415f82b33573837249e30dc4"
+    ],
+    "2026020325-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020325/right-rail",
+      "2de6f6688fb78c3ea753afef2e586f792263c797d3e9333e03b5b9143e2a485c"
+    ],
+    "2026020327-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020327/play-by-play",
+      "d12700e0c4e33484502516fa73cafca004d39e4311d3d8c7d7cd4d895739ba3c"
+    ],
+    "2026020460-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020460/right-rail",
+      "7e9bb83aa6aed615d6161521bcc61e77aa1c04807d7e6861faa0b7c124f8821c"
+    ],
+    "2026020459-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020459/right-rail",
+      "9044fc7c5153beed8c44860e63610b4a65c9bfab8a116012f86e4023759078d1"
+    ],
+    "goal-8480193": [
+      "https://api-web.nhle.com/v1/player/8480193/game-log/20262027/2",
+      "be71c35dfa2fbab6fc9ddd5da08e2bb22b3b1406a7ad587ca653e05b11c47e70"
+    ],
+    "goal-8476945": [
+      "https://api-web.nhle.com/v1/player/8476945/game-log/20262027/2",
+      "328473eba78a315de22f6d0b7822956ae2ef706ed277e3e17438a853e793698c"
+    ],
+    "goal-8476434": [
+      "https://api-web.nhle.com/v1/player/8476434/game-log/20262027/2",
+      "856cb7d6dd04bbf7c7406dc5dc8cc800e36c8d297b8be93191b90c8483d32d08"
+    ],
+    "goal-8479979": [
+      "https://api-web.nhle.com/v1/player/8479979/game-log/20262027/2",
+      "4aa93838396769915bbe855d14301f952d839edc09c84a24daf98430561db41b"
+    ],
+    "goal-8482137": [
+      "https://api-web.nhle.com/v1/player/8482137/game-log/20262027/2",
+      "25072014e0a18cbc7cd9c85f81511e5c007d1b48e48c7b561af9dc22a3f51338"
+    ],
+    "goal-8476341": [
+      "https://api-web.nhle.com/v1/player/8476341/game-log/20262027/2",
+      "ee8788eaf82505bb9ecd17224b2d61cffa22038ecbc1f874c3c51f97080f2ebc"
+    ],
+    "goal-8476932": [
+      "https://api-web.nhle.com/v1/player/8476932/game-log/20262027/2",
+      "274697a23cb50012307fd8c30db123958cabc493ca584cefdee0dfd44983726a"
+    ],
+    "goal-8475311": [
+      "https://api-web.nhle.com/v1/player/8475311/game-log/20262027/2",
+      "3ea560fddb490d0c04c955c91c281ba20a053d0e2e8667afb86a664c9b3373c6"
+    ],
+    "goal-8474596": [
+      "https://api-web.nhle.com/v1/player/8474596/game-log/20262027/2",
+      "7c4accfd70dbb0918575021193fcacd0190191a4b0a6243b3a28d3c11c9579c5"
+    ],
+    "goal-8477968": [
+      "https://api-web.nhle.com/v1/player/8477968/game-log/20262027/2",
+      "7d96d6ee6f17b6489881ade6c3f2e8042410630dfcd1aaa23c696c0d38ae33ab"
+    ],
+    "2026020449-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020449/play-by-play",
+      "e3e6d0ed517da4076172f0dff8e08b269fdbb0b0440b8491639ea35163dcb5f2"
+    ],
+    "2026020451-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020451/play-by-play",
+      "8bcca92520d0d20f2c4f2117f01eda78b22751eed2f7e47d61ff7e80b3bef9b6"
+    ],
+    "2026020450-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020450/right-rail",
+      "e07e0e33e1a531fababa527d665f841c88bbd8c7b164a79a1f4170e51e6d9956"
+    ],
+    "2026020450-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020450/play-by-play",
+      "7d2f4fb648532520ee28263a08ee11906a80eec770e51989c4d55cc9f3568e92"
+    ],
+    "2026020451-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020451/boxscore",
+      "abe88c119f7607f49a6705b515a77c06939eb8a50559cf6f1feac11c62b1797e"
+    ],
+    "2026020444-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020444/boxscore",
+      "202ee85a05b0914391f7ed327bf4d54b0eb5d6966bcc69c59a26e228761d8996"
+    ],
+    "2026020444-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020444/play-by-play",
+      "bd4828dc5a1a72ca1a0d69668a562a98fdd14d33f348218b84e82c5a6a2b81d9"
+    ],
+    "2026020450-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020450/boxscore",
+      "e3bbe112f5c4debaf2454814f5e583031e71653503841c5fadadc22fee01c7ae"
+    ],
+    "2026020448-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020448/play-by-play",
+      "32eecb52b410ab531b18510ef21a3bfc261643b09abb63cb81e4073f9e73e26d"
+    ],
+    "2026020448-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020448/boxscore",
+      "e1924e7b71ea2b2a5cdb40f8778492abe87d16c1cde921499c527070101f49ba"
+    ],
+    "2026020448-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020448/right-rail",
+      "12ee232072a041273ec583fc2e57a2565f43d1f8faaff219da1374673a39b95a"
+    ],
+    "2026020451-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020451/right-rail",
+      "ae461ff0852d516a46213e7465518889cc7bde1e917e93f1f14704d6a0a58220"
+    ],
+    "2026020449-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020449/boxscore",
+      "84307816e711b072babf74f457a7238396a84a0980f3b8f65d5d00670e7af97f"
+    ],
+    "2026020449-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020449/right-rail",
+      "e92d4a00ce965e1abbf1a4b23fc946a465362606acfa70160c0a52fcb3ff4421"
+    ],
+    "2026020316-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020316/right-rail",
+      "16ddbf8f8105f6c6ae00fe463594c2fd139e1d58eac7a53bdb2185b82d66b908"
+    ],
+    "2026020314-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020314/play-by-play",
+      "b3cd007a0eda1a1c261df6c25b15dc1b00cd68f784c7f853ffebcad0c2fbbd35"
+    ],
+    "2026020475-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020475/right-rail",
+      "ca5e68f48faa47dd6a9fea73f58934efdd594631841a08562b994235852280b0"
+    ],
+    "2026020316-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020316/play-by-play",
+      "0c26ebcd9f06d0f96adc32f02c63ea75daacf4b819ac8245c3e31b32d7041c73"
+    ],
+    "2026020475-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020475/play-by-play",
+      "ddaa5b772ffb2de826da3f0a0a79e239dfb231a5ba5f11bf2c42fb4aa2e76aef"
+    ],
+    "2026020437-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020437/play-by-play",
+      "31041efa100e3e798ff368b608cb772d7856d75f135e3f9b863613cf16651271"
+    ],
+    "2026020475-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020475/boxscore",
+      "956dbcfa2ea24ed0084a9509d5af88a46eef6eef66ab855bd71efde75bc6c195"
+    ],
+    "2026020442-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020442/boxscore",
+      "a68205529acd3834ab5722029df07be906975168e81d4fb5d2f6cff8df40e875"
+    ],
+    "2026020314-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020314/boxscore",
+      "e14a119a6d452c74f07eba7f0518bc929e6c9f4f695cdc180f4f9f5e9e1cf798"
+    ],
+    "2026020442-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020442/right-rail",
+      "b03159c6fed135e5a25c09a13eebf52d044397c8b37b05717a8ee78c18737b57"
+    ],
+    "2026020316-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020316/boxscore",
+      "ec1bb3582c81b9e0746520e7e61155070c7c0a499316c7982a61a6d35b840dff"
+    ],
+    "2026020314-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020314/right-rail",
+      "6d341b303e4cc8b11628eee88f291c95542c7a9947421f68ad719432ed79a1dc"
+    ],
+    "2026020442-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020442/play-by-play",
+      "a939e8fbd9609c48125e22b1255b6b11e3c69c3e1b7743c52a0a18a0e36e926b"
+    ],
+    "2026020444-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020444/right-rail",
+      "ac6617840b6d902e9f6a3425207c9189e4bf2ea29b0abd85be0620925ef34457"
+    ],
+    "2026020302-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020302/right-rail",
+      "8ca0c5b021a57fa8bec583abe5b816b33d11e5d6c6f6888d5a84a8f644aa19b8"
+    ],
+    "2026020302-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020302/play-by-play",
+      "5add3871bd50547fc0b0aaa5c4c7b56e0055709a01648a2c5c64cd930e91fdd3"
+    ],
+    "2026020426-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020426/play-by-play",
+      "ff77253e0132c463e488d3b05e601c8c1d7eab483ff1d141fc1f54ec1b579621"
+    ],
+    "2026020433-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020433/play-by-play",
+      "537d08ed59856473eb44b01cddb9e14b00cf922e0df813d384502c2d98c6a8ec"
+    ],
+    "2026020433-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020433/boxscore",
+      "5419ed6daef1cee73a1ea74e30d578b935f9beb9c0756fd0336f0e972d1436d7"
+    ],
+    "2026020302-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020302/boxscore",
+      "0dc0104063b99cfe003d393d2835e8d7b68ebeb040f3bc027abbb2b0d152b4cf"
+    ],
+    "2026020433-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020433/right-rail",
+      "7e034a11684643295ff38d287fedf0b3fd684290f8afcf7583d92c85e6bcf4b1"
+    ],
+    "2026020437-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020437/boxscore",
+      "f1da9c660a4edb286d28286debc9f406b026aef998c1c5da0bae6d50b2e99095"
+    ],
+    "2026020436-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020436/play-by-play",
+      "efd454c18022a743aa1081c8452874c5aa9ac3aab3af94cc2d0c0d12cb498156"
+    ],
+    "2026020426-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020426/boxscore",
+      "daf8324744a15332b4627a5e273fb954d17ca1191050299e6b4b64287caf746b"
+    ],
+    "2026020436-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020436/boxscore",
+      "81b9f0a74b2bd601136bba6c4685c6dd88dda0c247e766e6a262739a2547cdb6"
+    ],
+    "2026020436-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020436/right-rail",
+      "a65c4142fe32154e5b04a6796c67f23436a0daf822ebbca5e70abaa2c53a9fe9"
+    ],
+    "2026020437-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020437/right-rail",
+      "9332e89f9bf6b386497d1ea2870bd65c0913b540b9598033d335476b4e3e63e9"
+    ],
+    "2026020426-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020426/right-rail",
+      "43db7ada6362c345726f2e4856d61e2d8c8c4e260651f9a2fad0f28250428d0a"
+    ],
+    "2026020420-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020420/right-rail",
+      "089a0d226814319fc44e04d9a9a35fd7889b71adc73776f945f6413b87a99613"
+    ],
+    "2026020424-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020424/right-rail",
+      "1246f21bb59af57c4faf3112725b86e6d98cc824b9fde05f79ac719810654b90"
+    ],
+    "2026020418-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020418/right-rail",
+      "5985dddbe4d57b5d7bbfb5b93ca7350747c82d50f2a3144f0c79e26a27c67afa"
+    ],
+    "2026020424-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020424/boxscore",
+      "2e51d269d319e72352f70e856d0da257e52546f5c970e83f332ed2b8a009b4a7"
+    ],
+    "2026020417-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020417/boxscore",
+      "4bbd7faba4bae84b7c3db71cbc1948b3478c7c83070d23aafe9d3fd8510a6a0e"
+    ],
+    "2026020424-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020424/play-by-play",
+      "569fad2bba400d254d8dea8860347736b539375ef945b1dd61da7f36adb4477b"
+    ],
+    "2026020425-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020425/boxscore",
+      "51d9a6fb95516f8cfa16316791d97d5e9d894c2238f30f77a33e948f34059385"
+    ],
+    "2026020420-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020420/boxscore",
+      "650e77567fcfd97715d26cf7489214c1bf33b940b5e4aab0393e3c557fed0765"
+    ],
+    "2026020418-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020418/boxscore",
+      "c0083b03e9455f9b2f730e493769d7a4128814ba4a472e4bceb06ab92ebc4a0a"
+    ],
+    "2026020420-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020420/play-by-play",
+      "76e07bdadb53f63382eb98ad805f68785c3f22fa9d9132d5791abafd2f547b9c"
+    ],
+    "2026020425-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020425/play-by-play",
+      "1e3f832925efaa9006124ef12f7729c0aff907c3feec5f933c08f29f129de46e"
+    ],
+    "2026020417-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020417/play-by-play",
+      "53ff5d6d614538d9d3b3dae48a9468bdb5b66523939351bda5f559efa2261631"
+    ],
+    "2026020418-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020418/play-by-play",
+      "c09be84d23d0f96818e78fe078cb8b9a15514def57397f9aebf198c2ebef1309"
+    ],
+    "2026020425-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020425/right-rail",
+      "8f82ceb2bae1e9591f47b34b8987f45fd60f9a51db292b390dd77d560ced41f9"
+    ],
+    "2026020417-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020417/right-rail",
+      "7d7693e4e13148f5c669b079f72eadc9f117a610bf1ece29216e7d7fef5b6449"
+    ],
+    "2026020410-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020410/right-rail",
+      "19665248b16264f24c6568264454bd5deb0a8383c1ed416333cf92635fb440af"
+    ],
+    "2026020407-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020407/right-rail",
+      "7e0f5612b2823b365510ba72f8d3479a0d87cf3fb8336bb8f291a357a225927c"
+    ],
+    "2026020409-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020409/boxscore",
+      "492fd056cdb1d8cc0c60d789b03eb054be322819de50a47a3dddffecfb2f2b02"
+    ],
+    "2026020409-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020409/right-rail",
+      "5000fc81c5f2b9480187b72a24d264a5acaa3c3309fe90a69c69aaf84d740cd3"
+    ],
+    "2026020403-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020403/right-rail",
+      "1602c8a49ae591068d8ee497241246722ed8b2d6fbaa82c789eab4ff9173bbd8"
+    ],
+    "2026020410-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020410/boxscore",
+      "d6e8d2650afb1269d9153a261537d03319062393752c13083c7f22b120574ccd"
+    ],
+    "2026020407-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020407/boxscore",
+      "b733722d00124c30d89784abf9e7abcc8fc9195a54920430e7a0302360067758"
+    ],
+    "2026020407-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020407/play-by-play",
+      "4a30d62ccc59b3c218dd7fb3d643a1e7011cc13980038656e314ad0df1d8b5d0"
+    ],
+    "2026020410-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020410/play-by-play",
+      "e9c89b8b4f472e6f9ef348b29d942c2a4640301263f3a748c46e058bd477e95f"
+    ],
+    "2026020403-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020403/boxscore",
+      "1360cb18a5f65087300cb3bc3c3feab7b48ebb80f091d4bc28950a97555d29ed"
+    ],
+    "2026020403-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020403/play-by-play",
+      "722798a9e48261bdd9c2714f64311c3a42c17d59815ef523c38fd8f4b9972169"
+    ],
+    "2026020401-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020401/play-by-play",
+      "7e9996ea7adc7b20d4cfff9ebd18d11df8a7e397edc899ba4ea62a9f08a5573e"
+    ],
+    "2026020409-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020409/play-by-play",
+      "56735233bbba31474c18b22757b3286fd1bfc05973efbcaeaa6a24b3186b026c"
+    ],
+    "2026020394-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020394/play-by-play",
+      "7385d4ba88cde2b994cefe78f796b31d1db5bae3de53033290b3d71ed2500b21"
+    ],
+    "2026020398-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020398/boxscore",
+      "3c13ef155d652c06c15347e7c7428f6b11e1fae3c72e31f868029fcb69973d07"
+    ],
+    "2026020395-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020395/boxscore",
+      "f5f514228960989a284fba09ea49516771edbac671113a7986847aace4832a85"
+    ],
+    "2026020400-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020400/boxscore",
+      "f884d60e66f65449999da4041d9e03584a65de96a9806093c9655396239fb644"
+    ],
+    "2026020401-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020401/boxscore",
+      "9b4dce99582d666a590aab96c11db09c4acdc6816a4224ef2f54a0485fb45272"
+    ],
+    "2026020394-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020394/boxscore",
+      "2e1d81343d60c273e94fb9ec8aea9dbb21e4ce2222547f76e89fdfae3ae0d4cb"
+    ],
+    "2026020395-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020395/play-by-play",
+      "4d2f9ef8384b61803c395f167a5ed778d55009f0716b8c73b7e30280c5f8e57a"
+    ],
+    "2026020398-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020398/play-by-play",
+      "93b0899e4550e3a3298e6da7d57985e41b3de6cc7ae7eef538e5e4cff19c6cfc"
+    ],
+    "2026020400-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020400/play-by-play",
+      "1482f8f52396eb2a6031b25906de42828aa28e4c177d2c9174d05917b4954adb"
+    ],
+    "2026020395-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020395/right-rail",
+      "0c52775b46ac7d789f0bc694daa1d9392b3aac157d36141cb56fa7348ab0a7f0"
+    ],
+    "2026020401-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020401/right-rail",
+      "1e53457522b811d73226070631d0fc8afae8c7999207db65410ffceabe580a7a"
+    ],
+    "2026020394-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020394/right-rail",
+      "9a3a997fa0dc9c780a0aa8e2b2f706569ff680ddc9adb00fa49b858c69e874e5"
+    ],
+    "2026020400-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020400/right-rail",
+      "08c0a80dda0134cdab532745c2eb0d16208421a019c2cc6423ea21d8c18d3591"
+    ],
+    "2026020398-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020398/right-rail",
+      "ea9ad8846a12fc8da2c4cdf5a25759bcd1aba501b5ce6f05211854a43fe5312b"
+    ],
+    "2026020381-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020381/right-rail",
+      "7a6721c7c5f8d2be1f7d736929c6fafd031372fd2b541163d09904ea8d6b2c6a"
+    ],
+    "2026020384-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020384/right-rail",
+      "78e50f7be4dde10d22fde200c4cbc7ed353b7115da3367e79d05d03d493c24bd"
+    ],
+    "2026020393-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020393/right-rail",
+      "5b32aa9e7623a7da082629fc6757acae03494bd5439f48ff0e204d62499e26f3"
+    ],
+    "2026020379-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020379/right-rail",
+      "4cfd57c72a4bb8bdbac6c2ac501b08249406e5df2d808ff8e67dda27f44be87c"
+    ],
+    "2026020381-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020381/play-by-play",
+      "aa814541c060729ff485a2e6738dc5916145a7d159901e2f8465602f72804c66"
+    ],
+    "2026020393-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020393/play-by-play",
+      "3f2e02dd0553b703a77cd68c0c70b3d616e510e953caab55d7550eec6f59a7b0"
+    ],
+    "2026020379-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020379/play-by-play",
+      "a34d36c4078f892a69823a5dd650f4456d00e4fae7ce163ba36a2416b5dc78b0"
+    ],
+    "2026020378-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020378/play-by-play",
+      "858e1ba3108d666a2e3fb04964a343587d6759f94c25077f26e0c47cae1a346c"
+    ],
+    "2026020381-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020381/boxscore",
+      "95ce4b44e638828b904548a5defb3c9514ef7b267434aa1b6484eb3a2e23b7a0"
+    ],
+    "2026020379-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020379/boxscore",
+      "dbd4056652ba07907b780cb10c08821380188ea2694880d46c2e25afa7bdd39a"
+    ],
+    "2026020393-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020393/boxscore",
+      "6510ba3d815632c09ef1a2715f39364df20d080b0fb26d3bf60be4a124a2a861"
+    ],
+    "2026020384-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020384/play-by-play",
+      "c2211841b08ce5a0daa87099cda7a5c97693210820cfb26d74da9e000e03ff11"
+    ],
+    "2026020378-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020378/boxscore",
+      "e8cc002a5f18cd114555b734a58355b1c375a56d992a7933b38d32c65af98cd8"
+    ],
+    "2026020384-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020384/boxscore",
+      "9e20d5568b90f9aa9c896d0c48fc48b9dea410cef8bf291074333125eae2caa5"
+    ],
+    "2026020368-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020368/right-rail",
+      "b2bf98f27b5ab9530812ce4d85bbbf18d4f03097ab032557ef9805c68034f8d1"
+    ],
+    "2026020368-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020368/play-by-play",
+      "c71e81424f8fc3d590bda30d95bb8aceb0f548ff72e6001c74fc6008ca680000"
+    ],
+    "2026020378-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020378/right-rail",
+      "ff2a0d05eac707c0ac8ac0aac11e9638047785f6964d969efcb4ae1b670ae592"
+    ],
+    "2026020376-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020376/play-by-play",
+      "3395493ee71a2e52c4e3232975a4da6770463c3d042405daa18fc203c661e0af"
+    ],
+    "2026020367-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020367/play-by-play",
+      "6767617a1862e2010e3bc6b8c9b53f5add1b809bdfe714755edb00afd4bb9d1d"
+    ],
+    "2026020376-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020376/boxscore",
+      "41fc4db7f7014c19c2843ffe80103325270d79f3a5eb58cba8f744efd5ca8308"
+    ],
+    "2026020376-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020376/right-rail",
+      "024a858610474490ce551d1a751cde8bf731546e6e1c25623a9ac6dd44243b33"
+    ],
+    "2026020368-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020368/boxscore",
+      "ed774a2ac378b7f1aac862f2a76ae8e968450606ea2e0756ebbf48711762a4f1"
+    ],
+    "2026020372-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020372/boxscore",
+      "20616e55479e1f12f9567e8454a441bb4f959644e1ab4ca66af30fadb1d54343"
+    ],
+    "2026020495-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020495/play-by-play",
+      "c59ded441f7aff717cc99c4f4f2e9a58b29292822b459d0bdaaf4fca056455b2"
+    ],
+    "2026020372-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020372/play-by-play",
+      "8c9bf83d5398a44a483111dbf97dbb6aee6a62b04fd66b0bd9e276c894dc2aee"
+    ],
+    "2026020495-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020495/boxscore",
+      "b1684a31598bd9737ba306cf158b251c39722aeacd516567c1d31173754e6a96"
+    ],
+    "2026020372-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020372/right-rail",
+      "81457ca425e4b34213f2d83443b4da0e4b7a59430e1029e967e10d6b3b59b46b"
+    ],
+    "2026020495-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020495/right-rail",
+      "494def0723b887339c87b41f263c6975eecce0901c0998b568052b69800d446d"
+    ],
+    "2026020367-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020367/right-rail",
+      "05859ee7908f8b5c9c6b12c0d6cb15dcf048e9f73ca0900947145f6ff768ad07"
+    ],
+    "2026020366-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020366/right-rail",
+      "0ef751f886fc8a4a122cd0182038a663b02194c85b31051e445b481c1175118d"
+    ],
+    "2026020358-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020358/right-rail",
+      "2df8f52892141b5d398517a62efdfbb44972e01037db46a5254d52425f7c29be"
+    ],
+    "2026020364-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020364/right-rail",
+      "58805359638958367a193d64957f67f415c924bcdfe17cde432b40d002587c5c"
+    ],
+    "2026020358-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020358/play-by-play",
+      "b3d5ee4e9af289823b0c255fb81d6f06cbf7d7ce6598811dc65305b037f6e64d"
+    ],
+    "2026020364-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020364/play-by-play",
+      "4b86220b8070b34c50ea10b3e13c08e75a684ae270b0275663e4572a53231637"
+    ],
+    "2026020367-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020367/boxscore",
+      "fa4a9b360c6bccd7cfcf5755f025f495777e01e57e4574f905e2101e5682744f"
+    ],
+    "2026020358-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020358/boxscore",
+      "243a2cbf38ff12c4deea371816b339440c754bee8571ef649e6411a1ed8d67d6"
+    ],
+    "2026020366-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020366/play-by-play",
+      "c5b373a662fc633e181b537dfe6140da0398549c0e652b1d1c8af47d9caa6699"
+    ],
+    "2026020364-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020364/boxscore",
+      "6e2a11f623dde168ede0bd78a075f7c160ad2e49c512ba442fca2cbab4e48cbb"
+    ],
+    "2026020366-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020366/boxscore",
+      "63ef92394d4bdc6961cbf47b2a7ceb68e4ac73d6b66e56972ac19682ab3078c8"
+    ],
+    "2026020484-play-by-play": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020484/play-by-play",
+      "df61479f93bdfc73d4b2476487c90c5b9ae2f2cbbd3e3440b720da810e97ddf2"
+    ],
+    "2026020484-boxscore": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020484/boxscore",
+      "3a280a5c17ab9293c2c1c71163b83db89d5c314abcfa189a59a2875f0129294e"
+    ],
+    "2026020484-right-rail": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020484/right-rail",
+      "0e99d8b0d7c8e9265693739929321b41411efbc15ac14bc01f060f24d78ac8a3"
+    ],
+    "LAK": [
+      "https://api-web.nhle.com/v1/club-schedule-season/LAK/20262027",
+      "599e496d9a458cc441645d7776fe6d57e6fa1d1f443f122e2d525fb34320e546"
+    ],
+    "NJD": [
+      "https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027",
+      "848ab91c627149e76edc1edba0d2abac21c1a2922f8a67aeb187873d1a6ae800"
+    ],
+    "SJS": [
+      "https://api-web.nhle.com/v1/club-schedule-season/SJS/20262027",
+      "0d1109eeac34b6b7fe94a917fa61e8b4df0b64c68d2630ff46b78c67740736fd"
+    ],
+    "DAL": [
+      "https://api-web.nhle.com/v1/club-schedule-season/DAL/20262027",
+      "5f8fd33616ba819b8c0445df464b72b2378bfa9f10dcd5d8dd7a58ff717355a4"
+    ],
+    "scope": [
+      "https://api-web.nhle.com/v1/score/2026-12-09",
+      "fec1d9edf46bcde2bcdab4bf6612e515e6dda7cab5685b3aedeb3d1c96e2368c"
+    ],
+    "DET": [
+      "https://api-web.nhle.com/v1/club-schedule-season/DET/20262027",
+      "8aa3e57fb8e317ce1bcf7fff32055070aa0f96500588a56b71f7d495419a9e12"
+    ],
+    "TOR": [
+      "https://api-web.nhle.com/v1/club-schedule-season/TOR/20262027",
+      "070edb2a9d5033715532a5dfd64a1e979ec03b88969d13e51e8fdc8b543da056"
+    ]
+  },
+  "prior_manual_test_commit": "9ffdb945cf86be99f76a24233affee761a1ca84e",
+  "external": [
+    "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-9-2026",
+    "https://www.nhl.com/mapleleafs/news/game-day-stars-dec-9-2026",
+    "https://www.nhl.com/devils/news/topic/game-day/njd-vs-det/12-09-2026/2026020496/preview",
+    "https://www.reuters.com/sports/nhl/kings-with-offense-rounding-into-form-prepare-oppose-sharks--flm-2026-12-09/"
+  ],
+  "limits": [
+    "goalie assignments projected",
+    "fresh exact current-line vs current-line samples, all-goalie shot-quality reconciliation and isolated reassessment incomplete"
+  ]
+}
