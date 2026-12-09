@@ -1,0 +1,25 @@
+{
+  "scope": [
+    {
+      "id": 2026020496,
+      "away": "DET",
+      "home": "NJD",
+      "kst": "09:00"
+    },
+    {
+      "id": 2026020497,
+      "away": "TOR",
+      "home": "DAL",
+      "kst": "09:30"
+    },
+    {
+      "id": 2026020498,
+      "away": "SJS",
+      "home": "LAK",
+      "kst": "11:30"
+    }
+  ],
+  "run": "manual rehearsal",
+  "state": "RUNNING",
+  "official_0200_0800": false
+}
