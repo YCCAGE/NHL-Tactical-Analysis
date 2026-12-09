@@ -1,0 +1,16 @@
+{
+  "id": 2026020497,
+  "rank": 1,
+  "match": "TOR @ DAL",
+  "pick": "DAL",
+  "time": "09:30",
+  "main": true,
+  "case": "댈러스는 직전 비중복 5경기의 경기당 5대5 기대득점·기대실점 1.50·1.96에서 최근 5경기 2.27·1.73으로 양쪽이 개선됐다. 토론토는 1.74·2.05다. 댈러스 직전 경기에서 존스턴 조와 세귄 조는 각각 10분 53초, 10분 23초를 함께 뛰었고 두 조 모두 상대에게 내준 것보다 많은 기회를 만들었다. 최근 10경기 중 2피리어드를 앞선 4경기는 전부 정규승이었다.",
+  "reverse": "토론토의 보브롭스키는 최근 두 경기 65개 중 60세이브. 매슈스 조가 먼저 득점하고 PP가 격차를 벌리면 원정승. 댈러스가 매슈스 조를 막아도 PP 실점으로 동점을 허용하면 정규무.",
+  "market": "REG_3WAY_60",
+  "stage": "final checkpoint",
+  "evidence_commit": "9a087cfb09b42181183452882c03792aa77bc8e0",
+  "goalies_status": "Bobrovsky and Oettinger confirmed (DFO, team reporters)",
+  "time_zone": "Asia/Seoul",
+  "review": "1차 순위와 방향 유지. 비블라인드"
+}
