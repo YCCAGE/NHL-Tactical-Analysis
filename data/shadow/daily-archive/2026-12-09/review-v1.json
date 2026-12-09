@@ -1,0 +1,148 @@
+{
+ "date_kst": "2026-12-09",
+ "review_type": "retrospective",
+ "artifacts": [
+  "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/7c705e9d4a436a76db06b290bfa82fc6db291a96/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+  "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/7c705e9d4a436a76db06b290bfa82fc6db291a96/data/shadow/work-runs/2026-12-09/morning-0200KST/manifest.json",
+  "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/7c705e9d4a436a76db06b290bfa82fc6db291a96/data/shadow/work-runs/2026-12-09/morning-0200KST/recovery-after-0800-form.json"
+ ],
+ "records": [
+  {
+   "game_id": 2026020486,
+   "facts_path": "data/shadow/daily-archive/2026-12-09/games/2026020486-v1.json",
+   "regulation_outcome": "VGK",
+   "pregame_source": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c7b800fabf72834e73d02530b7d359c5c69f4aa0/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+   "user_pick": "no dated source located",
+   "record_type": "02h_provisional_recovered",
+   "direction": "MTL",
+   "rank": 9,
+   "agreement": false,
+   "formal_final_scoring": false,
+   "mechanism_review": "MTL 5대5 찬스 우위에도 힐 37세이브. 베이거스는 PP 2골. 스톤 복귀 후 1골 1도움. 공식 득점표 5–3으로 과거 기사와의 점수 충돌 해결."
+  },
+  {
+   "game_id": 2026020487,
+   "facts_path": "data/shadow/daily-archive/2026-12-09/games/2026020487-v1.json",
+   "regulation_outcome": "OTT",
+   "pregame_source": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c7b800fabf72834e73d02530b7d359c5c69f4aa0/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+   "user_pick": "no dated source located",
+   "record_type": "02h_provisional_recovered",
+   "direction": "OTT",
+   "rank": 2,
+   "agreement": true,
+   "formal_final_scoring": false,
+   "mechanism_review": "스튀츨레 중심 공격 예상과 OTT 6득점·PP 2/3이 양립한다. 울마르크 실제 선발, ANA는 골리 교체. 이 수치만으로 특정 라인이 만든 효과를 단정할 수 없다."
+  },
+  {
+   "game_id": 2026020488,
+   "facts_path": "data/shadow/daily-archive/2026-12-09/games/2026020488-v1.json",
+   "regulation_outcome": "FLA",
+   "pregame_source": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c7b800fabf72834e73d02530b7d359c5c69f4aa0/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+   "user_pick": "no dated source located",
+   "record_type": "02h_provisional_recovered",
+   "direction": "FLA",
+   "rank": 8,
+   "agreement": true,
+   "formal_final_scoring": false,
+   "mechanism_review": "FLA는 1P 동점 뒤 2P 5골, PP 2/4. 02시에는 이 전개에 대한 개별 가설이 없었다."
+  },
+  {
+   "game_id": 2026020489,
+   "facts_path": "data/shadow/daily-archive/2026-12-09/games/2026020489-v1.json",
+   "regulation_outcome": "PIT",
+   "pregame_source": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c7b800fabf72834e73d02530b7d359c5c69f4aa0/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+   "user_pick": "no dated source located",
+   "record_type": "02h_provisional_recovered",
+   "direction": "PIT",
+   "rank": 4,
+   "agreement": true,
+   "formal_final_scoring": false,
+   "mechanism_review": "PIT는 3–0에서 3P 동점을 허용한 뒤 다시 앞섰다. 홈승은 적중했지만 리드 유지력으로 설명하기 어렵다. 실제 골리 무라쇼프."
+  },
+  {
+   "game_id": 2026020490,
+   "facts_path": "data/shadow/daily-archive/2026-12-09/games/2026020490-v1.json",
+   "regulation_outcome": "CAR",
+   "pregame_source": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c7b800fabf72834e73d02530b7d359c5c69f4aa0/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+   "user_pick": "no dated source located",
+   "record_type": "02h_provisional_recovered",
+   "direction": "CAR",
+   "rank": 1,
+   "agreement": true,
+   "formal_final_scoring": false,
+   "mechanism_review": "CAR 공격 압박 예상과 실제 5대5 찬스·슈팅 격차가 일치. PP 기회도 8회였고 2골을 더했다. 코체트코프는 14개 전부 선방."
+  },
+  {
+   "game_id": 2026020491,
+   "facts_path": "data/shadow/daily-archive/2026-12-09/games/2026020491-v1.json",
+   "regulation_outcome": "STL",
+   "pregame_source": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c7b800fabf72834e73d02530b7d359c5c69f4aa0/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+   "user_pick": "no dated source located",
+   "record_type": "02h_provisional_recovered",
+   "direction": "COL",
+   "rank": 3,
+   "agreement": false,
+   "formal_final_scoring": false,
+   "mechanism_review": "COL은 실제로 기회를 더 만들었지만 45개 슛 중 2득점. 호퍼의 선방이라는 02시 반론이 실현됐고 STL은 연장 없이 승리했다."
+  },
+  {
+   "game_id": 2026020492,
+   "facts_path": "data/shadow/daily-archive/2026-12-09/games/2026020492-v1.json",
+   "regulation_outcome": "WPG",
+   "pregame_source": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c7b800fabf72834e73d02530b7d359c5c69f4aa0/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+   "user_pick": "no dated source located",
+   "record_type": "02h_provisional_recovered",
+   "direction": "WPG",
+   "rank": 6,
+   "agreement": true,
+   "formal_final_scoring": false,
+   "mechanism_review": "WPG 방향은 적중했으나 PHI가 40개 슛. 실제 선발 도스가 37개를 막아 1골 차를 지켰다. 02시 예상 선발 스키너와 달랐다."
+  },
+  {
+   "game_id": 2026020493,
+   "facts_path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+   "regulation_outcome": "CGY",
+   "pregame_source": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c7b800fabf72834e73d02530b7d359c5c69f4aa0/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+   "user_pick": "no dated source located",
+   "record_type": "02h_provisional_recovered",
+   "direction": "NSH",
+   "rank": 5,
+   "agreement": false,
+   "formal_final_scoring": false,
+   "mechanism_review": "CGY가 3피리어드 결승골로 정규승. 양 팀 모두 PP 1득점. 02시 NSH 방향의 경기별 전술 설명은 미확인."
+  },
+  {
+   "game_id": 2026020494,
+   "facts_path": "data/shadow/daily-archive/2026-12-09/games/2026020494-v1.json",
+   "regulation_outcome": "EDM",
+   "pregame_source": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c7b800fabf72834e73d02530b7d359c5c69f4aa0/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+   "user_pick": "no dated source located",
+   "record_type": "02h_provisional_recovered",
+   "direction": "MIN",
+   "rank": 7,
+   "agreement": false,
+   "formal_final_scoring": false,
+   "mechanism_review": "EDM이 2P 종료 시 4–1로 앞섰고 정규승. 양 팀 PP 각 1골, 실제 EDM 골리는 데번 리바이. 02시 MIN 방향의 상세 경로 미확인."
+  },
+  {
+   "game_id": 2026020495,
+   "facts_path": "data/shadow/daily-archive/2026-12-09/games/2026020495-v1.json",
+   "regulation_outcome": "DRAW",
+   "pregame_source": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c7b800fabf72834e73d02530b7d359c5c69f4aa0/data/shadow/work-runs/2026-12-09/morning-0200KST/first-report.md",
+   "user_pick": "no dated source located",
+   "record_type": "02h_provisional_recovered",
+   "direction": "SEA",
+   "rank": 10,
+   "agreement": false,
+   "formal_final_scoring": false,
+   "mechanism_review": "SEA는 1P 3–1 리드를 만들었으나 3P에 3실점해 60분 동점. 초반 득점 방향과 리드 유지가 갈렸다."
+  }
+ ],
+ "08h_status": "no_update; no dated published final report",
+ "improvement": "Track projected-to-actual goalie mismatches separately from pick agreement. Dec 9 PIT and WPG won with different goalies from the 02h forecast, MIN and COL lost with an opposing/own starter discrepancy. Directional consequences vary; no rule change.",
+ "web_context": [
+  "https://www.nhl.com/news/vegas-golden-knights-montreal-canadiens-game-recap-december-8-2026",
+  "https://www.nhl.com/blues/news/colorado-avalanche-st-louis-blues-game-recap-december-8-2026-x3531",
+  "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-recap-december-8-2026"
+ ]
+}
