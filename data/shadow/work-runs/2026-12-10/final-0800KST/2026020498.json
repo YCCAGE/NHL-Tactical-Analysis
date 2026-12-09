@@ -1,0 +1,16 @@
+{
+  "id": 2026020498,
+  "rank": 3,
+  "match": "SJS @ LAK",
+  "pick": "LAK",
+  "time": "11:30",
+  "main": false,
+  "case": "LA는 최근 5경기 경기당 5대5 xGA가 1.67이다. 산호세는 연장까지 치른 뒤 이동하는 연전이고 최근 10경기 열세 상황 32회에서 13실점했다. LA가 5대5에서 실점을 줄이고 파워플레이를 얻으면 근소하게 앞설 경로가 있다.",
+  "reverse": "셀레브리니 조의 직전 공동 표본이 당일 예상 편성과 일치. LA의 파울이 늘거나 두 팀의 PP 기회가 적고 산호세 상위 조가 공격권을 유지하면 산호세 원정승. LA가 실점 억제에 성공해도 추가골이 없으면 무승부.",
+  "market": "REG_3WAY_60",
+  "stage": "final checkpoint",
+  "evidence_commit": "9a087cfb09b42181183452882c03792aa77bc8e0",
+  "goalies_status": "Nedeljkovic unconfirmed, Kuemper likely",
+  "time_zone": "Asia/Seoul",
+  "review": "1차 순위와 방향 유지. 비블라인드"
+}
