@@ -1,0 +1,1056 @@
+{
+ "date_kst": "2026-12-15",
+ "type": "pregame inputs only; recheck game status, latest results, personnel and tactical evidence before use",
+ "schedule_url": "https://api-web.nhle.com/v1/score/2026-12-14",
+ "observed_utc": "2026-12-13T23:10:11.935028Z",
+ "http": 200,
+ "games": [
+  {
+   "id": 2026020532,
+   "away": "FLA",
+   "home": "PHI",
+   "startTimeUTC": "2026-12-15T00:00:00Z",
+   "gameState": "FUT"
+  },
+  {
+   "id": 2026020533,
+   "away": "EDM",
+   "home": "MTL",
+   "startTimeUTC": "2026-12-15T00:30:00Z",
+   "gameState": "FUT"
+  },
+  {
+   "id": 2026020534,
+   "away": "UTA",
+   "home": "COL",
+   "startTimeUTC": "2026-12-15T02:00:00Z",
+   "gameState": "FUT"
+  },
+  {
+   "id": 2026020535,
+   "away": "VAN",
+   "home": "SJS",
+   "startTimeUTC": "2026-12-15T03:00:00Z",
+   "gameState": "FUT"
+  }
+ ],
+ "excluded_before_0800_kst": [
+  2026020531
+ ],
+ "index_blob": "03658d32c6d3a1168e4aa88c97cc446612d9f9c8",
+ "means": "MoneyPuck 5v5 xGF/game, xGA/game; not per 60",
+ "columns": [
+  "game_id",
+  "opponent",
+  "xgf",
+  "xga",
+  "ref"
+ ],
+ "teams": {
+  "FLA": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/FLA/20262027",
+   "observed": "2026-12-13 23:11:00.662083+00:00",
+   "status": 200,
+   "last5": [
+    2.0812,
+    2.4718
+   ],
+   "previous5": [
+    2.0751,
+    2.1817
+   ],
+   "last10": [
+    2.0782,
+    2.3267
+   ],
+   "rows": [
+    [
+     2026020361,
+     "BUF",
+     1.8539,
+     2.3998,
+     "dec09_5v5"
+    ],
+    [
+     2026020389,
+     "OTT",
+     2.6318,
+     2.5876,
+     "dec09_5v5"
+    ],
+    [
+     2026020406,
+     "WSH",
+     2.3264,
+     1.7365,
+     "dec09_5v5"
+    ],
+    [
+     2026020416,
+     "TBL",
+     0.6847,
+     1.8902,
+     "dec09_5v5"
+    ],
+    [
+     2026020438,
+     "NYI",
+     2.8788,
+     2.2942,
+     "dec09_5v5"
+    ],
+    [
+     2026020448,
+     "TOR",
+     1.6846,
+     2.0145,
+     "dec09_5v5"
+    ],
+    [
+     2026020465,
+     "MTL",
+     1.39221,
+     4.28385,
+     2026020465
+    ],
+    [
+     2026020488,
+     "BOS",
+     3.06684,
+     2.16201,
+     2026020488
+    ],
+    [
+     2026020503,
+     "PIT",
+     1.69795,
+     1.65395,
+     2026020503
+    ],
+    [
+     2026020521,
+     "DET",
+     2.56447,
+     2.24444,
+     2026020521
+    ]
+   ]
+  },
+  "PHI": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/PHI/20262027",
+   "observed": "2026-12-13 23:11:00.504103+00:00",
+   "status": 200,
+   "last5": [
+    2.9575,
+    2.3113
+   ],
+   "previous5": [
+    1.6806,
+    1.9355
+   ],
+   "last10": [
+    2.3191,
+    2.1234
+   ],
+   "rows": [
+    [
+     2026020348,
+     "OTT",
+     0.7434,
+     2.3084,
+     "dec09_5v5"
+    ],
+    [
+     2026020365,
+     "MTL",
+     2.2183,
+     1.7237,
+     "dec09_5v5"
+    ],
+    [
+     2026020392,
+     "WSH",
+     1.4878,
+     2.6996,
+     "dec09_5v5"
+    ],
+    [
+     2026020405,
+     "VAN",
+     1.8577,
+     1.0858,
+     "dec09_5v5"
+    ],
+    [
+     2026020423,
+     "NYI",
+     2.096,
+     1.8601,
+     "dec09_5v5"
+    ],
+    [
+     2026020433,
+     "TOR",
+     2.077,
+     2.092,
+     "dec09_5v5"
+    ],
+    [
+     2026020452,
+     "NYI",
+     2.7975,
+     1.8255,
+     "dec09_5v5"
+    ],
+    [
+     2026020473,
+     "MIN",
+     1.96855,
+     2.76712,
+     2026020473
+    ],
+    [
+     2026020492,
+     "WPG",
+     4.62238,
+     2.04306,
+     2026020492
+    ],
+    [
+     2026020511,
+     "CGY",
+     3.32221,
+     2.82877,
+     2026020511
+    ]
+   ]
+  },
+  "EDM": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/EDM/20262027",
+   "observed": "2026-12-13 23:11:00.588975+00:00",
+   "status": 200,
+   "last5": [
+    1.7098,
+    1.8727
+   ],
+   "previous5": [
+    2.0059,
+    1.7494
+   ],
+   "last10": [
+    1.8578,
+    1.8111
+   ],
+   "rows": [
+    [
+     2026020375,
+     "STL",
+     2.7077,
+     2.2985,
+     "dec09_5v5"
+    ],
+    [
+     2026020385,
+     "VGK",
+     1.982,
+     2.1748,
+     "dec09_5v5"
+    ],
+    [
+     2026020414,
+     "SEA",
+     0.8031,
+     1.0465,
+     "dec09_5v5"
+    ],
+    [
+     2026020427,
+     "SEA",
+     2.3345,
+     1.5358,
+     "dec09_5v5"
+    ],
+    [
+     2026020441,
+     "BUF",
+     2.2021,
+     1.6916,
+     "dec09_5v5"
+    ],
+    [
+     2026020456,
+     "WSH",
+     2.1168,
+     2.2947,
+     "dec09_5v5"
+    ],
+    [
+     2026020479,
+     "CHI",
+     2.2617,
+     1.96662,
+     2026020479
+    ],
+    [
+     2026020494,
+     "MIN",
+     1.9105,
+     1.21048,
+     2026020494
+    ],
+    [
+     2026020499,
+     "BUF",
+     0.89882,
+     1.98103,
+     2026020499
+    ],
+    [
+     2026020520,
+     "OTT",
+     1.361,
+     1.9108,
+     2026020520
+    ]
+   ]
+  },
+  "MTL": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/MTL/20262027",
+   "observed": "2026-12-13 23:11:00.584988+00:00",
+   "status": 200,
+   "last5": [
+    2.5076,
+    1.7069
+   ],
+   "previous5": [
+    1.9397,
+    1.8726
+   ],
+   "last10": [
+    2.2236,
+    1.7897
+   ],
+   "rows": [
+    [
+     2026020379,
+     "LAK",
+     2.3065,
+     1.3737,
+     "dec09_5v5"
+    ],
+    [
+     2026020397,
+     "COL",
+     2.0605,
+     3.1393,
+     "dec09_5v5"
+    ],
+    [
+     2026020415,
+     "VGK",
+     1.1217,
+     1.2593,
+     "dec09_5v5"
+    ],
+    [
+     2026020435,
+     "UTA",
+     2.7413,
+     1.6664,
+     "dec09_5v5"
+    ],
+    [
+     2026020445,
+     "TBL",
+     1.4686,
+     1.9243,
+     "dec09_5v5"
+    ],
+    [
+     2026020465,
+     "FLA",
+     4.28385,
+     1.39221,
+     2026020465
+    ],
+    [
+     2026020478,
+     "OTT",
+     2.39875,
+     1.65648,
+     2026020478
+    ],
+    [
+     2026020486,
+     "VGK",
+     2.16383,
+     1.64003,
+     2026020486
+    ],
+    [
+     2026020500,
+     "ANA",
+     1.55977,
+     1.86877,
+     2026020500
+    ],
+    [
+     2026020515,
+     "CBJ",
+     2.13155,
+     1.9768,
+     2026020515
+    ]
+   ]
+  },
+  "UTA": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/UTA/20262027",
+   "observed": "2026-12-13 23:11:00.540947+00:00",
+   "status": 200,
+   "last5": [
+    1.9539,
+    1.984
+   ],
+   "previous5": [
+    2.5475,
+    2.1019
+   ],
+   "last10": [
+    2.2507,
+    2.043
+   ],
+   "rows": [
+    [
+     2026020382,
+     "WPG",
+     2.13035,
+     1.75622,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020396,
+     "MIN",
+     1.50386,
+     1.63273,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020402,
+     "NSH",
+     4.11644,
+     1.97293,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020424,
+     "DAL",
+     3.32052,
+     2.40622,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020435,
+     "MTL",
+     1.6664,
+     2.74131,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020447,
+     "WPG",
+     2.77145,
+     1.79405,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020458,
+     "VGK",
+     1.71097,
+     2.36263,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020474,
+     "LAK",
+     1.77432,
+     2.33212,
+     2026020474
+    ],
+    [
+     2026020507,
+     "STL",
+     1.62221,
+     2.15772,
+     2026020507
+    ],
+    [
+     2026020522,
+     "CHI",
+     1.89063,
+     1.27358,
+     2026020522
+    ]
+   ]
+  },
+  "COL": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/COL/20262027",
+   "observed": "2026-12-13 23:11:00.550147+00:00",
+   "status": 200,
+   "last5": [
+    2.7537,
+    1.7887
+   ],
+   "previous5": [
+    2.5021,
+    1.7895
+   ],
+   "last10": [
+    2.6279,
+    1.7891
+   ],
+   "rows": [
+    [
+     2026020356,
+     "ANA",
+     2.4632,
+     2.3215,
+     "dec09_5v5"
+    ],
+    [
+     2026020397,
+     "MTL",
+     3.1393,
+     2.0605,
+     "dec09_5v5"
+    ],
+    [
+     2026020408,
+     "MIN",
+     1.1959,
+     1.1107,
+     "dec09_5v5"
+    ],
+    [
+     2026020425,
+     "SJS",
+     1.9879,
+     2.1001,
+     "dec09_5v5"
+    ],
+    [
+     2026020440,
+     "BOS",
+     3.724,
+     1.3547,
+     "dec09_5v5"
+    ],
+    [
+     2026020450,
+     "DET",
+     3.4457,
+     1.311,
+     "dec09_5v5"
+    ],
+    [
+     2026020470,
+     "NYR",
+     3.05134,
+     1.94677,
+     2026020470
+    ],
+    [
+     2026020482,
+     "NYI",
+     2.74061,
+     2.02458,
+     2026020482
+    ],
+    [
+     2026020491,
+     "STL",
+     3.40167,
+     1.54106,
+     2026020491
+    ],
+    [
+     2026020524,
+     "WSH",
+     1.12916,
+     2.12001,
+     2026020524
+    ]
+   ]
+  },
+  "VAN": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/VAN/20262027",
+   "observed": "2026-12-13 23:11:00.520687+00:00",
+   "status": 200,
+   "last5": [
+    1.9103,
+    2.09
+   ],
+   "previous5": [
+    1.6768,
+    2.401
+   ],
+   "last10": [
+    1.7936,
+    2.2455
+   ],
+   "rows": [
+    [
+     2026020377,
+     "CHI",
+     2.14663,
+     2.81865,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020394,
+     "DET",
+     3.15781,
+     2.80724,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020405,
+     "PHI",
+     1.08583,
+     1.85766,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020429,
+     "BOS",
+     1.02458,
+     2.10672,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020439,
+     "WSH",
+     0.96912,
+     2.41467,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020462,
+     "BUF",
+     2.84321,
+     1.49449,
+     "dec12_prior_5v5"
+    ],
+    [
+     2026020475,
+     "DAL",
+     0.76158,
+     2.43948,
+     2026020475
+    ],
+    [
+     2026020485,
+     "WSH",
+     1.1797,
+     2.00564,
+     2026020485
+    ],
+    [
+     2026020508,
+     "NSH",
+     2.27554,
+     2.90119,
+     2026020508
+    ],
+    [
+     2026020525,
+     "LAK",
+     2.49153,
+     1.60932,
+     2026020525
+    ]
+   ]
+  },
+  "SJS": {
+   "url": "https://api-web.nhle.com/v1/club-schedule-season/SJS/20262027",
+   "observed": "2026-12-13 23:11:00.626719+00:00",
+   "status": 200,
+   "last5": [
+    2.1768,
+    1.8404
+   ],
+   "previous5": [
+    2.1548,
+    1.8947
+   ],
+   "last10": [
+    2.1658,
+    1.8675
+   ],
+   "rows": [
+    [
+     2026020398,
+     "ANA",
+     2.1007,
+     2.0022,
+     "dec09_5v5"
+    ],
+    [
+     2026020410,
+     "VGK",
+     2.662,
+     0.7518,
+     "dec09_5v5"
+    ],
+    [
+     2026020425,
+     "COL",
+     2.1001,
+     1.9879,
+     "dec09_5v5"
+    ],
+    [
+     2026020437,
+     "NJD",
+     2.0096,
+     2.0264,
+     "dec09_5v5"
+    ],
+    [
+     2026020451,
+     "NYR",
+     1.9016,
+     2.7052,
+     "dec09_5v5"
+    ],
+    [
+     2026020460,
+     "NYI",
+     2.7404,
+     1.245,
+     "dec09_5v5"
+    ],
+    [
+     2026020476,
+     "PIT",
+     2.6297,
+     2.81924,
+     2026020476
+    ],
+    [
+     2026020495,
+     "SEA",
+     2.25853,
+     1.32756,
+     2026020495
+    ],
+    [
+     2026020498,
+     "LAK",
+     1.14867,
+     2.00898,
+     2026020498
+    ],
+    [
+     2026020513,
+     "LAK",
+     2.10687,
+     1.80117,
+     2026020513
+    ]
+   ]
+  }
+ },
+ "refs": {
+  "2026020465": {
+   "path": "data/shadow/daily-archive/2026-12-06/games/2026020465-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-06",
+   "teams": [
+    "FLA",
+    "MTL"
+   ]
+  },
+  "2026020470": {
+   "path": "data/shadow/daily-archive/2026-12-06/games/2026020470-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-06",
+   "teams": [
+    "COL",
+    "NYR"
+   ]
+  },
+  "2026020473": {
+   "path": "data/shadow/daily-archive/2026-12-06/games/2026020473-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-06",
+   "teams": [
+    "PHI",
+    "MIN"
+   ]
+  },
+  "2026020474": {
+   "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-06",
+   "teams": [
+    "UTA",
+    "LAK"
+   ]
+  },
+  "2026020475": {
+   "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-06",
+   "teams": [
+    "DAL",
+    "VAN"
+   ]
+  },
+  "2026020476": {
+   "path": "data/shadow/daily-archive/2026-12-07/games/2026020476-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-07",
+   "teams": [
+    "SJS",
+    "PIT"
+   ]
+  },
+  "2026020478": {
+   "path": "data/shadow/daily-archive/2026-12-07/games/2026020478-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-07",
+   "teams": [
+    "OTT",
+    "MTL"
+   ]
+  },
+  "2026020479": {
+   "path": "data/shadow/daily-archive/2026-12-07/games/2026020479-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-07",
+   "teams": [
+    "EDM",
+    "CHI"
+   ]
+  },
+  "2026020482": {
+   "path": "data/shadow/daily-archive/2026-12-08/games/2026020482-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-08",
+   "teams": [
+    "COL",
+    "NYI"
+   ]
+  },
+  "2026020485": {
+   "path": "data/shadow/daily-archive/2026-12-08/games/2026020485-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-08",
+   "teams": [
+    "WSH",
+    "VAN"
+   ]
+  },
+  "2026020486": {
+   "path": "data/shadow/daily-archive/2026-12-09/games/2026020486-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-09",
+   "teams": [
+    "VGK",
+    "MTL"
+   ]
+  },
+  "2026020488": {
+   "path": "data/shadow/daily-archive/2026-12-09/games/2026020488-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-09",
+   "teams": [
+    "BOS",
+    "FLA"
+   ]
+  },
+  "2026020491": {
+   "path": "data/shadow/daily-archive/2026-12-09/games/2026020491-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-09",
+   "teams": [
+    "COL",
+    "STL"
+   ]
+  },
+  "2026020492": {
+   "path": "data/shadow/daily-archive/2026-12-09/games/2026020492-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-09",
+   "teams": [
+    "PHI",
+    "WPG"
+   ]
+  },
+  "2026020494": {
+   "path": "data/shadow/daily-archive/2026-12-09/games/2026020494-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-09",
+   "teams": [
+    "EDM",
+    "MIN"
+   ]
+  },
+  "2026020495": {
+   "path": "data/shadow/daily-archive/2026-12-09/games/2026020495-v1.json",
+   "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "date_kst": "2026-12-09",
+   "teams": [
+    "SEA",
+    "SJS"
+   ]
+  },
+  "2026020498": {
+   "path": "data/shadow/daily-archive/2026-12-10/games/2026020498-v1.json",
+   "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "date_kst": "2026-12-10",
+   "teams": [
+    "SJS",
+    "LAK"
+   ]
+  },
+  "2026020499": {
+   "path": "data/shadow/daily-archive/2026-12-11/games/2026020499-v1.json",
+   "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "date_kst": "2026-12-11",
+   "teams": [
+    "EDM",
+    "BUF"
+   ]
+  },
+  "2026020500": {
+   "path": "data/shadow/daily-archive/2026-12-11/games/2026020500-v1.json",
+   "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "date_kst": "2026-12-11",
+   "teams": [
+    "ANA",
+    "MTL"
+   ]
+  },
+  "2026020503": {
+   "path": "data/shadow/daily-archive/2026-12-11/games/2026020503-v1.json",
+   "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "date_kst": "2026-12-11",
+   "teams": [
+    "PIT",
+    "FLA"
+   ]
+  },
+  "2026020507": {
+   "path": "data/shadow/daily-archive/2026-12-11/games/2026020507-v1.json",
+   "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "date_kst": "2026-12-11",
+   "teams": [
+    "STL",
+    "UTA"
+   ]
+  },
+  "2026020508": {
+   "path": "data/shadow/daily-archive/2026-12-11/games/2026020508-v1.json",
+   "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "date_kst": "2026-12-11",
+   "teams": [
+    "NSH",
+    "VAN"
+   ]
+  },
+  "2026020511": {
+   "path": "data/shadow/daily-archive/2026-12-12/games/2026020511-v1.json",
+   "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "date_kst": "2026-12-12",
+   "teams": [
+    "CGY",
+    "PHI"
+   ]
+  },
+  "2026020513": {
+   "path": "data/shadow/daily-archive/2026-12-12/games/2026020513-v1.json",
+   "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "date_kst": "2026-12-12",
+   "teams": [
+    "LAK",
+    "SJS"
+   ]
+  },
+  "2026020515": {
+   "path": "data/shadow/daily-archive/2026-12-13/games/2026020515-v1.json",
+   "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+   "date_kst": "2026-12-13",
+   "teams": [
+    "MTL",
+    "CBJ"
+   ]
+  },
+  "2026020520": {
+   "path": "data/shadow/daily-archive/2026-12-13/games/2026020520-v1.json",
+   "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+   "date_kst": "2026-12-13",
+   "teams": [
+    "EDM",
+    "OTT"
+   ]
+  },
+  "2026020521": {
+   "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+   "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+   "date_kst": "2026-12-13",
+   "teams": [
+    "FLA",
+    "DET"
+   ]
+  },
+  "2026020522": {
+   "path": "data/shadow/daily-archive/2026-12-13/games/2026020522-v1.json",
+   "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+   "date_kst": "2026-12-13",
+   "teams": [
+    "UTA",
+    "CHI"
+   ]
+  },
+  "2026020524": {
+   "path": "data/shadow/daily-archive/2026-12-13/games/2026020524-v1.json",
+   "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+   "date_kst": "2026-12-13",
+   "teams": [
+    "WSH",
+    "COL"
+   ]
+  },
+  "2026020525": {
+   "path": "data/shadow/daily-archive/2026-12-13/games/2026020525-v1.json",
+   "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+   "date_kst": "2026-12-13",
+   "teams": [
+    "VAN",
+    "LAK"
+   ]
+  },
+  "dec09_5v5": {
+   "path": "data/shadow/work-runs/2026-12-09/morning-0200KST/recovery-after-0800-form.json",
+   "commit": "4c1ec96b6773d71d076592b5464f8d3ff2a21f5d",
+   "observed_at": "2026-12-08T23:07:01.510775+00:00",
+   "definition": "5v5 both goalies present periods 1-3; xG per scheduled completed regular-season game; triples are number of observed games, xGF/game, xGA/game. prev is the five games before the last five. hours is time between scheduled starts.",
+   "provider": "MoneyPuck",
+   "source": {
+    "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+    "sha256": "fde8c6d9858a4f872d881cd0d398d4411b41ee83df5fcaf6ac010a86f1197754"
+   }
+  },
+  "dec12_prior_5v5": {
+   "path": "data/shadow/daily-archive/2026-12-12/history-team-xg-v1.json",
+   "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "source": {
+    "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+    "sha256": "9a65d8bf414ec327c2e255de1a0089b500069713245b1385edeacfe6dad6dafa",
+    "observed_utc": "2026-12-12T10:19:28.865851+00:00"
+   },
+   "definition": "One observation per explicit team/game under records[id].teams[team]. Use supplemental_metric_lookup."
+  }
+ }
+}
