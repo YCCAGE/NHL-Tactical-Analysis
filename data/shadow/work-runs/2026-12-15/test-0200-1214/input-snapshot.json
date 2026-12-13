@@ -1,0 +1,2542 @@
+{
+ "trial": true,
+ "date_kst": "2026-12-15",
+ "rules": "a21041cd97c1232cc40b869b95b93ffdaaf3430d",
+ "sourceCommit": "19f629742cfb23a286e3cde668ad13cff246c29c",
+ "path": "data/shadow/work-runs/2026-12-15/preflight/inputs-v1.json",
+ "blob": "2add691fe53107d4032ef3f9398fb61cef06b3bd",
+ "games": [
+  {
+   "id": 2026020532,
+   "away": "FLA",
+   "home": "PHI",
+   "startTimeUTC": "2026-12-15T00:00:00Z",
+   "gameState": "FUT"
+  },
+  {
+   "id": 2026020533,
+   "away": "EDM",
+   "home": "MTL",
+   "startTimeUTC": "2026-12-15T00:30:00Z",
+   "gameState": "FUT"
+  },
+  {
+   "id": 2026020534,
+   "away": "UTA",
+   "home": "COL",
+   "startTimeUTC": "2026-12-15T02:00:00Z",
+   "gameState": "FUT"
+  },
+  {
+   "id": 2026020535,
+   "away": "VAN",
+   "home": "SJS",
+   "startTimeUTC": "2026-12-15T03:00:00Z",
+   "gameState": "FUT"
+  }
+ ],
+ "excluded": [
+  2026020531
+ ],
+ "api": "https://api-web.nhle.com/v1/",
+ "calls": {
+  "score/2026-12-14": [
+   "2026-12-13T23:21:43.167502+00:00",
+   200
+  ],
+  "club-schedule-season/FLA/20262027": [
+   "2026-12-13T23:21:43.181338+00:00",
+   200
+  ],
+  "club-schedule-season/PHI/20262027": [
+   "2026-12-13T23:21:43.235525+00:00",
+   200
+  ],
+  "club-schedule-season/EDM/20262027": [
+   "2026-12-13T23:21:43.245157+00:00",
+   200
+  ],
+  "club-schedule-season/MTL/20262027": [
+   "2026-12-13T23:21:43.221104+00:00",
+   200
+  ],
+  "club-schedule-season/UTA/20262027": [
+   "2026-12-13T23:21:43.255973+00:00",
+   200
+  ],
+  "club-schedule-season/COL/20262027": [
+   "2026-12-13T23:21:43.206371+00:00",
+   200
+  ],
+  "club-schedule-season/VAN/20262027": [
+   "2026-12-13T23:21:43.218369+00:00",
+   200
+  ],
+  "club-schedule-season/SJS/20262027": [
+   "2026-12-13T23:21:43.226619+00:00",
+   200
+  ],
+  "gamecenter/2026020532/landing": [
+   "2026-12-13T23:21:43.237612+00:00",
+   200
+  ],
+  "gamecenter/2026020533/landing": [
+   "2026-12-13T23:21:43.221996+00:00",
+   200
+  ],
+  "gamecenter/2026020534/landing": [
+   "2026-12-13T23:21:43.236844+00:00",
+   200
+  ],
+  "gamecenter/2026020535/landing": [
+   "2026-12-13T23:21:43.221454+00:00",
+   200
+  ],
+  "standings/2026-12-12": [
+   "2026-12-13T23:21:43.176236+00:00",
+   200
+  ]
+ },
+ "rechecks": {
+  "gamecenter/2026020346/boxscore": [
+   "2026-12-13T23:23:51.604493+00:00",
+   200
+  ],
+  "gamecenter/2026020213/boxscore": [
+   "2026-12-13T23:23:51.603447+00:00",
+   200
+  ],
+  "player/8474593/game-log/20262027/2": [
+   "2026-12-13T23:23:51.496025+00:00",
+   200
+  ],
+  "player/8479361/game-log/20262027/2": [
+   "2026-12-13T23:23:51.501069+00:00",
+   200
+  ],
+  "player/8482221/game-log/20262027/2": [
+   "2026-12-13T23:23:51.497193+00:00",
+   200
+  ],
+  "player/8484170/game-log/20262027/2": [
+   "2026-12-13T23:23:51.513447+00:00",
+   200
+  ],
+  "player/8478872/game-log/20262027/2": [
+   "2026-12-13T23:23:51.539140+00:00",
+   200
+  ],
+  "player/8484996/game-log/20262027/2": [
+   "2026-12-13T23:23:51.485878+00:00",
+   200
+  ],
+  "player/8480947/game-log/20262027/2": [
+   "2026-12-13T23:23:51.450901+00:00",
+   200
+  ],
+  "player/8477968/game-log/20262027/2": [
+   "2026-12-13T23:23:51.473226+00:00",
+   200
+  ],
+  "score/2026-12-14": [
+   "2026-12-13T23:23:51.447398+00:00",
+   200
+  ]
+ },
+ "external": [
+  [
+   "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261214",
+   200,
+   "2026-12-13 23:22:45.042190+00:00"
+  ],
+  [
+   "https://www.dailyfaceoff.com/starting-goalies/2026-12-14",
+   200,
+   "2026-12-13 23:22:45.768252+00:00"
+  ],
+  [
+   "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+   200,
+   "2026-12-13 23:22:45.182341+00:00"
+  ],
+  [
+   "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
+   200,
+   "2026-12-13 23:22:46.014990+00:00"
+  ],
+  [
+   "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
+   200,
+   "2026-12-13 23:22:45.899435+00:00"
+  ],
+  [
+   "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
+   200,
+   "2026-12-13 23:22:46.016999+00:00"
+  ],
+  [
+   "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
+   200,
+   "2026-12-13 23:22:46.016847+00:00"
+  ],
+  [
+   "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
+   200,
+   "2026-12-13 23:22:45.721272+00:00"
+  ],
+  [
+   "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
+   200,
+   "2026-12-13 23:22:46.214967+00:00"
+  ],
+  [
+   "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
+   200,
+   "2026-12-13 23:22:46.085013+00:00"
+  ],
+  [
+   "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
+   200,
+   "2026-12-13 23:22:46.214836+00:00"
+  ]
+ ],
+ "espn": "All four pre, matching time and opponents",
+ "notes": "Schedule rows: id away home scoreAway scoreHome lastPeriod. Team game rows: id CF CA HD>=.20 for/against PP opposingPP periods away-home and tied model if available. 5v5 units last three team games: names, shared seconds, linked xGF xGA. Goalie rows: id, date opponent SA GA TOI. DFO prior projections not confirmed. Data are separate from formal morning handoff.",
+ "gaps": [
+  "No confirmed starters or final lineup. DFO updates from prior game days.",
+  "No verified all-start shot-quality reconciliation. No numerical GSAx inference.",
+  "Direct unit matchups, opponent analog transfer, special team role changes, empty net and score splits incomplete. No separate isolated review."
+ ],
+ "teams": {
+  "FLA": {
+   "schedule": {
+    "recent": [
+     [
+      2026020361,
+      "BUF",
+      "FLA",
+      3,
+      4,
+      "REG"
+     ],
+     [
+      2026020389,
+      "OTT",
+      "FLA",
+      3,
+      5,
+      "REG"
+     ],
+     [
+      2026020406,
+      "FLA",
+      "WSH",
+      3,
+      2,
+      "REG"
+     ],
+     [
+      2026020416,
+      "TBL",
+      "FLA",
+      2,
+      1,
+      "REG"
+     ],
+     [
+      2026020438,
+      "FLA",
+      "NYI",
+      6,
+      3,
+      "REG"
+     ],
+     [
+      2026020448,
+      "FLA",
+      "TOR",
+      2,
+      1,
+      "REG"
+     ],
+     [
+      2026020465,
+      "FLA",
+      "MTL",
+      2,
+      4,
+      "REG"
+     ],
+     [
+      2026020488,
+      "BOS",
+      "FLA",
+      3,
+      7,
+      "REG"
+     ],
+     [
+      2026020503,
+      "PIT",
+      "FLA",
+      0,
+      2,
+      "REG"
+     ],
+     [
+      2026020521,
+      "FLA",
+      "DET",
+      5,
+      4,
+      "SO"
+     ]
+    ],
+    "hours": 48,
+    "h2h": [],
+    "in7d": 3,
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/FLA/20262027",
+    "observed": "2026-12-13T23:21:43.181338+00:00"
+   },
+   "last5": [
+    2.0812,
+    2.4718
+   ],
+   "prev5": [
+    2.0751,
+    2.1817
+   ],
+   "last10": [
+    2.0782,
+    2.3267
+   ],
+   "projected_goalie_unconfirmed": "Markstrom",
+   "dfo": {
+    "updated": " 2026-12-13T02:06:16.278Z",
+    "fw": " Brady Tkachuk Aleksander Barkov Sam Reinhart Carter Verhaeghe Sam Bennett Matthew Tkachuk Eetu Luostarinen Anton Lundell Brad Marchand Bokondji Imama Sandis Vilmanis Garnet Hathaway ",
+    "def": " Gustav Forsling Aaron Ekblad Niko Mikkola Seth Jones Uvis Balinskis Dmitry Kulikov ",
+    "flags": " ir Jonah Gadjovich dtd Matthew Tkachuk dtd Lars Eller "
+   },
+   "games": [
+    [
+     2026020488,
+     46,
+     42,
+     [
+      4,
+      3
+     ],
+     "2/4",
+     "1/4",
+     [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     null
+    ],
+    [
+     2026020503,
+     39,
+     42,
+     [
+      0,
+      0
+     ],
+     "0/1",
+     "0/3",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     {
+      "model_attempts_for": 33,
+      "xg_for": 1.69795,
+      "model_attempts_against": 32,
+      "xg_against": 1.65395
+     }
+    ],
+    [
+     2026020521,
+     54,
+     45,
+     [
+      2,
+      2
+     ],
+     "0/1",
+     "0/4",
+     [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     {
+      "xga": 0.7142299999999999,
+      "xgf": 1.3160799999999997
+     }
+    ]
+   ],
+   "lines": [
+    [
+     "A. Barkov/S. Reinhart/B. Tkachuk",
+     2004,
+     1.91,
+     0.56
+    ],
+    [
+     "B. Marchand/E. Luostarinen/A. Lundell",
+     1750,
+     0.95,
+     0.79
+    ],
+    [
+     "C. Verhaeghe/S. Bennett/M. Tkachuk",
+     1499,
+     1.32,
+     1.06
+    ]
+   ],
+   "pairs": [
+    [
+     "A. Ekblad/G. Forsling",
+     2828,
+     1.51,
+     0.94
+    ],
+    [
+     "S. Jones/N. Mikkola",
+     2784,
+     2.33,
+     1.59
+    ],
+    [
+     "D. Kulikov/U. Balinskis",
+     2018,
+     0.83,
+     1.84
+    ]
+   ],
+   "goalies": {
+    "J. Markstrom": [
+     [
+      "2026020521",
+      [
+       "2026-12-12",
+       "DET",
+       39,
+       4,
+       "64:51"
+      ]
+     ],
+     [
+      "2026020503",
+      [
+       "2026-12-10",
+       "PIT",
+       25,
+       0,
+       "60:00"
+      ]
+     ],
+     [
+      "2026020488",
+      [
+       "2026-12-08",
+       "BOS",
+       25,
+       3,
+       "59:55"
+      ]
+     ]
+    ]
+   }
+  },
+  "PHI": {
+   "schedule": {
+    "recent": [
+     [
+      2026020348,
+      "PHI",
+      "OTT",
+      6,
+      5,
+      "OT"
+     ],
+     [
+      2026020365,
+      "PHI",
+      "MTL",
+      4,
+      3,
+      "REG"
+     ],
+     [
+      2026020392,
+      "PHI",
+      "WSH",
+      3,
+      7,
+      "REG"
+     ],
+     [
+      2026020405,
+      "VAN",
+      "PHI",
+      2,
+      5,
+      "REG"
+     ],
+     [
+      2026020423,
+      "NYI",
+      "PHI",
+      2,
+      1,
+      "REG"
+     ],
+     [
+      2026020433,
+      "PHI",
+      "TOR",
+      2,
+      3,
+      "REG"
+     ],
+     [
+      2026020452,
+      "NYI",
+      "PHI",
+      3,
+      2,
+      "REG"
+     ],
+     [
+      2026020473,
+      "PHI",
+      "MIN",
+      1,
+      2,
+      "REG"
+     ],
+     [
+      2026020492,
+      "PHI",
+      "WPG",
+      3,
+      4,
+      "REG"
+     ],
+     [
+      2026020511,
+      "CGY",
+      "PHI",
+      0,
+      4,
+      "REG"
+     ]
+    ],
+    "hours": 72,
+    "h2h": [],
+    "in7d": 2,
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/PHI/20262027",
+    "observed": "2026-12-13T23:21:43.235525+00:00"
+   },
+   "last5": [
+    2.9575,
+    2.3113
+   ],
+   "prev5": [
+    1.6806,
+    1.9355
+   ],
+   "last10": [
+    2.3191,
+    2.1234
+   ],
+   "projected_goalie_unconfirmed": "Woll",
+   "dfo": {
+    "updated": " 2026-12-11T23:49:12.089Z",
+    "fw": " Travis Konecny Noah Cates Matvei Michkov Cole Knuble Denver Barkey Tyson Foerster Trevor Zegras Christian Dvorak Owen Tippett Michael Bunting Sean Couturier Noel Acciari ",
+    "def": " Travis Sanheim Rasmus Ristolainen Simon Benoit Jamie Drysdale Cam York David Jiricek ",
+    "flags": " ir Nikita Grebenkin ir Dan Vladar dtd Porter Martone "
+   },
+   "games": [
+    [
+     2026020473,
+     42,
+     55,
+     [
+      1,
+      2
+     ],
+     "0/1",
+     "0/1",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     null
+    ],
+    [
+     2026020492,
+     67,
+     39,
+     [
+      4,
+      1
+     ],
+     "0/2",
+     "1/3",
+     [
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     null
+    ],
+    [
+     2026020511,
+     53,
+     57,
+     [
+      2,
+      0
+     ],
+     "0/1",
+     "0/1",
+     [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     {
+      "model_attempts_for": 6,
+      "xg_for": 0.40459,
+      "model_attempts_against": 4,
+      "xg_against": 0.26761
+     }
+    ]
+   ],
+   "lines": [
+    [
+     "T. Konecny/N. Cates/M. Michkov",
+     1865,
+     1.6,
+     0.75
+    ],
+    [
+     "T. Foerster/C. Knuble/D. Barkey",
+     1329,
+     1.65,
+     0.27
+    ],
+    [
+     "C. Dvorak/O. Tippett/T. Zegras",
+     1240,
+     1.27,
+     1.32
+    ]
+   ],
+   "pairs": [
+    [
+     "R. Ristolainen/T. Sanheim",
+     3096,
+     3,
+     2.07
+    ],
+    [
+     "C. York/J. Drysdale",
+     2030,
+     1.16,
+     1.46
+    ],
+    [
+     "N. Seeler/O. Bonk",
+     1140,
+     0.98,
+     0.67
+    ]
+   ],
+   "goalies": {
+    "J. Woll": [
+     [
+      "2026020511",
+      [
+       "2026-12-11",
+       "CGY",
+       33,
+       0,
+       "60:00"
+      ]
+     ],
+     [
+      "2026020492",
+      [
+       "2026-12-08",
+       "WPG",
+       19,
+       4,
+       "57:57"
+      ]
+     ],
+     [
+      "2026020473",
+      [
+       "2026-12-05",
+       "MIN",
+       22,
+       2,
+       "59:07"
+      ]
+     ]
+    ]
+   }
+  },
+  "EDM": {
+   "schedule": {
+    "recent": [
+     [
+      2026020375,
+      "EDM",
+      "STL",
+      4,
+      5,
+      "SO"
+     ],
+     [
+      2026020385,
+      "VGK",
+      "EDM",
+      5,
+      3,
+      "REG"
+     ],
+     [
+      2026020414,
+      "SEA",
+      "EDM",
+      4,
+      2,
+      "REG"
+     ],
+     [
+      2026020427,
+      "EDM",
+      "SEA",
+      3,
+      2,
+      "OT"
+     ],
+     [
+      2026020441,
+      "BUF",
+      "EDM",
+      2,
+      3,
+      "SO"
+     ],
+     [
+      2026020456,
+      "WSH",
+      "EDM",
+      2,
+      4,
+      "REG"
+     ],
+     [
+      2026020479,
+      "EDM",
+      "CHI",
+      4,
+      2,
+      "REG"
+     ],
+     [
+      2026020494,
+      "EDM",
+      "MIN",
+      5,
+      1,
+      "REG"
+     ],
+     [
+      2026020499,
+      "EDM",
+      "BUF",
+      3,
+      1,
+      "REG"
+     ],
+     [
+      2026020520,
+      "EDM",
+      "OTT",
+      1,
+      0,
+      "OT"
+     ]
+    ],
+    "hours": 48.5,
+    "h2h": [],
+    "in7d": 3,
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/EDM/20262027",
+    "observed": "2026-12-13T23:21:43.245157+00:00"
+   },
+   "last5": [
+    1.7098,
+    1.8727
+   ],
+   "prev5": [
+    2.0059,
+    1.7494
+   ],
+   "last10": [
+    1.8578,
+    1.8111
+   ],
+   "projected_goalie_unconfirmed": "Levi",
+   "dfo": {
+    "updated": " 2026-12-12T23:36:49.848Z",
+    "fw": " Vasily Podkolzin Connor McDavid Leon Draisaitl Colton Dach Ryan Nugent-Hopkins Kasperi Kapanen Alex Formenton Jason Dickinson Mathieu Joseph Trent Frederic Owen Michaels Max Jones ",
+    "def": " Mattias Ekholm Evan Bouchard Ryan Shea Connor Murphy Shakir Mukhamadullin Ty Emberson ",
+    "flags": " ir Alec Regula ir Frederik Andersen dtd Zach Hyman out Filip Hallander "
+   },
+   "games": [
+    [
+     2026020494,
+     38,
+     43,
+     [
+      4,
+      0
+     ],
+     "1/2",
+     "1/2",
+     [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     null
+    ],
+    [
+     2026020499,
+     35,
+     44,
+     [
+      0,
+      1
+     ],
+     "2/3",
+     "0/4",
+     [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     {
+      "model_attempts_for": 1,
+      "xg_for": 0.16973
+     }
+    ],
+    [
+     2026020520,
+     41,
+     40,
+     [
+      0,
+      1
+     ],
+     "0/1",
+     "0/2",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     {
+      "xga": 1.9107999999999996,
+      "xgf": 1.3610000000000002
+     }
+    ]
+   ],
+   "lines": [
+    [
+     "L. Draisaitl/C. McDavid/V. Podkolzin",
+     2603,
+     1.16,
+     1.14
+    ],
+    [
+     "R. Nugent-Hopkins/K. Kapanen/C. Dach",
+     2013,
+     0.79,
+     0.97
+    ],
+    [
+     "J. Dickinson/M. Joseph/A. Formenton",
+     1490,
+     1.14,
+     0.77
+    ]
+   ],
+   "pairs": [
+    [
+     "M. Ekholm/E. Bouchard",
+     3049,
+     1.08,
+     0.8
+    ],
+    [
+     "C. Murphy/R. Shea",
+     2596,
+     0.69,
+     1.34
+    ],
+    [
+     "T. Emberson/S. Mukhamadullin",
+     2158,
+     1.43,
+     1.9
+    ]
+   ],
+   "goalies": {
+    "T. Jarry": [
+     [
+      "2026020499",
+      [
+       "2026-12-10",
+       "BUF",
+       26,
+       1,
+       "60:00"
+      ]
+     ],
+     [
+      "2026020414",
+      [
+       "2026-11-27",
+       "SEA",
+       31,
+       3,
+       "57:42"
+      ]
+     ],
+     [
+      "2026020375",
+      [
+       "2026-11-22",
+       "STL",
+       27,
+       4,
+       "64:10"
+      ]
+     ]
+    ],
+    "D. Levi": [
+     [
+      "2026020520",
+      [
+       "2026-12-12",
+       "OTT",
+       24,
+       0,
+       "60:54"
+      ]
+     ],
+     [
+      "2026020494",
+      [
+       "2026-12-08",
+       "MIN",
+       18,
+       1,
+       "60:00"
+      ]
+     ],
+     [
+      "2026020479",
+      [
+       "2026-12-06",
+       "CHI",
+       27,
+       2,
+       "60:00"
+      ]
+     ]
+    ]
+   }
+  },
+  "MTL": {
+   "schedule": {
+    "recent": [
+     [
+      2026020379,
+      "LAK",
+      "MTL",
+      2,
+      1,
+      "REG"
+     ],
+     [
+      2026020397,
+      "MTL",
+      "COL",
+      0,
+      6,
+      "REG"
+     ],
+     [
+      2026020415,
+      "MTL",
+      "VGK",
+      2,
+      6,
+      "REG"
+     ],
+     [
+      2026020435,
+      "MTL",
+      "UTA",
+      0,
+      1,
+      "OT"
+     ],
+     [
+      2026020445,
+      "TBL",
+      "MTL",
+      2,
+      1,
+      "REG"
+     ],
+     [
+      2026020465,
+      "FLA",
+      "MTL",
+      2,
+      4,
+      "REG"
+     ],
+     [
+      2026020478,
+      "OTT",
+      "MTL",
+      2,
+      1,
+      "REG"
+     ],
+     [
+      2026020486,
+      "VGK",
+      "MTL",
+      5,
+      3,
+      "REG"
+     ],
+     [
+      2026020500,
+      "ANA",
+      "MTL",
+      4,
+      3,
+      "OT"
+     ],
+     [
+      2026020515,
+      "MTL",
+      "CBJ",
+      5,
+      2,
+      "REG"
+     ]
+    ],
+    "hours": 54.5,
+    "h2h": [],
+    "in7d": 3,
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/MTL/20262027",
+    "observed": "2026-12-13T23:21:43.221104+00:00"
+   },
+   "last5": [
+    2.5076,
+    1.7069
+   ],
+   "prev5": [
+    1.9397,
+    1.8726
+   ],
+   "last10": [
+    2.2236,
+    1.7897
+   ],
+   "projected_goalie_unconfirmed": "Fowler",
+   "dfo": {
+    "updated": " 2026-12-13T20:17:06.352Z",
+    "fw": " Cole Caufield Nick Suzuki Juraj Slafkovsky Alex Newhook Dylan Larkin Oliver Kapanen Owen Beck Jake Evans Josh Anderson Zack Bolduc Phillip Danault Alexandre Texier ",
+    "def": " Lane Hutson David Reinbacher Mike Matheson Noah Dobson Arber Xhekaj Alexandre Carrier ",
+    "flags": " ir Chris Kreider dtd Ivan Demidov "
+   },
+   "games": [
+    [
+     2026020486,
+     47,
+     30,
+     [
+      1,
+      1
+     ],
+     "2/5",
+     "2/7",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     null
+    ],
+    [
+     2026020500,
+     45,
+     41,
+     [
+      2,
+      1
+     ],
+     "2/3",
+     "0/2",
+     [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     {
+      "model_attempts_against": 19,
+      "xg_against": 1.30763,
+      "model_attempts_for": 20,
+      "xg_for": 1.13229
+     }
+    ],
+    [
+     2026020515,
+     43,
+     37,
+     [
+      1,
+      2
+     ],
+     "1/4",
+     "0/2",
+     [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     {
+      "xga": 0.47008,
+      "xgf": 0.27293
+     }
+    ]
+   ],
+   "lines": [
+    [
+     "N. Suzuki/C. Caufield/J. Slafkovský",
+     1906,
+     1.32,
+     1.58
+    ],
+    [
+     "D. Larkin/A. Texier/A. Newhook",
+     1218,
+     1.07,
+     0.74
+    ],
+    [
+     "P. Danault/J. Anderson/J. Evans",
+     1123,
+     0.49,
+     0.47
+    ]
+   ],
+   "pairs": [
+    [
+     "A. Carrier/A. Xhekaj",
+     1526,
+     0.78,
+     1.02
+    ],
+    [
+     "L. Hutson/D. Reinbacher",
+     1361,
+     0.97,
+     0.4
+    ],
+    [
+     "N. Dobson/L. Hutson",
+     1253,
+     1.06,
+     0.74
+    ]
+   ],
+   "goalies": {
+    "J. Dobes": [
+     [
+      "2026020515",
+      [
+       "2026-12-12",
+       "CBJ",
+       27,
+       2,
+       "60:00"
+      ]
+     ],
+     [
+      "2026020478",
+      [
+       "2026-12-06",
+       "OTT",
+       18,
+       2,
+       "57:10"
+      ]
+     ],
+     [
+      "2026020415",
+      [
+       "2026-11-28",
+       "VGK",
+       19,
+       5,
+       "59:53"
+      ]
+     ]
+    ],
+    "J. Fowler": [
+     [
+      "2026020500",
+      [
+       "2026-12-10",
+       "ANA",
+       24,
+       4,
+       "62:46"
+      ]
+     ],
+     [
+      "2026020486",
+      [
+       "2026-12-08",
+       "VGK",
+       27,
+       4,
+       "56:57"
+      ]
+     ],
+     [
+      "2026020465",
+      [
+       "2026-12-05",
+       "FLA",
+       25,
+       2,
+       "60:00"
+      ]
+     ]
+    ]
+   }
+  },
+  "UTA": {
+   "schedule": {
+    "recent": [
+     [
+      2026020382,
+      "UTA",
+      "WPG",
+      2,
+      4,
+      "REG"
+     ],
+     [
+      2026020396,
+      "UTA",
+      "MIN",
+      4,
+      3,
+      "REG"
+     ],
+     [
+      2026020402,
+      "UTA",
+      "NSH",
+      6,
+      5,
+      "SO"
+     ],
+     [
+      2026020424,
+      "UTA",
+      "DAL",
+      4,
+      7,
+      "REG"
+     ],
+     [
+      2026020435,
+      "MTL",
+      "UTA",
+      0,
+      1,
+      "OT"
+     ],
+     [
+      2026020447,
+      "WPG",
+      "UTA",
+      5,
+      6,
+      "SO"
+     ],
+     [
+      2026020458,
+      "UTA",
+      "VGK",
+      1,
+      6,
+      "REG"
+     ],
+     [
+      2026020474,
+      "UTA",
+      "LAK",
+      1,
+      4,
+      "REG"
+     ],
+     [
+      2026020507,
+      "STL",
+      "UTA",
+      1,
+      3,
+      "REG"
+     ],
+     [
+      2026020522,
+      "UTA",
+      "CHI",
+      7,
+      1,
+      "REG"
+     ]
+    ],
+    "hours": 50,
+    "h2h": [
+     [
+      2026020346,
+      "COL",
+      "UTA",
+      1,
+      4,
+      "REG"
+     ]
+    ],
+    "in7d": 2,
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/UTA/20262027",
+    "observed": "2026-12-13T23:21:43.255973+00:00"
+   },
+   "last5": [
+    1.9539,
+    1.984
+   ],
+   "prev5": [
+    2.5475,
+    2.1019
+   ],
+   "last10": [
+    2.2507,
+    2.043
+   ],
+   "projected_goalie_unconfirmed": "Vejmelka",
+   "dfo": {
+    "updated": " 2026-12-12T23:38:03.921Z",
+    "fw": " Clayton Keller Vincent Trocheck Nick Schmaltz Anders Lee Logan Cooley Dylan Guenther Jack McBain Barrett Hayton Lawson Crouse Yegor Borikov Kevin Stenlund Kailer Yamamoto ",
+    "def": " Dmitri Simashev MacKenzie Weegar Nate Schmidt John Marino Zac Jones Andrew Peeke ",
+    "flags": " out Michael Carcone dtd Mikhail Sergachev "
+   },
+   "games": [
+    [
+     2026020474,
+     49,
+     41,
+     [
+      1,
+      3
+     ],
+     "0/3",
+     "1/5",
+     [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     null
+    ],
+    [
+     2026020507,
+     40,
+     48,
+     [
+      1,
+      1
+     ],
+     "1/3",
+     "1/3",
+     [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     {
+      "model_attempts_for": 4,
+      "xg_for": 0.19054
+     }
+    ],
+    [
+     2026020522,
+     39,
+     26,
+     [
+      1,
+      0
+     ],
+     "1/4",
+     "0/6",
+     [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     {
+      "xga": 0.48102,
+      "xgf": 0.45516
+     }
+    ]
+   ],
+   "lines": [
+    [
+     "A. Lee/D. Guenther/L. Cooley",
+     1438,
+     0.77,
+     1.23
+    ],
+    [
+     "V. Trocheck/N. Schmaltz/C. Keller",
+     1101,
+     0.65,
+     0.6
+    ],
+    [
+     "K. Stenlund/K. Yamamoto/Y. Borikov",
+     871,
+     0.76,
+     0.33
+    ]
+   ],
+   "pairs": [
+    [
+     "M. Weegar/D. Simashev",
+     1624,
+     1.17,
+     0.68
+    ],
+    [
+     "N. Schmidt/J. Marino",
+     1574,
+     1.12,
+     1.22
+    ],
+    [
+     "A. Peeke/Z. Jones",
+     1340,
+     0.76,
+     0.66
+    ]
+   ],
+   "goalies": {
+    "K. Vejmelka": [
+     [
+      "2026020522",
+      [
+       "2026-12-12",
+       "CHI",
+       19,
+       1,
+       "60:00"
+      ]
+     ],
+     [
+      "2026020507",
+      [
+       "2026-12-10",
+       "STL",
+       26,
+       1,
+       "58:51"
+      ]
+     ],
+     [
+      "2026020474",
+      [
+       "2026-12-05",
+       "LAK",
+       36,
+       4,
+       "60:00"
+      ]
+     ]
+    ]
+   }
+  },
+  "COL": {
+   "schedule": {
+    "recent": [
+     [
+      2026020356,
+      "ANA",
+      "COL",
+      0,
+      4,
+      "REG"
+     ],
+     [
+      2026020397,
+      "MTL",
+      "COL",
+      0,
+      6,
+      "REG"
+     ],
+     [
+      2026020408,
+      "COL",
+      "MIN",
+      4,
+      3,
+      "SO"
+     ],
+     [
+      2026020425,
+      "SJS",
+      "COL",
+      3,
+      6,
+      "REG"
+     ],
+     [
+      2026020440,
+      "COL",
+      "BOS",
+      6,
+      3,
+      "REG"
+     ],
+     [
+      2026020450,
+      "COL",
+      "DET",
+      4,
+      0,
+      "REG"
+     ],
+     [
+      2026020470,
+      "COL",
+      "NYR",
+      4,
+      3,
+      "OT"
+     ],
+     [
+      2026020482,
+      "COL",
+      "NYI",
+      2,
+      1,
+      "SO"
+     ],
+     [
+      2026020491,
+      "COL",
+      "STL",
+      2,
+      5,
+      "REG"
+     ],
+     [
+      2026020524,
+      "WSH",
+      "COL",
+      2,
+      0,
+      "REG"
+     ]
+    ],
+    "hours": 48,
+    "h2h": [
+     [
+      2026020346,
+      "COL",
+      "UTA",
+      1,
+      4,
+      "REG"
+     ]
+    ],
+    "in7d": 2,
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/COL/20262027",
+    "observed": "2026-12-13T23:21:43.206371+00:00"
+   },
+   "last5": [
+    2.7537,
+    1.7887
+   ],
+   "prev5": [
+    2.5021,
+    1.7895
+   ],
+   "last10": [
+    2.6279,
+    1.7891
+   ],
+   "projected_goalie_unconfirmed": "Nabokov",
+   "dfo": {
+    "updated": " 2026-12-13T06:19:38.106Z",
+    "fw": " Artturi Lehkonen Brock Nelson T.J. Hughes Gabriel Landeskog Nazem Kadri Martin Necas Jaden Schwartz Fedor Svechkov Nicolas Roy Maros Jedlicka Parker Kelly Logan O&#x27;Connor ",
+    "def": " Devon Toews Cale Makar Brett Kulak Sam Malinski Noah Juulsen Brent Burns ",
+    "flags": " ir Josh Manson ir Nathan MacKinnon out Mackenzie Blackwood dtd Brock Nelson "
+   },
+   "games": [
+    [
+     2026020482,
+     54,
+     46,
+     [
+      2,
+      1
+     ],
+     "0/2",
+     "0/3",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     null
+    ],
+    [
+     2026020491,
+     82,
+     28,
+     [
+      3,
+      1
+     ],
+     "1/1",
+     "0/2",
+     [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     null
+    ],
+    [
+     2026020524,
+     39,
+     36,
+     [
+      1,
+      0
+     ],
+     "0/1",
+     "1/4",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     {
+      "xga": 0.96577,
+      "xgf": 0.34883
+     }
+    ]
+   ],
+   "lines": [
+    [
+     "N. Kadri/G. Landeskog/M. Necas",
+     2156,
+     1.96,
+     1.1
+    ],
+    [
+     "B. Nelson/A. Lehkonen/T. Hughes",
+     2055,
+     1.57,
+     1.6
+    ],
+    [
+     "J. Schwartz/N. Roy/A. Beckman",
+     968,
+     0.56,
+     0.33
+    ]
+   ],
+   "pairs": [
+    [
+     "D. Toews/S. Malinski",
+     1795,
+     1.14,
+     1.13
+    ],
+    [
+     "B. Kulak/C. Makar",
+     1666,
+     1.14,
+     0.79
+    ],
+    [
+     "D. Toews/C. Makar",
+     1340,
+     1.43,
+     0.54
+    ]
+   ],
+   "goalies": {
+    "I. Nabokov": [
+     [
+      "2026020524",
+      [
+       "2026-12-12",
+       "WSH",
+       30,
+       2,
+       "56:03"
+      ]
+     ],
+     [
+      "2026020491",
+      [
+       "2026-12-08",
+       "STL",
+       16,
+       4,
+       "59:20"
+      ]
+     ],
+     [
+      "2026020482",
+      [
+       "2026-12-07",
+       "NYI",
+       28,
+       1,
+       "65:00"
+      ]
+     ]
+    ]
+   }
+  },
+  "VAN": {
+   "schedule": {
+    "recent": [
+     [
+      2026020377,
+      "CHI",
+      "VAN",
+      6,
+      3,
+      "REG"
+     ],
+     [
+      2026020394,
+      "VAN",
+      "DET",
+      1,
+      5,
+      "REG"
+     ],
+     [
+      2026020405,
+      "VAN",
+      "PHI",
+      2,
+      5,
+      "REG"
+     ],
+     [
+      2026020429,
+      "VAN",
+      "BOS",
+      3,
+      4,
+      "OT"
+     ],
+     [
+      2026020439,
+      "VAN",
+      "WSH",
+      0,
+      3,
+      "REG"
+     ],
+     [
+      2026020462,
+      "BUF",
+      "VAN",
+      6,
+      4,
+      "REG"
+     ],
+     [
+      2026020475,
+      "DAL",
+      "VAN",
+      5,
+      2,
+      "REG"
+     ],
+     [
+      2026020485,
+      "WSH",
+      "VAN",
+      4,
+      2,
+      "REG"
+     ],
+     [
+      2026020508,
+      "NSH",
+      "VAN",
+      5,
+      1,
+      "REG"
+     ],
+     [
+      2026020525,
+      "VAN",
+      "LAK",
+      3,
+      2,
+      "REG"
+     ]
+    ],
+    "hours": 48,
+    "h2h": [
+     [
+      2026020213,
+      "VAN",
+      "SJS",
+      2,
+      3,
+      "REG"
+     ]
+    ],
+    "in7d": 2,
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/VAN/20262027",
+    "observed": "2026-12-13T23:21:43.218369+00:00"
+   },
+   "last5": [
+    1.9103,
+    2.09
+   ],
+   "prev5": [
+    1.6768,
+    2.401
+   ],
+   "last10": [
+    1.7936,
+    2.2455
+   ],
+   "projected_goalie_unconfirmed": "Lankinen",
+   "dfo": {
+    "updated": " 2026-12-13T02:40:06.684Z",
+    "fw": " Marco Rossi Elias Pettersson Brock Boeser Liam Ohgren Braeden Cootes Jonathan Lekkerimaki Drew O&#x27;Connor Ty Mueller Linus Karlsson Jacob Quillan Chase Wouters Paul Cotter ",
+    "def": " Jamie Oleksiak Filip Hronek Elias Nils Pettersson Tom Willander Kirill Kudryavtsev Luke Schenn ",
+    "flags": " ir Thatcher Demko ir Filip Chytil ir Zeev Buium ir Jake DeBrusk "
+   },
+   "games": [
+    [
+     2026020485,
+     34,
+     41,
+     [
+      1,
+      3
+     ],
+     "0/4",
+     "2/3",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     null
+    ],
+    [
+     2026020508,
+     51,
+     45,
+     [
+      3,
+      1
+     ],
+     "0/1",
+     "1/2",
+     [
+      [
+       4,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     {
+      "model_attempts_for": 1,
+      "xg_for": 0.01817,
+      "model_attempts_against": 2,
+      "xg_against": 0.71174
+     }
+    ],
+    [
+     2026020525,
+     56,
+     48,
+     [
+      2,
+      1
+     ],
+     "0/1",
+     "1/2",
+     [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     {
+      "xgf": 2.2753500000000004,
+      "xga": 0.57499
+     }
+    ]
+   ],
+   "lines": [
+    [
+     "J. Lekkerimäki/L. Ohgren/B. Cootes",
+     1846,
+     0.94,
+     0.65
+    ],
+    [
+     "L. Karlsson/D. O'Connor/T. Mueller",
+     1830,
+     1.3,
+     1.01
+    ],
+    [
+     "B. Boeser/M. Rossi/A. Bains",
+     969,
+     0.48,
+     0.86
+    ]
+   ],
+   "pairs": [
+    [
+     "L. Schenn/K. Kudryavtsev",
+     1974,
+     1.2,
+     1.02
+    ],
+    [
+     "F. Hronek/E. Pettersson",
+     1600,
+     1.11,
+     0.8
+    ],
+    [
+     "J. Oleksiak/F. Hronek",
+     1556,
+     1.46,
+     0.87
+    ]
+   ],
+   "goalies": {
+    "K. Lankinen": [
+     [
+      "2026020525",
+      [
+       "2026-12-12",
+       "LAK",
+       25,
+       2,
+       "60:00"
+      ]
+     ],
+     [
+      "2026020475",
+      [
+       "2026-12-05",
+       "DAL",
+       31,
+       5,
+       "60:00"
+      ]
+     ],
+     [
+      "2026020439",
+      [
+       "2026-12-01",
+       "WSH",
+       19,
+       1,
+       "58:58"
+      ]
+     ]
+    ],
+    "L. Meriläinen": [
+     [
+      "2026020508",
+      [
+       "2026-12-10",
+       "NSH",
+       13,
+       4,
+       "20:00"
+      ]
+     ],
+     [
+      "2026020485",
+      [
+       "2026-12-07",
+       "WSH",
+       21,
+       3,
+       "56:47"
+      ]
+     ],
+     [
+      "2026020462",
+      [
+       "2026-12-04",
+       "BUF",
+       18,
+       5,
+       "59:42"
+      ]
+     ]
+    ]
+   }
+  },
+  "SJS": {
+   "schedule": {
+    "recent": [
+     [
+      2026020398,
+      "SJS",
+      "ANA",
+      0,
+      7,
+      "REG"
+     ],
+     [
+      2026020410,
+      "VGK",
+      "SJS",
+      1,
+      4,
+      "REG"
+     ],
+     [
+      2026020425,
+      "SJS",
+      "COL",
+      3,
+      6,
+      "REG"
+     ],
+     [
+      2026020437,
+      "SJS",
+      "NJD",
+      2,
+      5,
+      "REG"
+     ],
+     [
+      2026020451,
+      "SJS",
+      "NYR",
+      3,
+      10,
+      "REG"
+     ],
+     [
+      2026020460,
+      "SJS",
+      "NYI",
+      3,
+      2,
+      "REG"
+     ],
+     [
+      2026020476,
+      "SJS",
+      "PIT",
+      2,
+      3,
+      "OT"
+     ],
+     [
+      2026020495,
+      "SEA",
+      "SJS",
+      4,
+      5,
+      "OT"
+     ],
+     [
+      2026020498,
+      "SJS",
+      "LAK",
+      3,
+      6,
+      "REG"
+     ],
+     [
+      2026020513,
+      "LAK",
+      "SJS",
+      2,
+      5,
+      "REG"
+     ]
+    ],
+    "hours": 72,
+    "h2h": [
+     [
+      2026020213,
+      "VAN",
+      "SJS",
+      2,
+      3,
+      "REG"
+     ]
+    ],
+    "in7d": 3,
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/SJS/20262027",
+    "observed": "2026-12-13T23:21:43.226619+00:00"
+   },
+   "last5": [
+    2.1768,
+    1.8404
+   ],
+   "prev5": [
+    2.1548,
+    1.8947
+   ],
+   "last10": [
+    2.1658,
+    1.8675
+   ],
+   "projected_goalie_unconfirmed": "Nedeljkovic",
+   "dfo": {
+    "updated": " 2026-12-12T15:06:20.174Z",
+    "fw": " Ivar Stenberg Macklin Celebrini Will Smith Tyler Toffoli Alexander Wennberg Collin Graf Mason Marchment Michael Misa Kiefer Sherwood Barclay Goodrow Zack Ostapchuk Cameron Lund ",
+    "def": " Darnell Nurse Michael Kesselring Sam Dickinson Jacob Trouba Dmitry Orlov Luca Cagnoni ",
+    "flags": " ir Igor Chernyshov ir Quentin Musty "
+   },
+   "games": [
+    [
+     2026020495,
+     61,
+     24,
+     [
+      0,
+      1
+     ],
+     "1/4",
+     "1/3",
+     [
+      [
+       3,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     null
+    ],
+    [
+     2026020498,
+     42,
+     40,
+     [
+      0,
+      0
+     ],
+     "2/6",
+     "2/4",
+     [
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     {
+      "model_attempts_against": 6,
+      "xg_against": 0.3065,
+      "model_attempts_for": 3,
+      "xg_for": 0.05955
+     }
+    ],
+    [
+     2026020513,
+     54,
+     55,
+     [
+      0,
+      1
+     ],
+     "0/2",
+     "0/2",
+     [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     {
+      "model_attempts_against": 20,
+      "xg_against": 0.84618,
+      "model_attempts_for": 23,
+      "xg_for": 1.075
+     }
+    ]
+   ],
+   "lines": [
+    [
+     "W. Smith/M. Celebrini/I. Stenberg",
+     2013,
+     2.26,
+     1.03
+    ],
+    [
+     "T. Toffoli/A. Wennberg/C. Graf",
+     1726,
+     0.8,
+     1.03
+    ],
+    [
+     "M. Marchment/K. Sherwood/M. Misa",
+     1227,
+     0.4,
+     0.5
+    ]
+   ],
+   "pairs": [
+    [
+     "J. Trouba/S. Dickinson",
+     2455,
+     0.9,
+     1.42
+    ],
+    [
+     "D. Nurse/M. Kesselring",
+     2306,
+     1.72,
+     0.87
+    ],
+    [
+     "D. Orlov/L. Cagnoni",
+     2024,
+     0.58,
+     0.82
+    ]
+   ],
+   "goalies": {
+    "A. Nedeljkovic": [
+     [
+      "2026020513",
+      [
+       "2026-12-11",
+       "LAK",
+       30,
+       2,
+       "59:45"
+      ]
+     ],
+     [
+      "2026020451",
+      [
+       "2026-12-03",
+       "NYR",
+       22,
+       7,
+       "36:43"
+      ]
+     ],
+     [
+      "2026020425",
+      [
+       "2026-11-28",
+       "COL",
+       27,
+       5,
+       "58:27"
+      ]
+     ]
+    ],
+    "Y. Askarov": [
+     [
+      "2026020498",
+      [
+       "2026-12-09",
+       "LAK",
+       29,
+       6,
+       "60:00"
+      ]
+     ],
+     [
+      "2026020495",
+      [
+       "2026-12-08",
+       "SEA",
+       5,
+       3,
+       "8:39"
+      ]
+     ],
+     [
+      "2026020476",
+      [
+       "2026-12-06",
+       "PIT",
+       33,
+       3,
+       "63:05"
+      ]
+     ]
+    ]
+   }
+  }
+ }
+}
