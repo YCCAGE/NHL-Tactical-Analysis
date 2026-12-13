@@ -1,0 +1,12 @@
+{
+ "status": "RUNNING",
+ "test": true,
+ "date_kst": "2026-12-15",
+ "target": [
+  2026020532,
+  2026020533,
+  2026020534,
+  2026020535
+ ],
+ "first_checkpoint": "9ca63c78d8841cb2873fe978e54bedb9f0577c27"
+}
