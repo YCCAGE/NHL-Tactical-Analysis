@@ -1,0 +1,38 @@
+{
+  "status": "RUNNING",
+  "date_kst": "2026-12-14",
+  "observed_kst": "2026-12-14T02:05:27+09:00",
+  "direct": {
+    "tool": "curl",
+    "url": "https://api-web.nhle.com/v1/score/2026-12-13",
+    "error": "curl (6) Could not resolve host",
+    "http_status": null
+  },
+  "web_api": "inaccessible",
+  "schedule_source": "https://media.d3.nhle.com/image/private/t_document/prd/q53v57vdvbzwux29yujl.pdf#page=64",
+  "games": [
+    {
+      "id": 2026020528,
+      "away": "CBJ",
+      "home": "NYR",
+      "utc": "2026-12-13T23:00:00Z"
+    },
+    {
+      "id": 2026020529,
+      "away": "ANA",
+      "home": "TOR",
+      "utc": "2026-12-14T00:00:00Z"
+    },
+    {
+      "id": 2026020530,
+      "away": "TBL",
+      "home": "STL",
+      "utc": "2026-12-14T01:00:00Z"
+    }
+  ],
+  "id_method": "derived from official schedule game numbers; not API verified",
+  "excluded": [
+    2026020527
+  ],
+  "verified_picks": 0
+}
