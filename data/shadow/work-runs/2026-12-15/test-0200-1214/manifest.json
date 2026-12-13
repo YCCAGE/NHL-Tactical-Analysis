@@ -1,0 +1,43 @@
+{
+ "date_kst": "2026-12-15",
+ "status": "PARTIAL",
+ "execution": "manual inline run_now; not scheduled background",
+ "trial": true,
+ "official": false,
+ "verified": 4,
+ "target": 4,
+ "decisions": [
+  {
+   "id": 2026020535,
+   "rank": 1,
+   "final": "SJS"
+  },
+  {
+   "id": 2026020532,
+   "rank": 2,
+   "final": "PHI"
+  },
+  {
+   "id": 2026020534,
+   "rank": 3,
+   "final": "COL"
+  },
+  {
+   "id": 2026020533,
+   "rank": 4,
+   "final": "MTL"
+  }
+ ],
+ "files": {
+  "games-01-02.json": "9ca63c78d8841cb2873fe978e54bedb9f0577c27",
+  "games-03-04.json": "7d7e391fc07fa69c48f765f0534b9072d2d94baf",
+  "input-snapshot.json": "4968a46c53b8dd2413a4183b1907af10c1f3c581",
+  "first-report.md": "7f937cd850f099b6fcd4edf85c9276d2f8a51799",
+  "manifest-running.json": "2e8204361a2d8e9a30f15f50be5dbbd67b0f6085"
+ },
+ "limitations": [
+  "No confirmed starters or final lineup. DFO updates from prior game days.",
+  "No verified all-start shot-quality reconciliation. No numerical GSAx inference.",
+  "Direct unit matchups, opponent analog transfer, special team role changes, empty net and score splits incomplete. No separate isolated review."
+ ]
+}
