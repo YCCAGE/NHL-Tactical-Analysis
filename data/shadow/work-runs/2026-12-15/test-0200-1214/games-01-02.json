@@ -1,0 +1,42 @@
+[
+ {
+  "id": 2026020532,
+  "away": "FLA",
+  "home": "PHI",
+  "startTimeUTC": "2026-12-15T00:00:00Z",
+  "gameState": "FUT",
+  "rank": 2,
+  "first": "PHI",
+  "final": "PHI",
+  "market": "REG_3WAY_60",
+  "confidence": "중하",
+  "home_path": "코네크니–케이츠–미치코프와 포스터–너블–바키 두 조가 최근 3경기 공동 31분05초와 22분09초에 각각 xG 1.60–0.75, 1.65–0.27. 홈에서 바르코프 조를 피해 두 번째 조가 공격을 이어갈 수 있다. 직전 경기 시작 간격도 72시간 대 48시간.",
+  "away_path": "플로리다 바르코프 조는 33분24초에 1.91–0.56. 최근 3경기 모두 팀 5대5 xG 우세이며 PK는 11회 중 10회 방어. 먼저 앞서면 필라델피아 PP 0/4가 추격에 불리하다.",
+  "draw": "월과 마르크스트룀이 첫 슛을 막고 양쪽 PK가 유지되면 2–2.",
+  "challenge": "필라델피아 최근 5경기 순 xG +3.23 중 약 +2.58이 위니펙전 한 경기다. 상승 폭을 할인해도 두 조의 생성과 휴식 우위를 근소하게 택한다. 매슈 트카척의 정상 출전 및 원정 2조 강화 시 재검토.",
+  "trial": true,
+  "source": "2add691fe53107d4032ef3f9398fb61cef06b3bd",
+  "inputs": "input-snapshot.json",
+  "gap": "Unconfirmed starters and personnel. Unit aggregates do not prove head-to-head deployment."
+ },
+ {
+  "id": 2026020533,
+  "away": "EDM",
+  "home": "MTL",
+  "startTimeUTC": "2026-12-15T00:30:00Z",
+  "gameState": "FUT",
+  "rank": 4,
+  "first": "MTL",
+  "final": "MTL",
+  "market": "REG_3WAY_60",
+  "confidence": "낮음",
+  "home_path": "몬트리올 최근 3경기 5대5 시도 135–108, PP 5/12. 오타와를 상대로도 5대5 순 xG +0.74. 에드먼턴의 두 번째 조가 수비 구역에 묶이면 홈이 추가 찬스를 얻는다.",
+  "away_path": "에드먼턴은 미네소타전 순 xG +0.70, 최근 PP 3/6. 레비는 3선발 69슈팅 3실점, 파울러는 76슈팅 10실점이다. 몬트리올이 반칙을 반복하면 원정 우세로 바뀐다.",
+  "draw": "레비가 초반 열세를 막고 에드먼턴이 PP 한 번으로 따라붙는 1–1 또는 2–2.",
+  "challenge": "몬트리올 1조의 공동 xG는 1.32–1.58이고 라킨 조 구성도 바뀌었다. 다만 맥데이비드 조도 43분23초에 1.16–1.14로 압도하지 못했다. 오타와전 에드먼턴 순 xG −0.55와 팀 전체 시도 차이로 홈 근소 우세. 하이먼 복귀와 PP 역할 확인 시 재평가.",
+  "trial": true,
+  "source": "2add691fe53107d4032ef3f9398fb61cef06b3bd",
+  "inputs": "input-snapshot.json",
+  "gap": "Unconfirmed starters and personnel. Unit aggregates do not prove head-to-head deployment."
+ }
+]
