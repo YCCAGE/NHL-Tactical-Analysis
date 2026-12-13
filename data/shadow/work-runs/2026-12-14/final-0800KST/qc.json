@@ -1,0 +1,472 @@
+{
+ "status": "PARTIAL",
+ "date": "2026-12-14 KST",
+ "start": "07:59:40 KST",
+ "reportElapsedSeconds": 301,
+ "rules": "a21041cd97c1232cc40b869b95b93ffdaaf3430d",
+ "docs": {
+  "docs/RC4_REVIEW_CONTRACT.md": "f49f0484c7aa3b9e0779f90120b346def61f0074",
+  "docs/RC4_SOURCE_FALLBACK_REPAIR.md": "eb3df482b3fe925d59ca4940ac9f172cc73fc06c",
+  "docs/RC4_MASTER_ORIGINAL.md": "095aec74d2e4f96015ad275fe80d8061cc4a9b3e",
+  "docs/RC4_FRESH_WORK_BOOTSTRAP.md": "158948d87dfad962ce5df3ae811ce5aa1b8b9704",
+  "docs/RC4_DEEP_EVIDENCE_REPAIR.md": "b32610c9e0b55c7578221bf0d07a0c1fc9d74f18",
+  "docs/RC4_WORK_START_HERE.md": "94870c09bde43d625246176adb6c92c08a124fa5",
+  "docs/RC4_CURRENT_FORM_REPAIR.md": "6f572e7add05481710b00c2990c531b6221a8320",
+  "docs/RC4_DUAL_SOURCE_RESEARCH.md": "cf23f19fff5505f69048fa951729c693afd22f4f",
+  "docs/RC4_INTEGRATION_CANDIDATE.md": "d969ebe8fde3f3c40f981bbc3a1e1514772524a0",
+  "docs/RC4_ACCURACY_FIRST_REPAIR.md": "c8541c0abdce57c33695d6656b75a9a80c3e43fa",
+  "docs/RC4_OPPONENT_ANALOG_REPAIR.md": "54e740ee451a1266eb262aa8bd6589b576273587",
+  "docs/RC4_TACTICAL_DECISION_GUARD.md": "cb8ce77798851805390638d03b2877c04a672f10",
+  "docs/RC4_WORK_DATA_CONTRACT.md": "29ee60131931dc9ef8fdc16c2d5b2e02fa888f64",
+  "docs/RC4_GOALIE_PERSONAL_REPAIR.md": "6479cea0ec2a9221da75bef5fd55270a604dd4fa",
+  "docs/RC4_ADVERSARIAL_REPAIR.md": "9f3a00f7c55be7aa3d2ed47ee5f78620a78d381b",
+  "docs/RC4_TEST_2026-12-06.md": "1382611d90c379e856795a6ff5e36becfe0de24b"
+ },
+ "data": "68b4343eaffb574c541739bdddfc4fc8d8d4071c",
+ "index": "03658d32c6d3a1168e4aa88c97cc446612d9f9c8",
+ "morning": {
+  "status": "RUNNING",
+  "date_kst": "2026-12-14",
+  "observed_kst": "2026-12-14T02:05:27+09:00",
+  "direct": {
+   "tool": "curl",
+   "url": "https://api-web.nhle.com/v1/score/2026-12-13",
+   "error": "curl (6) Could not resolve host",
+   "http_status": null
+  },
+  "web_api": "inaccessible",
+  "schedule_source": "https://media.d3.nhle.com/image/private/t_document/prd/q53v57vdvbzwux29yujl.pdf#page=64",
+  "games": [
+   {
+    "id": 2026020528,
+    "away": "CBJ",
+    "home": "NYR",
+    "utc": "2026-12-13T23:00:00Z"
+   },
+   {
+    "id": 2026020529,
+    "away": "ANA",
+    "home": "TOR",
+    "utc": "2026-12-14T00:00:00Z"
+   },
+   {
+    "id": 2026020530,
+    "away": "TBL",
+    "home": "STL",
+    "utc": "2026-12-14T01:00:00Z"
+   }
+  ],
+  "id_method": "derived from official schedule game numbers; not API verified",
+  "excluded": [
+   2026020527
+  ],
+  "verified_picks": 0
+ },
+ "morningBlob": "bb0cf9b58e45be6064d1f7d973972e97ab97cca2",
+ "recovery": "Only manifest available. first-report.md 404, no morning checkpoints/raw SHA. No preceding picks. NHL score with browser user agent HTTP success. Independent direct reconstruction from archive and current sources.",
+ "official": [
+  [
+   2026020527,
+   "2026-12-13T18:00:00Z",
+   "BOS",
+   "CAR",
+   "OFF"
+  ],
+  [
+   2026020528,
+   "2026-12-13T23:00:00Z",
+   "CBJ",
+   "NYR",
+   "PRE"
+  ],
+  [
+   2026020529,
+   "2026-12-14T00:00:00Z",
+   "ANA",
+   "TOR",
+   "FUT"
+  ],
+  [
+   2026020530,
+   "2026-12-14T01:00:00Z",
+   "TBL",
+   "STL",
+   "FUT"
+  ]
+ ],
+ "excluded": "527 before 08, 528 scheduled deadline reached despite PRE at official recheck. ESPN cross-checked. NHL at 08:02:37 & 08:04:07 KST. No warmup monitoring.",
+ "model": "gpt-6.3-astra",
+ "archive_commit_blob_away_regulation_match": {
+  "2026020443": [
+   "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+   "749b77f284cfdc415d4423b1824df48a13ca95ca",
+   "MIN",
+   [
+    4,
+    4
+   ],
+   true
+  ],
+  "2026020445": [
+   "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+   "5221f986714ca9b15b4c55d29b95204a4c019588",
+   "TBL",
+   [
+    2,
+    1
+   ],
+   true
+  ],
+  "2026020446": [
+   "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+   "62d37e4d882bac46a11daef659d1526825e298de",
+   "PIT",
+   [
+    3,
+    2
+   ],
+   true
+  ],
+  "2026020448": [
+   "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+   "afce89e0c75acd2f2e93b248469ab315e2385f52",
+   "FLA",
+   [
+    2,
+    1
+   ],
+   true
+  ],
+  "2026020461": [
+   "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+   "3e90ba3385009583ea29e738c6746bd386449314",
+   "CHI",
+   [
+    0,
+    3
+   ],
+   true
+  ],
+  "2026020463": [
+   "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+   "9f10a1ec0e6eef06765acb13eae92906613f0a08",
+   "SEA",
+   [
+    4,
+    7
+   ],
+   true
+  ],
+  "2026020469": [
+   "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "31aac7803c00e3787c02c54cac05e55a073fbb1a",
+   "TBL",
+   [
+    0,
+    4
+   ],
+   true
+  ],
+  "2026020471": [
+   "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "adb1cb7ff3cb795e3a890d1cb70b628414e53622",
+   "TOR",
+   [
+    3,
+    3
+   ],
+   true
+  ],
+  "2026020477": [
+   "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "292b11953aa22ac88638d0c0f768bb7f07359f83",
+   "NSH",
+   [
+    4,
+    4
+   ],
+   true
+  ],
+  "2026020480": [
+   "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "f4e1ccb0e102b82f4f0d036ea93cfc41380e2bf3",
+   "WPG",
+   [
+    3,
+    4
+   ],
+   true
+  ],
+  "2026020483": [
+   "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "f6d26a6f1f356bea2a50a64909672b49a4043854",
+   "CBJ",
+   [
+    2,
+    2
+   ],
+   true
+  ],
+  "2026020487": [
+   "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "3f6aacb71ffc6f464ddfa3689277f14d250f473f",
+   "ANA",
+   [
+    1,
+    6
+   ],
+   true
+  ],
+  "2026020491": [
+   "5dbd6112130eb6789b244cfdab9837e9426b6746",
+   "c5beb67ddb79409c96f601c4e3e88c3fb6f46e3a",
+   "COL",
+   [
+    2,
+    5
+   ],
+   true
+  ],
+  "2026020497": [
+   "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "b27eaa05438191f2f6c9734013b398457375a9f3",
+   "TOR",
+   [
+    0,
+    3
+   ],
+   true
+  ],
+  "2026020500": [
+   "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "fdd9f23dd2a7d4b9d774a8676fd60706bbd7a844",
+   "ANA",
+   [
+    3,
+    3
+   ],
+   true
+  ],
+  "2026020502": [
+   "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "351c7f101508bd7fd1acc6a9c7d14f8eeb3b22af",
+   "BOS",
+   [
+    5,
+    1
+   ],
+   true
+  ],
+  "2026020507": [
+   "a0e948b6f8eea4509f51f28388d32802c030d007",
+   "c10407b7c2de4f7173c79564119effe159030ae6",
+   "STL",
+   [
+    1,
+    3
+   ],
+   true
+  ],
+  "2026020516": [
+   "fb46175066778f5c3eb5af558dcf9752efa07e50",
+   "b58284ba749e4a9f48099ad81c076cf896598eff",
+   "PIT",
+   [
+    1,
+    1
+   ],
+   true
+  ],
+  "2026020518": [
+   "fb46175066778f5c3eb5af558dcf9752efa07e50",
+   "eff41d0c8890ba199bb388e291e544a39d3057ab",
+   "ANA",
+   [
+    2,
+    2
+   ],
+   true
+  ],
+  "2026020519": [
+   "fb46175066778f5c3eb5af558dcf9752efa07e50",
+   "3fa8f2c8b42bb1f6c5713dec00fc60626470d21b",
+   "VGK",
+   [
+    3,
+    3
+   ],
+   true
+  ],
+  "2026020523": [
+   "fb46175066778f5c3eb5af558dcf9752efa07e50",
+   "6436e1266536e8fa9b578a3f0d9bcdaec8d8348c",
+   "STL",
+   [
+    4,
+    8
+   ],
+   true
+  ]
+ },
+ "receipts": {
+  "2026020529.json": {
+   "sha": "527d7ed6ab5239ee78e2f2d5716470f06f55728d",
+   "at": "2026-12-13T23:03:03Z",
+   "readback": true
+  },
+  "2026020530.json": {
+   "sha": "86e5fa5e95c985fe5aee2d77b2e45aee8dd7c93c",
+   "at": "2026-12-13T23:03:05Z",
+   "readback": true
+  },
+  "final-report.md": {
+   "sha": "78de0ee058c71ed4e9437b2359aab676cb1e80eb",
+   "at": "2026-12-13T23:04:41Z",
+   "readback": true
+  },
+  "qc-evidence.json": {
+   "sha": "647db37ab8903eb732ec01f695f5ca2d97eb6e90",
+   "at": "2026-12-13T23:04:00Z",
+   "readback": true
+  },
+  "qc-sources.txt": {
+   "sha": "2862e40c59842d870101938ff502623f0f9f3ff7",
+   "at": "2026-12-13T23:04:43Z",
+   "readback": true
+  }
+ },
+ "coverage": "40 unique games. 21 raw archive matches and 19 filled directly by ID. No new same-slate results used. No missing 10-game rows. 2/2 ranked, 0 strict deep. Nonblind. Not an integrated artifact or an isolated trial.",
+ "scope": {
+  "daily": "ID, opponent, ET, venue team, MP 5v5 row, opponent profile previous 10 by lower game ID (date-order proxy)",
+  "windows": "n, xGF/xGA, SOG F/A, xG >=0.20 attempts F/A, unblocked attempts F/A per game, MP 5v5 regulation both goalies, season and relevant home/away baseline. MP team endpoint 404, NST 403. No continuous strength denominator claimed.",
+  "analog": "L1 distance of 10-game xGF and xGA profile to opponent, club, actual meeting ID, profile excluding meeting, encounter. No prior regular-season direct meeting for either pair. Team-only analogs, exact unit analog unresolved.",
+  "roles": "archive up to top skaters in PP,PK seconds. DFO projected or recent lines with date in projected. NHL projections override. PP goals/opps, PK goals against/times short and PIM full 10. No full current PP unit split.",
+  "reg": "ID, margins through p1,p2,p3,before first empty net goal or p3, 5v5 attempts. onegoal_draw totals. Core last box TOI. Travel inferred from cities, no exact end to start or sleep.",
+  "checked": "Overrides archive units when different. RC4 historical_unit_metrics with local raw inputs, 40 games including 24 empty shift charts recovered from TH/TV NHL reports via sweater and box identity. 3F2D plus G both sides. seconds, matched events, eligible, diagnostics, units [names,seconds,xGF,xGA] >=300s. Adjacent-second verification excludes ambiguous events. Not continuous skater validation. overlap=historical F vs D >=120s top 6, not live pairings. no_unit_sample refers to archive only.",
+  "starts": "NHL personal last 3 starts, box starter and TOI/saves, PBP shots checked 12/12. ID opponent SV SA TOI playerID MP exposure[x,hd>=.15,n,s] boxMatch pbpSA and event-reconciled GSAx or null when event conflict. No incomplete total. Binnington previous relief 9:03 excluded."
+ },
+ "summary": {
+  "ANA": {
+   "last": 2026020518,
+   "missingIndex": [
+    2026020383,
+    2026020398,
+    2026020409,
+    2026020426
+   ],
+   "unfilled": [],
+   "shiftHtml": [
+    2026020398,
+    2026020409,
+    2026020426,
+    2026020443,
+    2026020463,
+    2026020480
+   ],
+   "goalieConflict": [
+    2026020487,
+    2026020480
+   ],
+   "attemptsLast5": [
+    235,
+    236
+   ]
+  },
+  "TOR": {
+   "last": 2026020519,
+   "missingIndex": [
+    2026020347,
+    2026020364,
+    2026020381,
+    2026020400,
+    2026020420,
+    2026020433
+   ],
+   "unfilled": [],
+   "shiftHtml": [
+    2026020347,
+    2026020400,
+    2026020420,
+    2026020433,
+    2026020448,
+    2026020471
+   ],
+   "goalieConflict": [
+    2026020420
+   ],
+   "attemptsLast5": [
+    218,
+    210
+   ]
+  },
+  "TBL": {
+   "last": 2026020516,
+   "missingIndex": [
+    2026020349,
+    2026020374,
+    2026020388,
+    2026020404,
+    2026020416
+   ],
+   "unfilled": [],
+   "shiftHtml": [
+    2026020349,
+    2026020388,
+    2026020404,
+    2026020416,
+    2026020445,
+    2026020469
+   ],
+   "goalieConflict": [
+    2026020374
+   ],
+   "attemptsLast5": [
+    218,
+    220
+   ]
+  },
+  "STL": {
+   "last": 2026020523,
+   "missingIndex": [
+    2026020375,
+    2026020390,
+    2026020403,
+    2026020422
+   ],
+   "unfilled": [],
+   "shiftHtml": [
+    2026020390,
+    2026020403,
+    2026020422,
+    2026020446,
+    2026020461,
+    2026020477
+   ],
+   "goalieConflict": [],
+   "attemptsLast5": [
+    224,
+    255
+   ]
+  }
+ },
+ "review": [
+  [
+   2026020529,
+   "TOR",
+   "TOR",
+   1,
+   true,
+   true,
+   "HOLD after checked shift revision. See report. Opposing routes and risks preserved."
+  ],
+  [
+   2026020530,
+   "STL",
+   "STL",
+   2,
+   false,
+   true,
+   "HOLD after checked shift revision. See report. Opposing routes and risks preserved."
+  ]
+ ]
+}
