@@ -1133,11 +1133,10 @@
   },
   "ANA": {
    "team_5v5": {
-    "latest_game_id": 2026020518,
-    "latest_game_date_et": "2026-12-12",
+    "latest_game_id": 2026020529,
+    "latest_game_date_et": "2026-12-13",
     "source_ref": "historical_game_lookup",
     "recent_game_ids": [
-     2026020383,
      2026020398,
      2026020409,
      2026020426,
@@ -1146,7 +1145,8 @@
      2026020480,
      2026020487,
      2026020500,
-     2026020518
+     2026020518,
+     2026020529
     ],
     "recent_missing_game_ids": [],
     "source_by_game": {
@@ -1161,7 +1161,8 @@
      "2026020480": "historical_game_lookup",
      "2026020487": "historical_game_lookup",
      "2026020500": "historical_game_lookup",
-     "2026020518": "historical_game_lookup"
+     "2026020518": "historical_game_lookup",
+     "2026020529": "historical_game_lookup"
     }
    },
    "archived_game_ids": [
@@ -1170,7 +1171,8 @@
     2026020480,
     2026020487,
     2026020500,
-    2026020518
+    2026020518,
+    2026020529
    ],
    "earlier_team_5v5_snapshot": {
     "source_ref": "dec09_5v5",
@@ -1191,113 +1193,122 @@
    },
    "field_coverage": {
     "regulation_score": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020443,
       2026020463,
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "dressed_players_and_goalies": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020443,
       2026020463,
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "faceoffs_hits_blocks_penalty_pp": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_5v5_xg": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "5v5_attempts_and_shots": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "shared_5v5_unit_seconds": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "pp_pk_shift_time": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "recent_schedule_rest_venue": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "previous_three_personal_starts": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -1311,30 +1322,33 @@
      ],
      "missing_ids": [
       2026020487,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup"
     },
     "roster_changes_vs_previous_game": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_level_comparable_opponents": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -1347,7 +1361,8 @@
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup"
     },
@@ -1359,76 +1374,84 @@
       2026020480,
       2026020487,
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup"
     },
     "nhl_projected_lineup": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "reported_injury_list": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "unit_performance_stable_shift_event_sample": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "opposing_units_observed": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "special_teams_regulation_shot_quality": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "direct_meeting_lookup": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "observed_score_states": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -1439,7 +1462,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -1449,7 +1473,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -1459,25 +1484,28 @@
      "included_ids": [],
      "missing_ids": [
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "model_5v5_score_state": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020500,
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "current_goalies_verified_shot_quality": {
-     "last_verified_game_id": 2026020518,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020518
+      2026020518,
+      2026020529
      ],
      "missing_ids": [
       2026020500
@@ -1841,11 +1869,10 @@
   },
   "BOS": {
    "team_5v5": {
-    "latest_game_id": 2026020514,
-    "latest_game_date_et": "2026-12-12",
+    "latest_game_id": 2026020527,
+    "latest_game_date_et": "2026-12-13",
     "source_ref": "historical_game_lookup",
     "recent_game_ids": [
-     2026020344,
      2026020363,
      2026020386,
      2026020400,
@@ -1854,7 +1881,8 @@
      2026020464,
      2026020488,
      2026020502,
-     2026020514
+     2026020514,
+     2026020527
     ],
     "recent_missing_game_ids": [],
     "source_by_game": {
@@ -1869,7 +1897,8 @@
      "2026020464": "historical_game_lookup",
      "2026020488": "historical_game_lookup",
      "2026020502": "historical_game_lookup",
-     "2026020514": "historical_game_lookup"
+     "2026020514": "historical_game_lookup",
+     "2026020527": "historical_game_lookup"
     }
    },
    "archived_game_ids": [
@@ -1877,7 +1906,8 @@
     2026020464,
     2026020488,
     2026020502,
-    2026020514
+    2026020514,
+    2026020527
    ],
    "earlier_team_5v5_snapshot": {
     "source_ref": "dec09_5v5",
@@ -1898,111 +1928,120 @@
    },
    "field_coverage": {
     "regulation_score": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020440,
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "dressed_players_and_goalies": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020440,
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "faceoffs_hits_blocks_penalty_pp": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_5v5_xg": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "5v5_attempts_and_shots": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "shared_5v5_unit_seconds": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "pp_pk_shift_time": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "recent_schedule_rest_venue": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "previous_three_personal_starts": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -2016,30 +2055,33 @@
      "missing_ids": [
       2026020464,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "source_lookup": "historical_game_lookup"
     },
     "roster_changes_vs_previous_game": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_level_comparable_opponents": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -2052,7 +2094,8 @@
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "source_lookup": "historical_game_lookup"
     },
@@ -2064,76 +2107,84 @@
       2026020464,
       2026020488,
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "source_lookup": "historical_game_lookup"
     },
     "nhl_projected_lineup": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "reported_injury_list": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "unit_performance_stable_shift_event_sample": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "opposing_units_observed": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "special_teams_regulation_shot_quality": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "direct_meeting_lookup": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "observed_score_states": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -2144,7 +2195,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -2154,7 +2206,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -2164,25 +2217,28 @@
      "included_ids": [],
      "missing_ids": [
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "model_5v5_score_state": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "current_goalies_verified_shot_quality": {
-     "last_verified_game_id": 2026020514,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020514
+      2026020514,
+      2026020527
      ],
      "missing_ids": [
       2026020502
@@ -2193,11 +2249,10 @@
   },
   "CAR": {
    "team_5v5": {
-    "latest_game_id": 2026020512,
-    "latest_game_date_et": "2026-12-11",
+    "latest_game_id": 2026020527,
+    "latest_game_date_et": "2026-12-13",
     "source_ref": "historical_game_lookup",
     "recent_game_ids": [
-     2026020352,
      2026020359,
      2026020373,
      2026020388,
@@ -2206,7 +2261,8 @@
      2026020453,
      2026020471,
      2026020490,
-     2026020512
+     2026020512,
+     2026020527
     ],
     "recent_missing_game_ids": [],
     "source_by_game": {
@@ -2220,14 +2276,16 @@
      "2026020453": "dec09_5v5",
      "2026020471": "historical_game_lookup",
      "2026020490": "historical_game_lookup",
-     "2026020512": "historical_game_lookup"
+     "2026020512": "historical_game_lookup",
+     "2026020527": "historical_game_lookup"
     }
    },
    "archived_game_ids": [
     2026020453,
     2026020471,
     2026020490,
-    2026020512
+    2026020512,
+    2026020527
    ],
    "earlier_team_5v5_snapshot": {
     "source_ref": "dec09_5v5",
@@ -2248,110 +2306,121 @@
    },
    "field_coverage": {
     "regulation_score": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020453,
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "dressed_players_and_goalies": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020453,
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "faceoffs_hits_blocks_penalty_pp": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_5v5_xg": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "5v5_attempts_and_shots": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "shared_5v5_unit_seconds": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "pp_pk_shift_time": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "recent_schedule_rest_venue": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "previous_three_personal_starts": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "full_prior_three_verified_gsax": {
-     "last_verified_game_id": null,
-     "last_verified_date_et": null,
-     "included_ids": [],
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
+     "included_ids": [
+      2026020527
+     ],
      "missing_ids": [
       2026020471,
       2026020490,
@@ -2360,23 +2429,25 @@
      "source_lookup": "historical_game_lookup"
     },
     "roster_changes_vs_previous_game": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_level_comparable_opponents": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -2388,7 +2459,8 @@
      "missing_ids": [
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "source_lookup": "historical_game_lookup"
     },
@@ -2399,69 +2471,77 @@
      "missing_ids": [
       2026020471,
       2026020490,
-      2026020512
+      2026020512,
+      2026020527
      ],
      "source_lookup": "historical_game_lookup"
     },
     "nhl_projected_lineup": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "reported_injury_list": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "unit_performance_stable_shift_event_sample": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "opposing_units_observed": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "special_teams_regulation_shot_quality": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "direct_meeting_lookup": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "observed_score_states": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -2471,7 +2551,8 @@
      "last_verified_date_et": null,
      "included_ids": [],
      "missing_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -2480,7 +2561,8 @@
      "last_verified_date_et": null,
      "included_ids": [],
      "missing_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -2489,24 +2571,27 @@
      "last_verified_date_et": null,
      "included_ids": [],
      "missing_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "model_5v5_score_state": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "current_goalies_verified_shot_quality": {
-     "last_verified_game_id": 2026020512,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020527,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020512
+      2026020512,
+      2026020527
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -2515,11 +2600,10 @@
   },
   "NYR": {
    "team_5v5": {
-    "latest_game_id": 2026020510,
-    "latest_game_date_et": "2026-12-11",
+    "latest_game_id": 2026020528,
+    "latest_game_date_et": "2026-12-13",
     "source_ref": "historical_game_lookup",
     "recent_game_ids": [
-     2026020373,
      2026020387,
      2026020411,
      2026020419,
@@ -2528,7 +2612,8 @@
      2026020470,
      2026020484,
      2026020490,
-     2026020510
+     2026020510,
+     2026020528
     ],
     "recent_missing_game_ids": [],
     "source_by_game": {
@@ -2542,7 +2627,8 @@
      "2026020470": "historical_game_lookup",
      "2026020484": "historical_game_lookup",
      "2026020490": "historical_game_lookup",
-     "2026020510": "historical_game_lookup"
+     "2026020510": "historical_game_lookup",
+     "2026020528": "historical_game_lookup"
     }
    },
    "archived_game_ids": [
@@ -2550,7 +2636,8 @@
     2026020470,
     2026020484,
     2026020490,
-    2026020510
+    2026020510,
+    2026020528
    ],
    "earlier_team_5v5_snapshot": {
     "source_ref": "dec09_5v5",
@@ -2571,111 +2658,120 @@
    },
    "field_coverage": {
     "regulation_score": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020451,
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "dressed_players_and_goalies": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020451,
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "faceoffs_hits_blocks_penalty_pp": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_5v5_xg": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "5v5_attempts_and_shots": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "shared_5v5_unit_seconds": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "pp_pk_shift_time": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "recent_schedule_rest_venue": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "previous_three_personal_starts": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -2689,30 +2785,33 @@
      "missing_ids": [
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup"
     },
     "roster_changes_vs_previous_game": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_level_comparable_opponents": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -2725,7 +2824,8 @@
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup"
     },
@@ -2737,69 +2837,77 @@
       2026020470,
       2026020484,
       2026020490,
-      2026020510
+      2026020510,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup"
     },
     "nhl_projected_lineup": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "reported_injury_list": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "unit_performance_stable_shift_event_sample": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "opposing_units_observed": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "special_teams_regulation_shot_quality": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "direct_meeting_lookup": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "observed_score_states": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -2809,7 +2917,8 @@
      "last_verified_date_et": null,
      "included_ids": [],
      "missing_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -2818,7 +2927,8 @@
      "last_verified_date_et": null,
      "included_ids": [],
      "missing_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -2827,24 +2937,27 @@
      "last_verified_date_et": null,
      "included_ids": [],
      "missing_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "model_5v5_score_state": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "current_goalies_verified_shot_quality": {
-     "last_verified_game_id": 2026020510,
-     "last_verified_date_et": "2026-12-11",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020510
+      2026020510,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -4260,11 +4373,10 @@
   },
   "STL": {
    "team_5v5": {
-    "latest_game_id": 2026020523,
-    "latest_game_date_et": "2026-12-12",
+    "latest_game_id": 2026020530,
+    "latest_game_date_et": "2026-12-13",
     "source_ref": "historical_game_lookup",
     "recent_game_ids": [
-     2026020375,
      2026020390,
      2026020403,
      2026020422,
@@ -4273,7 +4385,8 @@
      2026020477,
      2026020491,
      2026020507,
-     2026020523
+     2026020523,
+     2026020530
     ],
     "recent_missing_game_ids": [],
     "source_by_game": {
@@ -4288,7 +4401,8 @@
      "2026020477": "historical_game_lookup",
      "2026020491": "historical_game_lookup",
      "2026020507": "historical_game_lookup",
-     "2026020523": "historical_game_lookup"
+     "2026020523": "historical_game_lookup",
+     "2026020530": "historical_game_lookup"
     }
    },
    "archived_game_ids": [
@@ -4297,7 +4411,8 @@
     2026020477,
     2026020491,
     2026020507,
-    2026020523
+    2026020523,
+    2026020530
    ],
    "earlier_team_5v5_snapshot": {
     "source_ref": "dec09_5v5",
@@ -4318,124 +4433,134 @@
    },
    "field_coverage": {
     "regulation_score": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020446,
       2026020461,
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "dressed_players_and_goalies": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020446,
       2026020461,
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "faceoffs_hits_blocks_penalty_pp": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_5v5_xg": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "5v5_attempts_and_shots": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "shared_5v5_unit_seconds": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "pp_pk_shift_time": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "recent_schedule_rest_venue": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "previous_three_personal_starts": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "full_prior_three_verified_gsax": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [
       2026020477
@@ -4443,25 +4568,27 @@
      "source_lookup": "historical_game_lookup"
     },
     "roster_changes_vs_previous_game": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_level_comparable_opponents": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -4474,7 +4601,8 @@
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "source_lookup": "historical_game_lookup"
     },
@@ -4486,76 +4614,84 @@
       2026020477,
       2026020491,
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "source_lookup": "historical_game_lookup"
     },
     "nhl_projected_lineup": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "reported_injury_list": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "unit_performance_stable_shift_event_sample": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "opposing_units_observed": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "special_teams_regulation_shot_quality": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "direct_meeting_lookup": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "observed_score_states": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -4566,7 +4702,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -4576,7 +4713,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -4586,16 +4724,18 @@
      "included_ids": [],
      "missing_ids": [
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "model_5v5_score_state": {
-     "last_verified_game_id": 2026020523,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020507,
-      2026020523
+      2026020523,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -4607,7 +4747,9 @@
       2026020507,
       2026020523
      ],
-     "missing_ids": [],
+     "missing_ids": [
+      2026020530
+     ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     }
    }
@@ -7434,14 +7576,14 @@
     2026020466,
     2026020483,
     2026020505,
-    2026020515
+    2026020515,
+    2026020528
    ],
    "team_5v5": {
-    "latest_game_id": 2026020515,
-    "latest_game_date_et": "2026-12-12",
+    "latest_game_id": 2026020528,
+    "latest_game_date_et": "2026-12-13",
     "source_ref": "historical_game_lookup",
     "recent_game_ids": [
-     2026020364,
      2026020378,
      2026020393,
      2026020407,
@@ -7450,7 +7592,8 @@
      2026020466,
      2026020483,
      2026020505,
-     2026020515
+     2026020515,
+     2026020528
     ],
     "recent_missing_game_ids": [],
     "source_by_game": {
@@ -7465,51 +7608,55 @@
      "2026020432": "dec12_prior_5v5",
      "2026020453": "dec12_prior_5v5",
      "2026020505": "historical_game_lookup",
-     "2026020515": "historical_game_lookup"
+     "2026020515": "historical_game_lookup",
+     "2026020528": "historical_game_lookup"
     }
    },
    "field_coverage": {
     "regulation_score": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020453,
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "dressed_players_and_goalies": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020453,
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "faceoffs_hits_blocks_penalty_pp": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_5v5_xg": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020336,
       2026020353,
@@ -7522,67 +7669,73 @@
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "5v5_attempts_and_shots": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "shared_5v5_unit_seconds": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "pp_pk_shift_time": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "recent_schedule_rest_venue": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "previous_three_personal_starts": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -7596,30 +7749,33 @@
      "missing_ids": [
       2026020466,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup"
     },
     "roster_changes_vs_previous_game": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_level_comparable_opponents": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -7632,7 +7788,8 @@
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup"
     },
@@ -7644,76 +7801,84 @@
       2026020466,
       2026020483,
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup"
     },
     "nhl_projected_lineup": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "reported_injury_list": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "unit_performance_stable_shift_event_sample": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "opposing_units_observed": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "special_teams_regulation_shot_quality": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "direct_meeting_lookup": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "observed_score_states": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -7724,7 +7889,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -7734,7 +7900,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -7744,25 +7911,28 @@
      "included_ids": [],
      "missing_ids": [
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "model_5v5_score_state": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020505,
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "current_goalies_verified_shot_quality": {
-     "last_verified_game_id": 2026020515,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020528,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
-      2026020515
+      2026020515,
+      2026020528
      ],
      "missing_ids": [
       2026020505
@@ -8466,14 +8636,14 @@
     2026020469,
     2026020483,
     2026020502,
-    2026020516
+    2026020516,
+    2026020530
    ],
    "team_5v5": {
-    "latest_game_id": 2026020516,
-    "latest_game_date_et": "2026-12-12",
+    "latest_game_id": 2026020530,
+    "latest_game_date_et": "2026-12-13",
     "source_ref": "historical_game_lookup",
     "recent_game_ids": [
-     2026020349,
      2026020374,
      2026020388,
      2026020404,
@@ -8482,7 +8652,8 @@
      2026020469,
      2026020483,
      2026020502,
-     2026020516
+     2026020516,
+     2026020530
     ],
     "recent_missing_game_ids": [],
     "source_by_game": {
@@ -8497,51 +8668,55 @@
      "2026020416": "dec12_prior_5v5",
      "2026020445": "dec12_prior_5v5",
      "2026020502": "historical_game_lookup",
-     "2026020516": "historical_game_lookup"
+     "2026020516": "historical_game_lookup",
+     "2026020530": "historical_game_lookup"
     }
    },
    "field_coverage": {
     "regulation_score": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020445,
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "dressed_players_and_goalies": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020445,
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "faceoffs_hits_blocks_penalty_pp": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_5v5_xg": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020316,
       2026020334,
@@ -8554,67 +8729,73 @@
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "5v5_attempts_and_shots": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "shared_5v5_unit_seconds": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "pp_pk_shift_time": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "recent_schedule_rest_venue": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "previous_three_personal_starts": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -8628,30 +8809,33 @@
      "missing_ids": [
       2026020469,
       2026020483,
-      2026020502
+      2026020502,
+      2026020530
      ],
      "source_lookup": "historical_game_lookup"
     },
     "roster_changes_vs_previous_game": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_level_comparable_opponents": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -8664,7 +8848,8 @@
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "source_lookup": "historical_game_lookup"
     },
@@ -8676,76 +8861,84 @@
       2026020469,
       2026020483,
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "source_lookup": "historical_game_lookup"
     },
     "nhl_projected_lineup": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "reported_injury_list": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "unit_performance_stable_shift_event_sample": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "opposing_units_observed": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "special_teams_regulation_shot_quality": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "direct_meeting_lookup": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "observed_score_states": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -8756,7 +8949,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -8766,7 +8960,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -8776,26 +8971,29 @@
      "included_ids": [],
      "missing_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "model_5v5_score_state": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "current_goalies_verified_shot_quality": {
-     "last_verified_game_id": 2026020516,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020530,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020502,
-      2026020516
+      2026020516,
+      2026020530
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -8807,14 +9005,14 @@
     2026020448,
     2026020471,
     2026020497,
-    2026020519
+    2026020519,
+    2026020529
    ],
    "team_5v5": {
-    "latest_game_id": 2026020519,
-    "latest_game_date_et": "2026-12-12",
+    "latest_game_id": 2026020529,
+    "latest_game_date_et": "2026-12-13",
     "source_ref": "historical_game_lookup",
     "recent_game_ids": [
-     2026020347,
      2026020364,
      2026020381,
      2026020400,
@@ -8823,7 +9021,8 @@
      2026020448,
      2026020471,
      2026020497,
-     2026020519
+     2026020519,
+     2026020529
     ],
     "recent_missing_game_ids": [],
     "source_by_game": {
@@ -8838,48 +9037,52 @@
      "2026020433": "dec12_prior_5v5",
      "2026020448": "dec12_prior_5v5",
      "2026020497": "historical_game_lookup",
-     "2026020519": "historical_game_lookup"
+     "2026020519": "historical_game_lookup",
+     "2026020529": "historical_game_lookup"
     }
    },
    "field_coverage": {
     "regulation_score": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020448,
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "dressed_players_and_goalies": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020448,
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "faceoffs_hits_blocks_penalty_pp": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_5v5_xg": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020314,
       2026020338,
@@ -8892,62 +9095,68 @@
       2026020448,
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "5v5_attempts_and_shots": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "shared_5v5_unit_seconds": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "pp_pk_shift_time": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "recent_schedule_rest_venue": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "previous_three_personal_starts": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -8960,28 +9169,31 @@
      ],
      "missing_ids": [
       2026020471,
-      2026020497
+      2026020497,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup"
     },
     "roster_changes_vs_previous_game": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
     },
     "team_level_comparable_opponents": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup"
@@ -8993,7 +9205,8 @@
      "missing_ids": [
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup"
     },
@@ -9004,76 +9217,84 @@
      "missing_ids": [
       2026020471,
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup"
     },
     "nhl_projected_lineup": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "reported_injury_list": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "unit_performance_stable_shift_event_sample": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "opposing_units_observed": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "special_teams_regulation_shot_quality": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "direct_meeting_lookup": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "observed_score_states": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -9084,7 +9305,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -9094,7 +9316,8 @@
      "included_ids": [],
      "missing_ids": [
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
@@ -9104,16 +9327,18 @@
      "included_ids": [],
      "missing_ids": [
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     },
     "model_5v5_score_state": {
-     "last_verified_game_id": 2026020519,
-     "last_verified_date_et": "2026-12-12",
+     "last_verified_game_id": 2026020529,
+     "last_verified_date_et": "2026-12-13",
      "included_ids": [
       2026020497,
-      2026020519
+      2026020519,
+      2026020529
      ],
      "missing_ids": [],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
@@ -9125,7 +9350,8 @@
       2026020497
      ],
      "missing_ids": [
-      2026020519
+      2026020519,
+      2026020529
      ],
      "source_lookup": "historical_game_lookup; supplemental_metric_lookup where present"
     }
@@ -12200,6 +12426,102 @@
     "path": "data/shadow/daily-archive/2026-12-13/availability-supplement-v1.json",
     "commit": "65517382a84962519242042163df7af72ee08681"
    }
+  },
+  "2026-12-14": {
+   "path": "data/shadow/daily-archive/2026-12-14/intake-v1.json",
+   "commit": "1e7dc241f5a66de5b990f2134bb3319fb1f3023a",
+   "status": "PARTIAL",
+   "game_ids": [
+    2026020527,
+    2026020528,
+    2026020529,
+    2026020530
+   ],
+   "facts_commit": "474032edeaf75268bc02d7c69623ef107f56396c",
+   "review_path": "data/shadow/daily-archive/2026-12-14/review-v1.json",
+   "review_commit": "1e7dc241f5a66de5b990f2134bb3319fb1f3023a",
+   "pregame_compared_ids": [
+    2026020529,
+    2026020530
+   ],
+   "combined_final_seal_verified_ids": [
+    2026020529,
+    2026020530
+   ],
+   "coverage_review_by_group": {
+    "official_fixture": {
+     "state": "verified",
+     "game_ids": [
+      2026020527,
+      2026020528,
+      2026020529,
+      2026020530
+     ]
+    },
+    "team_five_on_five": {
+     "state": "see team field coverage",
+     "game_ids": [
+      2026020527,
+      2026020528,
+      2026020529,
+      2026020530
+     ]
+    },
+    "units_and_availability": {
+     "state": "see team field coverage",
+     "game_ids": [
+      2026020527,
+      2026020528,
+      2026020529,
+      2026020530
+     ]
+    },
+    "opponent_matchup": {
+     "state": "see team field coverage",
+     "game_ids": [
+      2026020527,
+      2026020528,
+      2026020529,
+      2026020530
+     ]
+    },
+    "goalies": {
+     "state": "see team field coverage",
+     "game_ids": [
+      2026020527,
+      2026020528,
+      2026020529,
+      2026020530
+     ]
+    },
+    "special_teams": {
+     "state": "see team field coverage",
+     "game_ids": [
+      2026020527,
+      2026020528,
+      2026020529,
+      2026020530
+     ]
+    },
+    "schedule_and_workload": {
+     "state": "see team field coverage",
+     "game_ids": [
+      2026020527,
+      2026020528,
+      2026020529,
+      2026020530
+     ]
+    },
+    "regulation_outcomes": {
+     "state": "verified",
+     "game_ids": [
+      2026020527,
+      2026020528,
+      2026020529,
+      2026020530
+     ]
+    }
+   }
   }
  },
  "pending_xg_ids": [],
@@ -13116,6 +13438,42 @@
    "teams": [
     "NSH",
     "SEA"
+   ]
+  },
+  "2026020527": {
+   "commit": "474032edeaf75268bc02d7c69623ef107f56396c",
+   "path": "data/shadow/daily-archive/2026-12-14/games/2026020527-v1.json",
+   "date_kst": "2026-12-14",
+   "teams": [
+    "BOS",
+    "CAR"
+   ]
+  },
+  "2026020528": {
+   "commit": "474032edeaf75268bc02d7c69623ef107f56396c",
+   "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+   "date_kst": "2026-12-14",
+   "teams": [
+    "CBJ",
+    "NYR"
+   ]
+  },
+  "2026020529": {
+   "commit": "474032edeaf75268bc02d7c69623ef107f56396c",
+   "path": "data/shadow/daily-archive/2026-12-14/games/2026020529-v1.json",
+   "date_kst": "2026-12-14",
+   "teams": [
+    "ANA",
+    "TOR"
+   ]
+  },
+  "2026020530": {
+   "commit": "474032edeaf75268bc02d7c69623ef107f56396c",
+   "path": "data/shadow/daily-archive/2026-12-14/games/2026020530-v1.json",
+   "date_kst": "2026-12-14",
+   "teams": [
+    "TBL",
+    "STL"
    ]
   }
  },
@@ -14125,34 +14483,29 @@
   }
  },
  "latest_official_intake": {
-  "date_kst": "2026-12-13",
+  "date_kst": "2026-12-14",
   "game_ids": [
-   2026020514,
-   2026020515,
-   2026020516,
-   2026020517,
-   2026020518,
-   2026020519,
-   2026020520,
-   2026020521,
-   2026020522,
-   2026020523,
-   2026020524,
-   2026020525,
-   2026020526
+   2026020527,
+   2026020528,
+   2026020529,
+   2026020530
   ],
-  "path": "data/shadow/daily-archive/2026-12-13/intake-v1.json",
-  "commit": "9152cb7756853a59cd2c19d280e2bd31348014aa",
+  "path": "data/shadow/daily-archive/2026-12-14/intake-v1.json",
+  "commit": "1e7dc241f5a66de5b990f2134bb3319fb1f3023a",
   "use": "Subsequent analysis only. Respect each source observation cutoff and exclude all facts/reviews of the target fixture from its pregame evidence."
  },
  "latest_partial_recheck": {
+  "path": "data/shadow/daily-archive/2026-12-14/prior-recheck-v1.json",
+  "commit": "474032edeaf75268bc02d7c69623ef107f56396c",
   "prior": {
-   "path": "data/shadow/daily-archive/2026-12-12/prior-coverage-recheck-v1.json",
-   "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
-   "scope": "Earlier incomplete GSAx families rechecked against event/box identities. Official provider HDCF remains missing. Unresolved required fields are pending for both sides."
-  },
-  "path": "data/shadow/daily-archive/2026-12-13/prior-recheck-v1.json",
-  "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
-  "scope": "Previous intake unresolved starter events and provider HDCF. Unresolved fields retain last verified IDs."
+   "prior": {
+    "path": "data/shadow/daily-archive/2026-12-12/prior-coverage-recheck-v1.json",
+    "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+    "scope": "Earlier incomplete GSAx families rechecked against event/box identities. Official provider HDCF remains missing. Unresolved required fields are pending for both sides."
+   },
+   "path": "data/shadow/daily-archive/2026-12-13/prior-recheck-v1.json",
+   "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+   "scope": "Previous intake unresolved starter events and provider HDCF. Unresolved fields retain last verified IDs."
+  }
  }
 }
