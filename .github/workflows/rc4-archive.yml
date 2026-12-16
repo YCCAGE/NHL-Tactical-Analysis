@@ -1,0 +1,17 @@
+name: RC4 archive dedup test
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_archive.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: archive-test-report
+          path: archive-report.json
+          retention-days: 7

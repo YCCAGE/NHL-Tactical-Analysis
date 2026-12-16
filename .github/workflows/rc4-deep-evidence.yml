@@ -1,0 +1,30 @@
+name: RC4 deep evidence clock and state test
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-deep-evidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      RC4_LIVE: '1'
+      RC4_MATCHUPS: '1'
+      RC4_CLOCK_CHECK: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_live_manifest.py
+      - run: python3 tools/rc4_historical_unit_metrics.py
+      - run: python3 tools/rc4_deep_evidence_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deep-evidence-test
+          path: |
+            deep-evidence-audit.json
+            historical-unit-metrics.json
+          retention-days: 7

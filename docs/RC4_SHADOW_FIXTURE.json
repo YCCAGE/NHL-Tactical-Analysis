@@ -1,0 +1,25 @@
+{
+  "state": "SHADOW_FIXED_INPUT_ONLY",
+  "data_ref": "rc4-data-test",
+  "target_date_kst": "2026-12-04",
+  "snapshot": {
+    "path": "data/snapshots/slates/2026-12-03/43b74149ef289b8891ec2c51d76a855a11b7fe2452b5e21849499a12e0de9cdb.json",
+    "sha256": "43b74149ef289b8891ec2c51d76a855a11b7fe2452b5e21849499a12e0de9cdb",
+    "bytes": 525542
+  },
+  "expected_fixture_ids": [
+    2026020448,
+    2026020449,
+    2026020450,
+    2026020451,
+    2026020452,
+    2026020453,
+    2026020454,
+    2026020455,
+    2026020456,
+    2026020457,
+    2026020458,
+    2026020459
+  ],
+  "scope": "frozen historical input parity test, not final fresh lineup or production authorization"
+}

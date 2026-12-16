@@ -1,0 +1,25 @@
+name: RC4 accuracy first cache audit independent test
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-accuracy-cache.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 03b78e66ff2a627b8f96ff500e2c1e484b250673
+          path: test-store
+      - run: python3 tools/rc4_accuracy_cache.py test-store
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: accuracy-cache-audit
+          path: accuracy-cache-audit.json
+          retention-days: 7
