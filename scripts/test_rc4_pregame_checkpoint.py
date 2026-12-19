@@ -26,9 +26,16 @@ class Cases(unittest.TestCase):
             if method=="PUT":
                 self.assertNotIn("sha",data)
                 self.assertEqual(data["branch"],"rc4-data-test")
+                if ".receipt.json" in route:
+                    expected["proof"]=data["content"]
+                    return {"commit":{"sha":"proof-commit"}}
                 expected["content"]=data["content"]
                 return {"commit":{"sha":"test-commit","committer":{"date":"2026-12-20T23:05:01Z"}},
                         "content":{"sha":"test-blob"}}
+            if ".receipt.json" in route:
+                self.assertTrue(route.endswith("?ref=proof-commit"))
+                self.assertEqual(json.loads(base64.b64decode(expected["proof"]))["commit"],"test-commit")
+                return {"content":expected["proof"]}
             self.assertTrue(route.endswith("?ref=test-commit"))
             self.assertEqual(json.loads(base64.b64decode(expected["content"])),CARD)
             return {"sha":"test-blob",**expected}
