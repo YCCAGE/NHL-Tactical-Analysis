@@ -1,0 +1,17 @@
+# RC4 pregame checkpoint v1
+
+Existing 08:00 Work is the only predictor. Its complete tactical scope is unchanged. It must checkpoint each game as soon as the substantive direction, strongest counterargument and ordering are decided; do not wait for the slate report or full QC. The separate Dot check never makes picks, reruns, or edits them.
+
+On first official scope resolution (before metrics), create `start.json` with `kind:"start"`, `date_kst`, `observed_utc` and integer `eligible_ids`. Resolve scope by official KST schedule and actual pregame state, not solely by archive availability. Distinguish a verified empty slate from a failed lookup. If this cannot be resolved, report the source failure explicitly; do not make an empty-start receipt on a failed lookup.
+
+For each game submit JSON to `python3 scripts/rc4_pregame_checkpoint.py YYYY-MM-DD CARD.json`. Use only existing GitHub authentication; do not solicit secrets or fall back to unauthenticated writes. `--validate-only` checks input without writing. Required game keys:
+
+- `kind:"game"`, `date_kst`, integer `game_id`, `observed_utc` (official state lookup time no more than ten minutes old), `scheduled_start_utc`, `official_state:"FUT"|"PRE"`, `away`, `home`
+- `market:"REG_3WAY_60"`, `order` containing exactly the away code, home code and `"DRAW"`, `pick` equal to first outcome
+- `away_win_path`, `home_win_path`, `draw_path`, `strongest_counter` (why it carries or fails today), `why_first_over_second`, `sources` (HTTPS source URLs), `gaps` (list; disclose uncertain lineups and missing metrics). Attach tactical facts or evidence pointers. Placeholder analysis does not count.
+
+The executable validates, creates a new file under `data/shadow/work-runs/YYYY-MM-DD/final-0800KST/checkpoints-v1/` on `rc4-data-test`, rejects a late commit, and reopens the file at the returned commit SHA. Keep the commit and blob as the receipt. For unavailable shell/auth/connection, validate locally if available and use the existing authorized GitHub connector: create-file only, fetch-by-commit immediately, and compare content/id/pick; verify the commit time is earlier than scheduled puck drop. No update or overwrite, no late card fashioned as pregame, and no automatic analysis rerun. If a PUT outcome is uncertain, read the existing path before retrying; accept only identical verified content. Distinguish actual write refusal from not attempting write. A previous card is never silently revised; any later existing RC4 late-evidence supplement stays separate.
+
+At end, persist `finish.json` with `kind:"finish"`, `date_kst`, `observed_utc`, original `eligible_ids`, `saved_ids`, `status:"COMPLETE"|"PARTIAL"|"BLOCKED"`, and `receipts` mapping saved ID to the first commit SHA; record concrete blockers and missing IDs. No COMPLETE without all matching saved cards and pinned readbacks. Keep the ordinary ranked report and existing QC alongside these receipts. A checkpoint is not proof the full RC4 deep-analysis quality bar was met, and a verified direction is not proof of accuracy.
+
+Immediately after the commit-pinned game readback, create `<game_id>.receipt.json` alongside it, with `path`, `commit`, `blob`, and `readback:true`. The executable writes and reads back this sidecar. Connector fallback must do the same. Verification can proceed even when `finish.json` is missing. Never add the receipt for an unverified or late card.

@@ -1,0 +1,18 @@
+name: RC4 goalie conflict reconciliation
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_goalie_reconcile.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: goalie-reconcile
+          path: goalie-reconcile.json
+          retention-days: 7

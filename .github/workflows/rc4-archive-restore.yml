@@ -1,0 +1,26 @@
+name: RC4 cross-job archive test
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_archive.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: archive-seed
+          path: archive.sqlite
+          retention-days: 7
+  restore:
+    needs: seed
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: archive-seed
+      - run: python3 tools/rc4_archive_restore.py

@@ -1,0 +1,26 @@
+name: RC4 live goalie event reconciliation
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/rc4-live-goalie-xg.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      RC4_LIVE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/rc4_live_manifest.py
+      - run: python3 tools/rc4_live_context.py
+      - run: python3 tools/rc4_live_goalie_xg.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-goalie-reconciliation
+          path: live-goalie-xg.json
+          retention-days: 7
