@@ -116,7 +116,17 @@ def publish(day, payload, api, now=utcnow):
     if payload["kind"] == "game":
         require(timestamp(receipt["committer"]["date"]) < timestamp(payload["scheduled_start_utc"]),
                 "commit is too late; do not count")
-    return {"path": path, "commit": sha, "blob": reopened["sha"], "readback": True}
+    proof = {"path": path, "commit": sha, "blob": reopened["sha"], "readback": True}
+    if payload["kind"] == "game":
+        # Publish the card's pin immediately; the independent verifier need not wait for finish.json.
+        sidecar = route.removesuffix(".json") + ".receipt.json"
+        proof_raw = json.dumps(proof, sort_keys=True).encode()
+        proof_result = api(sidecar, "PUT", {"message": "RC4 readback receipt " + filename,
+                                           "branch": BRANCH,
+                                           "content": base64.b64encode(proof_raw).decode()})
+        proof_reopened = api(sidecar + "?ref=" + proof_result["commit"]["sha"])
+        require(base64.b64decode(proof_reopened["content"]) == proof_raw, "receipt readback mismatch")
+    return proof
 
 
 def main():
