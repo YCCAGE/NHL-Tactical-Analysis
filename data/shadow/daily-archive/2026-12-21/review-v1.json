@@ -1,0 +1,382 @@
+{
+ "date_kst": "2026-12-21",
+ "market": "regulation 60-minute 3WAY, no OT/SO",
+ "records": [
+  {
+   "game_id": 2026020576,
+   "teams": [
+    "PHI",
+    "BOS"
+   ],
+   "start": "2026-12-20T18:00:00Z",
+   "state": "OFF",
+   "facts": {
+    "path": "data/shadow/daily-archive/2026-12-21/games/2026020576-v1.json",
+    "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+   },
+   "score": [
+    4,
+    1
+   ],
+   "result": "AWAY_REG",
+   "first_02": null,
+   "first_02_status": "no dated publication in work-runs or recorded 02 run history",
+   "user_pick": null,
+   "user_status": "no dated user-authored personal pick located",
+   "manual_test": null,
+   "official_08": null,
+   "official_08_status": "early game outside Work slate",
+   "postgame_comparison": null
+  },
+  {
+   "game_id": 2026020578,
+   "teams": [
+    "TBL",
+    "DET"
+   ],
+   "start": "2026-12-20T22:00:00Z",
+   "state": "OFF",
+   "facts": {
+    "path": "data/shadow/daily-archive/2026-12-21/games/2026020578-v1.json",
+    "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+   },
+   "score": [
+    1,
+    4
+   ],
+   "result": "HOME_REG",
+   "first_02": null,
+   "first_02_status": "no dated publication in work-runs or recorded 02 run history",
+   "user_pick": null,
+   "user_status": "no dated user-authored personal pick located",
+   "manual_test": null,
+   "official_08": null,
+   "official_08_status": "early game outside Work slate",
+   "postgame_comparison": null
+  },
+  {
+   "game_id": 2026020580,
+   "teams": [
+    "DAL",
+    "WPG"
+   ],
+   "start": "2026-12-20T22:00:00Z",
+   "state": "OFF",
+   "facts": {
+    "path": "data/shadow/daily-archive/2026-12-21/games/2026020580-v1.json",
+    "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+   },
+   "score": [
+    5,
+    3
+   ],
+   "result": "AWAY_REG",
+   "first_02": null,
+   "first_02_status": "no dated publication in work-runs or recorded 02 run history",
+   "user_pick": null,
+   "user_status": "no dated user-authored personal pick located",
+   "manual_test": null,
+   "official_08": null,
+   "official_08_status": "early game outside Work slate",
+   "postgame_comparison": null
+  },
+  {
+   "game_id": 2026020579,
+   "teams": [
+    "LAK",
+    "BUF"
+   ],
+   "start": "2026-12-20T23:00:00Z",
+   "state": "OFF",
+   "facts": {
+    "path": "data/shadow/daily-archive/2026-12-21/games/2026020579-v1.json",
+    "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+   },
+   "score": [
+    2,
+    5
+   ],
+   "result": "HOME_REG",
+   "first_02": null,
+   "first_02_status": "no dated publication in work-runs or recorded 02 run history",
+   "user_pick": null,
+   "user_status": "no dated user-authored personal pick located",
+   "manual_test": null,
+   "official_08": {
+    "version": "v1.3",
+    "rank": 5,
+    "direction": "BUF",
+    "source": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/NHL_2026-12-21_Single_Chat_Full_Slate.md",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "work": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/published-result-v1.txt",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "receipt": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/receipt-v1.json",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "reported_fixed_time_kst": "2026-12-21T07:59:25+09:00",
+    "library_created_at": "2026-12-20T23:07:39.636447Z",
+    "work_published_at": "2026-12-20T23:09:05.555608Z",
+    "before_scheduled_start_publication_verified": false,
+    "directional_match": true,
+    "prospective_hit": null
+   },
+   "official_08_status": "direction preserved; reported before scheduled start, retained publication after start; not in verified prospective sample",
+   "postgame_comparison": "카터 조지가 선발로 나왔다. 버팔로는 피리어드 초반 선취했고 LA가 PP로 동점에 성공했다. 버팔로는 2피리어드에 다시 앞섰고 3–2에서 빈 골대에 두 골을 넣었다. 톰프슨–도안–벤슨의 실제 5대5 공동 15:06, 교대가 안정된 표본 xG 1.05–0.39는 홈 상위 라인의 재공격 근거와 맞는다. 07:59 방향과 고정 후 보충 분석을 구분한다."
+  },
+  {
+   "game_id": 2026020581,
+   "teams": [
+    "NSH",
+    "NJD"
+   ],
+   "start": "2026-12-21T00:00:00Z",
+   "state": "OFF",
+   "facts": {
+    "path": "data/shadow/daily-archive/2026-12-21/games/2026020581-v1.json",
+    "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+   },
+   "score": [
+    3,
+    2
+   ],
+   "result": "AWAY_REG",
+   "first_02": null,
+   "first_02_status": "no dated publication in work-runs or recorded 02 run history",
+   "user_pick": null,
+   "user_status": "no dated user-authored personal pick located",
+   "manual_test": null,
+   "official_08": {
+    "version": "v1.3",
+    "rank": 1,
+    "direction": "NJD",
+    "source": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/NHL_2026-12-21_Single_Chat_Full_Slate.md",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "work": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/published-result-v1.txt",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "receipt": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/receipt-v1.json",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "reported_fixed_time_kst": "2026-12-21T08:04:43+09:00",
+    "library_created_at": "2026-12-20T23:07:39.636447Z",
+    "work_published_at": "2026-12-20T23:09:05.555608Z",
+    "before_scheduled_start_publication_verified": true,
+    "directional_match": false,
+    "prospective_hit": false
+   },
+   "official_08_status": "timely v1.3 original",
+   "postgame_comparison": "마이어가 두 골을 넣어 뉴저지가 2피리어드를 2–1로 마쳤다. 사전에 강조한 두 골 차는 만들지 못했다. 브라운–마이어–휴스의 실제 공동 10:50, 교대가 안정된 표본 xG 0.24–1.05였다. 내슈빌 PP는 0/6이었고 3피리어드 역전 두 골은 모두 5대5였다. 후반 실점 위험이 현실화됐지만 PP가 역전 경로였다는 설명은 성립하지 않는다."
+  },
+  {
+   "game_id": 2026020582,
+   "teams": [
+    "NYR",
+    "NYI"
+   ],
+   "start": "2026-12-21T00:00:00Z",
+   "state": "OFF",
+   "facts": {
+    "path": "data/shadow/daily-archive/2026-12-21/games/2026020582-v1.json",
+    "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+   },
+   "score": [
+    3,
+    3
+   ],
+   "result": "DRAW",
+   "first_02": null,
+   "first_02_status": "no dated publication in work-runs or recorded 02 run history",
+   "user_pick": null,
+   "user_status": "no dated user-authored personal pick located",
+   "manual_test": null,
+   "official_08": {
+    "version": "v1.3",
+    "rank": 4,
+    "direction": "DRAW",
+    "source": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/NHL_2026-12-21_Single_Chat_Full_Slate.md",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "work": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/published-result-v1.txt",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "receipt": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/receipt-v1.json",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "reported_fixed_time_kst": "2026-12-21T08:04:43+09:00",
+    "library_created_at": "2026-12-20T23:07:39.636447Z",
+    "work_published_at": "2026-12-20T23:09:05.555608Z",
+    "before_scheduled_start_publication_verified": true,
+    "directional_match": true,
+    "prospective_hit": true
+   },
+   "official_08_status": "timely v1.3 original",
+   "postgame_comparison": "레인저스가 5대5 선취와 PP 추가점으로 2–0을 만들었지만 아일랜더스가 5대5 두 골로 동점, 3피리어드에는 숏핸디드 득점으로 역전했다. 최종 동점골은 58:15 레인저스의 6대5였다. 정규 무와 레인저스의 리드 상실은 맞았고, 아일랜더스 PP 동점 시나리오는 빗나갔다(0/3)."
+  },
+  {
+   "game_id": 2026020583,
+   "teams": [
+    "ANA",
+    "EDM"
+   ],
+   "start": "2026-12-21T00:00:00Z",
+   "state": "OFF",
+   "facts": {
+    "path": "data/shadow/daily-archive/2026-12-21/games/2026020583-v1.json",
+    "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+   },
+   "score": [
+    2,
+    3
+   ],
+   "result": "HOME_REG",
+   "first_02": null,
+   "first_02_status": "no dated publication in work-runs or recorded 02 run history",
+   "user_pick": null,
+   "user_status": "no dated user-authored personal pick located",
+   "manual_test": null,
+   "official_08": {
+    "version": "v1.3",
+    "rank": 3,
+    "direction": "EDM",
+    "source": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/NHL_2026-12-21_Single_Chat_Full_Slate.md",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "work": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/published-result-v1.txt",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "receipt": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/receipt-v1.json",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "reported_fixed_time_kst": "2026-12-21T08:04:43+09:00",
+    "library_created_at": "2026-12-20T23:07:39.636447Z",
+    "work_published_at": "2026-12-20T23:09:05.555608Z",
+    "before_scheduled_start_publication_verified": true,
+    "directional_match": true,
+    "prospective_hit": true
+   },
+   "official_08_status": "timely v1.3 original",
+   "postgame_comparison": "실제 선발은 도스탈과 리바이였다. 드라이사이틀과 맥데이비드가 5대5에서 각각 득점했다. 두 선수와 포드콜진은 11:33을 함께 뛰었으나 안정된 교대 표본 xG는 0.59–0.67이었다. 홈 PP는 0/3, 카파넨의 세 번째 골은 숏핸디드였다. 애너하임은 59:18에 한 골 차까지 추격했다. 상위 조합 득점은 확인됐고 슛 질 우위와 홈 PP 추가점은 확인되지 않았다."
+  },
+  {
+   "game_id": 2026020584,
+   "teams": [
+    "SEA",
+    "COL"
+   ],
+   "start": "2026-12-21T01:00:00Z",
+   "state": "OFF",
+   "facts": {
+    "path": "data/shadow/daily-archive/2026-12-21/games/2026020584-v1.json",
+    "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+   },
+   "score": [
+    4,
+    4
+   ],
+   "result": "DRAW",
+   "first_02": null,
+   "first_02_status": "no dated publication in work-runs or recorded 02 run history",
+   "user_pick": null,
+   "user_status": "no dated user-authored personal pick located",
+   "manual_test": null,
+   "official_08": {
+    "version": "v1.3",
+    "rank": 2,
+    "direction": "COL",
+    "source": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/NHL_2026-12-21_Single_Chat_Full_Slate.md",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "work": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/published-result-v1.txt",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "receipt": {
+     "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/receipt-v1.json",
+     "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+    },
+    "reported_fixed_time_kst": "2026-12-21T08:04:43+09:00",
+    "library_created_at": "2026-12-20T23:07:39.636447Z",
+    "work_published_at": "2026-12-20T23:09:05.555608Z",
+    "before_scheduled_start_publication_verified": true,
+    "directional_match": false,
+    "prospective_hit": false
+   },
+   "official_08_status": "timely v1.3 original",
+   "postgame_comparison": "매키넌은 실제 복귀해 두 골을 넣었다. 콜로라도는 2피리어드를 3–2로 앞섰지만 3피리어드 초반 시애틀에 두 골을 내줬고 59:36에 골리를 뺀 콜로라도가 4–4를 만들었다. 정규무 위험은 현실화됐지만 예상한 시애틀의 6대5 동점과는 반대였다. 마후라–몬투어는 공동 15:06, 안정된 교대 표본 xG 1.03–0.86으로 예상한 열세가 재현되지 않았다."
+  }
+ ],
+ "original_sources": {
+  "report": {
+   "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/NHL_2026-12-21_Single_Chat_Full_Slate.md",
+   "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+  },
+  "work": {
+   "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/published-result-v1.txt",
+   "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+  },
+  "receipt": {
+   "path": "data/shadow/work-runs/2026-12-21/morning-0800KST/recovery/receipt-v1.json",
+   "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75"
+  }
+ },
+ "compared_ids": [
+  2026020579,
+  2026020581,
+  2026020582,
+  2026020583,
+  2026020584
+ ],
+ "official_08_scored_ids": [
+  2026020581,
+  2026020582,
+  2026020583,
+  2026020584
+ ],
+ "official_08_hits": 2,
+ "reported_prestart_without_independent_early_receipt_ids": [
+  2026020579
+ ],
+ "candidate": {
+  "hypothesis": "리드 생성과 형성된 리드 유지 능력을 따로 검증한다.",
+  "previous": {
+   "path": "data/shadow/daily-archive/2026-12-20/review-v1.json",
+   "commit": "48cbd96c37e9b2e82045e931431944c89bb92310"
+  },
+  "prior_support": [
+   2026020537,
+   2026020544,
+   2026020550,
+   2026020572
+  ],
+  "prior_counterexamples": [
+   2026020541,
+   2026020575
+  ],
+  "sample_n_today": 4,
+  "today_support": [
+   2026020581,
+   2026020582,
+   2026020584
+  ],
+  "today_counterexamples": [
+   2026020583
+  ],
+  "criterion": "Among four timestamped pregame directions, NJD, NYR and COL lost a lead. EDM protected its third-period lead. Candidate review only, no weight change."
+ }
+}
