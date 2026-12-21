@@ -1,0 +1,9126 @@
+{
+ "game_id": 2026020582,
+ "date_kst": "2026-12-21",
+ "game_date_et": "2026-12-20",
+ "start_utc": "2026-12-21T00:00:00Z",
+ "away": "NYR",
+ "home": "NYI",
+ "venue": "UBS Arena",
+ "neutral_site": false,
+ "state": "OFF",
+ "regulation_away_home": [
+  3,
+  3
+ ],
+ "periods_away_home": [
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   1
+  ]
+ ],
+ "final_away_home": [
+  3,
+  4
+ ],
+ "regulation_direction": "DRAW",
+ "last_period": "OT",
+ "regulation_goal_log": [
+  [
+   1,
+   "04:11",
+   "NYR",
+   "1551",
+   8484210,
+   [
+    1,
+    0
+   ]
+  ],
+  [
+   2,
+   "03:53",
+   "NYR",
+   "1541",
+   8482109,
+   [
+    2,
+    0
+   ]
+  ],
+  [
+   2,
+   "06:06",
+   "NYI",
+   "1551",
+   8485366,
+   [
+    2,
+    1
+   ]
+  ],
+  [
+   2,
+   "09:24",
+   "NYI",
+   "1551",
+   8483441,
+   [
+    2,
+    2
+   ]
+  ],
+  [
+   3,
+   "00:36",
+   "NYI",
+   "1541",
+   8476419,
+   [
+    2,
+    3
+   ]
+  ],
+  [
+   3,
+   "18:15",
+   "NYR",
+   "0651",
+   8482109,
+   [
+    3,
+    3
+   ]
+  ]
+ ],
+ "before_first_empty_net_goal_away_home": null,
+ "abs_reg_margin": 0,
+ "actual_roster_box": {
+  "awayTeam": {
+   "forwards": [
+    {
+     "playerId": 8476468,
+     "sweaterNumber": 10,
+     "name": {
+      "default": "J. Miller"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": -1,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 3,
+     "faceoffWinningPctg": 0.473684,
+     "toi": "20:09",
+     "blockedShots": 0,
+     "shifts": 26,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482109,
+     "sweaterNumber": 13,
+     "name": {
+      "default": "A. Lafrenière"
+     },
+     "position": "L",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "plusMinus": -2,
+     "pim": 12,
+     "hits": 2,
+     "powerPlayGoals": 1,
+     "sog": 3,
+     "faceoffWinningPctg": 0.0,
+     "toi": "21:12",
+     "blockedShots": 2,
+     "shifts": 25,
+     "giveaways": 2,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8481604,
+     "sweaterNumber": 16,
+     "name": {
+      "default": "P. Dorofeyev",
+      "cs": "P. Dorofejev",
+      "fi": "P. Dorofejev",
+      "sk": "P. Dorofejev"
+     },
+     "position": "R",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "14:37",
+     "blockedShots": 0,
+     "shifts": 22,
+     "giveaways": 2,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8481789,
+     "sweaterNumber": 24,
+     "name": {
+      "default": "T. Kartye"
+     },
+     "position": "L",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 2,
+     "hits": 2,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 1.0,
+     "toi": "14:43",
+     "blockedShots": 1,
+     "shifts": 22,
+     "giveaways": 2,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8483690,
+     "sweaterNumber": 42,
+     "name": {
+      "default": "N. Laba"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.6,
+     "toi": "12:11",
+     "blockedShots": 1,
+     "shifts": 18,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482877,
+     "sweaterNumber": 49,
+     "name": {
+      "default": "J. Chmelar"
+     },
+     "position": "R",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 7,
+     "hits": 3,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "07:45",
+     "blockedShots": 1,
+     "shifts": 11,
+     "giveaways": 2,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482157,
+     "sweaterNumber": 50,
+     "name": {
+      "default": "W. Cuylle"
+     },
+     "position": "L",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 3,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 1.0,
+     "toi": "15:55",
+     "blockedShots": 2,
+     "shifts": 25,
+     "giveaways": 2,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8484136,
+     "sweaterNumber": 63,
+     "name": {
+      "default": "M. Sasson"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.5,
+     "toi": "09:53",
+     "blockedShots": 0,
+     "shifts": 11,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8480802,
+     "sweaterNumber": 71,
+     "name": {
+      "default": "R. McLeod"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 3,
+     "faceoffWinningPctg": 0.357143,
+     "toi": "15:31",
+     "blockedShots": 2,
+     "shifts": 25,
+     "giveaways": 0,
+     "takeaways": 1
+    },
+    {
+     "playerId": 8475765,
+     "sweaterNumber": 91,
+     "name": {
+      "default": "V. Tarasenko"
+     },
+     "position": "R",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "11:41",
+     "blockedShots": 0,
+     "shifts": 19,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8476459,
+     "sweaterNumber": 93,
+     "name": {
+      "default": "M. Zibanejad"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 4,
+     "faceoffWinningPctg": 0.8,
+     "toi": "22:40",
+     "blockedShots": 0,
+     "shifts": 29,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8484210,
+     "sweaterNumber": 94,
+     "name": {
+      "default": "G. Perreault"
+     },
+     "position": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 3,
+     "faceoffWinningPctg": 0.0,
+     "toi": "18:14",
+     "blockedShots": 0,
+     "shifts": 23,
+     "giveaways": 2,
+     "takeaways": 0
+    }
+   ],
+   "defense": [
+    {
+     "playerId": 8480434,
+     "sweaterNumber": 5,
+     "name": {
+      "default": "S. Durzi"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -2,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "19:23",
+     "blockedShots": 1,
+     "shifts": 23,
+     "giveaways": 1,
+     "takeaways": 1
+    },
+    {
+     "playerId": 8479323,
+     "sweaterNumber": 23,
+     "name": {
+      "default": "A. Fox"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "24:29",
+     "blockedShots": 2,
+     "shifts": 26,
+     "giveaways": 3,
+     "takeaways": 1
+    },
+    {
+     "playerId": 8477969,
+     "sweaterNumber": 26,
+     "name": {
+      "default": "M. Pettersson"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": -1,
+     "pim": 2,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "20:55",
+     "blockedShots": 1,
+     "shifts": 25,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8481525,
+     "sweaterNumber": 29,
+     "name": {
+      "default": "M. Robertson"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.0,
+     "toi": "15:48",
+     "blockedShots": 1,
+     "shifts": 21,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8478882,
+     "sweaterNumber": 44,
+     "name": {
+      "default": "V. Gavrikov"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 3,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "19:56",
+     "blockedShots": 4,
+     "shifts": 25,
+     "giveaways": 2,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482666,
+     "sweaterNumber": 60,
+     "name": {
+      "default": "S. Morrow"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "15:11",
+     "blockedShots": 1,
+     "shifts": 19,
+     "giveaways": 2,
+     "takeaways": 0
+    }
+   ],
+   "goalies": [
+    {
+     "playerId": 8482193,
+     "sweaterNumber": 33,
+     "name": {
+      "default": "D. Garand"
+     },
+     "position": "G",
+     "evenStrengthShotsAgainst": "18/21",
+     "powerPlayShotsAgainst": "6/6",
+     "shorthandedShotsAgainst": "2/3",
+     "saveShotsAgainst": "26/30",
+     "savePctg": 0.866667,
+     "evenStrengthGoalsAgainst": 3,
+     "powerPlayGoalsAgainst": 0,
+     "shorthandedGoalsAgainst": 1,
+     "pim": 0,
+     "goalsAgainst": 4,
+     "toi": "60:55",
+     "starter": true,
+     "decision": "O",
+     "shotsAgainst": 30,
+     "saves": 26
+    },
+    {
+     "playerId": 8476914,
+     "sweaterNumber": 70,
+     "name": {
+      "default": "J. Korpisalo"
+     },
+     "position": "G",
+     "evenStrengthShotsAgainst": "0/0",
+     "powerPlayShotsAgainst": "0/0",
+     "shorthandedShotsAgainst": "0/0",
+     "saveShotsAgainst": "0/0",
+     "evenStrengthGoalsAgainst": 0,
+     "powerPlayGoalsAgainst": 0,
+     "shorthandedGoalsAgainst": 0,
+     "pim": 0,
+     "goalsAgainst": 0,
+     "toi": "00:00",
+     "starter": false,
+     "shotsAgainst": 0,
+     "saves": 0
+    }
+   ]
+  },
+  "homeTeam": {
+   "forwards": [
+    {
+     "playerId": 8475170,
+     "sweaterNumber": 10,
+     "name": {
+      "default": "B. Schenn"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 3,
+     "faceoffWinningPctg": 0.416667,
+     "toi": "17:39",
+     "blockedShots": 1,
+     "shifts": 21,
+     "giveaways": 2,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8483441,
+     "sweaterNumber": 12,
+     "name": {
+      "default": "Q. Finley"
+     },
+     "position": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.0,
+     "toi": "14:03",
+     "blockedShots": 0,
+     "shifts": 19,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8478445,
+     "sweaterNumber": 13,
+     "name": {
+      "default": "M. Barzal"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "plusMinus": 1,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 3,
+     "faceoffWinningPctg": 0.5,
+     "toi": "20:05",
+     "blockedShots": 0,
+     "shifts": 23,
+     "giveaways": 1,
+     "takeaways": 1
+    },
+    {
+     "playerId": 8478115,
+     "sweaterNumber": 18,
+     "name": {
+      "default": "P. Engvall"
+     },
+     "position": "L",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 4,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "09:34",
+     "blockedShots": 1,
+     "shifts": 13,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8481237,
+     "sweaterNumber": 32,
+     "name": {
+      "default": "K. MacLean"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 2,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "09:47",
+     "blockedShots": 0,
+     "shifts": 13,
+     "giveaways": 2,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8485388,
+     "sweaterNumber": 38,
+     "name": {
+      "default": "V. Eklund"
+     },
+     "position": "R",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 2,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "16:35",
+     "blockedShots": 2,
+     "shifts": 21,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8476419,
+     "sweaterNumber": 44,
+     "name": {
+      "default": "J. Pageau"
+     },
+     "position": "C",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 3,
+     "faceoffWinningPctg": 0.578947,
+     "toi": "15:07",
+     "blockedShots": 0,
+     "shifts": 22,
+     "giveaways": 2,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482476,
+     "sweaterNumber": 51,
+     "name": {
+      "default": "E. Heineman"
+     },
+     "position": "L",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 1,
+     "pim": 0,
+     "hits": 2,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.0,
+     "toi": "19:09",
+     "blockedShots": 1,
+     "shifts": 24,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8475231,
+     "sweaterNumber": 53,
+     "name": {
+      "default": "C. Cizikas"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 2,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.222222,
+     "toi": "11:44",
+     "blockedShots": 3,
+     "shifts": 17,
+     "giveaways": 0,
+     "takeaways": 1
+    },
+    {
+     "playerId": 8481711,
+     "sweaterNumber": 63,
+     "name": {
+      "default": "M. Maccelli"
+     },
+     "position": "L",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "14:09",
+     "blockedShots": 0,
+     "shifts": 18,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8476292,
+     "sweaterNumber": 81,
+     "name": {
+      "default": "O. Palat",
+      "cs": "O. Palát",
+      "sk": "O. Palát"
+     },
+     "position": "L",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 2,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.0,
+     "toi": "16:05",
+     "blockedShots": 0,
+     "shifts": 20,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8481601,
+     "sweaterNumber": 92,
+     "name": {
+      "default": "S. Holmstrom",
+      "cs": "S. Holmström",
+      "fi": "S. Holmström",
+      "sk": "S. Holmström",
+      "sv": "S. Holmström"
+     },
+     "position": "R",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.0,
+     "toi": "20:07",
+     "blockedShots": 0,
+     "shifts": 25,
+     "giveaways": 0,
+     "takeaways": 0
+    }
+   ],
+   "defense": [
+    {
+     "playerId": 8476917,
+     "sweaterNumber": 3,
+     "name": {
+      "default": "A. Pelech"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "19:22",
+     "blockedShots": 1,
+     "shifts": 24,
+     "giveaways": 0,
+     "takeaways": 1
+    },
+    {
+     "playerId": 8482516,
+     "sweaterNumber": 4,
+     "name": {
+      "default": "M. Kessel"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "16:00",
+     "blockedShots": 0,
+     "shifts": 21,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8479378,
+     "sweaterNumber": 8,
+     "name": {
+      "default": "L. Stanley"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 1,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 4,
+     "faceoffWinningPctg": 0.0,
+     "toi": "22:42",
+     "blockedShots": 2,
+     "shifts": 23,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8476429,
+     "sweaterNumber": 24,
+     "name": {
+      "default": "S. Mayfield"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 7,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "10:09",
+     "blockedShots": 2,
+     "shifts": 15,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8485366,
+     "sweaterNumber": 48,
+     "name": {
+      "default": "M. Schaefer"
+     },
+     "position": "D",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "plusMinus": 2,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 4,
+     "faceoffWinningPctg": 0.0,
+     "toi": "33:38",
+     "blockedShots": 2,
+     "shifts": 27,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8477018,
+     "sweaterNumber": 71,
+     "name": {
+      "default": "B. Hutton"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "14:23",
+     "blockedShots": 0,
+     "shifts": 19,
+     "giveaways": 1,
+     "takeaways": 1
+    }
+   ],
+   "goalies": [
+    {
+     "playerId": 8478009,
+     "sweaterNumber": 30,
+     "name": {
+      "default": "I. Sorokin"
+     },
+     "position": "G",
+     "evenStrengthShotsAgainst": "14/15",
+     "powerPlayShotsAgainst": "4/5",
+     "shorthandedShotsAgainst": "2/2",
+     "saveShotsAgainst": "20/22",
+     "savePctg": 0.909091,
+     "evenStrengthGoalsAgainst": 1,
+     "powerPlayGoalsAgainst": 1,
+     "shorthandedGoalsAgainst": 0,
+     "pim": 0,
+     "goalsAgainst": 2,
+     "toi": "47:22",
+     "starter": true,
+     "shotsAgainst": 22,
+     "saves": 20
+    },
+    {
+     "playerId": 8473575,
+     "sweaterNumber": 40,
+     "name": {
+      "default": "S. Varlamov"
+     },
+     "position": "G",
+     "evenStrengthShotsAgainst": "4/5",
+     "powerPlayShotsAgainst": "0/0",
+     "shorthandedShotsAgainst": "0/0",
+     "saveShotsAgainst": "4/5",
+     "savePctg": 0.8,
+     "evenStrengthGoalsAgainst": 1,
+     "powerPlayGoalsAgainst": 0,
+     "shorthandedGoalsAgainst": 0,
+     "pim": 0,
+     "goalsAgainst": 1,
+     "toi": "14:25",
+     "starter": false,
+     "decision": "W",
+     "shotsAgainst": 5,
+     "saves": 4
+    }
+   ]
+  }
+ },
+ "shots_by_period": [
+  {
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "away": 7,
+   "home": 10
+  },
+  {
+   "periodDescriptor": {
+    "number": 2,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "away": 12,
+   "home": 7
+  },
+  {
+   "periodDescriptor": {
+    "number": 3,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "away": 8,
+   "home": 11
+  },
+  {
+   "periodDescriptor": {
+    "number": 4,
+    "periodType": "OT",
+    "maxRegulationPeriods": 3
+   },
+   "away": 0,
+   "home": 2
+  }
+ ],
+ "box_team_stats": [
+  {
+   "category": "sog",
+   "awayValue": 27,
+   "homeValue": 30
+  },
+  {
+   "category": "faceoffWinningPctg",
+   "awayValue": 0.561404,
+   "homeValue": 0.438596
+  },
+  {
+   "category": "faceoffWins",
+   "awayValue": "32/57",
+   "homeValue": "25/57"
+  },
+  {
+   "category": "powerPlay",
+   "awayValue": "1/3",
+   "homeValue": "0/3"
+  },
+  {
+   "category": "powerPlayPctg",
+   "awayValue": 0.333333,
+   "homeValue": 0.0
+  },
+  {
+   "category": "pim",
+   "awayValue": 23,
+   "homeValue": 13
+  },
+  {
+   "category": "hits",
+   "awayValue": 20,
+   "homeValue": 14
+  },
+  {
+   "category": "blockedShots",
+   "awayValue": 19,
+   "homeValue": 15
+  },
+  {
+   "category": "giveaways",
+   "awayValue": 23,
+   "homeValue": 14
+  },
+  {
+   "category": "takeaways",
+   "awayValue": 3,
+   "homeValue": 4
+  }
+ ],
+ "penalties": [
+  [
+   1,
+   "01:13",
+   "NYR",
+   2,
+   "delaying-game-puck-over-glass",
+   8477969,
+   null
+  ],
+  [
+   2,
+   "02:50",
+   "NYI",
+   2,
+   "interference",
+   8476429,
+   8484136
+  ],
+  [
+   2,
+   "07:09",
+   "NYI",
+   2,
+   "roughing",
+   8478115,
+   8482877
+  ],
+  [
+   2,
+   "07:09",
+   "NYR",
+   2,
+   "roughing",
+   8482877,
+   8478115
+  ],
+  [
+   2,
+   "07:09",
+   "NYI",
+   2,
+   "tripping",
+   8478115,
+   8479323
+  ],
+  [
+   2,
+   "13:54",
+   "NYR",
+   5,
+   "fighting",
+   8482877,
+   8476429
+  ],
+  [
+   2,
+   "13:54",
+   "NYI",
+   5,
+   "fighting",
+   8476429,
+   8482877
+  ],
+  [
+   2,
+   "18:00",
+   "NYR",
+   2,
+   "tripping",
+   8481789,
+   8478445
+  ],
+  [
+   3,
+   "00:17",
+   "NYI",
+   2,
+   "tripping",
+   8485388,
+   8476468
+  ],
+  [
+   3,
+   "13:06",
+   "NYR",
+   2,
+   "slashing",
+   8482109,
+   8485366
+  ]
+ ],
+ "scratches": {
+  "NYR": [
+   {
+    "id": 8479390,
+    "firstName": {
+     "default": "Taylor"
+    },
+    "lastName": {
+     "default": "Raddysh"
+    }
+   },
+   {
+    "id": 8481743,
+    "firstName": {
+     "default": "Marc"
+    },
+    "lastName": {
+     "default": "Del Gaizo"
+    }
+   },
+   {
+    "id": 8482460,
+    "firstName": {
+     "default": "Matt"
+    },
+    "lastName": {
+     "default": "Rempe"
+    }
+   }
+  ],
+  "NYI": [
+   {
+    "id": 8477500,
+    "firstName": {
+     "default": "Bo"
+    },
+    "lastName": {
+     "default": "Horvat"
+    }
+   },
+   {
+    "id": 8477950,
+    "firstName": {
+     "default": "Tony"
+    },
+    "lastName": {
+     "default": "DeAngelo"
+    }
+   },
+   {
+    "id": 8482070,
+    "firstName": {
+     "default": "Mitchell"
+    },
+    "lastName": {
+     "default": "Chaffee"
+    }
+   }
+  ]
+ },
+ "sources": {
+  "box": {
+   "url": "https://api-web.nhle.com/v1/gamecenter/2026020582/boxscore",
+   "observed_utc": "2026-12-21T10:37:35.661829+00:00",
+   "sha256": "bd53f93b1b55bad5e19fa049ff8a4fec2f8cdf854c38990381b6cd712d06d605"
+  },
+  "pbp": {
+   "url": "https://api-web.nhle.com/v1/gamecenter/2026020582/play-by-play",
+   "observed_utc": "2026-12-21T10:37:35.431414+00:00",
+   "sha256": "8994501078d1f08e84fcc0389fe5fe01b4069aed1afd19d293bde84e6260303c"
+  },
+  "rail": {
+   "url": "https://api-web.nhle.com/v1/gamecenter/2026020582/right-rail",
+   "observed_utc": "2026-12-21T10:37:35.613320+00:00",
+   "sha256": "c5d53cb2dbece519d4be925d5701a540d783dbd03a4c6a6aafc979626fc35470"
+  },
+  "shifts": {
+   "url": "https://api.nhle.com/stats/rest/en/shiftcharts?cayenneExp=gameId%3D2026020582",
+   "observed_utc": "2026-12-21T10:37:39.039371+00:00",
+   "sha256": "1b0654847b407ba4a57fd63691d9e648ba735ae7867f426c02ae9704da0ee376"
+  },
+  "model": {
+   "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+   "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+   "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+  },
+  "nhl_preview": {
+   "url": "https://www.nhl.com/news/new-york-rangers-new-york-islanders-game-preview-december-20-2026",
+   "observed_utc": "2026-12-21T10:38:26.872589+00:00",
+   "sha256": "3dcbeed08fe3350266451aaeca0a67945f242da05901755dc0497a5b6dce091e"
+  }
+ },
+ "unit_matchups_5v5": [
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   238,
+   6,
+   0.21668,
+   0.0
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   151,
+   2,
+   0.0,
+   0.1272
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   108,
+   1,
+   0.08317,
+   0.0
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   37,
+   1,
+   0.0,
+   0.01378
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   366,
+   10,
+   0.13015,
+   0.24663
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478115,
+     8478445,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   12,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478115,
+     8478445
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   19,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   138,
+   4,
+   0.02162,
+   0.2339
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   12,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8478882
+    ]
+   ],
+   11,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   46,
+   1,
+   0.08955,
+   0.0
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8476419,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   11,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   56,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8476419,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8476419,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8481525
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8476419,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   28,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8482516
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   10,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478445,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8481604,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478445,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8482666
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   114,
+   1,
+   0.0,
+   0.0614
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   249,
+   6,
+   0.29287,
+   0.10966
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8482157,
+     8482877
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8481525
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8482877,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478115,
+     8482476
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8481525
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478115,
+     8482476
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   107,
+   2,
+   0.02973,
+   0.05716
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482877,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   63,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482877,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8476917
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482877,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   195,
+   5,
+   0.15261,
+   0.02973
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481789,
+     8482877,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481604,
+     8481789,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8478882
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481237,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8478882
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481237,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8485366
+    ]
+   ],
+   15,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   251,
+   9,
+   0.12795,
+   0.17267
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   29,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8476419,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   11,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8476419,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8479323
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8476419,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8479323
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   152,
+   2,
+   0.02976,
+   0.0
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481604,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8476459,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   35,
+   3,
+   0.12405,
+   0.0
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   160,
+   6,
+   0.18899,
+   0.17457
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8481525,
+     8482666
+    ]
+   ],
+   51,
+   2,
+   0.01747,
+   0.04986
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8482157,
+     8482877
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   9,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481237,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8481525,
+     8482666
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482157,
+     8482877,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8482516
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8481237,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8481525,
+     8482666
+    ]
+   ],
+   10,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482877,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8482516
+    ]
+   ],
+   8,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8481525,
+     8482666
+    ]
+   ],
+   50,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482877,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8485366
+    ]
+   ],
+   48,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482877,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   47,
+   1,
+   0.02106,
+   0.0
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481604,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   21,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8482666
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481604,
+     8481789,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   9,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8478115,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   156,
+   4,
+   0.0,
+   0.17569
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8480802,
+     8482109
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8481525,
+     8482666
+    ]
+   ],
+   39,
+   1,
+   0.05617,
+   0.0
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8476468,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8476468,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8482476,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   231,
+   4,
+   0.07817,
+   0.1446
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481604,
+     8481789,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   11,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481237,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   12,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481604,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481237,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8479323
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   125,
+   2,
+   0.01378,
+   0.02106
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478115,
+     8478445,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8482109,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   54,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478115,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8482157,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   14,
+   1,
+   0.0,
+   0.01747
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8482666
+    ]
+   ],
+   16,
+   1,
+   0.0,
+   0.03081
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   30,
+   1,
+   0.01752,
+   0.0
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8485366
+    ]
+   ],
+   14,
+   1,
+   0.0,
+   0.00238
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8478882
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   103,
+   3,
+   0.0741,
+   0.0
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8481604,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481237,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8483690,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8481525
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478115,
+     8478445
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8481525,
+     8482666
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8481525,
+     8482666
+    ]
+   ],
+   37,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482877,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8479378
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8482877,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8482666
+    ]
+   ],
+   71,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8482666
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481789,
+     8482109
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   30,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8483441,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   140,
+   5,
+   0.01775,
+   0.27768
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   30,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8479378
+    ]
+   ],
+   43,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8476419,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8481789,
+     8482109
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8479378
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8476419,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   234,
+   3,
+   0.23465,
+   0.0
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8479378
+    ]
+   ],
+   28,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8476459,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8479378
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8479378
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8479378
+    ]
+   ],
+   10,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8481601,
+     8482476
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   12,
+   1,
+   0.04598,
+   0.0
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   68,
+   1,
+   0.06688,
+   0.0
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8482157,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8482877,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   67,
+   1,
+   0.05716,
+   0.0
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   99,
+   3,
+   0.16482,
+   0.01827
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   12,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8481601,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   59,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481789,
+     8482109
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   9,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8479378
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   15,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   13,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8481604,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   12,
+   1,
+   0.12607,
+   0.0
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   15,
+   1,
+   0.0,
+   0.12607
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8481604,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482877,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   35,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482109,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   15,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482109,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   24,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8481601,
+     8482476
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8482666
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8482666
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8482109,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8482666
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   86,
+   2,
+   0.0,
+   0.22325
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   35,
+   1,
+   0.0,
+   0.00822
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8485366
+    ]
+   ],
+   34,
+   1,
+   0.00938,
+   0.0
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481237,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8481237,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   7,
+   1,
+   0.0,
+   0.00305
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8481789,
+     8482109
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   50,
+   1,
+   0.10541,
+   0.0
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8476292,
+     8478115
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8476292,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482877,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   10,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8479323,
+     8481525
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8476292,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481601,
+     8482476
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8485366
+    ]
+   ],
+   6,
+   1,
+   0.0,
+   0.07817
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8482666
+    ]
+   ],
+   15,
+   1,
+   0.0,
+   0.00886
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481711,
+     8482476
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8482666
+    ]
+   ],
+   6,
+   1,
+   0.11089,
+   0.0
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   46,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482109,
+     8483690,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482109,
+     8483690,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   8,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8481237,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478445,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   9,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8482157,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   27,
+   1,
+   0.0,
+   0.10541
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8479323,
+     8482666
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481789,
+     8482109,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481789,
+     8482877,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8482516,
+     8485366
+    ]
+   ],
+   24,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481711,
+     8482476
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   14,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   19,
+   1,
+   0.0,
+   0.00692
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8482109,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8482109,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8481525
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481789,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481789,
+     8482877,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478445,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8481237,
+     8481601
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8482157,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481237,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8482516
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8476459,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8476459,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8485366
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8476459,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   12,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481711,
+     8482476
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478115,
+     8478445,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8481789,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8478115,
+     8482476
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8478115,
+     8482476
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8479323,
+     8481525
+    ]
+   ],
+   24,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8482877,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8479323,
+     8481525
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481604,
+     8483690,
+     8484136
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476429,
+     8477018
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478445,
+     8481711
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8482666
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8482516
+    ]
+   ],
+   12,
+   1,
+   0.0,
+   0.15422
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476292,
+     8478115,
+     8478445
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8482666
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481604,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8482516
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8476468,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8482516
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8476468,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8482109,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   8,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475231,
+     8481237,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476468,
+     8481789,
+     8482109
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8478115,
+     8481237
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8478882,
+     8479323
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481604,
+     8481789,
+     8482109
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8476419,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8479323
+    ]
+   ],
+   8,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8482157
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8477018
+    ]
+   ],
+   33,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8481789,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8477018
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481604,
+     8481789,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8477018
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8478445,
+     8481601,
+     8482476
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8480434,
+     8481525
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8481604,
+     8481789,
+     8483690
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8476917,
+     8482516
+    ]
+   ],
+   16,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8475765,
+     8480802,
+     8481789
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   37,
+   2,
+   0.0,
+   0.0257
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8480434
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8481711,
+     8483441
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8478882
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8481789,
+     8482109
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8480802,
+     8482109,
+     8484210
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8479378,
+     8485366
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYI",
+    "F3",
+    [
+     8475170,
+     8482476,
+     8485388
+    ]
+   ],
+   [
+    "NYR",
+    "D2",
+    [
+     8477969,
+     8478882
+    ]
+   ],
+   14,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "NYR",
+    "F3",
+    [
+     8476459,
+     8481604,
+     8482109
+    ]
+   ],
+   [
+    "NYI",
+    "D2",
+    [
+     8477018,
+     8485366
+    ]
+   ],
+   8,
+   0,
+   null,
+   null
+  ]
+ ],
+ "teams": {
+  "NYR": {
+   "team_xg_5v5": {
+    "xgf": 1.25663,
+    "xga": 1.85871,
+    "xgf_pct": 40.337,
+    "xgf_per60": 1.5681,
+    "xga_per60": 2.3194
+   },
+   "cf": 41,
+   "ca": 50,
+   "attempts_by_type": {
+    "NYR": {
+     "shot-on-goal": 15,
+     "blocked-shot": 13,
+     "missed-shot": 12,
+     "goal": 1
+    },
+    "NYI": {
+     "shot-on-goal": 17,
+     "blocked-shot": 18,
+     "missed-shot": 13,
+     "goal": 2
+    }
+   },
+   "actual_starter_id": 8482193,
+   "prior_three_personal_starts": [
+    {
+     "log": {
+      "gameId": 2026020490,
+      "teamAbbrev": "NYR",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-12-08",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Rangers"
+      },
+      "opponentCommonName": {
+       "default": "Hurricanes"
+      },
+      "gamesStarted": 1,
+      "decision": "L",
+      "shotsAgainst": 42,
+      "goalsAgainst": 6,
+      "savePctg": 0.880952,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "60:00",
+      "opponentAbbrev": "CAR"
+     },
+     "quality": {
+      "verified": false,
+      "official": 70,
+      "model": 70,
+      "linked": 70,
+      "xga": null,
+      "gsax": null,
+      "saves": 37,
+      "ga": 6,
+      "shots": 42,
+      "toi": "60:00",
+      "source": [
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020490/play-by-play",
+        "observed_utc": "2026-12-21T10:38:37.012049+00:00",
+        "sha256": "9e8673a0385270af04f9947052e7c23c7ea7d09edee1c0e28fcfa3c10165a0e6"
+       },
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020490/boxscore",
+        "observed_utc": "2026-12-21T10:38:37.089003+00:00",
+        "sha256": "626464699c2bee71903512aed87a0147c74bef8589e7ac4d1cd72997ed22678a"
+       },
+       {
+        "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+        "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+        "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+       }
+      ]
+     }
+    },
+    {
+     "log": {
+      "gameId": 2026020528,
+      "teamAbbrev": "NYR",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-12-13",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Rangers"
+      },
+      "opponentCommonName": {
+       "default": "Blue Jackets"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 23,
+      "goalsAgainst": 1,
+      "savePctg": 0.956522,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "60:00",
+      "opponentAbbrev": "CBJ"
+     },
+     "quality": {
+      "verified": false,
+      "official": 37,
+      "model": 37,
+      "linked": 36,
+      "xga": null,
+      "gsax": null,
+      "saves": 22,
+      "ga": 1,
+      "shots": 23,
+      "toi": "60:00",
+      "source": [
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/play-by-play",
+        "observed_utc": "2026-12-21T10:38:37.379905+00:00",
+        "sha256": "df1551bf7d98d79c1c85cc1993318385ffb6d37eb15d5a08df6a75175cf27588"
+       },
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/boxscore",
+        "observed_utc": "2026-12-21T10:38:37.417235+00:00",
+        "sha256": "ec6a90c49e0fff55295f376fab75995ae5ed235efbd8315667a41f5f85e91951"
+       },
+       {
+        "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+        "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+        "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+       }
+      ]
+     }
+    },
+    {
+     "log": {
+      "gameId": 2026020547,
+      "teamAbbrev": "NYR",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-12-16",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Rangers"
+      },
+      "opponentCommonName": {
+       "default": "Flyers"
+      },
+      "gamesStarted": 1,
+      "decision": "L",
+      "shotsAgainst": 29,
+      "goalsAgainst": 3,
+      "savePctg": 0.896552,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "57:49",
+      "opponentAbbrev": "PHI"
+     },
+     "quality": {
+      "verified": false,
+      "official": 38,
+      "model": 39,
+      "linked": 38,
+      "xga": null,
+      "gsax": null,
+      "saves": 26,
+      "ga": 3,
+      "shots": 29,
+      "toi": "57:49",
+      "source": [
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020547/play-by-play",
+        "observed_utc": "2026-12-21T10:38:37.050730+00:00",
+        "sha256": "66ea608e8676bd7f245632e3914425c3b7213075560f8ae7d90b3baaf5f778d4"
+       },
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020547/boxscore",
+        "observed_utc": "2026-12-21T10:38:37.100097+00:00",
+        "sha256": "62617258835976e1465883a783218f391d06da275c863794b0f671214b8602a0"
+       },
+       {
+        "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+        "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+        "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+       }
+      ]
+     }
+    }
+   ],
+   "goalie_log_source": {
+    "url": "https://api-web.nhle.com/v1/player/8482193/game-log/20262027/2",
+    "observed_utc": "2026-12-21T10:38:27.124832+00:00",
+    "sha256": "63c3e080efeb8e91180505cebc70ff46aa2ad65cf2bd6cf2e88d6895f814f025"
+   },
+   "this_game_goalie_shot_quality": {
+    "8482193": {
+     "verified": true,
+     "official": 44,
+     "model": 44,
+     "linked": 44,
+     "xga": 3.50158,
+     "gsax": -0.49842,
+     "saves": 26,
+     "ga": 4,
+     "shots": 30,
+     "toi": "60:55",
+     "source": [
+      {
+       "url": "https://api-web.nhle.com/v1/gamecenter/2026020582/play-by-play",
+       "observed_utc": "2026-12-21T10:37:35.431414+00:00",
+       "sha256": "8994501078d1f08e84fcc0389fe5fe01b4069aed1afd19d293bde84e6260303c"
+      },
+      {
+       "url": "https://api-web.nhle.com/v1/gamecenter/2026020582/boxscore",
+       "observed_utc": "2026-12-21T10:37:35.661829+00:00",
+       "sha256": "bd53f93b1b55bad5e19fa049ff8a4fec2f8cdf854c38990381b6cd712d06d605"
+      },
+      {
+       "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+       "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+       "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+      }
+     ]
+    }
+   },
+   "recent_schedule": [
+    [
+     2026020431,
+     "CAR",
+     "NYR",
+     "2026-12-01T00:00:00Z",
+     "Madison Square Garden",
+     "REG"
+    ],
+    [
+     2026020451,
+     "SJS",
+     "NYR",
+     "2026-12-04T00:00:00Z",
+     "Madison Square Garden",
+     "REG"
+    ],
+    [
+     2026020470,
+     "COL",
+     "NYR",
+     "2026-12-06T00:00:00Z",
+     "Madison Square Garden",
+     "OT"
+    ],
+    [
+     2026020484,
+     "NJD",
+     "NYR",
+     "2026-12-08T00:00:00Z",
+     "Madison Square Garden",
+     "REG"
+    ],
+    [
+     2026020490,
+     "NYR",
+     "CAR",
+     "2026-12-09T00:00:00Z",
+     "Lenovo Center",
+     "REG"
+    ],
+    [
+     2026020510,
+     "NYR",
+     "DET",
+     "2026-12-12T00:00:00Z",
+     "Little Caesars Arena",
+     "OT"
+    ],
+    [
+     2026020528,
+     "CBJ",
+     "NYR",
+     "2026-12-13T23:00:00Z",
+     "Madison Square Garden",
+     "REG"
+    ],
+    [
+     2026020539,
+     "NYR",
+     "NJD",
+     "2026-12-16T00:00:00Z",
+     "Prudential Center",
+     "REG"
+    ],
+    [
+     2026020547,
+     "NYR",
+     "PHI",
+     "2026-12-17T00:30:00Z",
+     "Xfinity Mobile Arena",
+     "REG"
+    ],
+    [
+     2026020561,
+     "NSH",
+     "NYR",
+     "2026-12-19T00:00:00Z",
+     "Madison Square Garden",
+     "REG"
+    ]
+   ],
+   "club_source": {
+    "url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027",
+    "observed_utc": "2026-12-21T10:37:39.323717+00:00",
+    "sha256": "38ba83d3d81f5ef19b115e2302577756bf9f73a98534b203acf44d21cf0aa2a8"
+   },
+   "previous_start_gap_hours": 48.0,
+   "b2b_local_game_dates": false,
+   "prior_games_in_7d": 3,
+   "travel": [
+    "Madison Square Garden",
+    "UBS Arena"
+   ],
+   "prior_direct_meetings": [
+    [
+     2026020048,
+     "NYI",
+     "NYR",
+     "2026-10-06T23:30:00Z",
+     "Madison Square Garden",
+     "REG"
+    ]
+   ],
+   "team_profile_comparables": {
+    "target": [
+     [
+      2.205776,
+      2.176696
+     ],
+     [
+      2026020504,
+      2026020512,
+      2026020545,
+      2026020548,
+      2026020566
+     ]
+    ],
+    "matches": [
+     [
+      0.09926,
+      "NSH",
+      2026020561,
+      [
+       2.265702,
+       2.25582
+      ],
+      [
+       2026020477,
+       2026020493,
+       2026020508,
+       2026020526,
+       2026020543
+      ]
+     ],
+     [
+      0.20787,
+      "PHI",
+      2026020256,
+      [
+       2.017426,
+       2.088744
+      ],
+      [
+       2026020168,
+       2026020188,
+       2026020199,
+       2026020229,
+       2026020241
+      ]
+     ],
+     [
+      0.20885,
+      "ANA",
+      2026020137,
+      [
+       2.0117260000000003,
+       2.099478
+      ],
+      [
+       2026020055,
+       2026020069,
+       2026020082,
+       2026020103,
+       2026020120
+      ]
+     ]
+    ],
+    "definition": "Closest Euclidean prior five verified 5v5 xGF/xGA per game. Both profiles require all five official preceding IDs. Limited to clubs checked this run; not individual matchup equivalence.",
+    "source_index_commit": "36a59816857cba944fd9107ecd4b58d1c1121e11"
+   },
+   "active_skaters_vs_previous": {
+    "previous_id": 2026020561,
+    "source": {
+     "path": "data/shadow/daily-archive/2026-12-19/games/2026020561-v1.json",
+     "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+     "teams": [
+      "NSH",
+      "NYR"
+     ],
+     "date_kst": "2026-12-19"
+    },
+    "added": [
+     8481604,
+     8484210
+    ],
+    "removed": [
+     8479390,
+     8482460
+    ]
+   },
+   "nhl_projected_lineup": [
+    "Vladimir Tarasenko -- Mika Zibanejad -- Alexis Lafreniere",
+    "Will Cuylle -- J.T. Miller -- Tye Kartye",
+    "Max Sasson -- Ryan McLeod -- Jaroslav Chmelar",
+    "Taylor Raddysh -- Noah Laba -- Matt Rempe",
+    "Vladislav Gavrikov -- Adam Fox",
+    "Marcus Pettersson -- Sean Durzi",
+    "Matthew Robertson -- Scott Morrow",
+    "Dylan Garand",
+    "Joonas Korpisalo"
+   ],
+   "reported_injuries": "Injured: Igor Shesterkin (lower body), Joseph Veleno (lower body), Alberts Smits (upper body), Oliver Bjorkstrand (upper body), Gabe Perreault (lower body), Pavel Dorofeyev (lower body), Eeli Tolvanen (lower body)",
+   "pp_pk_seconds_from_shifts": {
+    "PP": {
+     "8476459": 248,
+     "8484210": 249,
+     "8476468": 249,
+     "8479323": 256,
+     "8482109": 251,
+     "8475765": 55,
+     "8480802": 54,
+     "8482157": 54,
+     "8481604": 52,
+     "8480434": 47
+    },
+    "PK": {
+     "8482157": 128,
+     "8480434": 81,
+     "8476468": 68,
+     "8481525": 199,
+     "8483690": 127,
+     "8480802": 163,
+     "8481789": 55,
+     "8478882": 129,
+     "8479323": 181,
+     "8476459": 179,
+     "8477969": 124,
+     "8482666": 6
+    }
+   },
+   "special_teams_reg_model_xg_for": {
+    "PP": [
+     6,
+     0.62465
+    ],
+    "PK": [
+     2,
+     0.15488
+    ]
+   },
+   "field_verified": {
+    "regulation_score": true,
+    "dressed_players_and_goalies": true,
+    "faceoffs_hits_blocks_penalty_pp": true,
+    "team_5v5_xg": true,
+    "5v5_attempts_and_shots": true,
+    "shared_5v5_unit_seconds": true,
+    "pp_pk_shift_time": true,
+    "recent_schedule_rest_venue": true,
+    "previous_three_personal_starts": true,
+    "full_prior_three_verified_gsax": false,
+    "roster_changes_vs_previous_game": true,
+    "team_level_comparable_opponents": true,
+    "provider_HDCF": false,
+    "verified_injury_cause_and_replacement_effect_all_skaters": false,
+    "nhl_projected_lineup": true,
+    "reported_injury_list": true,
+    "unit_performance_stable_shift_event_sample": true,
+    "opposing_units_observed": true,
+    "special_teams_regulation_shot_quality": true,
+    "direct_meeting_lookup": true,
+    "observed_score_states": true,
+    "assigned_pp_pk_tactical_position": false,
+    "verified_replacement_effect": false,
+    "individual_matchup_analogue": false,
+    "model_5v5_score_state": true,
+    "current_goalies_verified_shot_quality": true
+   },
+   "5v5_units": [
+    [
+     "F3",
+     [
+      8476468,
+      8481604,
+      8481789
+     ],
+     633,
+     13,
+     0.31561,
+     0.32991
+    ],
+    [
+     "D2",
+     [
+      8478882,
+      8479323
+     ],
+     864,
+     19,
+     0.67837,
+     0.22774
+    ],
+    [
+     "F3",
+     [
+      8476459,
+      8482109,
+      8484210
+     ],
+     662,
+     15,
+     0.21332,
+     0.49188
+    ],
+    [
+     "F3",
+     [
+      8475765,
+      8480802,
+      8484210
+     ],
+     16,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8477969,
+      8478882
+     ],
+     30,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8480434,
+      8481525
+     ],
+     513,
+     8,
+     0.11658,
+     0.39828
+    ],
+    [
+     "D2",
+     [
+      8477969,
+      8481525
+     ],
+     7,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8477969,
+      8482666
+     ],
+     581,
+     11,
+     0.07848,
+     0.54206
+    ],
+    [
+     "F3",
+     [
+      8476468,
+      8481604,
+      8484210
+     ],
+     19,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476459,
+      8481604,
+      8484210
+     ],
+     6,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8478882,
+      8482666
+     ],
+     104,
+     1,
+     0.03081,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8475765,
+      8480802,
+      8482157
+     ],
+     533,
+     13,
+     0.2639,
+     0.51365
+    ],
+    [
+     "F3",
+     [
+      8480802,
+      8482157,
+      8482877
+     ],
+     10,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8480802,
+      8482877,
+      8484136
+     ],
+     13,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8482877,
+      8483690,
+      8484136
+     ],
+     410,
+     6,
+     0.17367,
+     0.02973
+    ],
+    [
+     "F3",
+     [
+      8481789,
+      8482877,
+      8483690
+     ],
+     27,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8481604,
+      8481789,
+      8483690
+     ],
+     30,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8477969,
+      8479323
+     ],
+     12,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8477969,
+      8480434
+     ],
+     486,
+     11,
+     0.14713,
+     0.24169
+    ],
+    [
+     "F3",
+     [
+      8481604,
+      8482109,
+      8484210
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475765,
+      8476459,
+      8484210
+     ],
+     16,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8481525,
+      8482666
+     ],
+     189,
+     3,
+     0.04986,
+     0.07364
+    ],
+    [
+     "F3",
+     [
+      8482157,
+      8482877,
+      8483690
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8481604,
+      8483690,
+      8484136
+     ],
+     27,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476459,
+      8480802,
+      8482109
+     ],
+     8,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475765,
+      8476468,
+      8482157
+     ],
+     10,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475765,
+      8476468,
+      8481789
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476459,
+      8482109,
+      8484136
+     ],
+     61,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8480802,
+      8482157,
+      8483690
+     ],
+     14,
+     1,
+     0.0,
+     0.01747
+    ],
+    [
+     "F3",
+     [
+      8476468,
+      8481604,
+      8482157
+     ],
+     46,
+     2,
+     0.01752,
+     0.00238
+    ],
+    [
+     "F3",
+     [
+      8476459,
+      8483690,
+      8484210
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475765,
+      8480802,
+      8484136
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476468,
+      8481789,
+      8482109
+     ],
+     20,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476468,
+      8482109,
+      8484210
+     ],
+     34,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476459,
+      8481789,
+      8482109
+     ],
+     11,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8480802,
+      8482157,
+      8484136
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475765,
+      8480802,
+      8481789
+     ],
+     55,
+     2,
+     0.0,
+     0.0257
+    ],
+    [
+     "F3",
+     [
+      8480802,
+      8481604,
+      8481789
+     ],
+     29,
+     1,
+     0.0,
+     0.07817
+    ],
+    [
+     "F3",
+     [
+      8476459,
+      8483690,
+      8484136
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8480802,
+      8481604,
+      8482157
+     ],
+     15,
+     1,
+     0.12607,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8482109,
+      8483690,
+      8484136
+     ],
+     39,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8480434,
+      8482666
+     ],
+     26,
+     2,
+     0.00886,
+     0.11089
+    ],
+    [
+     "D2",
+     [
+      8479323,
+      8481525
+     ],
+     28,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8482109,
+      8483690,
+      8484210
+     ],
+     9,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8482157,
+      8483690,
+      8484136
+     ],
+     27,
+     1,
+     0.0,
+     0.10541
+    ],
+    [
+     "F3",
+     [
+      8476468,
+      8483690,
+      8484136
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476468,
+      8481604,
+      8484136
+     ],
+     6,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8479323,
+      8482666
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8481789,
+      8482109,
+      8483690
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8480802,
+      8482109,
+      8482157
+     ],
+     11,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476459,
+      8482109,
+      8482157
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8478882,
+      8481525
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476468,
+      8481789,
+      8483690
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475765,
+      8483690,
+      8484136
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475765,
+      8482157,
+      8483690
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475765,
+      8476459,
+      8482157
+     ],
+     5,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8480802,
+      8481789,
+      8482157
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476459,
+      8482877,
+      8484210
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8482877,
+      8483690,
+      8484210
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8481604,
+      8481789,
+      8482109
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475765,
+      8481789,
+      8483690
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8480802,
+      8481789,
+      8482109
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8480802,
+      8482109,
+      8484210
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476459,
+      8481604,
+      8482109
+     ],
+     8,
+     0,
+     null,
+     null
+    ]
+   ],
+   "5v5_common_ice_seconds": 2885,
+   "5v5_model_by_score_before_event_second": {
+    "tied": [
+     11,
+     10,
+     0.49108999999999997,
+     0.6624099999999999
+    ],
+    "leading": [
+     13,
+     16,
+     0.58001,
+     0.70809
+    ],
+    "trailing": [
+     4,
+     6,
+     0.18553,
+     0.4882099999999999
+    ]
+   },
+   "moneypuck_high_danger_unblocked_xgoal_ge_0_20_for_against": [
+    0,
+    0
+   ],
+   "regulation_score_state_seconds": {
+    "tied": 1028,
+    "leading": 1513,
+    "one_goal_margin": 2439,
+    "trailing": 1059
+   },
+   "missing_reasons": {
+    "full_prior_three_verified_gsax": "Requires three prior starts and complete official-to-model shot identity plus box reconciliation for each. See per-start rows.",
+    "provider_HDCF": "Natural Stat Trick game page not retrieved; model-specific xGoal >= 0.20 count reported separately.",
+    "verified_injury_cause_and_replacement_effect_all_skaters": "Official injury list and roster changes do not establish all replacement roles and effects.",
+    "assigned_pp_pk_tactical_position": "Observed personnel/seconds available. Tactical PP/PK position assignment not verified.",
+    "verified_replacement_effect": "No causally verified replacement impact for this game.",
+    "individual_matchup_analogue": "Historical team-level profiles available. Individual role equivalence not verified."
+   }
+  },
+  "NYI": {
+   "team_xg_5v5": {
+    "xgf": 1.85871,
+    "xga": 1.25663,
+    "xgf_pct": 59.663,
+    "xgf_per60": 2.3194,
+    "xga_per60": 1.5681
+   },
+   "cf": 50,
+   "ca": 41,
+   "attempts_by_type": {
+    "NYR": {
+     "shot-on-goal": 15,
+     "blocked-shot": 13,
+     "missed-shot": 12,
+     "goal": 1
+    },
+    "NYI": {
+     "shot-on-goal": 17,
+     "blocked-shot": 18,
+     "missed-shot": 13,
+     "goal": 2
+    }
+   },
+   "actual_starter_id": 8478009,
+   "prior_three_personal_starts": [
+    {
+     "log": {
+      "gameId": 2026020504,
+      "teamAbbrev": "NYI",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-12-10",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Islanders"
+      },
+      "opponentCommonName": {
+       "default": "Flames"
+      },
+      "gamesStarted": 1,
+      "decision": "L",
+      "shotsAgainst": 25,
+      "goalsAgainst": 3,
+      "savePctg": 0.88,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "56:53",
+      "opponentAbbrev": "CGY"
+     },
+     "quality": {
+      "verified": false,
+      "official": 36,
+      "model": 36,
+      "linked": 35,
+      "xga": null,
+      "gsax": null,
+      "saves": 22,
+      "ga": 3,
+      "shots": 25,
+      "toi": "56:53",
+      "source": [
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020504/play-by-play",
+        "observed_utc": "2026-12-21T10:38:37.419727+00:00",
+        "sha256": "50002e0d6500f588241afea2e1fe87636c07f3ff841ba076b2b8d1d325087d00"
+       },
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020504/boxscore",
+        "observed_utc": "2026-12-21T10:38:37.431851+00:00",
+        "sha256": "31e8207df5bb4d6fe752f0d52f637c9bdc3d4ab6e3cc3ce281128f92ff0c82bc"
+       },
+       {
+        "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+        "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+        "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+       }
+      ]
+     }
+    },
+    {
+     "log": {
+      "gameId": 2026020545,
+      "teamAbbrev": "NYI",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-12-15",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Islanders"
+      },
+      "opponentCommonName": {
+       "default": "Mammoth"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 29,
+      "goalsAgainst": 2,
+      "savePctg": 0.931034,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "63:05",
+      "opponentAbbrev": "UTA"
+     },
+     "quality": {
+      "verified": true,
+      "ref": {
+       "path": "data/shadow/daily-archive/2026-12-16/games/2026020545-v1.json",
+       "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+       "date_kst": "2026-12-16",
+       "teams": [
+        "NYI",
+        "UTA"
+       ]
+      },
+      "selector": "teams.NYI.this_game_goalie_shot_quality.8478009",
+      "xga": 3.76252,
+      "gsax": 1.76252
+     }
+    },
+    {
+     "log": {
+      "gameId": 2026020566,
+      "teamAbbrev": "NYI",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-12-18",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Islanders"
+      },
+      "opponentCommonName": {
+       "default": "Golden Knights"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 38,
+      "goalsAgainst": 2,
+      "savePctg": 0.947368,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "62:13",
+      "opponentAbbrev": "VGK"
+     },
+     "quality": {
+      "verified": true,
+      "ref": {
+       "path": "data/shadow/daily-archive/2026-12-19/games/2026020566-v1.json",
+       "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+       "teams": [
+        "NYI",
+        "VGK"
+       ],
+       "date_kst": "2026-12-19"
+      },
+      "selector": "teams.NYI.this_game_goalie_shot_quality.8478009",
+      "xga": 3.80934,
+      "gsax": 1.80934
+     }
+    }
+   ],
+   "goalie_log_source": {
+    "url": "https://api-web.nhle.com/v1/player/8478009/game-log/20262027/2",
+    "observed_utc": "2026-12-21T10:38:27.279760+00:00",
+    "sha256": "0ad02f8aae589dfdcddbda400229a9986b29a1682dd77e4fccd68a3685c54a64"
+   },
+   "this_game_goalie_shot_quality": {
+    "8478009": {
+     "verified": true,
+     "official": 35,
+     "model": 35,
+     "linked": 35,
+     "xga": 2.02924,
+     "gsax": 0.02924,
+     "saves": 20,
+     "ga": 2,
+     "shots": 22,
+     "toi": "47:22",
+     "source": [
+      {
+       "url": "https://api-web.nhle.com/v1/gamecenter/2026020582/play-by-play",
+       "observed_utc": "2026-12-21T10:37:35.431414+00:00",
+       "sha256": "8994501078d1f08e84fcc0389fe5fe01b4069aed1afd19d293bde84e6260303c"
+      },
+      {
+       "url": "https://api-web.nhle.com/v1/gamecenter/2026020582/boxscore",
+       "observed_utc": "2026-12-21T10:37:35.661829+00:00",
+       "sha256": "bd53f93b1b55bad5e19fa049ff8a4fec2f8cdf854c38990381b6cd712d06d605"
+      },
+      {
+       "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+       "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+       "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+      }
+     ]
+    },
+    "8473575": {
+     "verified": true,
+     "official": 6,
+     "model": 6,
+     "linked": 6,
+     "xga": 0.83478,
+     "gsax": -0.16522,
+     "saves": 4,
+     "ga": 1,
+     "shots": 5,
+     "toi": "14:25",
+     "source": [
+      {
+       "url": "https://api-web.nhle.com/v1/gamecenter/2026020582/play-by-play",
+       "observed_utc": "2026-12-21T10:37:35.431414+00:00",
+       "sha256": "8994501078d1f08e84fcc0389fe5fe01b4069aed1afd19d293bde84e6260303c"
+      },
+      {
+       "url": "https://api-web.nhle.com/v1/gamecenter/2026020582/boxscore",
+       "observed_utc": "2026-12-21T10:37:35.661829+00:00",
+       "sha256": "bd53f93b1b55bad5e19fa049ff8a4fec2f8cdf854c38990381b6cd712d06d605"
+      },
+      {
+       "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+       "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+       "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+      }
+     ]
+    }
+   },
+   "recent_schedule": [
+    [
+     2026020423,
+     "NYI",
+     "PHI",
+     "2026-11-29T00:30:00Z",
+     "Xfinity Mobile Arena",
+     "REG"
+    ],
+    [
+     2026020438,
+     "FLA",
+     "NYI",
+     "2026-12-02T00:00:00Z",
+     "UBS Arena",
+     "REG"
+    ],
+    [
+     2026020452,
+     "NYI",
+     "PHI",
+     "2026-12-04T00:30:00Z",
+     "Xfinity Mobile Arena",
+     "REG"
+    ],
+    [
+     2026020460,
+     "SJS",
+     "NYI",
+     "2026-12-05T00:00:00Z",
+     "UBS Arena",
+     "REG"
+    ],
+    [
+     2026020482,
+     "COL",
+     "NYI",
+     "2026-12-07T18:00:00Z",
+     "UBS Arena",
+     "SO"
+    ],
+    [
+     2026020504,
+     "CGY",
+     "NYI",
+     "2026-12-11T00:00:00Z",
+     "UBS Arena",
+     "REG"
+    ],
+    [
+     2026020512,
+     "NYI",
+     "CAR",
+     "2026-12-12T00:00:00Z",
+     "Lenovo Center",
+     "OT"
+    ],
+    [
+     2026020545,
+     "NYI",
+     "UTA",
+     "2026-12-16T02:00:00Z",
+     "Delta Center",
+     "OT"
+    ],
+    [
+     2026020548,
+     "NYI",
+     "COL",
+     "2026-12-17T02:00:00Z",
+     "Ball Arena",
+     "REG"
+    ],
+    [
+     2026020566,
+     "NYI",
+     "VGK",
+     "2026-12-19T03:00:00Z",
+     "T-Mobile Arena",
+     "OT"
+    ]
+   ],
+   "club_source": {
+    "url": "https://api-web.nhle.com/v1/club-schedule-season/NYI/20262027",
+    "observed_utc": "2026-12-21T10:37:41.577071+00:00",
+    "sha256": "0c611cf0dca312c0d17ff8031b19fafd8c80a33f10d35c9e9cb308feb5f92418"
+   },
+   "previous_start_gap_hours": 45.0,
+   "b2b_local_game_dates": false,
+   "prior_games_in_7d": 3,
+   "travel": [
+    "T-Mobile Arena",
+    "UBS Arena"
+   ],
+   "prior_direct_meetings": [
+    [
+     2026020048,
+     "NYI",
+     "NYR",
+     "2026-10-06T23:30:00Z",
+     "Madison Square Garden",
+     "REG"
+    ]
+   ],
+   "team_profile_comparables": {
+    "target": [
+     [
+      1.846676,
+      1.888626
+     ],
+     [
+      2026020510,
+      2026020528,
+      2026020539,
+      2026020547,
+      2026020561
+     ]
+    ],
+    "matches": [
+     [
+      0.16812,
+      "DAL",
+      2026020181,
+      [
+       1.8438580000000002,
+       1.720532
+      ],
+      [
+       2026020100,
+       2026020107,
+       2026020130,
+       2026020147,
+       2026020161
+      ]
+     ],
+     [
+      0.26227,
+      "ANA",
+      2026020324,
+      [
+       1.84146,
+       2.150842
+      ],
+      [
+       2026020246,
+       2026020260,
+       2026020264,
+       2026020282,
+       2026020297
+      ]
+     ],
+     [
+      0.31999,
+      "WPG",
+      2026020354,
+      [
+       1.918328,
+       2.200486
+      ],
+      [
+       2026020280,
+       2026020291,
+       2026020306,
+       2026020312,
+       2026020341
+      ]
+     ]
+    ],
+    "definition": "Closest Euclidean prior five verified 5v5 xGF/xGA per game. Both profiles require all five official preceding IDs. Limited to clubs checked this run; not individual matchup equivalence.",
+    "source_index_commit": "36a59816857cba944fd9107ecd4b58d1c1121e11"
+   },
+   "active_skaters_vs_previous": {
+    "previous_id": 2026020566,
+    "source": {
+     "path": "data/shadow/daily-archive/2026-12-19/games/2026020566-v1.json",
+     "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+     "teams": [
+      "NYI",
+      "VGK"
+     ],
+     "date_kst": "2026-12-19"
+    },
+    "added": [
+     8478115,
+     8481237
+    ],
+    "removed": [
+     8477500,
+     8482070
+    ]
+   },
+   "nhl_projected_lineup": [
+    "Simon Holmstrom -- Bo Horvat -- Mathew Barzal",
+    "Emil Heineman -- Brayden Schenn -- Victor Eklund",
+    "Ondrej Palat -- Jean-Gabriel Pageau -- Quinn Finley",
+    "Matias Maccelli -- Casey Cizikas -- Kyle MacLean",
+    "Logan Stanley -- Matthew Schaefer",
+    "Adam Pelech -- Matt Kessel",
+    "Bent Hutton -- Scott Mayfield",
+    "Ilya Sorokin",
+    "Semyon Varlamov"
+   ],
+   "reported_injuries": "Injured: Mitchell Chaffee (lower body), Ryan Pulock (shoulder), Anthony Duclair (lower body), Kyle Palmieri (right ACL, right meniscus), Alexander Romanov (torn right ACL)",
+   "pp_pk_seconds_from_shifts": {
+    "PP": {
+     "8481601": 153,
+     "8476419": 28,
+     "8478445": 178,
+     "8481711": 165,
+     "8485366": 336,
+     "8476292": 124,
+     "8475170": 186,
+     "8485388": 185,
+     "8483441": 209,
+     "8482476": 191,
+     "8477018": 1,
+     "8482516": 25,
+     "8479378": 15,
+     "8476917": 4
+    },
+    "PK": {
+     "8481601": 174,
+     "8476419": 204,
+     "8479378": 244,
+     "8476917": 242,
+     "8475231": 124,
+     "8482476": 97,
+     "8476429": 56,
+     "8477018": 59,
+     "8478445": 5,
+     "8485366": 5,
+     "8476292": 2
+    }
+   },
+   "special_teams_reg_model_xg_for": {
+    "PP": [
+     7,
+     0.76348
+    ],
+    "PK": [
+     3,
+     0.30606
+    ]
+   },
+   "field_verified": {
+    "regulation_score": true,
+    "dressed_players_and_goalies": true,
+    "faceoffs_hits_blocks_penalty_pp": true,
+    "team_5v5_xg": true,
+    "5v5_attempts_and_shots": true,
+    "shared_5v5_unit_seconds": true,
+    "pp_pk_shift_time": true,
+    "recent_schedule_rest_venue": true,
+    "previous_three_personal_starts": true,
+    "full_prior_three_verified_gsax": false,
+    "roster_changes_vs_previous_game": true,
+    "team_level_comparable_opponents": true,
+    "provider_HDCF": false,
+    "verified_injury_cause_and_replacement_effect_all_skaters": false,
+    "nhl_projected_lineup": true,
+    "reported_injury_list": true,
+    "unit_performance_stable_shift_event_sample": true,
+    "opposing_units_observed": true,
+    "special_teams_regulation_shot_quality": true,
+    "direct_meeting_lookup": true,
+    "observed_score_states": true,
+    "assigned_pp_pk_tactical_position": false,
+    "verified_replacement_effect": false,
+    "individual_matchup_analogue": false,
+    "model_5v5_score_state": true,
+    "current_goalies_verified_shot_quality": true
+   },
+   "5v5_units": [
+    [
+     "F3",
+     [
+      8475231,
+      8478115,
+      8481237
+     ],
+     490,
+     7,
+     0.14892,
+     0.20542
+    ],
+    [
+     "D2",
+     [
+      8476917,
+      8482516
+     ],
+     634,
+     9,
+     0.0614,
+     0.31737
+    ],
+    [
+     "D2",
+     [
+      8482516,
+      8485366
+     ],
+     250,
+     2,
+     0.01378,
+     0.05716
+    ],
+    [
+     "F3",
+     [
+      8478115,
+      8478445,
+      8481237
+     ],
+     17,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8479378,
+      8485366
+     ],
+     926,
+     22,
+     0.7257,
+     0.16896
+    ],
+    [
+     "F3",
+     [
+      8476292,
+      8478115,
+      8478445
+     ],
+     21,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476292,
+      8478445,
+      8481601
+     ],
+     707,
+     9,
+     0.28603,
+     0.2339
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8483441,
+      8485388
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8477018,
+      8485366
+     ],
+     250,
+     6,
+     0.32866,
+     0.25224
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8476419,
+      8483441
+     ],
+     16,
+     1,
+     0.0,
+     0.03662
+    ],
+    [
+     "D2",
+     [
+      8476429,
+      8477018
+     ],
+     508,
+     13,
+     0.22999,
+     0.3416
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8476419,
+      8481711
+     ],
+     34,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8476429,
+      8482516
+     ],
+     20,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8478445,
+      8481711
+     ],
+     7,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8482476,
+      8485388
+     ],
+     708,
+     18,
+     0.57944,
+     0.34379
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8478115,
+      8482476
+     ],
+     4,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8476429,
+      8476917
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476419,
+      8478115,
+      8481237
+     ],
+     9,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476419,
+      8481237,
+      8481711
+     ],
+     4,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476419,
+      8481711,
+      8483441
+     ],
+     548,
+     16,
+     0.42304,
+     0.19094
+    ],
+    [
+     "D2",
+     [
+      8476429,
+      8485366
+     ],
+     18,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476292,
+      8476419,
+      8481711
+     ],
+     12,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476292,
+      8476419,
+      8481601
+     ],
+     4,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8478445,
+      8482476,
+      8485388
+     ],
+     42,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8481237,
+      8485388
+     ],
+     20,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8481237,
+      8485388
+     ],
+     11,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8476917,
+      8485366
+     ],
+     106,
+     3,
+     0.08055,
+     0.00938
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8478115,
+      8483441
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476419,
+      8478115,
+      8483441
+     ],
+     8,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476419,
+      8482476,
+      8483441
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8482476,
+      8483441
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8478115,
+      8481237
+     ],
+     15,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8478115,
+      8478445,
+      8481601
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8481711,
+      8482476
+     ],
+     21,
+     1,
+     0.11089,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8481711,
+      8483441
+     ],
+     31,
+     1,
+     0.0,
+     0.00692
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8478115,
+      8478445
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8476429,
+      8479378
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8478445,
+      8481601
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476419,
+      8483441,
+      8485388
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476419,
+      8478445,
+      8481601
+     ],
+     30,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8476917,
+      8479378
+     ],
+     92,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8478445,
+      8481601,
+      8482476
+     ],
+     19,
+     1,
+     0.04598,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8478445,
+      8481711,
+      8483441
+     ],
+     7,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8478445,
+      8481601,
+      8483441
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8477018,
+      8479378
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476292,
+      8478445,
+      8485388
+     ],
+     15,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476292,
+      8478445,
+      8483441
+     ],
+     15,
+     1,
+     0.0,
+     0.12607
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8481237,
+      8481711
+     ],
+     7,
+     1,
+     0.0,
+     0.00305
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8476292,
+      8478115
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8476292,
+      8481601
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8476292,
+      8481601
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8481601,
+      8482476
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8478445,
+      8481237,
+      8481711
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8478445,
+      8481237
+     ],
+     9,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8482476,
+      8485388
+     ],
+     10,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8479378,
+      8482516
+     ],
+     27,
+     1,
+     0.15422,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8478445,
+      8481601
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475231,
+      8481237,
+      8481601
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476419,
+      8481711,
+      8482476
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475170,
+      8478115,
+      8482476
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476292,
+      8478445,
+      8481711
+     ],
+     8,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8476917,
+      8477018
+     ],
+     42,
+     0,
+     null,
+     null
+    ]
+   ],
+   "5v5_common_ice_seconds": 2885,
+   "5v5_model_by_score_before_event_second": {
+    "tied": [
+     10,
+     11,
+     0.6624099999999999,
+     0.49108999999999997
+    ],
+    "trailing": [
+     16,
+     13,
+     0.70809,
+     0.58001
+    ],
+    "leading": [
+     6,
+     4,
+     0.4882099999999999,
+     0.18553
+    ]
+   },
+   "moneypuck_high_danger_unblocked_xgoal_ge_0_20_for_against": [
+    0,
+    0
+   ],
+   "regulation_score_state_seconds": {
+    "tied": 1028,
+    "trailing": 1513,
+    "one_goal_margin": 2439,
+    "leading": 1059
+   },
+   "missing_reasons": {
+    "full_prior_three_verified_gsax": "Requires three prior starts and complete official-to-model shot identity plus box reconciliation for each. See per-start rows.",
+    "provider_HDCF": "Natural Stat Trick game page not retrieved; model-specific xGoal >= 0.20 count reported separately.",
+    "verified_injury_cause_and_replacement_effect_all_skaters": "Official injury list and roster changes do not establish all replacement roles and effects.",
+    "assigned_pp_pk_tactical_position": "Observed personnel/seconds available. Tactical PP/PK position assignment not verified.",
+    "verified_replacement_effect": "No causally verified replacement impact for this game.",
+    "individual_matchup_analogue": "Historical team-level profiles available. Individual role equivalence not verified."
+   }
+  }
+ },
+ "definitions": {
+  "regulation": "P1-P3 goal events per team checked against linescore and full box final.",
+  "units": "Regulation NHL shift overlap seconds with 5 skaters + goalie per team. Ordered rows: type, sorted player IDs, seconds, exact stable matched unblocked events, sample xGF, sample xGA. Matchup rows start with F3 and opposing D2. Exclude transition-second and non-unique official-event matches from sample xG.",
+  "shots": "P1–3 MoneyPuck, both goalies; 5 skaters each for 5v5. xGoal >=0.20 high danger is model specific. PP/PK model totals use numerical advantage. Goalie GSAx requires complete event identity multiset and official box shots and goals match, includes OT excludes SO.",
+  "state": "Score state before event second. PP opportunities and roster box whole game; shifts/PP personnel regulation. Shift personnel do not establish tactical role.",
+  "missing": "field_verified=false kept pending. Provider HDCF unavailable; no complete observed injury causality, assigned PP/PK tactical positions or individual analogue verification. Goalie residuals withheld for unreconciled counts/identities or fewer than three starts."
+ }
+}

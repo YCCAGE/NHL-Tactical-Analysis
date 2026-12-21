@@ -1,0 +1,28 @@
+{
+ "automation_id": "Automation_9cb0f7f6ce98819188b03084638cd8b5",
+ "run_id": "c7d0c83b-f6b8-8332-b3d4-dfe9d3e67961",
+ "created_at": "2026-12-20T23:09:05.555608Z",
+ "scheduled_for": "2026-12-20T23:00:00Z",
+ "completed_at": "2026-12-20T23:09:05.673534Z",
+ "content_truncated": false,
+ "chat_ref": {
+  "type": "chatgpt",
+  "id": "6b1115cd-7864-83e8-8885-8bf343b9371b"
+ },
+ "is_unread": true,
+ "requires_user_action": false,
+ "is_failure_message": false,
+ "original_report": {
+  "name": "NHL_2026-12-21_Single_Chat_Full_Slate.md",
+  "library_file_id": "libfile_a1456a5387548191ad68d00b6d6cab63",
+  "file_id": "file_00000000561c821280e05eaa070fafa0",
+  "size_bytes": 26009,
+  "created_at": "2026-12-20T23:07:39.636447Z",
+  "modified_at": "2026-12-20T23:07:39.636447Z"
+ },
+ "report_sha256": "55ccb36cf5dc2f93ae0effe393bb497733ba63aaf9ad60a54844d12b750a1c9d",
+ "result_sha256": "9e979f0129b805f0d56ea05354625796f3c694a443b106731c770fb251478fbf",
+ "recovered_at_utc": "2026-12-21T10:42:21.036394+00:00",
+ "checkpoints": "no dated RC4 checkpoint located; v1.3 source publication accepted independently",
+ "schedule_boundary": "07:59:25 BUF direction claimed in both originals, earliest independently timestamped retained publication 08:07:39 KST. Separate earlier published message not located. Other 4 precede scheduled starts."
+}

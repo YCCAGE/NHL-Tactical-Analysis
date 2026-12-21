@@ -1,0 +1,9436 @@
+{
+ "game_id": 2026020579,
+ "date_kst": "2026-12-21",
+ "game_date_et": "2026-12-20",
+ "start_utc": "2026-12-20T23:00:00Z",
+ "away": "LAK",
+ "home": "BUF",
+ "venue": "KeyBank Center",
+ "neutral_site": false,
+ "state": "OFF",
+ "regulation_away_home": [
+  2,
+  5
+ ],
+ "periods_away_home": [
+  [
+   1,
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   3
+  ]
+ ],
+ "final_away_home": [
+  2,
+  5
+ ],
+ "regulation_direction": "HOME_REG",
+ "last_period": "REG",
+ "regulation_goal_log": [
+  [
+   1,
+   "03:43",
+   "BUF",
+   "1551",
+   8482659,
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   1,
+   "08:17",
+   "LAK",
+   "1541",
+   8475692,
+   [
+    1,
+    1
+   ]
+  ],
+  [
+   2,
+   "12:45",
+   "BUF",
+   "1551",
+   8480839,
+   [
+    1,
+    2
+   ]
+  ],
+  [
+   3,
+   "05:17",
+   "BUF",
+   "1551",
+   8484145,
+   [
+    1,
+    3
+   ]
+  ],
+  [
+   3,
+   "05:34",
+   "LAK",
+   "1551",
+   8477942,
+   [
+    2,
+    3
+   ]
+  ],
+  [
+   3,
+   "18:55",
+   "BUF",
+   "0651",
+   8484145,
+   [
+    2,
+    4
+   ]
+  ],
+  [
+   3,
+   "19:44",
+   "BUF",
+   "0651",
+   8482659,
+   [
+    2,
+    5
+   ]
+  ]
+ ],
+ "before_first_empty_net_goal_away_home": [
+  2,
+  3
+ ],
+ "abs_reg_margin": 3,
+ "actual_roster_box": {
+  "awayTeam": {
+   "forwards": [
+    {
+     "playerId": 8477960,
+     "sweaterNumber": 9,
+     "name": {
+      "default": "A. Kempe"
+     },
+     "position": "R",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -3,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 4,
+     "faceoffWinningPctg": 0.0,
+     "toi": "17:59",
+     "blockedShots": 0,
+     "shifts": 20,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8478550,
+     "sweaterNumber": 10,
+     "name": {
+      "default": "A. Panarin"
+     },
+     "position": "L",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -4,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "18:58",
+     "blockedShots": 1,
+     "shifts": 21,
+     "giveaways": 2,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8479675,
+     "sweaterNumber": 12,
+     "name": {
+      "default": "T. Moore"
+     },
+     "position": "L",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.0,
+     "toi": "13:31",
+     "blockedShots": 0,
+     "shifts": 19,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482155,
+     "sweaterNumber": 14,
+     "name": {
+      "default": "A. Laferriere"
+     },
+     "position": "R",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -4,
+     "pim": 0,
+     "hits": 4,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.444444,
+     "toi": "18:55",
+     "blockedShots": 1,
+     "shifts": 23,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8481532,
+     "sweaterNumber": 15,
+     "name": {
+      "default": "A. Turcotte"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 1.0,
+     "toi": "09:38",
+     "blockedShots": 0,
+     "shifts": 15,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8476872,
+     "sweaterNumber": 21,
+     "name": {
+      "default": "S. Laughton"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.714286,
+     "toi": "11:04",
+     "blockedShots": 1,
+     "shifts": 18,
+     "giveaways": 0,
+     "takeaways": 1
+    },
+    {
+     "playerId": 8477942,
+     "sweaterNumber": 22,
+     "name": {
+      "default": "K. Fiala"
+     },
+     "position": "L",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "plusMinus": -1,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 3,
+     "faceoffWinningPctg": 0.0,
+     "toi": "17:35",
+     "blockedShots": 0,
+     "shifts": 19,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8475692,
+     "sweaterNumber": 36,
+     "name": {
+      "default": "M. Zuccarello"
+     },
+     "position": "R",
+     "goals": 1,
+     "assists": 1,
+     "points": 2,
+     "plusMinus": -2,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 1,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "18:54",
+     "blockedShots": 0,
+     "shifts": 20,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8476469,
+     "sweaterNumber": 40,
+     "name": {
+      "default": "J. Armia"
+     },
+     "position": "R",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.0,
+     "toi": "13:49",
+     "blockedShots": 0,
+     "shifts": 18,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8481732,
+     "sweaterNumber": 47,
+     "name": {
+      "default": "A. Lee"
+     },
+     "position": "L",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 2,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "10:37",
+     "blockedShots": 0,
+     "shifts": 17,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482124,
+     "sweaterNumber": 55,
+     "name": {
+      "default": "Q. Byfield"
+     },
+     "position": "R",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -1,
+     "pim": 0,
+     "hits": 2,
+     "powerPlayGoals": 0,
+     "sog": 3,
+     "faceoffWinningPctg": 0.461538,
+     "toi": "20:49",
+     "blockedShots": 0,
+     "shifts": 24,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8475287,
+     "sweaterNumber": 56,
+     "name": {
+      "default": "E. Haula"
+     },
+     "position": "L",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": -1,
+     "pim": 0,
+     "hits": 3,
+     "powerPlayGoals": 0,
+     "sog": 5,
+     "faceoffWinningPctg": 0.666667,
+     "toi": "14:10",
+     "blockedShots": 1,
+     "shifts": 20,
+     "giveaways": 0,
+     "takeaways": 0
+    }
+   ],
+   "defense": [
+    {
+     "playerId": 8475208,
+     "sweaterNumber": 2,
+     "name": {
+      "default": "B. Dumoulin"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "18:02",
+     "blockedShots": 2,
+     "shifts": 22,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8476441,
+     "sweaterNumber": 6,
+     "name": {
+      "default": "J. Edmundson"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -3,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "16:57",
+     "blockedShots": 0,
+     "shifts": 19,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8474563,
+     "sweaterNumber": 8,
+     "name": {
+      "default": "D. Doughty"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": -3,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "16:25",
+     "blockedShots": 0,
+     "shifts": 21,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8479998,
+     "sweaterNumber": 44,
+     "name": {
+      "default": "M. Anderson"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "20:05",
+     "blockedShots": 0,
+     "shifts": 24,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8476979,
+     "sweaterNumber": 64,
+     "name": {
+      "default": "E. Gustafsson"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 2,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "20:52",
+     "blockedShots": 0,
+     "shifts": 22,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482730,
+     "sweaterNumber": 92,
+     "name": {
+      "default": "B. Clarke"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 1,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.0,
+     "toi": "20:55",
+     "blockedShots": 3,
+     "shifts": 20,
+     "giveaways": 3,
+     "takeaways": 0
+    }
+   ],
+   "goalies": [
+    {
+     "playerId": 8476341,
+     "sweaterNumber": 31,
+     "name": {
+      "default": "A. Forsberg"
+     },
+     "position": "G",
+     "evenStrengthShotsAgainst": "0/0",
+     "powerPlayShotsAgainst": "0/0",
+     "shorthandedShotsAgainst": "0/0",
+     "saveShotsAgainst": "0/0",
+     "evenStrengthGoalsAgainst": 0,
+     "powerPlayGoalsAgainst": 0,
+     "shorthandedGoalsAgainst": 0,
+     "pim": 0,
+     "goalsAgainst": 0,
+     "toi": "00:00",
+     "starter": false,
+     "shotsAgainst": 0,
+     "saves": 0
+    },
+    {
+     "playerId": 8484857,
+     "sweaterNumber": 70,
+     "name": {
+      "default": "C. George"
+     },
+     "position": "G",
+     "evenStrengthShotsAgainst": "26/29",
+     "powerPlayShotsAgainst": "0/0",
+     "shorthandedShotsAgainst": "0/0",
+     "saveShotsAgainst": "26/29",
+     "savePctg": 0.896552,
+     "evenStrengthGoalsAgainst": 3,
+     "powerPlayGoalsAgainst": 0,
+     "shorthandedGoalsAgainst": 0,
+     "pim": 0,
+     "goalsAgainst": 3,
+     "toi": "58:45",
+     "starter": true,
+     "decision": "L",
+     "shotsAgainst": 29,
+     "saves": 26
+    }
+   ]
+  },
+  "homeTeam": {
+   "forwards": [
+    {
+     "playerId": 8484145,
+     "sweaterNumber": 6,
+     "name": {
+      "default": "Z. Benson"
+     },
+     "position": "L",
+     "goals": 2,
+     "assists": 1,
+     "points": 3,
+     "plusMinus": 4,
+     "pim": 0,
+     "hits": 4,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.0,
+     "toi": "24:13",
+     "blockedShots": 2,
+     "shifts": 27,
+     "giveaways": 0,
+     "takeaways": 1
+    },
+    {
+     "playerId": 8480064,
+     "sweaterNumber": 9,
+     "name": {
+      "default": "J. Norris"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 2,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.555556,
+     "toi": "14:10",
+     "blockedShots": 1,
+     "shifts": 22,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8475842,
+     "sweaterNumber": 10,
+     "name": {
+      "default": "S. Carrick"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.25,
+     "toi": "06:53",
+     "blockedShots": 0,
+     "shifts": 13,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8479941,
+     "sweaterNumber": 15,
+     "name": {
+      "default": "J. Danforth"
+     },
+     "position": "R",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 1,
+     "pim": 0,
+     "hits": 4,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.5,
+     "toi": "12:38",
+     "blockedShots": 0,
+     "shifts": 19,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8481522,
+     "sweaterNumber": 19,
+     "name": {
+      "default": "P. Krebs"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "16:08",
+     "blockedShots": 0,
+     "shifts": 23,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8483468,
+     "sweaterNumber": 20,
+     "name": {
+      "default": "J.Kulich"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.285714,
+     "toi": "12:41",
+     "blockedShots": 1,
+     "shifts": 17,
+     "giveaways": 1,
+     "takeaways": 1
+    },
+    {
+     "playerId": 8482097,
+     "sweaterNumber": 22,
+     "name": {
+      "default": "J. Quinn"
+     },
+     "position": "R",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 3,
+     "faceoffWinningPctg": 0.0,
+     "toi": "18:36",
+     "blockedShots": 0,
+     "shifts": 25,
+     "giveaways": 1,
+     "takeaways": 1
+    },
+    {
+     "playerId": 8479359,
+     "sweaterNumber": 29,
+     "name": {
+      "default": "B. Malenstyn"
+     },
+     "position": "L",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 3,
+     "powerPlayGoals": 0,
+     "sog": 0,
+     "faceoffWinningPctg": 0.0,
+     "toi": "06:17",
+     "blockedShots": 1,
+     "shifts": 10,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482896,
+     "sweaterNumber": 48,
+     "name": {
+      "default": "T. Kozak"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 3,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.625,
+     "toi": "10:49",
+     "blockedShots": 0,
+     "shifts": 20,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8479420,
+     "sweaterNumber": 72,
+     "name": {
+      "default": "T. Thompson"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 3,
+     "pim": 0,
+     "hits": 2,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.411765,
+     "toi": "20:16",
+     "blockedShots": 2,
+     "shifts": 24,
+     "giveaways": 4,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482659,
+     "sweaterNumber": 91,
+     "name": {
+      "default": "J. Doan"
+     },
+     "position": "R",
+     "goals": 2,
+     "assists": 0,
+     "points": 2,
+     "plusMinus": 3,
+     "pim": 0,
+     "hits": 3,
+     "powerPlayGoals": 0,
+     "sog": 5,
+     "faceoffWinningPctg": 0.0,
+     "toi": "19:51",
+     "blockedShots": 0,
+     "shifts": 27,
+     "giveaways": 0,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8484797,
+     "sweaterNumber": 94,
+     "name": {
+      "default": "K. Helenius"
+     },
+     "position": "C",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 2,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.75,
+     "toi": "15:19",
+     "blockedShots": 0,
+     "shifts": 22,
+     "giveaways": 0,
+     "takeaways": 0
+    }
+   ],
+   "defense": [
+    {
+     "playerId": 8482073,
+     "sweaterNumber": 4,
+     "name": {
+      "default": "B. Schneider"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 2,
+     "points": 2,
+     "plusMinus": 1,
+     "pim": 0,
+     "hits": 3,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "21:02",
+     "blockedShots": 0,
+     "shifts": 25,
+     "giveaways": 2,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482803,
+     "sweaterNumber": 8,
+     "name": {
+      "default": "O. Zellweger"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 0,
+     "pim": 0,
+     "hits": 1,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.0,
+     "toi": "18:34",
+     "blockedShots": 1,
+     "shifts": 22,
+     "giveaways": 3,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8479982,
+     "sweaterNumber": 21,
+     "name": {
+      "default": "C. Timmins"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 2,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 1,
+     "faceoffWinningPctg": 0.0,
+     "toi": "19:18",
+     "blockedShots": 1,
+     "shifts": 22,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8482671,
+     "sweaterNumber": 25,
+     "name": {
+      "default": "O. Power"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 1,
+     "points": 1,
+     "plusMinus": 2,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 4,
+     "faceoffWinningPctg": 0.0,
+     "toi": "20:19",
+     "blockedShots": 1,
+     "shifts": 26,
+     "giveaways": 1,
+     "takeaways": 0
+    },
+    {
+     "playerId": 8480839,
+     "sweaterNumber": 26,
+     "name": {
+      "default": "R. Dahlin"
+     },
+     "position": "D",
+     "goals": 1,
+     "assists": 0,
+     "points": 1,
+     "plusMinus": 2,
+     "pim": 2,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 4,
+     "faceoffWinningPctg": 0.0,
+     "toi": "23:48",
+     "blockedShots": 1,
+     "shifts": 28,
+     "giveaways": 0,
+     "takeaways": 1
+    },
+    {
+     "playerId": 8484305,
+     "sweaterNumber": 73,
+     "name": {
+      "default": "Z. Metsa"
+     },
+     "position": "D",
+     "goals": 0,
+     "assists": 0,
+     "points": 0,
+     "plusMinus": 1,
+     "pim": 0,
+     "hits": 0,
+     "powerPlayGoals": 0,
+     "sog": 2,
+     "faceoffWinningPctg": 0.0,
+     "toi": "15:10",
+     "blockedShots": 2,
+     "shifts": 19,
+     "giveaways": 1,
+     "takeaways": 0
+    }
+   ],
+   "goalies": [
+    {
+     "playerId": 8480045,
+     "sweaterNumber": 1,
+     "name": {
+      "default": "U. Luukkonen"
+     },
+     "position": "G",
+     "evenStrengthShotsAgainst": "22/23",
+     "powerPlayShotsAgainst": "4/5",
+     "shorthandedShotsAgainst": "0/0",
+     "saveShotsAgainst": "26/28",
+     "savePctg": 0.928571,
+     "evenStrengthGoalsAgainst": 1,
+     "powerPlayGoalsAgainst": 1,
+     "shorthandedGoalsAgainst": 0,
+     "pim": 0,
+     "goalsAgainst": 2,
+     "toi": "60:00",
+     "starter": true,
+     "decision": "W",
+     "shotsAgainst": 28,
+     "saves": 26
+    },
+    {
+     "playerId": 8479312,
+     "sweaterNumber": 34,
+     "name": {
+      "default": "A. Lyon"
+     },
+     "position": "G",
+     "evenStrengthShotsAgainst": "0/0",
+     "powerPlayShotsAgainst": "0/0",
+     "shorthandedShotsAgainst": "0/0",
+     "saveShotsAgainst": "0/0",
+     "evenStrengthGoalsAgainst": 0,
+     "powerPlayGoalsAgainst": 0,
+     "shorthandedGoalsAgainst": 0,
+     "pim": 0,
+     "goalsAgainst": 0,
+     "toi": "00:00",
+     "starter": false,
+     "shotsAgainst": 0,
+     "saves": 0
+    }
+   ]
+  }
+ },
+ "shots_by_period": [
+  {
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "away": 13,
+   "home": 7
+  },
+  {
+   "periodDescriptor": {
+    "number": 2,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "away": 7,
+   "home": 14
+  },
+  {
+   "periodDescriptor": {
+    "number": 3,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "away": 8,
+   "home": 10
+  }
+ ],
+ "box_team_stats": [
+  {
+   "category": "sog",
+   "awayValue": 28,
+   "homeValue": 31
+  },
+  {
+   "category": "faceoffWinningPctg",
+   "awayValue": 0.55,
+   "homeValue": 0.45
+  },
+  {
+   "category": "faceoffWins",
+   "awayValue": "33/60",
+   "homeValue": "27/60"
+  },
+  {
+   "category": "powerPlay",
+   "awayValue": "1/2",
+   "homeValue": "0/1"
+  },
+  {
+   "category": "powerPlayPctg",
+   "awayValue": 0.5,
+   "homeValue": 0.0
+  },
+  {
+   "category": "pim",
+   "awayValue": 2,
+   "homeValue": 4
+  },
+  {
+   "category": "hits",
+   "awayValue": 15,
+   "homeValue": 25
+  },
+  {
+   "category": "blockedShots",
+   "awayValue": 9,
+   "homeValue": 13
+  },
+  {
+   "category": "giveaways",
+   "awayValue": 10,
+   "homeValue": 16
+  },
+  {
+   "category": "takeaways",
+   "awayValue": 1,
+   "homeValue": 4
+  }
+ ],
+ "penalties": [
+  [
+   1,
+   "06:19",
+   "BUF",
+   2,
+   "holding",
+   8480839,
+   8481532
+  ],
+  [
+   2,
+   "13:16",
+   "BUF",
+   2,
+   "hooking",
+   8480064,
+   8479675
+  ],
+  [
+   2,
+   "19:59",
+   "LAK",
+   2,
+   "holding-the-stick",
+   8476979,
+   8484145
+  ]
+ ],
+ "scratches": {
+  "LAK": [
+   {
+    "id": 8470621,
+    "firstName": {
+     "default": "Corey"
+    },
+    "lastName": {
+     "default": "Perry"
+    }
+   },
+   {
+    "id": 8476879,
+    "firstName": {
+     "default": "Cody"
+    },
+    "lastName": {
+     "default": "Ceci"
+    }
+   },
+   {
+    "id": 8482726,
+    "firstName": {
+     "default": "Samuel"
+    },
+    "lastName": {
+     "default": "Helenius"
+    }
+   }
+  ],
+  "BUF": [
+   {
+    "id": 8481551,
+    "firstName": {
+     "default": "Colten"
+    },
+    "lastName": {
+     "default": "Ellis"
+    }
+   },
+   {
+    "id": 8481806,
+    "firstName": {
+     "default": "Louis"
+    },
+    "lastName": {
+     "default": "Crevier"
+    }
+   },
+   {
+    "id": 8484255,
+    "firstName": {
+     "default": "Jason"
+    },
+    "lastName": {
+     "default": "Polin"
+    }
+   }
+  ]
+ },
+ "sources": {
+  "box": {
+   "url": "https://api-web.nhle.com/v1/gamecenter/2026020579/boxscore",
+   "observed_utc": "2026-12-21T10:37:35.662493+00:00",
+   "sha256": "5b811b21930d040f235558122e9c2e100708152f413ca30c2537724465e2f676"
+  },
+  "pbp": {
+   "url": "https://api-web.nhle.com/v1/gamecenter/2026020579/play-by-play",
+   "observed_utc": "2026-12-21T10:37:35.630035+00:00",
+   "sha256": "d9e6b28c444cad77ec09375989c83c897f44d32d8326e90cb86814ac9118890c"
+  },
+  "rail": {
+   "url": "https://api-web.nhle.com/v1/gamecenter/2026020579/right-rail",
+   "observed_utc": "2026-12-21T10:37:35.614212+00:00",
+   "sha256": "e10c88e169999e0196f2b0602580c1303e7fd6b793834b32f21b47afa858053e"
+  },
+  "shifts": {
+   "url": "https://api.nhle.com/stats/rest/en/shiftcharts?cayenneExp=gameId%3D2026020579",
+   "observed_utc": "2026-12-21T10:37:39.024417+00:00",
+   "sha256": "47d2321ee9765c1c6bb5e3420b493ad50914a65bffa217d5b5b4a892c7c712fa"
+  },
+  "model": {
+   "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+   "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+   "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+  },
+  "nhl_preview": {
+   "url": "https://www.nhl.com/news/los-angeles-kings-buffalo-sabres-game-preview-december-20-2026",
+   "observed_utc": "2026-12-21T10:38:27.091515+00:00",
+   "sha256": "68f7ca9884dff8ed5812a16608c9b4a25bb4e9c0cbccd8810c5dd375e5f5cd97"
+  }
+ },
+ "unit_matchups_5v5": [
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8481532,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   202,
+   2,
+   0.0,
+   0.29084
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482097,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   127,
+   5,
+   0.01726,
+   0.25352
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8477960,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482097,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8479998
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8481732,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482097,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   197,
+   5,
+   0.05867,
+   0.09094
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   208,
+   2,
+   0.07023,
+   0.02199
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482097,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482097,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   27,
+   1,
+   0.0,
+   0.15096
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   276,
+   6,
+   0.33659,
+   0.02832
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482073
+    ]
+   ],
+   57,
+   1,
+   0.02463,
+   0.0
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   129,
+   6,
+   0.17428,
+   0.22273
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   223,
+   3,
+   0.13753,
+   0.01206
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   175,
+   4,
+   0.12967,
+   0.06388
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   182,
+   5,
+   0.06675,
+   0.1573
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479359,
+     8479941
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   90,
+   4,
+   0.04128,
+   0.17037
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479359,
+     8479941
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8479998
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479359,
+     8479941
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   78,
+   1,
+   0.0,
+   0.00764
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8481732,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8481522,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8476872,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8476872,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8481522,
+     8482097
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8481522,
+     8482097
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8479998
+    ]
+   ],
+   21,
+   1,
+   0.05883,
+   0.0
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8481522,
+     8482097
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8481522,
+     8482659
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8476872
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   107,
+   2,
+   0.02832,
+   0.15794
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482803
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   153,
+   4,
+   0.10707,
+   0.06859
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   60,
+   2,
+   0.05506,
+   0.0
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479359,
+     8480064,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   9,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479359,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   28,
+   2,
+   0.0,
+   0.05506
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   266,
+   8,
+   0.26116,
+   0.1656
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479359,
+     8479941,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479359,
+     8482097,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482803
+    ]
+   ],
+   9,
+   1,
+   0.0,
+   0.01726
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   118,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8477942,
+     8481532
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8481532,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   127,
+   4,
+   0.03277,
+   0.04862
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482659,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8481522,
+     8482659
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8481522,
+     8482659
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8479998
+    ]
+   ],
+   15,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   45,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8481532,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   36,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482097,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   26,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   328,
+   8,
+   0.37438,
+   0.18027
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8479675,
+     8481532
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8479675,
+     8481532
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   9,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8484305
+    ]
+   ],
+   19,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8479998
+    ]
+   ],
+   9,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482659,
+     8483468,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8479998
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8483468,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8479675,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8483468,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482073
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8481522,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8476979
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477942,
+     8477960,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477942,
+     8477960,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482073
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   20,
+   1,
+   0.0,
+   0.15165
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482659,
+     8483468,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   12,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477942,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8477960,
+     8478550
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   12,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   9,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8484145,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   21,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8478550
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   17,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   176,
+   4,
+   0.16626,
+   0.09039
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8476979
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8476872,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   12,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8479675,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482659,
+     8483468,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   13,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482659,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8481532,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482073
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8481532,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479941,
+     8481522
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8484305
+    ]
+   ],
+   8,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8477960,
+     8478550
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   21,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8484145,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8484145,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8477960,
+     8478550
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482073
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8476872,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   9,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8476872,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   8,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8481532,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482671,
+     8484305
+    ]
+   ],
+   14,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8481532,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   54,
+   1,
+   0.0,
+   0.05883
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8482124,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   35,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8476979
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8484145,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   77,
+   1,
+   0.0,
+   0.04685
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8479675,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8479675,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   9,
+   1,
+   0.0,
+   0.05868
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8477960,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   16,
+   1,
+   0.0,
+   0.01617
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8481732,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482097,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8475208
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8482730
+    ]
+   ],
+   8,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482803
+    ]
+   ],
+   13,
+   1,
+   0.01336,
+   0.0
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8484145,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8482730
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8482730
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   4,
+   1,
+   0.0,
+   0.01336
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479941,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8475692,
+     8477942
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   12,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8475692,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8482730
+    ]
+   ],
+   24,
+   1,
+   0.0,
+   0.02361
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482671
+    ]
+   ],
+   66,
+   5,
+   0.22565,
+   0.03553
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482659,
+     8483468,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8479998
+    ]
+   ],
+   14,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482097,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8482730
+    ]
+   ],
+   20,
+   1,
+   0.13879,
+   0.0
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8483468,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8482730
+    ]
+   ],
+   12,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8481532,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482803
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482896,
+     8483468,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8482730
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8477942,
+     8481532
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482803
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482803
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482896,
+     8483468,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482803
+    ]
+   ],
+   8,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482671,
+     8484305
+    ]
+   ],
+   18,
+   1,
+   0.10455,
+   0.0
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8479675,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482671,
+     8484305
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482671,
+     8484305
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482671,
+     8484305
+    ]
+   ],
+   51,
+   2,
+   0.01866,
+   0.0
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482097,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   60,
+   2,
+   0.0,
+   0.01866
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482073
+    ]
+   ],
+   41,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479359,
+     8482896
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   32,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8483468,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   146,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482097,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   13,
+   1,
+   0.0,
+   0.07302
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8481732,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8481522,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8480064,
+     8481522
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   92,
+   1,
+   0.15205,
+   0.0
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8482124,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   37,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482671
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482097,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8480064,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8480064,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8482730
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8480064,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   15,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8478550,
+     8481532,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8481532,
+     8481732,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482097,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   14,
+   1,
+   0.10643,
+   0.0
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8478550
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482671
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8483468,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   62,
+   3,
+   0.20276,
+   0.02023
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482671
+    ]
+   ],
+   10,
+   1,
+   0.0,
+   0.18077
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8480064,
+     8481522
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   113,
+   3,
+   0.03583,
+   0.10723
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8479675,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482803
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8482730
+    ]
+   ],
+   19,
+   1,
+   0.00788,
+   0.0
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8479675,
+     8481532
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482803
+    ]
+   ],
+   31,
+   2,
+   0.04174,
+   0.00788
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8479998,
+     8482730
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8479998
+    ]
+   ],
+   42,
+   1,
+   0.0,
+   0.04174
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8481532,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482803
+    ]
+   ],
+   21,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482803
+    ]
+   ],
+   23,
+   1,
+   0.15096,
+   0.0
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482097,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8479998
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482097,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476979
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482097,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   25,
+   1,
+   0.0283,
+   0.0
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   21,
+   1,
+   0.0,
+   0.0283
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482097,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8475208
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482097,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   30,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   10,
+   1,
+   0.2548,
+   0.0
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8481522,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   13,
+   1,
+   0.0,
+   0.2548
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8478550,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8478550,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482671
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8478550,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482671
+    ]
+   ],
+   17,
+   1,
+   0.0,
+   0.06348
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8480064,
+     8482896
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   45,
+   2,
+   0.22937,
+   0.0
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482671
+    ]
+   ],
+   58,
+   1,
+   0.0,
+   0.16589
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8475692,
+     8477942
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482671
+    ]
+   ],
+   14,
+   1,
+   0.02361,
+   0.0
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8479941,
+     8482896
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8479941,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8479941,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8482730
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482671
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482073
+    ]
+   ],
+   34,
+   1,
+   0.0,
+   0.04949
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482073
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8476872,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482073
+    ]
+   ],
+   15,
+   1,
+   0.0,
+   0.03752
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8484145,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   19,
+   1,
+   0.03752,
+   0.0
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8482124,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482073
+    ]
+   ],
+   8,
+   2,
+   0.0,
+   0.03296
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8481522,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8476979
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479941,
+     8481522
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8476441
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479941,
+     8482896
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8476441
+    ]
+   ],
+   50,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8484305
+    ]
+   ],
+   8,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8484305
+    ]
+   ],
+   13,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   30,
+   1,
+   0.07302,
+   0.0
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479941,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8476441
+    ]
+   ],
+   6,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479941,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8476979
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8483468,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8479998
+    ]
+   ],
+   9,
+   1,
+   0.00742,
+   0.0
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8476872,
+     8477942
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8476872,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8476872,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482073
+    ]
+   ],
+   3,
+   1,
+   0.0,
+   0.00742
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8479675,
+     8481532
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   28,
+   1,
+   0.03013,
+   0.0
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8479675,
+     8481532
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   19,
+   1,
+   0.0,
+   0.03583
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8481522,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8479998
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8480064,
+     8481522
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   94,
+   1,
+   0.01232,
+   0.0
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8481522,
+     8482659
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8479675,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8479675,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476469,
+     8479675,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   21,
+   1,
+   0.0,
+   0.06992
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8484145,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482073
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8484145,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   10,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8483468,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   36,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8479675,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8479675,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   14,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8483468,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8479998
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482671
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8483468,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8482896,
+     8483468
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479359,
+     8482896
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   13,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8478550,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479359,
+     8482896
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8476979
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8475842,
+     8479359,
+     8480064
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   9,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8477960,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477960,
+     8478550,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482803,
+     8484305
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8481522,
+     8482097,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476979
+    ]
+   ],
+   7,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8480839
+    ]
+   ],
+   72,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   77,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8478550,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482803
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8479998
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482659,
+     8484145,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477942,
+     8477960,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8484305
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477942,
+     8477960,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8479941,
+     8481522
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   3,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8477942,
+     8482124,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8484305
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8480064,
+     8481522
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476441,
+     8479998
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476441
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8476979
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8477942,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8475692,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   12,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8477960,
+     8482155
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482073,
+     8482671
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8477960,
+     8478550
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8480839,
+     8482671
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8480064,
+     8481522
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8479998
+    ]
+   ],
+   10,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8479675
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8480839
+    ]
+   ],
+   16,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8481522,
+     8482097
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8480064,
+     8482097,
+     8482896
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   10,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8482097,
+     8482896,
+     8484797
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8475208,
+     8479998
+    ]
+   ],
+   12,
+   1,
+   0.03553,
+   0.0
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475692,
+     8476872,
+     8482124
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482671
+    ]
+   ],
+   4,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8482659,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8474563,
+     8479998
+    ]
+   ],
+   45,
+   4,
+   0.17301,
+   0.02463
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8477960,
+     8478550
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482073
+    ]
+   ],
+   16,
+   1,
+   0.0,
+   0.14005
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8477960,
+     8478550
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482671
+    ]
+   ],
+   2,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479420,
+     8479941,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   5,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8475287,
+     8476469,
+     8477960
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8479982,
+     8482671
+    ]
+   ],
+   1,
+   0,
+   null,
+   null
+  ],
+  [
+   [
+    "BUF",
+    "F3",
+    [
+     8479941,
+     8480064,
+     8484145
+    ]
+   ],
+   [
+    "LAK",
+    "D2",
+    [
+     8476979,
+     8482730
+    ]
+   ],
+   39,
+   4,
+   0.0,
+   0.22565
+  ],
+  [
+   [
+    "LAK",
+    "F3",
+    [
+     8476872,
+     8481532,
+     8481732
+    ]
+   ],
+   [
+    "BUF",
+    "D2",
+    [
+     8482803,
+     8484305
+    ]
+   ],
+   16,
+   0,
+   null,
+   null
+  ]
+ ],
+ "teams": {
+  "LAK": {
+   "team_xg_5v5": {
+    "xgf": 2.12099,
+    "xga": 4.13114,
+    "xgf_pct": 33.924,
+    "xgf_per60": 2.411,
+    "xga_per60": 4.696
+   },
+   "cf": 46,
+   "ca": 51,
+   "attempts_by_type": {
+    "LAK": {
+     "missed-shot": 15,
+     "blocked-shot": 9,
+     "shot-on-goal": 21,
+     "goal": 1
+    },
+    "BUF": {
+     "blocked-shot": 9,
+     "shot-on-goal": 26,
+     "goal": 3,
+     "missed-shot": 13
+    }
+   },
+   "actual_starter_id": 8484857,
+   "prior_three_personal_starts": [],
+   "goalie_log_source": {
+    "url": "https://api-web.nhle.com/v1/player/8484857/game-log/20262027/2",
+    "observed_utc": "2026-12-21T10:38:27.262118+00:00",
+    "sha256": "b9a8f79656eb3bce14283f452f20b81379000d5e83c9700e505cf099a141e9e1"
+   },
+   "this_game_goalie_shot_quality": {
+    "8484857": {
+     "verified": true,
+     "official": 42,
+     "model": 42,
+     "linked": 42,
+     "xga": 4.13114,
+     "gsax": 1.13114,
+     "saves": 26,
+     "ga": 3,
+     "shots": 29,
+     "toi": "58:45",
+     "source": [
+      {
+       "url": "https://api-web.nhle.com/v1/gamecenter/2026020579/play-by-play",
+       "observed_utc": "2026-12-21T10:37:35.630035+00:00",
+       "sha256": "d9e6b28c444cad77ec09375989c83c897f44d32d8326e90cb86814ac9118890c"
+      },
+      {
+       "url": "https://api-web.nhle.com/v1/gamecenter/2026020579/boxscore",
+       "observed_utc": "2026-12-21T10:37:35.662493+00:00",
+       "sha256": "5b811b21930d040f235558122e9c2e100708152f413ca30c2537724465e2f676"
+      },
+      {
+       "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+       "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+       "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+      }
+     ]
+    }
+   },
+   "recent_schedule": [
+    [
+     2026020426,
+     "ANA",
+     "LAK",
+     "2026-11-29T02:00:00Z",
+     "Crypto.com Arena",
+     "REG"
+    ],
+    [
+     2026020444,
+     "VGK",
+     "LAK",
+     "2026-12-02T03:00:00Z",
+     "Crypto.com Arena",
+     "SO"
+    ],
+    [
+     2026020459,
+     "MIN",
+     "LAK",
+     "2026-12-04T03:00:00Z",
+     "Crypto.com Arena",
+     "REG"
+    ],
+    [
+     2026020474,
+     "UTA",
+     "LAK",
+     "2026-12-06T03:00:00Z",
+     "Crypto.com Arena",
+     "REG"
+    ],
+    [
+     2026020498,
+     "SJS",
+     "LAK",
+     "2026-12-10T02:30:00Z",
+     "Crypto.com Arena",
+     "REG"
+    ],
+    [
+     2026020513,
+     "LAK",
+     "SJS",
+     "2026-12-12T03:00:00Z",
+     "SAP Center at San Jose",
+     "REG"
+    ],
+    [
+     2026020525,
+     "VAN",
+     "LAK",
+     "2026-12-13T03:00:00Z",
+     "Crypto.com Arena",
+     "REG"
+    ],
+    [
+     2026020538,
+     "LAK",
+     "DET",
+     "2026-12-16T00:30:00Z",
+     "Little Caesars Arena",
+     "REG"
+    ],
+    [
+     2026020554,
+     "LAK",
+     "PIT",
+     "2026-12-18T00:00:00Z",
+     "PPG Paints Arena",
+     "OT"
+    ],
+    [
+     2026020572,
+     "LAK",
+     "CBJ",
+     "2026-12-20T00:00:00Z",
+     "Nationwide Arena",
+     "SO"
+    ]
+   ],
+   "club_source": {
+    "url": "https://api-web.nhle.com/v1/club-schedule-season/LAK/20262027",
+    "observed_utc": "2026-12-21T10:37:39.275745+00:00",
+    "sha256": "63640b0d675d5a458ccb729bcb7c53c69a12310b02c1012a454b5e40aa8556c3"
+   },
+   "previous_start_gap_hours": 23.0,
+   "b2b_local_game_dates": true,
+   "prior_games_in_7d": 3,
+   "travel": [
+    "Nationwide Arena",
+    "KeyBank Center"
+   ],
+   "prior_direct_meetings": [
+    [
+     2026020221,
+     "BUF",
+     "LAK",
+     "2026-10-31T20:00:00Z",
+     "Crypto.com Arena",
+     "REG"
+    ]
+   ],
+   "team_profile_comparables": {
+    "target": [
+     [
+      2.403546,
+      1.924064
+     ],
+     [
+      2026020499,
+      2026020518,
+      2026020531,
+      2026020537,
+      2026020559
+     ]
+    ],
+    "matches": [
+     [
+      0.04527,
+      "NYI",
+      2026020159,
+      [
+       2.358292,
+       1.9229200000000002
+      ],
+      [
+       2026020081,
+       2026020097,
+       2026020109,
+       2026020125,
+       2026020143
+      ]
+     ],
+     [
+      0.06482,
+      "OTT",
+      2026020212,
+      [
+       2.37325,
+       1.981372
+      ],
+      [
+       2026020128,
+       2026020153,
+       2026020156,
+       2026020171,
+       2026020196
+      ]
+     ],
+     [
+      0.26925,
+      "BOS",
+      2026020132,
+      [
+       2.313586,
+       2.17784
+      ],
+      [
+       2026020041,
+       2026020056,
+       2026020070,
+       2026020105,
+       2026020120
+      ]
+     ]
+    ],
+    "definition": "Closest Euclidean prior five verified 5v5 xGF/xGA per game. Both profiles require all five official preceding IDs. Limited to clubs checked this run; not individual matchup equivalence.",
+    "source_index_commit": "36a59816857cba944fd9107ecd4b58d1c1121e11"
+   },
+   "active_skaters_vs_previous": {
+    "previous_id": 2026020572,
+    "source": {
+     "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+     "path": "data/shadow/daily-archive/2026-12-20/games/2026020572-v1.json",
+     "date_kst": "2026-12-20",
+     "teams": [
+      "LAK",
+      "CBJ"
+     ]
+    },
+    "added": [],
+    "removed": []
+   },
+   "nhl_projected_lineup": [
+    "Artemi Panarin -- Alex Laferriere -- Adrian Kempe",
+    "Kevin Fiala -- Quinton Byfield -- Mats Zuccarello",
+    "Trevor Moore -- Erik Haula -- Joel Armia",
+    "Andre Lee -- Scott Laughton -- Alex Turcotte",
+    "Erik Gustafsson -- Brandt Clarke",
+    "Joel Edmundson -- Drew Doughty",
+    "Mikey Anderson -- Brian Dumoulin",
+    "Carter George",
+    "Anton Forsberg"
+   ],
+   "reported_injuries": "Injured: Darcy Kuemper (lower body)",
+   "pp_pk_seconds_from_shifts": {
+    "PP": {
+     "8477960": 123,
+     "8482730": 123,
+     "8482155": 131,
+     "8482124": 159,
+     "8478550": 149,
+     "8475692": 107,
+     "8476979": 115,
+     "8476469": 82,
+     "8477942": 109,
+     "8475287": 72,
+     "8475208": 7,
+     "8476872": 7,
+     "8479675": 6
+    },
+    "PK": {
+     "8474563": 79,
+     "8476872": 1,
+     "8482124": 79,
+     "8479998": 80,
+     "8481732": 66,
+     "8476441": 41,
+     "8479675": 41,
+     "8475208": 41,
+     "8475287": 42,
+     "8477960": 10
+    }
+   },
+   "special_teams_reg_model_xg_for": {
+    "PP": [
+     7,
+     0.83453
+    ],
+    "PK": [
+     1,
+     0.18753
+    ]
+   },
+   "field_verified": {
+    "regulation_score": true,
+    "dressed_players_and_goalies": true,
+    "faceoffs_hits_blocks_penalty_pp": true,
+    "team_5v5_xg": true,
+    "5v5_attempts_and_shots": true,
+    "shared_5v5_unit_seconds": true,
+    "pp_pk_shift_time": true,
+    "recent_schedule_rest_venue": true,
+    "previous_three_personal_starts": false,
+    "full_prior_three_verified_gsax": false,
+    "roster_changes_vs_previous_game": true,
+    "team_level_comparable_opponents": true,
+    "provider_HDCF": false,
+    "verified_injury_cause_and_replacement_effect_all_skaters": false,
+    "nhl_projected_lineup": true,
+    "reported_injury_list": true,
+    "unit_performance_stable_shift_event_sample": true,
+    "opposing_units_observed": true,
+    "special_teams_regulation_shot_quality": true,
+    "direct_meeting_lookup": true,
+    "observed_score_states": true,
+    "assigned_pp_pk_tactical_position": false,
+    "verified_replacement_effect": false,
+    "individual_matchup_analogue": false,
+    "model_5v5_score_state": true,
+    "current_goalies_verified_shot_quality": true
+   },
+   "5v5_units": [
+    [
+     "F3",
+     [
+      8476872,
+      8481532,
+      8481732
+     ],
+     474,
+     7,
+     0.03277,
+     0.39829
+    ],
+    [
+     "D2",
+     [
+      8475208,
+      8479998
+     ],
+     923,
+     21,
+     0.80346,
+     0.69237
+    ],
+    [
+     "F3",
+     [
+      8476872,
+      8477960,
+      8481732
+     ],
+     19,
+     1,
+     0.0,
+     0.01617
+    ],
+    [
+     "D2",
+     [
+      8476441,
+      8479998
+     ],
+     59,
+     1,
+     0.0,
+     0.05883
+    ],
+    [
+     "F3",
+     [
+      8477960,
+      8481732,
+      8482155
+     ],
+     6,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8474563,
+      8476441
+     ],
+     813,
+     18,
+     0.29045,
+     0.8848
+    ],
+    [
+     "F3",
+     [
+      8477960,
+      8478550,
+      8482155
+     ],
+     673,
+     17,
+     0.44993,
+     0.31331
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8476469,
+      8479675
+     ],
+     566,
+     13,
+     0.49605,
+     0.30187
+    ],
+    [
+     "D2",
+     [
+      8476979,
+      8482730
+     ],
+     1033,
+     24,
+     0.71039,
+     0.38705
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8477942,
+      8482124
+     ],
+     776,
+     15,
+     0.32791,
+     0.50605
+    ],
+    [
+     "D2",
+     [
+      8476979,
+      8479998
+     ],
+     77,
+     2,
+     0.04174,
+     0.00742
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8481732,
+      8482124
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8476872,
+      8481732
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476469,
+      8476872,
+      8481732
+     ],
+     29,
+     1,
+     0.0,
+     0.03752
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8476469,
+      8476872
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8478550,
+      8482155
+     ],
+     68,
+     3,
+     0.08638,
+     0.18077
+    ],
+    [
+     "F3",
+     [
+      8476872,
+      8477942,
+      8481532
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476872,
+      8479675,
+      8481532
+     ],
+     80,
+     4,
+     0.07187,
+     0.04371
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8479675,
+      8481532
+     ],
+     9,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476469,
+      8479675,
+      8482155
+     ],
+     13,
+     1,
+     0.0,
+     0.05868
+    ],
+    [
+     "F3",
+     [
+      8476469,
+      8478550,
+      8482155
+     ],
+     35,
+     1,
+     0.0,
+     0.0283
+    ],
+    [
+     "D2",
+     [
+      8476441,
+      8476979
+     ],
+     8,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8477960,
+      8478550,
+      8482124
+     ],
+     16,
+     1,
+     0.2548,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8477942,
+      8477960,
+      8482124
+     ],
+     12,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8477942,
+      8482155
+     ],
+     22,
+     1,
+     0.0,
+     0.15165
+    ],
+    [
+     "F3",
+     [
+      8477942,
+      8478550,
+      8482155
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8477960,
+      8478550
+     ],
+     54,
+     1,
+     0.0,
+     0.14005
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8476469,
+      8478550
+     ],
+     18,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476469,
+      8476872,
+      8479675
+     ],
+     21,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476872,
+      8479675,
+      8481732
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476872,
+      8481532,
+      8482124
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8482124,
+      8482155
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8475208,
+      8476979
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8479675,
+      8482124
+     ],
+     4,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8474563,
+      8475208
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8474563,
+      8482730
+     ],
+     18,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8475692,
+      8477942
+     ],
+     26,
+     1,
+     0.02361,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8475692,
+      8479675
+     ],
+     15,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8475208,
+      8482730
+     ],
+     44,
+     2,
+     0.02361,
+     0.00788
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8476469,
+      8481732
+     ],
+     34,
+     1,
+     0.15096,
+     0.0
+    ],
+    [
+     "D2",
+     [
+      8474563,
+      8479998
+     ],
+     59,
+     4,
+     0.02463,
+     0.17301
+    ],
+    [
+     "D2",
+     [
+      8476441,
+      8482730
+     ],
+     34,
+     1,
+     0.0,
+     0.13879
+    ],
+    [
+     "F3",
+     [
+      8476872,
+      8477942,
+      8482124
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476872,
+      8481732,
+      8482124
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8477960,
+      8482124,
+      8482155
+     ],
+     45,
+     2,
+     0.0,
+     0.03296
+    ],
+    [
+     "F3",
+     [
+      8478550,
+      8481532,
+      8482155
+     ],
+     7,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8481532,
+      8481732,
+      8482155
+     ],
+     4,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8477942,
+      8478550
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476872,
+      8479675,
+      8482155
+     ],
+     5,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8479998,
+      8482730
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8474563,
+      8476979
+     ],
+     10,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8478550,
+      8482124
+     ],
+     24,
+     1,
+     0.0,
+     0.06348
+    ],
+    [
+     "D2",
+     [
+      8475208,
+      8476441
+     ],
+     60,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8476872,
+      8477942
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8476872,
+      8479675
+     ],
+     6,
+     1,
+     0.0,
+     0.00742
+    ],
+    [
+     "F3",
+     [
+      8476469,
+      8477942,
+      8482124
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476469,
+      8479675,
+      8482124
+     ],
+     23,
+     1,
+     0.0,
+     0.06992
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8479675,
+      8482155
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8477960,
+      8479675,
+      8482155
+     ],
+     14,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8477960,
+      8482155
+     ],
+     4,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8478550,
+      8479675
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8477942,
+      8477960,
+      8482155
+     ],
+     6,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8477942,
+      8482124,
+      8482155
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8477942,
+      8479675
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8476872,
+      8477960,
+      8482155
+     ],
+     5,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475692,
+      8476872,
+      8482124
+     ],
+     4,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475287,
+      8476469,
+      8477960
+     ],
+     1,
+     0,
+     null,
+     null
+    ]
+   ],
+   "5v5_common_ice_seconds": 3167,
+   "5v5_model_by_score_before_event_second": {
+    "tied": [
+     18,
+     21,
+     0.7567300000000001,
+     2.87446
+    ],
+    "trailing": [
+     19,
+     21,
+     1.36426,
+     1.25668
+    ]
+   },
+   "moneypuck_high_danger_unblocked_xgoal_ge_0_20_for_against": [
+    2,
+    3
+   ],
+   "regulation_score_state_seconds": {
+    "tied": 1691,
+    "trailing": 1909,
+    "one_goal_margin": 1827
+   },
+   "earlier_seasons_personal_start_context": {
+    "sources": {
+     "20252026": {
+      "url": "https://api-web.nhle.com/v1/player/8484857/game-log/20252026/2",
+      "observed_utc": "2026-12-21T10:41:55.446311+00:00",
+      "sha256": "40c7c1a29014ce8d6950c03d1c5bf8504295bcd0969882330b92c7ca9c111c41"
+     },
+     "20242025": {
+      "url": "https://api-web.nhle.com/v1/player/8484857/game-log/20242025/2",
+      "observed_utc": "2026-12-21T10:41:55.446176+00:00",
+      "sha256": "992a9cc40e1d091cae3c510e8df2321919bf53fd57471eac2e19773491c662e9"
+     },
+     "20232024": {
+      "url": "https://api-web.nhle.com/v1/player/8484857/game-log/20232024/2",
+      "observed_utc": "2026-12-21T10:41:55.392010+00:00",
+      "sha256": "34bd5a47ee8fa74bf9fcba512ac8323c6c5c9e924c494aa15eb1794d66cfd218"
+     },
+     "20222023": {
+      "url": "https://api-web.nhle.com/v1/player/8484857/game-log/20222023/2",
+      "observed_utc": "2026-12-21T10:41:55.382385+00:00",
+      "sha256": "dd237285998e33e8e1e61d035e32417a418b76666c6d08aaaea84311915235ab"
+     }
+    },
+    "latest": [],
+    "scope": "Earlier regular-season NHL logs, separate from 2026–27 sample. No cross-season xG assumed."
+   },
+   "missing_reasons": {
+    "previous_three_personal_starts": "Fewer than three earlier 2026–27 regular-season starts in official personal log.",
+    "full_prior_three_verified_gsax": "Requires three prior starts and complete official-to-model shot identity plus box reconciliation for each. See per-start rows.",
+    "provider_HDCF": "Natural Stat Trick game page not retrieved; model-specific xGoal >= 0.20 count reported separately.",
+    "verified_injury_cause_and_replacement_effect_all_skaters": "Official injury list and roster changes do not establish all replacement roles and effects.",
+    "assigned_pp_pk_tactical_position": "Observed personnel/seconds available. Tactical PP/PK position assignment not verified.",
+    "verified_replacement_effect": "No causally verified replacement impact for this game.",
+    "individual_matchup_analogue": "Historical team-level profiles available. Individual role equivalence not verified."
+   }
+  },
+  "BUF": {
+   "team_xg_5v5": {
+    "xgf": 4.13114,
+    "xga": 2.12099,
+    "xgf_pct": 66.076,
+    "xgf_per60": 4.696,
+    "xga_per60": 2.411
+   },
+   "cf": 51,
+   "ca": 46,
+   "attempts_by_type": {
+    "LAK": {
+     "missed-shot": 15,
+     "blocked-shot": 9,
+     "shot-on-goal": 21,
+     "goal": 1
+    },
+    "BUF": {
+     "blocked-shot": 9,
+     "shot-on-goal": 26,
+     "goal": 3,
+     "missed-shot": 13
+    }
+   },
+   "actual_starter_id": 8480045,
+   "prior_three_personal_starts": [
+    {
+     "log": {
+      "gameId": 2026020481,
+      "teamAbbrev": "BUF",
+      "homeRoadFlag": "R",
+      "gameDate": "2026-12-06",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Sabres"
+      },
+      "opponentCommonName": {
+       "default": "Kraken"
+      },
+      "gamesStarted": 1,
+      "decision": "L",
+      "shotsAgainst": 21,
+      "goalsAgainst": 4,
+      "savePctg": 0.809524,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "58:37",
+      "opponentAbbrev": "SEA"
+     },
+     "quality": {
+      "verified": true,
+      "official": 37,
+      "model": 37,
+      "linked": 37,
+      "xga": 1.97444,
+      "gsax": -2.02556,
+      "saves": 17,
+      "ga": 4,
+      "shots": 21,
+      "toi": "58:37",
+      "source": [
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020481/play-by-play",
+        "observed_utc": "2026-12-21T10:38:33.115270+00:00",
+        "sha256": "71ec743e1d8063a79bea0b0e2b2e47fbc0d05eda9cda32b6cee466d209154dd6"
+       },
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020481/boxscore",
+        "observed_utc": "2026-12-21T10:38:33.200400+00:00",
+        "sha256": "6715309214d0258e86a66170810d0296383f906b7202e08bcb043e98d7e8a708"
+       },
+       {
+        "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+        "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+        "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+       }
+      ]
+     }
+    },
+    {
+     "log": {
+      "gameId": 2026020518,
+      "teamAbbrev": "BUF",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-12-12",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Sabres"
+      },
+      "opponentCommonName": {
+       "default": "Ducks"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 22,
+      "goalsAgainst": 2,
+      "savePctg": 0.909091,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "60:48",
+      "opponentAbbrev": "ANA"
+     },
+     "quality": {
+      "verified": true,
+      "official": 36,
+      "model": 36,
+      "linked": 36,
+      "xga": 1.86319,
+      "gsax": -0.13681,
+      "saves": 20,
+      "ga": 2,
+      "shots": 22,
+      "toi": "60:48",
+      "source": [
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020518/play-by-play",
+        "observed_utc": "2026-12-21T10:38:37.438176+00:00",
+        "sha256": "3ecca6828beac385b1ab15a42f155b6621f4fe96fb884bd28d870d240621a148"
+       },
+       {
+        "url": "https://api-web.nhle.com/v1/gamecenter/2026020518/boxscore",
+        "observed_utc": "2026-12-21T10:38:37.420258+00:00",
+        "sha256": "3e2d2678d68059c97215819f289f1887605423ecc2728a8c10a658964f207ccc"
+       },
+       {
+        "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+        "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+        "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+       }
+      ]
+     }
+    },
+    {
+     "log": {
+      "gameId": 2026020537,
+      "teamAbbrev": "BUF",
+      "homeRoadFlag": "H",
+      "gameDate": "2026-12-15",
+      "goals": 0,
+      "assists": 0,
+      "commonName": {
+       "default": "Sabres"
+      },
+      "opponentCommonName": {
+       "default": "Flames"
+      },
+      "gamesStarted": 1,
+      "decision": "W",
+      "shotsAgainst": 31,
+      "goalsAgainst": 3,
+      "savePctg": 0.903226,
+      "shutouts": 0,
+      "pim": 0,
+      "toi": "63:04",
+      "opponentAbbrev": "CGY"
+     },
+     "quality": {
+      "verified": true,
+      "ref": {
+       "path": "data/shadow/daily-archive/2026-12-16/games/2026020537-v1.json",
+       "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+       "date_kst": "2026-12-16",
+       "teams": [
+        "CGY",
+        "BUF"
+       ]
+      },
+      "selector": "teams.BUF.this_game_goalie_shot_quality.8480045",
+      "xga": 3.49195,
+      "gsax": 0.49195
+     }
+    }
+   ],
+   "goalie_log_source": {
+    "url": "https://api-web.nhle.com/v1/player/8480045/game-log/20262027/2",
+    "observed_utc": "2026-12-21T10:38:27.179342+00:00",
+    "sha256": "c02a51c7d3f45e964b0d9944bac87fd100091bf9dc27a699e61261b62e3d0b00"
+   },
+   "this_game_goalie_shot_quality": {
+    "8480045": {
+     "verified": true,
+     "official": 47,
+     "model": 47,
+     "linked": 47,
+     "xga": 3.16849,
+     "gsax": 1.16849,
+     "saves": 26,
+     "ga": 2,
+     "shots": 28,
+     "toi": "60:00",
+     "source": [
+      {
+       "url": "https://api-web.nhle.com/v1/gamecenter/2026020579/play-by-play",
+       "observed_utc": "2026-12-21T10:37:35.630035+00:00",
+       "sha256": "d9e6b28c444cad77ec09375989c83c897f44d32d8326e90cb86814ac9118890c"
+      },
+      {
+       "url": "https://api-web.nhle.com/v1/gamecenter/2026020579/boxscore",
+       "observed_utc": "2026-12-21T10:37:35.662493+00:00",
+       "sha256": "5b811b21930d040f235558122e9c2e100708152f413ca30c2537724465e2f676"
+      },
+      {
+       "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+       "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+       "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+      }
+     ]
+    }
+   },
+   "recent_schedule": [
+    [
+     2026020413,
+     "PIT",
+     "BUF",
+     "2026-11-28T01:00:00Z",
+     "KeyBank Center",
+     "REG"
+    ],
+    [
+     2026020441,
+     "BUF",
+     "EDM",
+     "2026-12-02T01:00:00Z",
+     "Rogers Place",
+     "SO"
+    ],
+    [
+     2026020455,
+     "BUF",
+     "CGY",
+     "2026-12-04T01:00:00Z",
+     "Scotiabank Saddledome",
+     "REG"
+    ],
+    [
+     2026020462,
+     "BUF",
+     "VAN",
+     "2026-12-05T02:00:00Z",
+     "Rogers Arena",
+     "REG"
+    ],
+    [
+     2026020481,
+     "BUF",
+     "SEA",
+     "2026-12-07T01:00:00Z",
+     "Climate Pledge Arena",
+     "REG"
+    ],
+    [
+     2026020499,
+     "EDM",
+     "BUF",
+     "2026-12-11T00:00:00Z",
+     "KeyBank Center",
+     "REG"
+    ],
+    [
+     2026020518,
+     "ANA",
+     "BUF",
+     "2026-12-13T00:00:00Z",
+     "KeyBank Center",
+     "OT"
+    ],
+    [
+     2026020531,
+     "BUF",
+     "OTT",
+     "2026-12-14T19:00:00Z",
+     "Canadian Tire Centre",
+     "OT"
+    ],
+    [
+     2026020537,
+     "CGY",
+     "BUF",
+     "2026-12-16T00:00:00Z",
+     "KeyBank Center",
+     "OT"
+    ],
+    [
+     2026020559,
+     "MTL",
+     "BUF",
+     "2026-12-19T00:30:00Z",
+     "KeyBank Center",
+     "OT"
+    ]
+   ],
+   "club_source": {
+    "url": "https://api-web.nhle.com/v1/club-schedule-season/BUF/20262027",
+    "observed_utc": "2026-12-21T10:37:39.283723+00:00",
+    "sha256": "8aa96c02fc159ac7ac571b8abf45358f6e4d9647e8668f9d213b22c733b319ec"
+   },
+   "previous_start_gap_hours": 46.5,
+   "b2b_local_game_dates": false,
+   "prior_games_in_7d": 3,
+   "travel": [
+    "KeyBank Center",
+    "KeyBank Center"
+   ],
+   "prior_direct_meetings": [
+    [
+     2026020221,
+     "BUF",
+     "LAK",
+     "2026-10-31T20:00:00Z",
+     "Crypto.com Arena",
+     "REG"
+    ]
+   ],
+   "team_profile_comparables": {
+    "target": [
+     [
+      2.555056,
+      2.1966419999999998
+     ],
+     [
+      2026020513,
+      2026020525,
+      2026020538,
+      2026020554,
+      2026020572
+     ]
+    ],
+    "matches": [
+     [
+      0.47122,
+      "TBL",
+      2026020293,
+      [
+       2.2567139999999997,
+       1.8318919999999999
+      ],
+      [
+       2026020219,
+       2026020238,
+       2026020253,
+       2026020273,
+       2026020280
+      ]
+     ],
+     [
+      0.51381,
+      "DAL",
+      2026020322,
+      [
+       2.06384,
+       2.3473479999999998
+      ],
+      [
+       2026020225,
+       2026020243,
+       2026020258,
+       2026020272,
+       2026020306
+      ]
+     ],
+     [
+      0.57418,
+      "OTT",
+      2026020247,
+      [
+       2.1056660000000003,
+       1.8392499999999998
+      ],
+      [
+       2026020171,
+       2026020196,
+       2026020212,
+       2026020222,
+       2026020231
+      ]
+     ]
+    ],
+    "definition": "Closest Euclidean prior five verified 5v5 xGF/xGA per game. Both profiles require all five official preceding IDs. Limited to clubs checked this run; not individual matchup equivalence.",
+    "source_index_commit": "36a59816857cba944fd9107ecd4b58d1c1121e11"
+   },
+   "active_skaters_vs_previous": {
+    "previous_id": 2026020559,
+    "source": {
+     "path": "data/shadow/daily-archive/2026-12-19/games/2026020559-v1.json",
+     "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+     "teams": [
+      "MTL",
+      "BUF"
+     ],
+     "date_kst": "2026-12-19"
+    },
+    "added": [
+     8479941
+    ],
+    "removed": [
+     8475722
+    ]
+   },
+   "nhl_projected_lineup": [
+    "Zach Benson -- Tage Thompson -- Josh Doan",
+    "Peyton Krebs -- Jiri Kulich -- Jack Quinn",
+    "Tyson Kozak -- Josh Norris -- Konsta Helenius",
+    "Beck Malenstyn -- Justin Danforth -- Sam Carrick",
+    "Olen Zellweger -- Rasmus Dahlin",
+    "Owen Power – Braden Schneider",
+    "Conor Timmins -- Zach Metsa",
+    "Ukko-Pekka Luukkonen",
+    "Alex Lyon"
+   ],
+   "reported_injuries": "Injured: Jason Zucker (upper body), Mattias Samuelsson (lower body), Noah Ostlund (lower body), Matt Grzelcyk (lower body)",
+   "pp_pk_seconds_from_shifts": {
+    "PP": {
+     "8475842": 8,
+     "8480839": 57,
+     "8482671": 64,
+     "8482896": 1,
+     "8481522": 39,
+     "8482659": 61,
+     "8482097": 81,
+     "8484145": 80,
+     "8479420": 62,
+     "8484797": 58,
+     "8480064": 50,
+     "8483468": 29,
+     "8482073": 10
+    },
+    "PK": {
+     "8475842": 63,
+     "8479982": 178,
+     "8482896": 86,
+     "8482073": 134,
+     "8479359": 96,
+     "8484145": 92,
+     "8482659": 108,
+     "8482671": 104,
+     "8481522": 32,
+     "8482803": 59
+    }
+   },
+   "special_teams_reg_model_xg_for": {
+    "PP": [
+     0,
+     0
+    ],
+    "PK": [
+     0,
+     0
+    ]
+   },
+   "field_verified": {
+    "regulation_score": true,
+    "dressed_players_and_goalies": true,
+    "faceoffs_hits_blocks_penalty_pp": true,
+    "team_5v5_xg": true,
+    "5v5_attempts_and_shots": true,
+    "shared_5v5_unit_seconds": true,
+    "pp_pk_shift_time": true,
+    "recent_schedule_rest_venue": true,
+    "previous_three_personal_starts": true,
+    "full_prior_three_verified_gsax": true,
+    "roster_changes_vs_previous_game": true,
+    "team_level_comparable_opponents": true,
+    "provider_HDCF": false,
+    "verified_injury_cause_and_replacement_effect_all_skaters": false,
+    "nhl_projected_lineup": true,
+    "reported_injury_list": true,
+    "unit_performance_stable_shift_event_sample": true,
+    "opposing_units_observed": true,
+    "special_teams_regulation_shot_quality": true,
+    "direct_meeting_lookup": true,
+    "observed_score_states": true,
+    "assigned_pp_pk_tactical_position": false,
+    "verified_replacement_effect": false,
+    "individual_matchup_analogue": false,
+    "model_5v5_score_state": true,
+    "current_goalies_verified_shot_quality": true
+   },
+   "5v5_units": [
+    [
+     "F3",
+     [
+      8481522,
+      8482097,
+      8483468
+     ],
+     350,
+     11,
+     0.21472,
+     0.34446
+    ],
+    [
+     "D2",
+     [
+      8480839,
+      8482803
+     ],
+     921,
+     16,
+     0.69505,
+     0.38984
+    ],
+    [
+     "F3",
+     [
+      8481522,
+      8482097,
+      8484145
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8479420,
+      8482097,
+      8484145
+     ],
+     120,
+     3,
+     0.0,
+     0.16962
+    ],
+    [
+     "F3",
+     [
+      8479420,
+      8482659,
+      8484145
+     ],
+     906,
+     24,
+     1.05024,
+     0.38896
+    ],
+    [
+     "D2",
+     [
+      8480839,
+      8482073
+     ],
+     143,
+     6,
+     0.12739,
+     0.02463
+    ],
+    [
+     "D2",
+     [
+      8482073,
+      8482671
+     ],
+     736,
+     15,
+     0.45123,
+     0.34458
+    ],
+    [
+     "F3",
+     [
+      8480064,
+      8482896,
+      8484797
+     ],
+     270,
+     4,
+     0.12967,
+     0.06388
+    ],
+    [
+     "F3",
+     [
+      8475842,
+      8479359,
+      8479941
+     ],
+     175,
+     5,
+     0.04128,
+     0.17801
+    ],
+    [
+     "D2",
+     [
+      8479982,
+      8484305
+     ],
+     596,
+     14,
+     0.43732,
+     0.24684
+    ],
+    [
+     "F3",
+     [
+      8479941,
+      8481522,
+      8483468
+     ],
+     6,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8479420,
+      8481522,
+      8482097
+     ],
+     28,
+     1,
+     0.05883,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8479420,
+      8481522,
+      8482659
+     ],
+     27,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8482073,
+      8482803
+     ],
+     90,
+     4,
+     0.02514,
+     0.1927
+    ],
+    [
+     "D2",
+     [
+      8480839,
+      8484305
+     ],
+     159,
+     4,
+     0.0283,
+     0.30986
+    ],
+    [
+     "F3",
+     [
+      8479359,
+      8480064,
+      8484797
+     ],
+     9,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475842,
+      8479359,
+      8484797
+     ],
+     29,
+     2,
+     0.0,
+     0.05506
+    ],
+    [
+     "F3",
+     [
+      8479359,
+      8479941,
+      8483468
+     ],
+     6,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8479359,
+      8482097,
+      8483468
+     ],
+     5,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8481522,
+      8482659,
+      8483468
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8482073,
+      8484305
+     ],
+     48,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8482659,
+      8483468,
+      8484145
+     ],
+     43,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8482097,
+      8483468,
+      8484145
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8481522,
+      8483468,
+      8484797
+     ],
+     16,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8479982,
+      8482073
+     ],
+     63,
+     1,
+     0.14005,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8480064,
+      8481522,
+      8484797
+     ],
+     5,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8479420,
+      8482896,
+      8484797
+     ],
+     9,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8479420,
+      8484145,
+      8484797
+     ],
+     24,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475842,
+      8479941,
+      8481522
+     ],
+     6,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8480064,
+      8484145,
+      8484797
+     ],
+     7,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8482671,
+      8484305
+     ],
+     88,
+     3,
+     0.0,
+     0.12321
+    ],
+    [
+     "D2",
+     [
+      8479982,
+      8482803
+     ],
+     26,
+     1,
+     0.0,
+     0.01336
+    ],
+    [
+     "F3",
+     [
+      8480064,
+      8482659,
+      8484145
+     ],
+     31,
+     2,
+     0.00788,
+     0.01336
+    ],
+    [
+     "F3",
+     [
+      8475842,
+      8479941,
+      8484145
+     ],
+     12,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475842,
+      8482659,
+      8484145
+     ],
+     2,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8479982,
+      8482671
+     ],
+     166,
+     8,
+     0.2649,
+     0.24926
+    ],
+    [
+     "F3",
+     [
+      8482896,
+      8483468,
+      8484797
+     ],
+     5,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475842,
+      8479359,
+      8482896
+     ],
+     46,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8482097,
+      8483468,
+      8484797
+     ],
+     255,
+     4,
+     0.21018,
+     0.02023
+    ],
+    [
+     "F3",
+     [
+      8481522,
+      8482097,
+      8484797
+     ],
+     76,
+     2,
+     0.0283,
+     0.07302
+    ],
+    [
+     "F3",
+     [
+      8479941,
+      8481522,
+      8484797
+     ],
+     17,
+     1,
+     0.0,
+     0.2548
+    ],
+    [
+     "F3",
+     [
+      8479941,
+      8480064,
+      8481522
+     ],
+     310,
+     5,
+     0.2002,
+     0.10723
+    ],
+    [
+     "F3",
+     [
+      8480064,
+      8482097,
+      8483468
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8479941,
+      8480064,
+      8483468
+     ],
+     18,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8479420,
+      8482097,
+      8483468
+     ],
+     14,
+     1,
+     0.10643,
+     0.0
+    ],
+    [
+     "D2",
+     [
+      8480839,
+      8482671
+     ],
+     20,
+     1,
+     0.18077,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8479941,
+      8480064,
+      8482896
+     ],
+     45,
+     2,
+     0.22937,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8479420,
+      8479941,
+      8482896
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8479420,
+      8479941,
+      8484145
+     ],
+     11,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8482097,
+      8484145,
+      8484797
+     ],
+     29,
+     1,
+     0.03752,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8475842,
+      8481522,
+      8484797
+     ],
+     4,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475842,
+      8479941,
+      8482896
+     ],
+     50,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8480064,
+      8481522,
+      8484145
+     ],
+     1,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475842,
+      8483468,
+      8484797
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475842,
+      8482896,
+      8483468
+     ],
+     5,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8475842,
+      8479359,
+      8480064
+     ],
+     9,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8482803,
+      8484305
+     ],
+     18,
+     0,
+     null,
+     null
+    ],
+    [
+     "D2",
+     [
+      8479982,
+      8480839
+     ],
+     88,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8482097,
+      8482896,
+      8484797
+     ],
+     98,
+     1,
+     0.03553,
+     0.0
+    ],
+    [
+     "F3",
+     [
+      8482659,
+      8484145,
+      8484797
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8479420,
+      8479941,
+      8481522
+     ],
+     3,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8479941,
+      8480064,
+      8484145
+     ],
+     40,
+     4,
+     0.0,
+     0.22565
+    ],
+    [
+     "F3",
+     [
+      8480064,
+      8481522,
+      8482097
+     ],
+     4,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8480064,
+      8482097,
+      8482896
+     ],
+     10,
+     0,
+     null,
+     null
+    ],
+    [
+     "F3",
+     [
+      8481522,
+      8482097,
+      8482896
+     ],
+     13,
+     0,
+     null,
+     null
+    ]
+   ],
+   "5v5_common_ice_seconds": 3167,
+   "5v5_model_by_score_before_event_second": {
+    "tied": [
+     21,
+     18,
+     2.87446,
+     0.7567300000000001
+    ],
+    "leading": [
+     21,
+     19,
+     1.25668,
+     1.36426
+    ]
+   },
+   "moneypuck_high_danger_unblocked_xgoal_ge_0_20_for_against": [
+    3,
+    2
+   ],
+   "regulation_score_state_seconds": {
+    "tied": 1691,
+    "leading": 1909,
+    "one_goal_margin": 1827
+   },
+   "missing_reasons": {
+    "provider_HDCF": "Natural Stat Trick game page not retrieved; model-specific xGoal >= 0.20 count reported separately.",
+    "verified_injury_cause_and_replacement_effect_all_skaters": "Official injury list and roster changes do not establish all replacement roles and effects.",
+    "assigned_pp_pk_tactical_position": "Observed personnel/seconds available. Tactical PP/PK position assignment not verified.",
+    "verified_replacement_effect": "No causally verified replacement impact for this game.",
+    "individual_matchup_analogue": "Historical team-level profiles available. Individual role equivalence not verified."
+   }
+  }
+ },
+ "definitions": {
+  "regulation": "P1-P3 goal events per team checked against linescore and full box final.",
+  "units": "Regulation NHL shift overlap seconds with 5 skaters + goalie per team. Ordered rows: type, sorted player IDs, seconds, exact stable matched unblocked events, sample xGF, sample xGA. Matchup rows start with F3 and opposing D2. Exclude transition-second and non-unique official-event matches from sample xG.",
+  "shots": "P1–3 MoneyPuck, both goalies; 5 skaters each for 5v5. xGoal >=0.20 high danger is model specific. PP/PK model totals use numerical advantage. Goalie GSAx requires complete event identity multiset and official box shots and goals match, includes OT excludes SO.",
+  "state": "Score state before event second. PP opportunities and roster box whole game; shifts/PP personnel regulation. Shift personnel do not establish tactical role.",
+  "missing": "field_verified=false kept pending. Provider HDCF unavailable; no complete observed injury causality, assigned PP/PK tactical positions or individual analogue verification. Goalie residuals withheld for unreconciled counts/identities or fewer than three starts."
+ }
+}

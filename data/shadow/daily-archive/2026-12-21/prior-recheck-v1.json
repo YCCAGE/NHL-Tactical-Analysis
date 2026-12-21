@@ -1,0 +1,890 @@
+{
+ "previous": {
+  "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+  "path": "data/shadow/daily-archive/2026-12-20/prior-recheck-v1.json",
+  "previous": {
+   "path": "data/shadow/daily-archive/2026-12-19/prior-recheck-v1.json",
+   "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+   "previous": {
+    "path": "data/shadow/daily-archive/2026-12-18/prior-recheck-v1.json",
+    "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+    "previous": {
+     "path": "data/shadow/daily-archive/2026-12-17/prior-recheck-v1.json",
+     "commit": "6218b7bc163dade76041366dfcc747733bddb961",
+     "previous": {
+      "path": "data/shadow/daily-archive/2026-12-16/prior-recheck-v1.json",
+      "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+      "previous": {
+       "path": "data/shadow/daily-archive/2026-12-15/prior-recheck-v1.json",
+       "commit": "19c05235756794140416febe575c258b034d515f",
+       "prior": {
+        "path": "data/shadow/daily-archive/2026-12-14/prior-recheck-v1.json",
+        "commit": "474032edeaf75268bc02d7c69623ef107f56396c",
+        "prior": {
+         "prior": {
+          "path": "data/shadow/daily-archive/2026-12-12/prior-coverage-recheck-v1.json",
+          "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+          "scope": "Earlier incomplete GSAx families rechecked against event/box identities. Official provider HDCF remains missing. Unresolved required fields are pending for both sides."
+         },
+         "path": "data/shadow/daily-archive/2026-12-13/prior-recheck-v1.json",
+         "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+         "scope": "Previous intake unresolved starter events and provider HDCF. Unresolved fields retain last verified IDs."
+        }
+       }
+      },
+      "coverage_by_field": {
+       "path": "data/shadow/daily-archive/2026-12-16/intake-v1.json",
+       "commit": "384d8de60333b1a96ad1b0318e4320c0c1b6da31"
+      }
+     }
+    }
+   }
+  }
+ },
+ "prior_intake": "data/shadow/daily-archive/2026-12-20/intake-v1.json",
+ "prior_intake_commit": "48cbd96c37e9b2e82045e931431944c89bb92310",
+ "pending_schedule_closed": [
+  2026020577
+ ],
+ "goalie_rechecks": [
+  {
+   "target": 2026020567,
+   "team": "BOS",
+   "game_id": 2026020429,
+   "goalie": 8480022,
+   "quality": {
+    "verified": false,
+    "official": 37,
+    "model": 37,
+    "linked": 36,
+    "xga": null,
+    "gsax": null,
+    "saves": 21,
+    "ga": 3,
+    "shots": 24,
+    "toi": "62:47",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020429/play-by-play",
+      "observed_utc": "2026-12-21T10:38:42.124163+00:00",
+      "sha256": "b135c25ea647ccafac3d48bd051dd4c4c39eddf21a0e35870dd2cd67f2f364d0"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020429/boxscore",
+      "observed_utc": "2026-12-21T10:38:42.241182+00:00",
+      "sha256": "77cfb08ec2b24b1349ef547db32f239f9f3a8d642a2a7fb697a2bd6686796e17"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020567-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "BOS",
+     "NJD"
+    ]
+   }
+  },
+  {
+   "target": 2026020567,
+   "team": "BOS",
+   "game_id": 2026020502,
+   "goalie": 8480022,
+   "quality": {
+    "verified": false,
+    "official": 43,
+    "model": 42,
+    "linked": 42,
+    "xga": null,
+    "gsax": null,
+    "saves": 34,
+    "ga": 1,
+    "shots": 35,
+    "toi": "60:00",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020502/play-by-play",
+      "observed_utc": "2026-12-21T10:38:42.164392+00:00",
+      "sha256": "50c247caa263b3fe850838731d0bb3b871a27b6173bfb6923719a9bc94644681"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020502/boxscore",
+      "observed_utc": "2026-12-21T10:38:42.167599+00:00",
+      "sha256": "491f47a79deccf94ac9ff1baaa5c87de1552bbb4655c7dd0bc5022cf2f0e53d6"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020567-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "BOS",
+     "NJD"
+    ]
+   }
+  },
+  {
+   "target": 2026020567,
+   "team": "NJD",
+   "game_id": 2026020291,
+   "goalie": 8474596,
+   "quality": {
+    "verified": false,
+    "official": 36,
+    "model": 37,
+    "linked": 36,
+    "xga": null,
+    "gsax": null,
+    "saves": 21,
+    "ga": 3,
+    "shots": 24,
+    "toi": "58:52",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020291/play-by-play",
+      "observed_utc": "2026-12-21T10:38:42.209150+00:00",
+      "sha256": "60114210df91d5069a07e0ab5a1a2da290453065eec367671526ab593c292151"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020291/boxscore",
+      "observed_utc": "2026-12-21T10:38:42.163900+00:00",
+      "sha256": "c7cec704396285a676f0f2e99ad65790ffb347fff70c1ed5c30f6342cc47a606"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020567-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "BOS",
+     "NJD"
+    ]
+   }
+  },
+  {
+   "target": 2026020567,
+   "team": "NJD",
+   "game_id": 2026020467,
+   "goalie": 8474596,
+   "quality": {
+    "verified": false,
+    "official": 45,
+    "model": 44,
+    "linked": 43,
+    "xga": null,
+    "gsax": null,
+    "saves": 29,
+    "ga": 4,
+    "shots": 33,
+    "toi": "60:00",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020467/play-by-play",
+      "observed_utc": "2026-12-21T10:38:42.300855+00:00",
+      "sha256": "1b597cb7333f3bd1d83d02ce2fb9795ba06676e88f95ba68eddf43c0e099dc26"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020467/boxscore",
+      "observed_utc": "2026-12-21T10:38:42.241881+00:00",
+      "sha256": "b16a3eb61992e666cb0c2696778ac9d52250096182cf7e93c7b710ebc278245e"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020567-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "BOS",
+     "NJD"
+    ]
+   }
+  },
+  {
+   "target": 2026020568,
+   "team": "CGY",
+   "game_id": 2026020468,
+   "goalie": 8482445,
+   "quality": {
+    "verified": false,
+    "official": 12,
+    "model": 12,
+    "linked": 11,
+    "xga": null,
+    "gsax": null,
+    "saves": 6,
+    "ga": 4,
+    "shots": 10,
+    "toi": "13:52",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020468/play-by-play",
+      "observed_utc": "2026-12-21T10:38:42.211595+00:00",
+      "sha256": "6dff7ec180e686a21585f36f4ca0d0bdae1aebf783b40887ce1e5e8566e41882"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020468/boxscore",
+      "observed_utc": "2026-12-21T10:38:42.240251+00:00",
+      "sha256": "957dc8606033e4f2540943f96f2f64456ee174cab3f740d8d49a0c3134499077"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020568-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "CGY",
+     "FLA"
+    ]
+   }
+  },
+  {
+   "target": 2026020568,
+   "team": "CGY",
+   "game_id": 2026020511,
+   "goalie": 8482445,
+   "quality": {
+    "verified": false,
+    "official": 42,
+    "model": 43,
+    "linked": 42,
+    "xga": null,
+    "gsax": null,
+    "saves": 29,
+    "ga": 4,
+    "shots": 33,
+    "toi": "60:00",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020511/play-by-play",
+      "observed_utc": "2026-12-21T10:38:42.247325+00:00",
+      "sha256": "8a13f19925bcc9348124f58d5343530396f79f73679068b0284f1a432f9a663f"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020511/boxscore",
+      "observed_utc": "2026-12-21T10:38:42.155910+00:00",
+      "sha256": "eb43080487c7b0e9b067bb7f4311155af599fef8dcad105700420aaed5907bfa"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020568-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "CGY",
+     "FLA"
+    ]
+   }
+  },
+  {
+   "target": 2026020568,
+   "team": "FLA",
+   "game_id": 2026020521,
+   "goalie": 8474593,
+   "quality": {
+    "verified": false,
+    "official": 57,
+    "model": 56,
+    "linked": 56,
+    "xga": null,
+    "gsax": null,
+    "saves": 35,
+    "ga": 4,
+    "shots": 39,
+    "toi": "64:51",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020521/play-by-play",
+      "observed_utc": "2026-12-21T10:38:42.255787+00:00",
+      "sha256": "b1999692d9497ccb7b29ebd248acf6715ae5ca76d9e9bd85c7dfc1d75b46e6a4"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020521/boxscore",
+      "observed_utc": "2026-12-21T10:38:42.152202+00:00",
+      "sha256": "16a571364f9110600791639ede93eb4e597857d572b30a98d54b78cf3a98b913"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020568-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "CGY",
+     "FLA"
+    ]
+   }
+  },
+  {
+   "target": 2026020569,
+   "team": "EDM",
+   "game_id": 2026020499,
+   "goalie": 8477465,
+   "quality": {
+    "verified": false,
+    "official": 46,
+    "model": 45,
+    "linked": 45,
+    "xga": null,
+    "gsax": null,
+    "saves": 25,
+    "ga": 1,
+    "shots": 26,
+    "toi": "60:00",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020499/play-by-play",
+      "observed_utc": "2026-12-21T10:38:42.255471+00:00",
+      "sha256": "3819a83f80d8a07f6cc6911aa4519c39da7f3358c4ab3faac47eafbfe8411b2f"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020499/boxscore",
+      "observed_utc": "2026-12-21T10:38:42.164773+00:00",
+      "sha256": "3229a1a2c3cb27ddeacb47e2201358adb2cd3b77bac0bd60b998d65dd51834c6"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020569-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "UTA",
+     "EDM"
+    ]
+   }
+  },
+  {
+   "target": 2026020570,
+   "team": "TOR",
+   "game_id": 2026020519,
+   "goalie": 8476932,
+   "quality": {
+    "verified": false,
+    "official": 48,
+    "model": 47,
+    "linked": 47,
+    "xga": null,
+    "gsax": null,
+    "saves": 32,
+    "ga": 3,
+    "shots": 35,
+    "toi": "63:51",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020519/play-by-play",
+      "observed_utc": "2026-12-21T10:38:39.712190+00:00",
+      "sha256": "4b460b155e18ce7c5fbb334b3c399a430459b71669d5194b1b4ac3a910c1a6cc"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020519/boxscore",
+      "observed_utc": "2026-12-21T10:38:39.571579+00:00",
+      "sha256": "bc6e3a466d562227d693664e12c3413844bb06284a8268aac9c1e7d93b0ca13c"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020570-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "TBL",
+     "TOR"
+    ]
+   }
+  },
+  {
+   "target": 2026020570,
+   "team": "TOR",
+   "game_id": 2026020544,
+   "goalie": 8476932,
+   "quality": {
+    "verified": false,
+    "official": 63,
+    "model": 63,
+    "linked": 62,
+    "xga": null,
+    "gsax": null,
+    "saves": 41,
+    "ga": 3,
+    "shots": 44,
+    "toi": "64:18",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020544/play-by-play",
+      "observed_utc": "2026-12-21T10:38:39.490690+00:00",
+      "sha256": "57f3453c7ca76f0ed15f257876d7d5fa3f52b7482b53de502f13e2ef1e4fbd90"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020544/boxscore",
+      "observed_utc": "2026-12-21T10:38:39.567657+00:00",
+      "sha256": "b1c5ddb5a3dcc374d53f702b02b055f58a15ad985af40cac3be959b2fcfc4476"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020570-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "TBL",
+     "TOR"
+    ]
+   }
+  },
+  {
+   "target": 2026020571,
+   "team": "STL",
+   "game_id": 2026020542,
+   "goalie": 8480981,
+   "quality": {
+    "verified": false,
+    "official": 48,
+    "model": 48,
+    "linked": 47,
+    "xga": null,
+    "gsax": null,
+    "saves": 32,
+    "ga": 1,
+    "shots": 33,
+    "toi": "64:43",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/play-by-play",
+      "observed_utc": "2026-12-21T10:38:33.080394+00:00",
+      "sha256": "595f7eb0fe886b12b368b0ae5e568659efcc3483b22de7ce0aa05a5b47b74672"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/boxscore",
+      "observed_utc": "2026-12-21T10:38:33.163966+00:00",
+      "sha256": "d4e88d30157fa31200695984fe05f9bb6b0894cd9b3e6ec4bd961c2764e19416"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020571-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "STL",
+     "WSH"
+    ]
+   }
+  },
+  {
+   "target": 2026020571,
+   "team": "WSH",
+   "game_id": 2026020524,
+   "goalie": 8480313,
+   "quality": {
+    "verified": false,
+    "official": 35,
+    "model": 36,
+    "linked": 35,
+    "xga": null,
+    "gsax": null,
+    "saves": 24,
+    "ga": 0,
+    "shots": 24,
+    "toi": "60:00",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020524/play-by-play",
+      "observed_utc": "2026-12-21T10:38:39.530953+00:00",
+      "sha256": "6230ec7f92e80db1ea9f569601a589f1f0f714a51b1f29bff002c77a31cff015"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020524/boxscore",
+      "observed_utc": "2026-12-21T10:38:39.575220+00:00",
+      "sha256": "6f64e6108d7d36ef42a48135a40108461ddbad85adcbd27a891291752adb4f05"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020571-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "STL",
+     "WSH"
+    ]
+   }
+  },
+  {
+   "target": 2026020572,
+   "team": "LAK",
+   "game_id": 2026020426,
+   "goalie": 8476341,
+   "quality": {
+    "verified": false,
+    "official": 48,
+    "model": 48,
+    "linked": 47,
+    "xga": null,
+    "gsax": null,
+    "saves": 31,
+    "ga": 4,
+    "shots": 35,
+    "toi": "60:00",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020426/play-by-play",
+      "observed_utc": "2026-12-21T10:38:39.579365+00:00",
+      "sha256": "ff77253e0132c463e488d3b05e601c8c1d7eab483ff1d141fc1f54ec1b579621"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020426/boxscore",
+      "observed_utc": "2026-12-21T10:38:39.699593+00:00",
+      "sha256": "daf8324744a15332b4627a5e273fb954d17ca1191050299e6b4b64287caf746b"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020572-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "LAK",
+     "CBJ"
+    ]
+   }
+  },
+  {
+   "target": 2026020572,
+   "team": "CBJ",
+   "game_id": 2026020505,
+   "goalie": 8482982,
+   "quality": {
+    "verified": false,
+    "official": 63,
+    "model": 64,
+    "linked": 62,
+    "xga": null,
+    "gsax": null,
+    "saves": 33,
+    "ga": 4,
+    "shots": 37,
+    "toi": "60:00",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020505/play-by-play",
+      "observed_utc": "2026-12-21T10:38:39.575694+00:00",
+      "sha256": "f92f76e147f1efba22736805e03c15734fac603206e9896294df0fd3bb3efdf7"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020505/boxscore",
+      "observed_utc": "2026-12-21T10:38:39.703605+00:00",
+      "sha256": "63f1c43307642f4ae0dd61d689b98db261624a6075b0b76448cb463794d4b6e2"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020572-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "LAK",
+     "CBJ"
+    ]
+   }
+  },
+  {
+   "target": 2026020573,
+   "team": "MIN",
+   "game_id": 2026020517,
+   "goalie": 8482661,
+   "quality": {
+    "verified": false,
+    "official": 34,
+    "model": 34,
+    "linked": 32,
+    "xga": null,
+    "gsax": null,
+    "saves": 20,
+    "ga": 1,
+    "shots": 21,
+    "toi": "59:56",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020517/play-by-play",
+      "observed_utc": "2026-12-21T10:38:39.692218+00:00",
+      "sha256": "755f195eafef75a63c67529911d34799cd270e3ea3c13e8aac18e6b9127ca956"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020517/boxscore",
+      "observed_utc": "2026-12-21T10:38:39.511900+00:00",
+      "sha256": "b2eaaf0daab8e1ecb5768a89cc462d29d099b17bd8c4b413a0208fc10dfaf340"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020573-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "MTL",
+     "MIN"
+    ]
+   }
+  },
+  {
+   "target": 2026020574,
+   "team": "WPG",
+   "game_id": 2026020447,
+   "goalie": 8479973,
+   "quality": {
+    "verified": false,
+    "official": 57,
+    "model": 57,
+    "linked": 56,
+    "xga": null,
+    "gsax": null,
+    "saves": 34,
+    "ga": 5,
+    "shots": 39,
+    "toi": "64:52",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/play-by-play",
+      "observed_utc": "2026-12-21T10:38:39.747683+00:00",
+      "sha256": "b4fcac3278c2a272b22117c34c5810630ad93d2fbd1a9f487345a75b67c6eb91"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/boxscore",
+      "observed_utc": "2026-12-21T10:38:39.703605+00:00",
+      "sha256": "4a1124acae6481f718030e5b86d8f4c754f92d58fb28596653400312391f1298"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020574-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "DAL",
+     "WPG"
+    ]
+   }
+  },
+  {
+   "target": 2026020574,
+   "team": "WPG",
+   "game_id": 2026020480,
+   "goalie": 8479973,
+   "quality": {
+    "verified": false,
+    "official": 42,
+    "model": 43,
+    "linked": 42,
+    "xga": null,
+    "gsax": null,
+    "saves": 23,
+    "ga": 4,
+    "shots": 27,
+    "toi": "59:33",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020480/play-by-play",
+      "observed_utc": "2026-12-21T10:38:33.211536+00:00",
+      "sha256": "491f002073ceb6ac81506159bdee6f6cf041af98525352d0d78b98e73fdabc78"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020480/boxscore",
+      "observed_utc": "2026-12-21T10:38:33.236428+00:00",
+      "sha256": "985447c796975077cd4fa3066a88ef5f36745f739bf139e99cc6936674375cd0"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020574-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "DAL",
+     "WPG"
+    ]
+   }
+  },
+  {
+   "target": 2026020574,
+   "team": "WPG",
+   "game_id": 2026020542,
+   "goalie": 8479973,
+   "quality": {
+    "verified": false,
+    "official": 50,
+    "model": 49,
+    "linked": 49,
+    "xga": null,
+    "gsax": null,
+    "saves": 34,
+    "ga": 1,
+    "shots": 35,
+    "toi": "65:00",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/play-by-play",
+      "observed_utc": "2026-12-21T10:38:33.080394+00:00",
+      "sha256": "595f7eb0fe886b12b368b0ae5e568659efcc3483b22de7ce0aa05a5b47b74672"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/boxscore",
+      "observed_utc": "2026-12-21T10:38:33.163966+00:00",
+      "sha256": "d4e88d30157fa31200695984fe05f9bb6b0894cd9b3e6ec4bd961c2764e19416"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020574-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "DAL",
+     "WPG"
+    ]
+   }
+  },
+  {
+   "target": 2026020575,
+   "team": "VAN",
+   "game_id": 2026020549,
+   "goalie": 8482447,
+   "quality": {
+    "verified": false,
+    "official": 37,
+    "model": 38,
+    "linked": 37,
+    "xga": null,
+    "gsax": null,
+    "saves": 26,
+    "ga": 3,
+    "shots": 29,
+    "toi": "58:18",
+    "source": [
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020549/play-by-play",
+      "observed_utc": "2026-12-21T10:38:39.515457+00:00",
+      "sha256": "c30e3d6f8c5fe712c3b6245289b36196cdb8de2c92e66b1118af73dcdceba68e"
+     },
+     {
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020549/boxscore",
+      "observed_utc": "2026-12-21T10:38:39.578056+00:00",
+      "sha256": "da8ed9e4f563614f3d6c085342f7ccdb69d5377a23322e4404cac97baa474600"
+     },
+     {
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip?date=20261221",
+      "observed_utc": "2026-12-21T10:35:47.304998+00:00",
+      "sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12"
+     }
+    ]
+   },
+   "old": {
+    "commit": "76f6746f2436bb84e7158993828b01b1281f4791",
+    "path": "data/shadow/daily-archive/2026-12-20/games/2026020575-v1.json",
+    "date_kst": "2026-12-20",
+    "teams": [
+     "SJS",
+     "VAN"
+    ]
+   }
+  }
+ ],
+ "improved": 0,
+ "pending_xg_ids": [],
+ "note": "Other open field–game–team pairs remain in original intake and cumulative index; no backdating of newly observed data."
+}
