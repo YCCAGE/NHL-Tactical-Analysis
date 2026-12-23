@@ -1,0 +1,862 @@
+{
+  "schema": "tactical_evidence_v1",
+  "as_of_kst": "2026-12-23T22:30:00+09:00",
+  "target": {
+    "game_id": 2026020608,
+    "date_kst": "2026-12-27",
+    "away": "WPG",
+    "home": "MIN",
+    "scheduled_kst": "09:00",
+    "state": "FUTURE_NO_PREDICTION"
+  },
+  "sources": {
+    "dec12_game": "https://www.nhl.com/scores/htmlreports/20262027/GS020517.HTM",
+    "dec12_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020517.HTM",
+    "dec12_recap": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-12-2026",
+    "dec12_team": "https://www.nhl.com/jets/news/jets-come-up-short-against-central-leaders",
+    "oct13_game": "https://www.nhl.com/scores/htmlreports/20262027/GS020099.HTM",
+    "oct13_recap": "https://www.nhl.com/news/minnesota-wild-winnipeg-jets-game-recap-october-13-2026",
+    "dec22_recap": "https://www.nhl.com/news/winnipeg-jets-nashville-predators-game-recap-december-22-2026",
+    "dec12_archive": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/fb46175066778f5c3eb5af558dcf9752efa07e50/data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+    "dec22_archive": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/9d257561d4c09720697c50f4b405ac5b20003276/data/shadow/daily-archive/2026-12-23/games/2026020596-v1.json",
+    "kaprizov_profile": "https://www.nhl.com/wild/player/kirill-kaprizov-8478864/home",
+    "pickard_id": "https://www.nhl.com/sv/player/calvin-pickard-8475717/stats",
+    "future_fixture": "https://www.nhl.com/es/gamecenter/wpg-vs-min/2026/12/26/2026020608",
+    "coach_intention": "https://www.nhl.com/jets/news/topic/jets-news/3-things-samberg-wants-to-provide-more-offence",
+    "LAK_MIN_pilot": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/a7d1d6292adc9e7797e507bbb7be82e8022e6d21/data/shadow/tactical-evidence/2026-12-23/LAK-MIN-pilot-v1.json"
+  },
+  "records": [
+    {
+      "event_id": "517-1",
+      "game_id": 2026020517,
+      "event_date_et": "2026-12-12",
+      "period": 1,
+      "time_elapsed": "02:36",
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "stretch_pass_lateral_rush_finish",
+      "attack_players": [
+        {
+          "name": "E. Salomonsson",
+          "nhl_id": 8483510
+        },
+        {
+          "name": "K. Connor",
+          "nhl_id": 8478398
+        },
+        {
+          "name": "M. Scheifele",
+          "nhl_id": 8476460
+        }
+      ],
+      "goalie": {
+        "name": "J. Wallstedt",
+        "nhl_id": 8482661
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Salomonsson stretch to Connor; Connor backhands across to Scheifele, beating Wallstedt from left circle. MIN on ice jersey 3/7/12/23/78/30; defenders Maatta/Faber; no individual assignment inferred.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "dec12_game",
+        "dec12_recap",
+        "dec12_team",
+        "dec12_archive"
+      ]
+    },
+    {
+      "event_id": "517-2",
+      "game_id": 2026020517,
+      "event_date_et": "2026-12-12",
+      "period": 1,
+      "time_elapsed": "11:44",
+      "attacking_team": "MIN",
+      "defending_team": "WPG",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "low_angle_rebound_cross_slot_second_chance",
+      "attack_players": [
+        {
+          "name": "Q. Hughes",
+          "nhl_id": 8480800
+        },
+        {
+          "name": "B. Brink",
+          "nhl_id": 8481553
+        },
+        {
+          "name": "M. Shabanov",
+          "nhl_id": 8485702
+        }
+      ],
+      "goalie": {
+        "name": "N. Daws",
+        "nhl_id": 8482076
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Hughes low-angle effort recovered by Brink, pass to Shabanov near right post; initial shot stopped, rebound converted. WPG defending skaters 13/17/27/44/57.",
+      "outcome": "GOAL_AFTER_SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "dec12_game",
+        "dec12_recap",
+        "dec12_team",
+        "dec12_archive"
+      ]
+    },
+    {
+      "event_id": "517-3",
+      "game_id": 2026020517,
+      "event_date_et": "2026-12-12",
+      "period": 1,
+      "time_elapsed": "12:23",
+      "attacking_team": "MIN",
+      "defending_team": "WPG",
+      "strength": "5v5",
+      "phase": "transition_to_slot",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "stretch_entry_trailer_repeat_slot",
+      "attack_players": [
+        {
+          "name": "M. Kiersted",
+          "nhl_id": 8482641
+        },
+        {
+          "name": "B. Coleman",
+          "nhl_id": 8476399
+        },
+        {
+          "name": "J. Eriksson Ek",
+          "nhl_id": 8478493
+        }
+      ],
+      "goalie": {
+        "name": "N. Daws",
+        "nhl_id": 8482076
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Kiersted to Coleman entry then trailing Eriksson Ek. Thrun blocked initial attempt, Daws stopped second; third finished. WPG jerseys 8/38/55/61/81 on ice.",
+      "outcome": "GOAL_AFTER_BLOCK_AND_SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "dec12_game",
+        "dec12_recap",
+        "dec12_team",
+        "dec12_archive"
+      ]
+    },
+    {
+      "event_id": "517-4",
+      "game_id": 2026020517,
+      "event_date_et": "2026-12-12",
+      "period": 3,
+      "time_elapsed": "14:48",
+      "attacking_team": "MIN",
+      "defending_team": "WPG",
+      "strength": "5v5",
+      "phase": "offensive_zone_faceoff",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "faceoff_point_to_slot_deflection",
+      "attack_players": [
+        {
+          "name": "Z. Bogosian",
+          "nhl_id": 8474567
+        },
+        {
+          "name": "D. Yurov",
+          "nhl_id": 8483525
+        },
+        {
+          "name": "M. McCarron",
+          "nhl_id": 8477446
+        }
+      ],
+      "goalie": {
+        "name": "N. Daws",
+        "nhl_id": 8482076
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Yurov offensive faceoff sequence, Bogosian centering, Yurov effort redirected by McCarron; WPG skaters 7/36/45/54/57.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "dec12_game",
+        "dec12_recap",
+        "dec12_team",
+        "dec12_archive"
+      ]
+    },
+    {
+      "event_id": "517-5",
+      "game_id": 2026020517,
+      "event_date_et": "2026-12-12",
+      "period": 3,
+      "time_elapsed": null,
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "strength": "UNKNOWN",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_shot_traffic",
+      "attack_players": [
+        {
+          "name": "J. Morrissey",
+          "nhl_id": 8477504
+        }
+      ],
+      "goalie": {
+        "name": "J. Wallstedt",
+        "nhl_id": 8482661
+      },
+      "score_before_att_def": [
+        1,
+        3
+      ],
+      "detail": "Late Morrissey point shot through traffic stopped by Wallstedt, approx final 30 seconds; strength not proven from recap.",
+      "outcome": "SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "dec12_game",
+        "dec12_recap",
+        "dec12_team",
+        "dec12_archive"
+      ]
+    },
+    {
+      "event_id": "099-1",
+      "game_id": 2026020099,
+      "event_date_et": "2026-10-13",
+      "period": 1,
+      "time_elapsed": "01:50",
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_tip_slot",
+      "attack_players": [
+        {
+          "name": "N. Pionk",
+          "nhl_id": 8480145
+        },
+        {
+          "name": "C. Perfetti",
+          "nhl_id": 8482149
+        },
+        {
+          "name": "M. Scheifele",
+          "nhl_id": 8476460
+        }
+      ],
+      "goalie": {
+        "name": "Calvin Pickard",
+        "nhl_id": 8475717
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Perfetti redirected Pionk's shot. MIN defense Maatta/Bogosian.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "oct13_game",
+        "oct13_recap",
+        "dec12_archive",
+        "kaprizov_profile",
+        "pickard_id"
+      ]
+    },
+    {
+      "event_id": "099-2",
+      "game_id": 2026020099,
+      "event_date_et": "2026-10-13",
+      "period": 1,
+      "time_elapsed": "08:47",
+      "attacking_team": "MIN",
+      "defending_team": "WPG",
+      "strength": "5v5",
+      "phase": "forecheck",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "intercept_defensive_exit_rebound",
+      "attack_players": [
+        {
+          "name": "Kirill Kaprizov",
+          "nhl_id": 8478864
+        }
+      ],
+      "goalie": {
+        "name": "S. Skinner",
+        "nhl_id": 8479973
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Kaprizov intercepted Samberg exit pass; scored after Skinner's first stop. Samberg confirmed opponent on ice and directly named.",
+      "outcome": "GOAL_AFTER_SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "oct13_game",
+        "oct13_recap",
+        "dec12_archive",
+        "kaprizov_profile",
+        "pickard_id"
+      ]
+    },
+    {
+      "event_id": "099-3",
+      "game_id": 2026020099,
+      "event_date_et": "2026-10-13",
+      "period": 1,
+      "time_elapsed": "17:54",
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "below_goal_line_cross_crease",
+      "attack_players": [
+        {
+          "name": "N. Pionk",
+          "nhl_id": 8480145
+        },
+        {
+          "name": "M. Scheifele",
+          "nhl_id": 8476460
+        },
+        {
+          "name": "K. Connor",
+          "nhl_id": 8478398
+        }
+      ],
+      "goalie": {
+        "name": "Calvin Pickard",
+        "nhl_id": 8475717
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Pionk moved around cage then fed Scheifele across crease.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "oct13_game",
+        "oct13_recap",
+        "dec12_archive",
+        "kaprizov_profile",
+        "pickard_id"
+      ]
+    },
+    {
+      "event_id": "099-4",
+      "game_id": 2026020099,
+      "event_date_et": "2026-10-13",
+      "period": 1,
+      "time_elapsed": "18:38",
+      "attacking_team": "MIN",
+      "defending_team": "WPG",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_tip",
+      "attack_players": [
+        {
+          "name": "Kirill Kaprizov",
+          "nhl_id": 8478864
+        },
+        {
+          "name": "Q. Hughes",
+          "nhl_id": 8480800
+        }
+      ],
+      "goalie": {
+        "name": "S. Skinner",
+        "nhl_id": 8479973
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Kaprizov deflected Hughes shot to tie 44 seconds after losing lead.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "oct13_game",
+        "oct13_recap",
+        "dec12_archive",
+        "kaprizov_profile",
+        "pickard_id"
+      ]
+    },
+    {
+      "event_id": "099-5",
+      "game_id": 2026020099,
+      "event_date_et": "2026-10-13",
+      "period": 2,
+      "time_elapsed": "16:36",
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "left_hash_one_timer",
+      "attack_players": [
+        {
+          "name": "C. Perfetti",
+          "nhl_id": 8482149
+        },
+        {
+          "name": "G. Vilardi",
+          "nhl_id": 8480014
+        },
+        {
+          "name": "M. Scheifele",
+          "nhl_id": 8476460
+        }
+      ],
+      "goalie": {
+        "name": "Calvin Pickard",
+        "nhl_id": 8475717
+      },
+      "score_before_att_def": [
+        2,
+        2
+      ],
+      "detail": "Perfetti one-timer; MIN PK on ice 3/20/25/47. Exact structure unknown.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "oct13_game",
+        "oct13_recap",
+        "dec12_archive",
+        "kaprizov_profile",
+        "pickard_id"
+      ]
+    },
+    {
+      "event_id": "099-6",
+      "game_id": 2026020099,
+      "event_date_et": "2026-10-13",
+      "period": 3,
+      "time_elapsed": "04:06",
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "spin_escape_high_slot_shot",
+      "attack_players": [
+        {
+          "name": "K. Connor",
+          "nhl_id": 8478398
+        }
+      ],
+      "goalie": {
+        "name": "Calvin Pickard",
+        "nhl_id": 8475717
+      },
+      "score_before_att_def": [
+        3,
+        2
+      ],
+      "detail": "Connor turned away from Tyler Pitlick (8475752) for high-slot wrist shot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "oct13_game",
+        "oct13_recap",
+        "dec12_archive",
+        "kaprizov_profile",
+        "pickard_id"
+      ]
+    },
+    {
+      "event_id": "099-7",
+      "game_id": 2026020099,
+      "event_date_et": "2026-10-13",
+      "period": 3,
+      "time_elapsed": "14:42",
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "two_on_one_rush_finish",
+      "attack_players": [
+        {
+          "name": "C. Koepke",
+          "nhl_id": 8481043
+        },
+        {
+          "name": "V. Namestnikov",
+          "nhl_id": 8476480
+        }
+      ],
+      "goalie": {
+        "name": "Calvin Pickard",
+        "nhl_id": 8475717
+      },
+      "score_before_att_def": [
+        4,
+        2
+      ],
+      "detail": "Koepke rush with Namestnikov.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "oct13_game",
+        "oct13_recap",
+        "dec12_archive",
+        "kaprizov_profile",
+        "pickard_id"
+      ]
+    },
+    {
+      "event_id": "596-1",
+      "game_id": 2026020596,
+      "event_date_et": "2026-12-22",
+      "period": 1,
+      "time_elapsed": "03:55",
+      "attacking_team": "WPG",
+      "defending_team": "NSH",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "blocked_point_recovery_circle_one_timer",
+      "attack_players": [
+        {
+          "name": "J. Morrissey",
+          "nhl_id": 8477504
+        },
+        {
+          "name": "K. Connor",
+          "nhl_id": 8478398
+        }
+      ],
+      "goalie": {
+        "name": "Juuse Saros",
+        "nhl_id": 8477424
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Drury blocked initial Morrissey point shot; Morrissey recovered and shifted to Connor right circle.",
+      "outcome": "GOAL_AFTER_BLOCK",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "dec22_recap",
+        "dec22_archive"
+      ]
+    },
+    {
+      "event_id": "596-2",
+      "game_id": 2026020596,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "18:32",
+      "attacking_team": "WPG",
+      "defending_team": "NSH",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "high_slot_shot_rebound_netfront",
+      "attack_players": [
+        {
+          "name": "G. Vilardi",
+          "nhl_id": 8480014
+        },
+        {
+          "name": "M. Barron",
+          "nhl_id": 8480289
+        }
+      ],
+      "goalie": {
+        "name": "Juuse Saros",
+        "nhl_id": 8477424
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Vilardi high-slot snap shot stopped; Barron finished rebound.",
+      "outcome": "GOAL_AFTER_SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "dec22_recap",
+        "dec22_archive"
+      ]
+    },
+    {
+      "event_id": "596-3",
+      "game_id": 2026020596,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "19:31",
+      "attacking_team": "NSH",
+      "defending_team": "WPG",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "intercept_errant_pass_rush",
+      "attack_players": [
+        {
+          "name": "Ryan O'Reilly",
+          "nhl_id": 8475158
+        }
+      ],
+      "goalie": {
+        "name": "S. Skinner",
+        "nhl_id": 8479973
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "detail": "Errant WPG pass intercepted; O'Reilly raced in and scored. Exact passer not confirmed.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "dec22_recap",
+        "dec22_archive"
+      ]
+    },
+    {
+      "event_id": "596-4",
+      "game_id": 2026020596,
+      "event_date_et": "2026-12-22",
+      "period": 3,
+      "time_elapsed": "03:35",
+      "attacking_team": "NSH",
+      "defending_team": "WPG",
+      "strength": "5v5",
+      "phase": "transition_to_netfront",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "rush_followup_loose_puck",
+      "attack_players": [
+        {
+          "name": "Alex Kerfoot",
+          "nhl_id": 8477021
+        },
+        {
+          "name": "Nino Niederreiter",
+          "nhl_id": 8475799
+        }
+      ],
+      "goalie": {
+        "name": "S. Skinner",
+        "nhl_id": 8479973
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Kerfoot net drive and Niederreiter recovery equalized; regulation 2–2, shootout not regulation.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "dec22_recap",
+        "dec22_archive"
+      ]
+    }
+  ],
+  "coach_context": [
+    {
+      "game_id": 2026020517,
+      "date_et": "2026-12-12",
+      "coach": "Scott Arniel",
+      "team": "WPG",
+      "tenure": "2026-27",
+      "evidence_type": "POSTGAME_OBSERVED_COACH_ACCOUNT",
+      "pattern": "MIN tracked above puck and restricted subsequent odd-man rushes after opening goal; WPG neutral-zone possessions broke down per Pionk",
+      "source_refs": [
+        "dec12_team"
+      ],
+      "formation": "UNKNOWN"
+    },
+    {
+      "game_id": 2026020517,
+      "date_et": "2026-12-12",
+      "coach": "John Hynes",
+      "team": "MIN",
+      "tenure": "2026-27",
+      "evidence_type": "POSTGAME_OBSERVED_COACH_ACCOUNT",
+      "pattern": "MIN checked tightly, accelerated attack and went to net",
+      "source_refs": [
+        "dec12_recap"
+      ],
+      "formation": "UNKNOWN"
+    },
+    {
+      "game_id": null,
+      "coach": "Scott Arniel",
+      "team": "WPG",
+      "tenure": "2026-27",
+      "evidence_type": "COACH_INTENTION_NOT_OBSERVED_FORMATION",
+      "pattern": "All five participating in slot attack, aggressive retrieval and repeated chances; defenders activated",
+      "source_refs": [
+        "coach_intention"
+      ],
+      "formation": "UNKNOWN"
+    },
+    {
+      "game_id": 2026020596,
+      "date_et": "2026-12-22",
+      "coach": "Scott Arniel",
+      "team": "WPG",
+      "tenure": "2026-27",
+      "evidence_type": "POSTGAME_OBSERVED_COACH_ACCOUNT",
+      "pattern": "Deep puck placement declined in third; 2–0 advantage lost",
+      "source_refs": [
+        "dec22_recap"
+      ],
+      "formation": "UNKNOWN"
+    }
+  ],
+  "actual_matchup_exposure": {
+    "game_id": 2026020517,
+    "source_ref": "dec12_archive",
+    "units": [
+      {
+        "away_ids": [
+          8476460,
+          8478398,
+          8486025
+        ],
+        "home_ids": [
+          8480800,
+          8482122
+        ],
+        "seconds_5v5": 337
+      },
+      {
+        "away_ids": [
+          8476460,
+          8478398,
+          8486025
+        ],
+        "home_ids": [
+          8474716,
+          8482641
+        ],
+        "seconds_5v5": 220
+      },
+      {
+        "away_ids": [
+          8477504,
+          8483510
+        ],
+        "home_ids": [
+          8476399,
+          8478493,
+          8481557
+        ],
+        "seconds_5v5": 273
+      },
+      {
+        "away_ids": [
+          8480049,
+          8480145
+        ],
+        "home_ids": [
+          8477451,
+          8481553,
+          8485702
+        ],
+        "seconds_5v5": 173
+      }
+    ],
+    "limitations": "Joint exposure, not event involvement or success denominator. Opening WPG goal actually against Maatta/Faber, not Hughes/Faber; Björck not Perfetti in most common Dec12 opposing-line overlap."
+  },
+  "comparison": {
+    "team_5v5": "WPG lateral rush and crease movement scored in both direct games; MIN suppressed later rushes Dec12, created recovery/offensive-zone targets; Oct13 MIN conceded multiple transition/crease goals, despite scoring two immediate responses. Same defensive structure not established.",
+    "team_PP_PK": "Oct13 WPG PP 1/2, MIN 0/2; Dec12 WPG 0/1, MIN 0/3. NSH blocked first point shot but lost repeat possession leading to Connor goal; cannot equate NSH PK to MIN PK.",
+    "player_vs_player": "Connor/Scheifele remain demonstrated attacking pair; verify Salomonsson availability, third forward and MIN pairs. Eriksson Ek/Brink/Shabanov repeated net-front chances against Daws, not proof against Skinner. Kaprizov absent Dec12, returned Dec19 per NHL game log; verify actual health/line on target day.",
+    "coach_vs_coach": "Hynes' Dec12 suppression of rushes and Arniel's Oct13 offensive-zone success both supported by direct accounts; neither exact formation nor same deployment established.",
+    "game_state": "Direct WPG led Oct13 and kept 3rd-period lead; Dec12 lost early lead; recent NSH gave up two-goal advantage with transition and netfront followup. MIN early response pathways plausible but not quantified.",
+    "formation_status": "No source verifies exact 1-2-2 or 1-3-1 in these games; no literal scheme assignment or rate; verify video shifts if available.",
+    "next_check": "Target-day actual/expected lineup including Kaprizov, Salomonsson, DeMelo and goalie; obtain 5v5 neutral-zone video evidence and PP/PK units. No forecasts."
+  }
+}
