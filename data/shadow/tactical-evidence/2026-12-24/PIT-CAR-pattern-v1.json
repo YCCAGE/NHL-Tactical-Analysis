@@ -1,0 +1,1412 @@
+{
+  "schema": "tactical_evidence_v1",
+  "as_of_kst": "2026-12-24T06:30:00+09:00",
+  "target": {
+    "game_id": 2026020606,
+    "date_kst": "2026-12-27",
+    "away": "PIT",
+    "home": "CAR",
+    "scheduled_kst": "09:00",
+    "state": "FUTURE_NO_PREDICTION",
+    "h2h": "Official gamecenter lists four scheduled season meetings beginning Dec26; no current-season completed direct H2H identified."
+  },
+  "sources": {
+    "fixture": "https://www.nhl.com/ru/gamecenter/pit-vs-car/2026/12/26/2026020606",
+    "car_coach": "https://www.nhl.com/news/coaches-room-devils-hurricanes-oilers-adept-at-working-every-inch-of-ice",
+    "car_pp": "https://www.nhl.com/hurricanes/news/topic/press-releases/projected-lineup-december-21-at-vegas",
+    "car_duo": "https://www.nhl.com/hurricanes/news/topic/press-releases/they-re-both-fearless-how-blake-and-stankoven-have-leveled-up-together",
+    "car_half": "https://www.nhl.com/hurricanes/news/canes-reach-holiday-break-with-historic-first-half",
+    "g540": "https://www.nhl.com/penguins/news/musings-penguins-dig-in-for-a-hard-fought-win-over-lightning",
+    "g540_nhl": "https://www.nhl.com/news/tampa-bay-lightning-pittsburgh-penguins-game-recap-december-15-2026",
+    "g540_tbl": "https://www.nhl.com/lightning/news/the-backcheck-early-deficit-ends-with-lightning-loss-in-pittsburgh-dec-15-2026",
+    "s540": "https://www.nhl.com/scores/htmlreports/20262027/GS020540.HTM",
+    "g558": "https://www.nhl.com/news/carolina-hurricanes-utah-mammoth-game-recap-december-17-2026",
+    "g558_uta": "https://www.nhl.com/utah/news/total-team-effort-earns-utah-a-1-0-win-over-carolina-game-story-12-17-26",
+    "g563": "https://www.nhl.com/penguins/news/musings-penguins-respond-with-overtime-win-over-seattle",
+    "g565": "https://www.nhl.com/news/carolina-hurricanes-colorado-avalanche-game-recap-december-18-2026",
+    "g589": "https://www.nhl.com/news/carolina-hurricanes-vegas-golden-knights-game-recap-december-21-2026",
+    "g593": "https://www.nhl.com/penguins/news/musings-penguins-enter-holiday-break-with-loss-to-sabres",
+    "pit_camp": "https://www.nhl.com/penguins/news/penguins-training-camp-updates-09-25-26",
+    "lizotte_id": "https://www.nhl.com/penguins/player/blake-lizotte-8481481/bio",
+    "prior_njbuf": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4c1eab4d2509fdde5ad646bf7b7521996fb4ba95/data/shadow/tactical-evidence/2026-12-24/NJD-BUF-pattern-v1.json",
+    "a540": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/5d03cad986ee7716b3e70e8b181e9a687ada83e1/data/shadow/daily-archive/2026-12-16/games/2026020540-v1.json",
+    "a558": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4a64b558fca20765e2f21af103704758556c39b6/data/shadow/daily-archive/2026-12-18/games/2026020558-v1.json",
+    "a563": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4a64b558fca20765e2f21af103704758556c39b6/data/shadow/daily-archive/2026-12-19/games/2026020563-v1.json",
+    "a565": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4a64b558fca20765e2f21af103704758556c39b6/data/shadow/daily-archive/2026-12-19/games/2026020565-v1.json",
+    "a589": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/b6d70c3c9960b42f9b1dd52754a7691c8aa61c01/data/shadow/daily-archive/2026-12-22/games/2026020589-v1.json",
+    "a593": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/9d257561d4c09720697c50f4b405ac5b20003276/data/shadow/daily-archive/2026-12-23/games/2026020593-v1.json"
+  },
+  "records": [
+    {
+      "event_id": "540-disallowed",
+      "game_id": 2026020540,
+      "event_date_et": "2026-12-15",
+      "period": 1,
+      "time_elapsed": "00:54",
+      "attacking_team": "PIT",
+      "defending_team": "TBL",
+      "strength": "5v5",
+      "phase": "forecheck",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "blue_line_turnover_spin_pass",
+      "attack_players": [
+        {
+          "name": "B. Lizotte",
+          "nhl_id": 8481481
+        },
+        {
+          "name": "T. Novak",
+          "nhl_id": 8478438
+        },
+        {
+          "name": "N. Robertson",
+          "nhl_id": 8481582
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Lizotte forced turnover, Novak spin pass to Robertson; goal overturned for offside.",
+      "outcome": "DISALLOWED_OFFSIDE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g540",
+        "a540",
+        "g540_nhl",
+        "s540",
+        "lizotte_id"
+      ]
+    },
+    {
+      "event_id": "540-1",
+      "game_id": 2026020540,
+      "event_date_et": "2026-12-15",
+      "period": 1,
+      "time_elapsed": "09:41",
+      "attacking_team": "PIT",
+      "defending_team": "TBL",
+      "strength": "5v5",
+      "phase": "forecheck",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "puck_recovery_slot_feed",
+      "attack_players": [
+        {
+          "name": "B. Lizotte",
+          "nhl_id": 8481481
+        },
+        {
+          "name": "S. Girard",
+          "nhl_id": 8479398
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Lizotte recovery led to Girard slot shot; Lizotte subsequently IR.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g540",
+        "a540",
+        "g540_nhl",
+        "s540",
+        "lizotte_id"
+      ]
+    },
+    {
+      "event_id": "540-2",
+      "game_id": 2026020540,
+      "event_date_et": "2026-12-15",
+      "period": 1,
+      "time_elapsed": "17:02",
+      "attacking_team": "PIT",
+      "defending_team": "TBL",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "breakout_denial_low_give_go",
+      "attack_players": [
+        {
+          "name": "B. Rust",
+          "nhl_id": 8475810
+        },
+        {
+          "name": "S. Crosby",
+          "nhl_id": 8471675
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Rust prevented exit and combined with Crosby for one-timer.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g540",
+        "a540",
+        "g540_tbl",
+        "g540_nhl",
+        "s540"
+      ]
+    },
+    {
+      "event_id": "558-1",
+      "game_id": 2026020558,
+      "event_date_et": "2026-12-17",
+      "period": 2,
+      "time_elapsed": "05:25",
+      "attacking_team": "UTA",
+      "defending_team": "CAR",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "sharp_angle_blocker_side_shot",
+      "attack_players": [
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "name": "M. Sergachev",
+          "nhl_id": 8479410
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "B. Bussi",
+        "nhl_id": 8483548
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Cooley scored in major penalty; no same-formation inference.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g558",
+        "a558"
+      ]
+    },
+    {
+      "event_id": "558-stop1",
+      "game_id": 2026020558,
+      "event_date_et": "2026-12-17",
+      "period": null,
+      "time_elapsed": null,
+      "attacking_team": "CAR",
+      "defending_team": "UTA",
+      "strength": "UNKNOWN",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_tip_lateral_goalie_movement",
+      "attack_players": [
+        {
+          "name": "W. Carrier",
+          "nhl_id": 8477478
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": null,
+      "detail": "Carrier tip saved with Vejmelka moving across crease; exact score/time not confirmed, score_before should be treated unknown.",
+      "outcome": "SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g558",
+        "a558"
+      ]
+    },
+    {
+      "event_id": "558-stop2",
+      "game_id": 2026020558,
+      "event_date_et": "2026-12-17",
+      "period": 3,
+      "time_elapsed": "08:31",
+      "attacking_team": "CAR",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "two_on_one_point_blank",
+      "attack_players": [
+        {
+          "name": "J. Staal",
+          "nhl_id": 8473533
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Staal 2-on-1 chance stopped by left pad.",
+      "outcome": "SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g558",
+        "a558"
+      ]
+    },
+    {
+      "event_id": "558-stop3",
+      "game_id": 2026020558,
+      "event_date_et": "2026-12-17",
+      "period": 3,
+      "time_elapsed": null,
+      "attacking_team": "CAR",
+      "defending_team": "UTA",
+      "strength": "UNKNOWN",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_shot_rebound",
+      "attack_players": [
+        {
+          "name": "J. Blake",
+          "nhl_id": 8482809
+        },
+        {
+          "name": "J. Staal",
+          "nhl_id": 8473533
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Blake point shot then Staal rebound denied in last five seconds; manpower unknown.",
+      "outcome": "TWO_SAVES",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g558",
+        "a558"
+      ]
+    },
+    {
+      "event_id": "563-1",
+      "game_id": 2026020563,
+      "event_date_et": "2026-12-18",
+      "period": 1,
+      "time_elapsed": "02:41",
+      "attacking_team": "PIT",
+      "defending_team": "SEA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "pressure_escape_low_feed_netfront",
+      "attack_players": [
+        {
+          "name": "E. Soderblom",
+          "nhl_id": 8481725
+        },
+        {
+          "name": "H. Lapierre",
+          "nhl_id": 8482148
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Daccord",
+        "nhl_id": 8478916
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Soderblom carried deep, escaped pressure and set up Lapierre at net.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g563",
+        "a563"
+      ]
+    },
+    {
+      "event_id": "563-2",
+      "game_id": 2026020563,
+      "event_date_et": "2026-12-18",
+      "period": 1,
+      "time_elapsed": "11:03",
+      "attacking_team": "SEA",
+      "defending_team": "PIT",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_coverage_loss",
+      "attack_players": [
+        {
+          "name": "J. Eberle",
+          "nhl_id": 8474586
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "A. Silovs",
+        "nhl_id": 8481668
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Eberle left alone in front and scored backhand.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g563",
+        "a563"
+      ]
+    },
+    {
+      "event_id": "563-3",
+      "game_id": 2026020563,
+      "event_date_et": "2026-12-18",
+      "period": 1,
+      "time_elapsed": "14:00",
+      "attacking_team": "PIT",
+      "defending_team": "SEA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "slot_traffic_puck_control",
+      "attack_players": [
+        {
+          "name": "T. Novak",
+          "nhl_id": 8478438
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Daccord",
+        "nhl_id": 8478916
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Novak weaved through slot traffic and scored.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g563",
+        "a563"
+      ]
+    },
+    {
+      "event_id": "563-4",
+      "game_id": 2026020563,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "07:23",
+      "attacking_team": "SEA",
+      "defending_team": "PIT",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "shot_pass_side_of_net",
+      "attack_players": [
+        {
+          "name": "M. Beniers",
+          "nhl_id": 8482665
+        },
+        {
+          "name": "J. Eberle",
+          "nhl_id": 8474586
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "A. Silovs",
+        "nhl_id": 8481668
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Beniers shot pass to Eberle near post.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g563",
+        "a563"
+      ]
+    },
+    {
+      "event_id": "563-6",
+      "game_id": 2026020563,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "18:36",
+      "attacking_team": "PIT",
+      "defending_team": "SEA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_scramble_repeat_attempts",
+      "attack_players": [
+        {
+          "name": "R. McGroarty",
+          "nhl_id": 8483487
+        },
+        {
+          "name": "B. Kindel",
+          "nhl_id": 8485414
+        },
+        {
+          "name": "V. Koivunen",
+          "nhl_id": 8482758
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Daccord",
+        "nhl_id": 8478916
+      },
+      "score_before_att_def": [
+        2,
+        3
+      ],
+      "detail": "Young line created crease scramble; McGroarty scored after several tries.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g563",
+        "a563"
+      ]
+    },
+    {
+      "event_id": "563-8",
+      "game_id": 2026020563,
+      "event_date_et": "2026-12-18",
+      "period": 3,
+      "time_elapsed": "05:07",
+      "attacking_team": "PIT",
+      "defending_team": "SEA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "deep_entry_point_shot_net_drive",
+      "attack_players": [
+        {
+          "name": "R. McGroarty",
+          "nhl_id": 8483487
+        },
+        {
+          "name": "E. Karlsson",
+          "nhl_id": 8474578
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Daccord",
+        "nhl_id": 8478916
+      },
+      "score_before_att_def": [
+        3,
+        4
+      ],
+      "detail": "McGroarty fed Karlsson from deep with forwards driving net; tied regulation.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g563",
+        "a563"
+      ]
+    },
+    {
+      "event_id": "565-1",
+      "game_id": 2026020565,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "01:19",
+      "attacking_team": "COL",
+      "defending_team": "CAR",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "defender_activation_high_slot_screen",
+      "attack_players": [
+        {
+          "name": "D. Toews",
+          "nhl_id": 8478038
+        },
+        {
+          "name": "B. Nelson",
+          "nhl_id": 8475754
+        },
+        {
+          "name": "T. Hughes",
+          "nhl_id": 8486171
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "P. Kochetkov",
+        "nhl_id": 8481611
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Toews cut from blue line for Nelson feed and screened shot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g565",
+        "a565"
+      ]
+    },
+    {
+      "event_id": "565-2",
+      "game_id": 2026020565,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "10:34",
+      "attacking_team": "CAR",
+      "defending_team": "COL",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "centering_pass_net_drive_tip",
+      "attack_players": [
+        {
+          "name": "N. Ehlers",
+          "nhl_id": 8477940
+        },
+        {
+          "name": "J. Staal",
+          "nhl_id": 8473533
+        },
+        {
+          "name": "J. Chatfield",
+          "nhl_id": 8478970
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "S. Wedgewood",
+        "nhl_id": 8475809
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Staal drove net to redirect Ehlers centering pass.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g565",
+        "a565"
+      ]
+    },
+    {
+      "event_id": "565-3",
+      "game_id": 2026020565,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "16:13",
+      "attacking_team": "COL",
+      "defending_team": "CAR",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "cross_zone_shot_double_deflection",
+      "attack_players": [
+        {
+          "name": "B. Nelson",
+          "nhl_id": 8475754
+        },
+        {
+          "name": "J. Schwartz",
+          "nhl_id": 8475768
+        },
+        {
+          "name": "A. Lehkonen",
+          "nhl_id": 8477476
+        },
+        {
+          "name": "T. Hughes",
+          "nhl_id": 8486171
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "P. Kochetkov",
+        "nhl_id": 8481611
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Nelson cross-zone pass, Schwartz shot, Lehkonen tip then Hughes shin deflection.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g565",
+        "a565"
+      ]
+    },
+    {
+      "event_id": "565-4",
+      "game_id": 2026020565,
+      "event_date_et": "2026-12-18",
+      "period": 3,
+      "time_elapsed": "00:52",
+      "attacking_team": "CAR",
+      "defending_team": "COL",
+      "strength": "5v5",
+      "phase": "forecheck",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "intercept_clear_drive_by_screen",
+      "attack_players": [
+        {
+          "name": "S. Walker",
+          "nhl_id": 8480336
+        },
+        {
+          "name": "W. Carrier",
+          "nhl_id": 8477478
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Nelson",
+          "nhl_id": 8475754
+        }
+      ],
+      "goalie": {
+        "name": "S. Wedgewood",
+        "nhl_id": 8475809
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Walker cut off Nelson clearance and timed shot to Carrier moving screen; Walker attributed to stronger forecheck.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g565",
+        "a565"
+      ]
+    },
+    {
+      "event_id": "565-5",
+      "game_id": 2026020565,
+      "event_date_et": "2026-12-18",
+      "period": 3,
+      "time_elapsed": "03:15",
+      "attacking_team": "CAR",
+      "defending_team": "COL",
+      "strength": "5v5",
+      "phase": "transition_to_forecheck",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "airborne_clear_retrieval_puck_battle_backhand",
+      "attack_players": [
+        {
+          "name": "A. Svechnikov",
+          "nhl_id": 8480830
+        },
+        {
+          "name": "S. Aho",
+          "nhl_id": 8478427
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Malinski",
+          "nhl_id": 8484258
+        }
+      ],
+      "goalie": {
+        "name": "S. Wedgewood",
+        "nhl_id": 8475809
+      },
+      "score_before_att_def": [
+        2,
+        2
+      ],
+      "detail": "After goalie turnover, Svechnikov cleared high; Aho chased, won battle vs Malinski, spun backhand far side.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g565",
+        "a565"
+      ]
+    },
+    {
+      "event_id": "565-6",
+      "game_id": 2026020565,
+      "event_date_et": "2026-12-18",
+      "period": 3,
+      "time_elapsed": "19:43",
+      "attacking_team": "COL",
+      "defending_team": "CAR",
+      "strength": "6v4",
+      "phase": "power_play_extra_attacker",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "faceoff_win_pick_high_slot_shot",
+      "attack_players": [
+        {
+          "name": "G. Landeskog",
+          "nhl_id": 8476455
+        },
+        {
+          "name": "C. Makar",
+          "nhl_id": 8480069
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "P. Kochetkov",
+        "nhl_id": 8481611
+      },
+      "score_before_att_def": [
+        2,
+        3
+      ],
+      "detail": "Landeskog won draw, Makar moved inside and scored; coach Bednar described both teams' man coverage after faceoffs and picks; not 5v5 formation.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g565",
+        "a565"
+      ]
+    },
+    {
+      "event_id": "589-1",
+      "game_id": 2026020589,
+      "event_date_et": "2026-12-21",
+      "period": 1,
+      "time_elapsed": "02:06",
+      "attacking_team": "VGK",
+      "defending_team": "CAR",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "return_pass_stick_deflection",
+      "attack_players": [
+        {
+          "name": "M. Marner",
+          "nhl_id": 8478483
+        },
+        {
+          "name": "T. Connelly",
+          "nhl_id": 8484803
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Walker",
+          "nhl_id": 8480336
+        }
+      ],
+      "goalie": {
+        "name": "B. Bussi",
+        "nhl_id": 8483548
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Marner pass for Connelly deflected off Walker stick into net, bounce variance.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g589",
+        "a589"
+      ]
+    },
+    {
+      "event_id": "589-2",
+      "game_id": 2026020589,
+      "event_date_et": "2026-12-21",
+      "period": 1,
+      "time_elapsed": "07:59",
+      "attacking_team": "VGK",
+      "defending_team": "CAR",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "long_clear_race_drop_trailer",
+      "attack_players": [
+        {
+          "name": "M. Stone",
+          "nhl_id": 8475913
+        },
+        {
+          "name": "I. Barbashev",
+          "nhl_id": 8477964
+        },
+        {
+          "name": "J. Eichel",
+          "nhl_id": 8478403
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "B. Bussi",
+        "nhl_id": 8483548
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "After defensive-zone turnover by Eichel, Stone sent long puck; Barbashev won race then dropped to trailer Stone in high slot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g589",
+        "a589"
+      ]
+    },
+    {
+      "event_id": "589-3",
+      "game_id": 2026020589,
+      "event_date_et": "2026-12-21",
+      "period": 1,
+      "time_elapsed": "09:53",
+      "attacking_team": "VGK",
+      "defending_team": "CAR",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "right_point_deflection",
+      "attack_players": [
+        {
+          "name": "R. Lavoie",
+          "nhl_id": 8481534
+        },
+        {
+          "name": "B. Bowman",
+          "nhl_id": 8483890
+        },
+        {
+          "name": "N. Dowd",
+          "nhl_id": 8475343
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "B. Bussi",
+        "nhl_id": 8483548
+      },
+      "score_before_att_def": [
+        2,
+        0
+      ],
+      "detail": "Bowman tipped Lavoie point shot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g589",
+        "a589"
+      ]
+    },
+    {
+      "event_id": "589-4",
+      "game_id": 2026020589,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": "11:06",
+      "attacking_team": "CAR",
+      "defending_team": "VGK",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "cross_crease_one_timer",
+      "attack_players": [
+        {
+          "name": "J. Blake",
+          "nhl_id": 8482809
+        },
+        {
+          "name": "S. Jarvis",
+          "nhl_id": 8482093
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "A. Hill",
+        "nhl_id": 8478499
+      },
+      "score_before_att_def": [
+        0,
+        3
+      ],
+      "detail": "Blake cross-crease feed, Jarvis one-timer from low left circle.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g589",
+        "a589"
+      ]
+    },
+    {
+      "event_id": "593-4",
+      "game_id": 2026020593,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "04:31",
+      "attacking_team": "PIT",
+      "defending_team": "BUF",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "high_slot_pass_shot",
+      "attack_players": [
+        {
+          "name": "N. Robertson",
+          "nhl_id": 8481582
+        },
+        {
+          "name": "E. Soderblom",
+          "nhl_id": 8481725
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "C. Ellis",
+        "nhl_id": 8481551
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Robertson connected with Soderblom in high slot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g593",
+        "a593"
+      ]
+    },
+    {
+      "event_id": "593-5",
+      "game_id": 2026020593,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "14:39",
+      "attacking_team": "PIT",
+      "defending_team": "BUF",
+      "strength": "5v5",
+      "phase": "forecheck",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "forecheck_recovery_point_activation",
+      "attack_players": [
+        {
+          "name": "B. Zonnon",
+          "nhl_id": 8485351
+        },
+        {
+          "name": "N. Blankenburg",
+          "nhl_id": 8483565
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "C. Ellis",
+        "nhl_id": 8481551
+      },
+      "score_before_att_def": [
+        2,
+        2
+      ],
+      "detail": "Zonnon established forecheck and worked puck high for Blankenburg.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g593",
+        "a593"
+      ]
+    },
+    {
+      "event_id": "593-pppost",
+      "game_id": 2026020593,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": null,
+      "attacking_team": "PIT",
+      "defending_team": "BUF",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "shot_hits_post",
+      "attack_players": [
+        {
+          "name": "S. Crosby",
+          "nhl_id": 8471675
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "C. Ellis",
+        "nhl_id": 8481551
+      },
+      "score_before_att_def": null,
+      "detail": "Crosby hit post twice on man advantage; all four PPs failed. Exact times and shot types unknown.",
+      "outcome": "TWO_POSTS",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g593",
+        "a593"
+      ]
+    },
+    {
+      "event_id": "593-7",
+      "game_id": 2026020593,
+      "event_date_et": "2026-12-22",
+      "period": 3,
+      "time_elapsed": "12:59",
+      "attacking_team": "BUF",
+      "defending_team": "PIT",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "only_one_defender_back_feed_finish",
+      "attack_players": [
+        {
+          "name": "J. Doan",
+          "nhl_id": 8482659
+        },
+        {
+          "name": "Z. Benson",
+          "nhl_id": 8484145
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "S. Murashov",
+        "nhl_id": 8483703
+      },
+      "score_before_att_def": [
+        3,
+        3
+      ],
+      "detail": "PIT caught with only one defenseman back, Doan set up Benson winner.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g593",
+        "a593"
+      ]
+    }
+  ],
+  "scheme_evidence": [
+    {
+      "team": "CAR",
+      "coach": "Rod Brind'Amour",
+      "tenure": "2018-19 onward",
+      "phase": "all_zones",
+      "formation": "UNKNOWN",
+      "evidence_type": "FORMER_NHL_COACH_OBSERVATION_CURRENT_SEASON",
+      "description": "Kevin Dean Dec8 describes advancing puck by zone, neutral-zone dump-ins followed by recovery, stick pressure and denials; not a fixed geometry. Recent COL Walker/Aho retrieval and VGK rush failures illustrate execution contrast.",
+      "source_refs": [
+        "car_coach",
+        "g565",
+        "g589"
+      ]
+    },
+    {
+      "team": "CAR",
+      "coach": "Rod Brind'Amour",
+      "tenure": "2026-27",
+      "phase": "power_play",
+      "formation": "FACEOFF_ROLE_SUBSTITUTION_NOT_GEOMETRY",
+      "evidence_type": "OFFICIAL_TEAM_REPORTED_CURRENT_DEPLOYMENT",
+      "description": "Dec21 Staal takes most starting draws; if wins, stays until exit, then Ehlers joins top unit (Aho,Blake,Svechnikov,Gostisbehere). Second PP Hall/Jarvis/Stankoven/Nikishin with Staal or Jankowski if Ehlers spent time with first. Compare opposing faceoff/clear/re-entry—not just PP percentage.",
+      "player_ids": [
+        8473533,
+        8477940,
+        8478427,
+        8482809,
+        8480830,
+        8476906,
+        8475791,
+        8482093,
+        8482702,
+        8482100,
+        8476873
+      ],
+      "source_refs": [
+        "car_pp"
+      ]
+    },
+    {
+      "team": "CAR",
+      "coach": "Rod Brind'Amour",
+      "tenure": "2026-27",
+      "phase": "defensive_zone_faceoff",
+      "formation": "REPORTED_MAN_COVERAGE_OFF_DRAW",
+      "evidence_type": "OPPOSING_COACH_GAME_SPECIFIC_OBSERVATION",
+      "description": "Dec18 Bednar said both teams man-covered off faceoffs and used picks at dot/hash marks; specific score state 6-on-4 late Makar goal. No generalization to all defensive-zone shifts.",
+      "source_refs": [
+        "g565"
+      ]
+    },
+    {
+      "team": "CAR",
+      "coach": "Rod Brind'Amour",
+      "tenure": "2026-27",
+      "phase": "five_on_five_line_roles",
+      "formation": "UNKNOWN",
+      "evidence_type": "TEAM_COACH_AND_PLAYER_ACCOUNT",
+      "description": "Blake and natural center Stankoven established continuing partnership; projected Hall/Stankoven/Blake Dec21. Slavin–Chatfield had over 562 minutes together before break, actual assignment on target day still to verify.",
+      "player_ids": [
+        8482809,
+        8482702,
+        8475791,
+        8476958,
+        8478970
+      ],
+      "source_refs": [
+        "car_duo",
+        "car_half",
+        "car_pp"
+      ]
+    },
+    {
+      "team": "PIT",
+      "coach": "Dan Muse",
+      "tenure": "2026-27",
+      "phase": "offensive_zone",
+      "formation": "UNKNOWN",
+      "evidence_type": "COACH_CONTEXT_AND_CURRENT_MATCH_EXAMPLES",
+      "description": "TBL game forecheck turnovers, Rust-Crosby timing; SEA game new Soderblom low puck shielding to Lapierre and rookie line McGroarty/Kindel/Koivunen netfront. Lizotte/Rakell placed IR Dec18; Malkin missed SEA, verify before using historical PP/line examples. Current Zonnon forecheck, Blankenburg activation and transition risk.",
+      "source_refs": [
+        "g540",
+        "g563",
+        "g593"
+      ]
+    }
+  ],
+  "game_denominators": [
+    {
+      "game_id": 2026020558,
+      "metric": "TEAM_PP",
+      "CAR": [
+        0,
+        0
+      ],
+      "UTA": [
+        1,
+        4
+      ],
+      "source_refs": [
+        "a558",
+        "g558_uta"
+      ],
+      "limitation": "No CAR man advantage; 29 shots and documented high-danger stops, not evidence PP impotent."
+    },
+    {
+      "game_id": 2026020565,
+      "metric": "TEAM_PP",
+      "CAR": [
+        0,
+        4
+      ],
+      "COL": [
+        1,
+        6
+      ],
+      "source_refs": [
+        "a565"
+      ],
+      "limitation": "COL success 6v4. No exact formation rates."
+    },
+    {
+      "game_id": 2026020589,
+      "metric": "TEAM_PP",
+      "CAR": [
+        1,
+        2
+      ],
+      "VGK": [
+        0,
+        3
+      ],
+      "source_refs": [
+        "a589"
+      ],
+      "limitation": "Goal after trailing three."
+    },
+    {
+      "game_id": 2026020593,
+      "metric": "TEAM_PP",
+      "PIT": [
+        0,
+        4
+      ],
+      "BUF": [
+        0,
+        2
+      ],
+      "source_refs": [
+        "a593"
+      ],
+      "limitation": "PIT two posts; not a rate for next game."
+    }
+  ],
+  "linked_evidence": [
+    {
+      "source_ref": "prior_njbuf",
+      "events": [
+        "593-2",
+        "593-3",
+        "593-6",
+        "593-block"
+      ],
+      "note": "BUF faceoff possessions, Polin chip release exploiting PIT breakdown and block. Do not count duplicates."
+    }
+  ],
+  "comparison": {
+    "team_5v5": "CAR advances puck by zone and chases to generate retrievals demonstrated Walker/Carrier and Aho/Svechnikov; PIT also generated pressure (Lizotte/Rust, Zonnon) and low support to netfront. CAR when execution poor gave up rapid long puck rush and tip goals to VGK; PIT allowed extra attacker or one-defender-back transitions vs BUF; compare actual exit success and safety behind rush. Current player availability matters.",
+    "team_PP_PK": "CAR Staal starting faceoff then Ehlers rotation is opponent-specific challenge; PIT Crosby/faceoff group actual PK deployment, puck clear or deny re-entry matter. CAR scored Blake/Jarvis cross-crease but was 0/4 vs COL, no PP vs disciplined UTA. PIT side-of-net shot-pass conceded vs SEA and failed 4 PP vs BUF. Opponent PK formations unknown.",
+    "player_vs_player": "CAR Aho retrieval against PIT pair, Carrier screen/Walker point, Blake-Stankoven pace vs actual PIT defenders. PIT Rust-Crosby low pass and Soderblom shield→Lapierre vs expected pair Slavin/Chatfield; don't infer direct exposure. Lizotte/Rakell IR and Malkin recent absence invalidate unchanged line assumption. Goalies conditionally compare chance types only.",
+    "coach_vs_coach": "Brind'Amour's aggressive retrieval/zone advancement with deliberate Staal faceoff use; Muse's forecheck plus defensive structure and youth netfront. Recent CAR VGK initial mistakes and PIT BUF single-defender-back conceded contradict generic labels; no direct current head-to-head.",
+    "game_state": "CAR lost 0–1 UTA with zero PP, drew COL after surrendering late 6v4 and lost 1–4 VGK despite pressure. PIT protected 6–2 vs TBL but two empty nets (early 4v5 empty net unusual), tied SEA 4–4 and lost 3–4 BUF despite equalizers. Separate 60-minute paths.",
+    "formation_status": "Specific CAR PP faceoff substitution and draw man coverage evidence, not verified 1-2-2 or 1-3-1 shift geometry. No direct current H2H.",
+    "next_check": "PIT injury/line changes (Malkin, Rakell, Lizotte), CAR lineup/PP draw mechanics, actual expected pairs and goalies, no prediction."
+  }
+}
