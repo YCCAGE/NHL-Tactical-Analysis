@@ -1,0 +1,1312 @@
+{
+  "schema": "tactical_evidence_v1",
+  "as_of_kst": "2026-12-24T04:30:00+09:00",
+  "target": {
+    "game_id": 2026020604,
+    "date_kst": "2026-12-27",
+    "away": "TOR",
+    "home": "MTL",
+    "scheduled_kst": "09:00",
+    "state": "FUTURE_NO_PREDICTION"
+  },
+  "sources": {
+    "fixture": "https://www.nhl.com/sv/gamecenter/tor-vs-mtl/2026/12/26/2026020604",
+    "g002": "https://www.nhl.com/news/montreal-canadiens-toronto-maple-leafs-game-recap-september-29-2026",
+    "s002": "https://www.nhl.com/scores/htmlreports/20262027/GS020002.HTM",
+    "v002": "https://www.nhl.com/video/mtl-tor-nylander-scores-goal-against-jakub-dobes-6405932436112",
+    "g268": "https://www.nhl.com/news/montreal-canadiens-toronto-maple-leafs-game-recap-november-7-2026",
+    "s268": "https://www.nhl.com/scores/htmlreports/20262027/GS020268.HTM",
+    "r268": "https://www.nhl.com/scores/htmlreports/20262027/RO020268.HTM",
+    "g585": "https://www.nhl.com/news/william-nylander-benched-by-maple-leafs-for-mistake-against-capitals",
+    "g594": "https://www.nhl.com/news/montreal-canadiens-columbus-blue-jackets-game-recap-december-22-2026",
+    "g595": "https://www.nhl.com/news/toronto-maple-leafs-detroit-red-wings-game-recap-december-22-2026",
+    "stl_podcast": "https://www.youtube.com/watch?v=j9tAApoU-W0",
+    "stl_interview_report": "https://thehockeynews.com/nhl/montreal-canadiens/latest-news/canadiens-st-louis-appears-on-new-podcast",
+    "hiller_hiring": "https://www.nhl.com/mapleleafs/news/maple-leafs-name-jim-hiller-41st-head-coach-in-franchise-history",
+    "hiller_formation_history": "https://theleafsnation.com/news/time-and-space-toronto-maple-leafs-head-coach-jim-hiller-emphasizing-creative-entries-pace",
+    "hiller_press": "https://www.nhl.com/mapleleafs/video/jim-hiller-media-availability-june-17-2026-6398686441112",
+    "hiller_pp": "https://www.nhl.com/news/tampa-bay-lightning-maple-leafs-game-preview-december-19-2026",
+    "mtl_practice": "https://www.nhl.com/canadiens/news/topic/practice/lines-and-defense-pairings-at-practice-dec-21-2026",
+    "guhle_id": "https://www.nhl.com/es/player/kaiden-guhle-8482087/bio",
+    "engstrom_id": "https://www.nhl.com/canadiens/player/adam-engstrom-8483686/bio",
+    "prior_njbuf_card": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4c1eab4d2509fdde5ad646bf7b7521996fb4ba95/data/shadow/tactical-evidence/2026-12-24/NJD-BUF-pattern-v1.json",
+    "prior_tbl_fla": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/84aa63683ce73047514a247be21cfae87187105e/data/shadow/tactical-evidence/2026-12-24/TBL-FLA-direct-v1.json",
+    "a553": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4a64b558fca20765e2f21af103704758556c39b6/data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+    "a559": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4a64b558fca20765e2f21af103704758556c39b6/data/shadow/daily-archive/2026-12-19/games/2026020559-v1.json",
+    "a585": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/b6d70c3c9960b42f9b1dd52754a7691c8aa61c01/data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+    "a594": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/9d257561d4c09720697c50f4b405ac5b20003276/data/shadow/daily-archive/2026-12-23/games/2026020594-v1.json",
+    "a595": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/9d257561d4c09720697c50f4b405ac5b20003276/data/shadow/daily-archive/2026-12-23/games/2026020595-v1.json"
+  },
+  "records": [
+    {
+      "event_id": "002-1",
+      "game_id": 2026020002,
+      "event_date_et": "2026-09-29",
+      "period": 1,
+      "time_elapsed": "00:48",
+      "attacking_team": "TOR",
+      "defending_team": "MTL",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "keep_in_elude_high_defender_circle_shot",
+      "attack_players": [
+        {
+          "name": "W. Nylander",
+          "nhl_id": 8477939
+        },
+        {
+          "name": "M. Rielly",
+          "nhl_id": 8476853
+        },
+        {
+          "name": "K. Marchenko",
+          "nhl_id": 8480893
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "N. Suzuki",
+          "nhl_id": 8480018
+        }
+      ],
+      "goalie": {
+        "name": "J. Dobes",
+        "nhl_id": 8482487
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Nylander held puck at line and moved around Suzuki before right-circle shot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g002",
+        "s002"
+      ]
+    },
+    {
+      "event_id": "002-2",
+      "game_id": 2026020002,
+      "event_date_et": "2026-09-29",
+      "period": 1,
+      "time_elapsed": "10:53",
+      "attacking_team": "MTL",
+      "defending_team": "TOR",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_tip_rebound",
+      "attack_players": [
+        {
+          "name": "J. Anderson",
+          "nhl_id": 8476981
+        },
+        {
+          "name": "A. Carrier",
+          "nhl_id": 8478851
+        },
+        {
+          "name": "K. Dach",
+          "nhl_id": 8481523
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Anderson deflected Carrier point effort then finished rebound at netfront.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g002",
+        "s002"
+      ]
+    },
+    {
+      "event_id": "002-save",
+      "game_id": 2026020002,
+      "event_date_et": "2026-09-29",
+      "period": 2,
+      "time_elapsed": "00:17",
+      "attacking_team": "TOR",
+      "defending_team": "MTL",
+      "strength": "UNKNOWN",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "left_dot_one_timer",
+      "attack_players": [
+        {
+          "name": "K. Marchenko",
+          "nhl_id": 8480893
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Dobes",
+        "nhl_id": 8482487
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Dobes glove save on Marchenko one-timer; strength unconfirmed from recap.",
+      "outcome": "SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g002",
+        "s002"
+      ]
+    },
+    {
+      "event_id": "002-3",
+      "game_id": 2026020002,
+      "event_date_et": "2026-09-29",
+      "period": 2,
+      "time_elapsed": "04:52",
+      "attacking_team": "MTL",
+      "defending_team": "TOR",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "defender_net_drive_slot_pass",
+      "attack_players": [
+        {
+          "name": "M. Matheson",
+          "nhl_id": 8476875
+        },
+        {
+          "name": "Z. Bolduc",
+          "nhl_id": 8482737
+        },
+        {
+          "name": "J. Anderson",
+          "nhl_id": 8476981
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Matheson drove net and moved puck into slot; Bolduc finished.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g002",
+        "s002"
+      ]
+    },
+    {
+      "event_id": "002-4",
+      "game_id": 2026020002,
+      "event_date_et": "2026-09-29",
+      "period": 3,
+      "time_elapsed": "13:12",
+      "attacking_team": "MTL",
+      "defending_team": "TOR",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_shot_traffic",
+      "attack_players": [
+        {
+          "name": "A. Carrier",
+          "nhl_id": 8478851
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Carrier point shot through traffic.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g002",
+        "s002"
+      ]
+    },
+    {
+      "event_id": "002-5",
+      "game_id": 2026020002,
+      "event_date_et": "2026-09-29",
+      "period": 3,
+      "time_elapsed": "15:46",
+      "attacking_team": "TOR",
+      "defending_team": "MTL",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "low_give_go_slot_return",
+      "attack_players": [
+        {
+          "name": "W. Nylander",
+          "nhl_id": 8477939
+        },
+        {
+          "name": "E. Cowan",
+          "nhl_id": 8484158
+        },
+        {
+          "name": "J. Tavares",
+          "nhl_id": 8475166
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "K. Dach",
+          "nhl_id": 8481523
+        }
+      ],
+      "goalie": {
+        "name": "J. Dobes",
+        "nhl_id": 8482487
+      },
+      "score_before_att_def": [
+        1,
+        3
+      ],
+      "detail": "Nylander/Cowan low give-and-go; reporter attributes missing Dach help during high-to-low coverage change; actual individual assignment not independently verified.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g002",
+        "s002",
+        "v002",
+        "stl_interview_report"
+      ]
+    },
+    {
+      "event_id": "268-1",
+      "game_id": 2026020268,
+      "event_date_et": "2026-11-07",
+      "period": 1,
+      "time_elapsed": "05:56",
+      "attacking_team": "MTL",
+      "defending_team": "TOR",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "turnover_low_slot_pass_deflection",
+      "attack_players": [
+        {
+          "name": "A. Newhook",
+          "nhl_id": 8481618
+        },
+        {
+          "name": "O. Kapanen",
+          "nhl_id": 8482775
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "G. McKenna",
+          "nhl_id": 8486067
+        },
+        {
+          "name": "J. McCabe",
+          "nhl_id": 8476931
+        }
+      ],
+      "goalie": {
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "McKenna turnover; Newhook pass ricocheted off McCabe and goalie skates. Goal partly deflection variance.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g268",
+        "s268"
+      ]
+    },
+    {
+      "event_id": "268-2",
+      "game_id": 2026020268,
+      "event_date_et": "2026-11-07",
+      "period": 1,
+      "time_elapsed": "13:06",
+      "attacking_team": "MTL",
+      "defending_team": "TOR",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_tip_during_defender_battle",
+      "attack_players": [
+        {
+          "name": "A. Newhook",
+          "nhl_id": 8481618
+        },
+        {
+          "name": "K. Guhle",
+          "nhl_id": 8482087
+        },
+        {
+          "name": "K. Dach",
+          "nhl_id": 8481523
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. McCabe",
+          "nhl_id": 8476931
+        }
+      ],
+      "goalie": {
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Newhook deflected Guhle shot while battling McCabe.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g268",
+        "s268",
+        "guhle_id",
+        "r268"
+      ]
+    },
+    {
+      "event_id": "268-3",
+      "game_id": 2026020268,
+      "event_date_et": "2026-11-07",
+      "period": 2,
+      "time_elapsed": "12:57",
+      "attacking_team": "MTL",
+      "defending_team": "TOR",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "intercept_cross_ice_pass_breakaway",
+      "attack_players": [
+        {
+          "name": "C. Kreider",
+          "nhl_id": 8475184
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "G. McKenna",
+          "nhl_id": 8486067
+        }
+      ],
+      "goalie": {
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683
+      },
+      "score_before_att_def": [
+        2,
+        0
+      ],
+      "detail": "Kreider intercepted McKenna pass and broke away; Kreider has since returned Dec22 following injury.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g268",
+        "s268"
+      ]
+    },
+    {
+      "event_id": "268-4",
+      "game_id": 2026020268,
+      "event_date_et": "2026-11-07",
+      "period": 3,
+      "time_elapsed": "06:19",
+      "attacking_team": "TOR",
+      "defending_team": "MTL",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "left_circle_one_timer",
+      "attack_players": [
+        {
+          "name": "W. Nylander",
+          "nhl_id": 8477939
+        },
+        {
+          "name": "D. Raddysh",
+          "nhl_id": 8478178
+        },
+        {
+          "name": "A. Matthews",
+          "nhl_id": 8479318
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Fowler",
+        "nhl_id": 8484170
+      },
+      "score_before_att_def": [
+        0,
+        3
+      ],
+      "detail": "Nylander one-timer left circle opened TOR comeback.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g268",
+        "s268"
+      ]
+    },
+    {
+      "event_id": "268-5",
+      "game_id": 2026020268,
+      "event_date_et": "2026-11-07",
+      "period": 3,
+      "time_elapsed": "07:14",
+      "attacking_team": "TOR",
+      "defending_team": "MTL",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "low_slot_loose_puck_chip",
+      "attack_players": [
+        {
+          "name": "G. McKenna",
+          "nhl_id": 8486067
+        },
+        {
+          "name": "D. Joshua",
+          "nhl_id": 8478057
+        },
+        {
+          "name": "C. Sissons",
+          "nhl_id": 8476925
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "K. Guhle",
+          "nhl_id": 8482087
+        },
+        {
+          "name": "A. Carrier",
+          "nhl_id": 8478851
+        },
+        {
+          "name": "C. Kreider",
+          "nhl_id": 8475184
+        },
+        {
+          "name": "O. Beck",
+          "nhl_id": 8483424
+        },
+        {
+          "name": "J. Evans",
+          "nhl_id": 8478133
+        }
+      ],
+      "goalie": {
+        "name": "J. Fowler",
+        "nhl_id": 8484170
+      },
+      "score_before_att_def": [
+        1,
+        3
+      ],
+      "detail": "McKenna recovered by chipping low-slot puck; actual defense Guhle/Carrier and Kreider/Beck/Evans on ice.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g268",
+        "s268"
+      ]
+    },
+    {
+      "event_id": "268-6",
+      "game_id": 2026020268,
+      "event_date_et": "2026-11-07",
+      "period": 3,
+      "time_elapsed": "12:15",
+      "attacking_team": "MTL",
+      "defending_team": "TOR",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "right_circle_one_timer",
+      "attack_players": [
+        {
+          "name": "Z. Bolduc",
+          "nhl_id": 8482737
+        },
+        {
+          "name": "L. Hutson",
+          "nhl_id": 8483457
+        },
+        {
+          "name": "C. Caufield",
+          "nhl_id": 8481540
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683
+      },
+      "score_before_att_def": [
+        3,
+        2
+      ],
+      "detail": "Bolduc converted Hutson/Caufield setup to restore two-goal cushion.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g268",
+        "s268"
+      ]
+    },
+    {
+      "event_id": "585-1",
+      "game_id": 2026020585,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "07:31",
+      "attacking_team": "WSH",
+      "defending_team": "TOR",
+      "strength": "5v5",
+      "phase": "transition_to_offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "failed_deep_entry_reversal_turnover_screen",
+      "attack_players": [
+        {
+          "name": "A. Tuch",
+          "nhl_id": 8477949
+        },
+        {
+          "name": "V. Desharnais",
+          "nhl_id": 8479576
+        },
+        {
+          "name": "R. Leonard",
+          "nhl_id": 8484186
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "W. Nylander",
+          "nhl_id": 8477939
+        }
+      ],
+      "goalie": {
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Nylander reversed into own zone at red line, Tuch poked puck loose; TOR did not regain possession before Desharnais shot and Leonard finish. Hiller benched Nylander third period.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g585",
+        "a585"
+      ]
+    },
+    {
+      "event_id": "594-1",
+      "game_id": 2026020594,
+      "event_date_et": "2026-12-22",
+      "period": 1,
+      "time_elapsed": "19:35",
+      "attacking_team": "MTL",
+      "defending_team": "CBJ",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "high_slot_endwall_rebound",
+      "attack_players": [
+        {
+          "name": "L. Hutson",
+          "nhl_id": 8483457
+        },
+        {
+          "name": "D. Larkin",
+          "nhl_id": 8477946
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Greaves",
+        "nhl_id": 8482982
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Hutson shot banked off end boards to Larkin between circles.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g594",
+        "a594"
+      ]
+    },
+    {
+      "event_id": "594-2",
+      "game_id": 2026020594,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "01:04",
+      "attacking_team": "CBJ",
+      "defending_team": "MTL",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "cross_pass_left_post",
+      "attack_players": [
+        {
+          "name": "V. Nichushkin",
+          "nhl_id": 8477501
+        },
+        {
+          "name": "C. Sillinger",
+          "nhl_id": 8482705
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Fowler",
+        "nhl_id": 8484170
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Nichushkin pass to Sillinger at left post.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g594",
+        "a594"
+      ]
+    },
+    {
+      "event_id": "594-3",
+      "game_id": 2026020594,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "02:25",
+      "attacking_team": "MTL",
+      "defending_team": "CBJ",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_tip",
+      "attack_players": [
+        {
+          "name": "D. Reinbacher",
+          "nhl_id": 8484220
+        },
+        {
+          "name": "J. Evans",
+          "nhl_id": 8478133
+        },
+        {
+          "name": "C. Kreider",
+          "nhl_id": 8475184
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Greaves",
+        "nhl_id": 8482982
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Reinbacher shot tipped by Evans, Kreider assist on return.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g594",
+        "a594"
+      ]
+    },
+    {
+      "event_id": "594-4",
+      "game_id": 2026020594,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "08:39",
+      "attacking_team": "CBJ",
+      "defending_team": "MTL",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "slap_shot",
+      "attack_players": [
+        {
+          "name": "I. Provorov",
+          "nhl_id": 8478500
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Fowler",
+        "nhl_id": 8484170
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Provorov power-play slap shot, exact setup unknown.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g594",
+        "a594"
+      ]
+    },
+    {
+      "event_id": "594-5",
+      "game_id": 2026020594,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "12:52",
+      "attacking_team": "CBJ",
+      "defending_team": "MTL",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "touch_pass_controlled_entry_circle_shot",
+      "attack_players": [
+        {
+          "name": "K. Johnson",
+          "nhl_id": 8482660
+        },
+        {
+          "name": "M. Knies",
+          "nhl_id": 8482720
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Fowler",
+        "nhl_id": 8484170
+      },
+      "score_before_att_def": [
+        2,
+        2
+      ],
+      "detail": "Johnson touch pass sent Knies in for right-circle shot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g594",
+        "a594"
+      ]
+    },
+    {
+      "event_id": "594-6",
+      "game_id": 2026020594,
+      "event_date_et": "2026-12-22",
+      "period": 3,
+      "time_elapsed": "02:20",
+      "attacking_team": "MTL",
+      "defending_team": "CBJ",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "right_circle_shot",
+      "attack_players": [
+        {
+          "name": "Z. Bolduc",
+          "nhl_id": 8482737
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Greaves",
+        "nhl_id": 8482982
+      },
+      "score_before_att_def": [
+        2,
+        3
+      ],
+      "detail": "Bolduc equalized; 3-3 regulation. No extra-time outcome considered.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g594",
+        "a594"
+      ]
+    },
+    {
+      "event_id": "595-1",
+      "game_id": 2026020595,
+      "event_date_et": "2026-12-22",
+      "period": 1,
+      "time_elapsed": "00:35",
+      "attacking_team": "TOR",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "stretch_pass_breakaway",
+      "attack_players": [
+        {
+          "name": "A. Matthews",
+          "nhl_id": 8479318
+        },
+        {
+          "name": "J. Roslovic",
+          "nhl_id": 8478458
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "M. Postava",
+        "nhl_id": 8485545
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Matthews own-zone dot pass found Roslovic at opposite blue line for breakaway.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g595",
+        "a595"
+      ]
+    },
+    {
+      "event_id": "595-2",
+      "game_id": 2026020595,
+      "event_date_et": "2026-12-22",
+      "period": 1,
+      "time_elapsed": "01:49",
+      "attacking_team": "DET",
+      "defending_team": "TOR",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "rebound_wrap_jam",
+      "attack_players": [
+        {
+          "name": "K. Dach",
+          "nhl_id": 8481523
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Dach scored rebound 74 seconds after TOR goal; Dach now DET, not MTL player.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g595",
+        "a595"
+      ]
+    },
+    {
+      "event_id": "595-stop",
+      "game_id": 2026020595,
+      "event_date_et": "2026-12-22",
+      "period": 1,
+      "time_elapsed": null,
+      "attacking_team": "TOR",
+      "defending_team": "DET",
+      "strength": "UNKNOWN",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "puck_past_goalie_defender_goal_line_clear",
+      "attack_players": [
+        {
+          "name": "A. Matthews",
+          "nhl_id": 8479318
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Johansson",
+          "nhl_id": 8481607
+        }
+      ],
+      "goalie": {
+        "name": "M. Postava",
+        "nhl_id": 8485545
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "After DET Johansson goal, clear by defender Johansson preserved lead; recap not distinguish which #20/#42 beyond antecedent Albert.",
+      "outcome": "BLOCK",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g595",
+        "a595"
+      ]
+    },
+    {
+      "event_id": "595-4",
+      "game_id": 2026020595,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "15:43",
+      "attacking_team": "DET",
+      "defending_team": "TOR",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "below_goal_line_pass_crease_finish",
+      "attack_players": [
+        {
+          "name": "J. Compher",
+          "nhl_id": 8477456
+        },
+        {
+          "name": "M. Kasper",
+          "nhl_id": 8483464
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Compher lifted feed from below goal line to Kasper with goalie outside post.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g595",
+        "a595"
+      ]
+    },
+    {
+      "event_id": "595-6",
+      "game_id": 2026020595,
+      "event_date_et": "2026-12-22",
+      "period": 3,
+      "time_elapsed": "15:03",
+      "attacking_team": "TOR",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "sharp_angle_crease_deflection",
+      "attack_players": [
+        {
+          "name": "A. Matthews",
+          "nhl_id": 8479318
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "V. Arvidsson",
+          "nhl_id": 8478042
+        }
+      ],
+      "goalie": {
+        "name": "M. Postava",
+        "nhl_id": 8485545
+      },
+      "score_before_att_def": [
+        1,
+        4
+      ],
+      "detail": "Matthews sharp-angle attempt ricocheted off Arvidsson.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g595",
+        "a595"
+      ]
+    },
+    {
+      "event_id": "595-7",
+      "game_id": 2026020595,
+      "event_date_et": "2026-12-22",
+      "period": 3,
+      "time_elapsed": "17:30",
+      "attacking_team": "TOR",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_backhand_rebound",
+      "attack_players": [
+        {
+          "name": "J. Tavares",
+          "nhl_id": 8475166
+        },
+        {
+          "name": "D. Raddysh",
+          "nhl_id": 8478178
+        },
+        {
+          "name": "E. Cowan",
+          "nhl_id": 8484158
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "M. Postava",
+        "nhl_id": 8485545
+      },
+      "score_before_att_def": [
+        2,
+        4
+      ],
+      "detail": "Tavares rebound pulled TOR within one; DET later two EN goals.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g595",
+        "a595"
+      ]
+    }
+  ],
+  "scheme_evidence": [
+    {
+      "team": "MTL",
+      "coach": "Martin St. Louis",
+      "tenure": "2026-27",
+      "phase": "defensive_zone",
+      "formation": "REPORTED_HYBRID_HIGH_MAN_COVERAGE_TO_LOW_SUPPORT",
+      "evidence_type": "COACH_INTENT_VIA_TRANSLATED_INTERVIEW_REPORT",
+      "description": "In first La Game Dans La Game episode (reported Oct1), coach describes man matching when puck is high; off-puck player ready to help, then shift toward extinguishing play when puck is low/near net. Podcast existence verified; wording via attributed journalist translation, not independently heard transcript. Reporter analyses Sept29 Nylander/Cowan goal as failed Dach transition from high man coverage to low support, corroborated by official recap that low give-and-go occurred, not proof of Dach's assigned responsibility.",
+      "source_refs": [
+        "stl_podcast",
+        "stl_interview_report",
+        "g002",
+        "v002"
+      ]
+    },
+    {
+      "team": "TOR",
+      "coach": "Jim Hiller",
+      "tenure": "since June17 2026",
+      "phase": "neutral_zone",
+      "formation": "UNKNOWN_CURRENT_TOR",
+      "evidence_type": "HISTORICAL_SCHEME_LEAD_ONLY",
+      "description": "Secondary article search excerpt attributes 1-3-1 neutral-zone trap to Hiller at LAK, not TOR. Article full page unavailable, cannot promote to confirmed evidence. Current TOR game-by-game geometry not established.",
+      "source_refs": [
+        "hiller_hiring",
+        "hiller_formation_history",
+        "hiller_press"
+      ]
+    },
+    {
+      "team": "TOR",
+      "coach": "Jim Hiller",
+      "tenure": "2026-27",
+      "phase": "power_play",
+      "formation": "UNKNOWN",
+      "evidence_type": "REPORTED_PRE_GAME_UNIT_AND_LATER_OBSERVATION",
+      "description": "Nylander returned to projected top PP alongside Matthews, Marchenko, McKenna and Raddysh Dec19; Dec22 recap confirms returned to first unit, not every shift. His 5v5 line Dec22 Sissons/McKenna.",
+      "player_ids": [
+        8477939,
+        8479318,
+        8480893,
+        8486067,
+        8478178
+      ],
+      "source_refs": [
+        "hiller_pp",
+        "g595"
+      ]
+    }
+  ],
+  "game_denominators": [
+    {
+      "game_id": 2026020002,
+      "metric": "TEAM_PP",
+      "MTL": [
+        0,
+        2
+      ],
+      "TOR": [
+        0,
+        3
+      ],
+      "source_refs": [
+        "s002"
+      ]
+    },
+    {
+      "game_id": 2026020268,
+      "metric": "TEAM_PP",
+      "MTL": [
+        1,
+        2
+      ],
+      "TOR": [
+        1,
+        4
+      ],
+      "source_refs": [
+        "s268"
+      ],
+      "limitation": "MTL killed final 3:33 incl final 2:24 Toronto with extra skater; no pattern-level attempts."
+    }
+  ],
+  "linked_evidence": [
+    {
+      "source_ref": "prior_njbuf_card",
+      "events": [
+        "553-1",
+        "559-1",
+        "559-2",
+        "559-3",
+        "559-4"
+      ],
+      "note": "TOR failed backcheck vs NJD, Montreal rush vs BUF and gave up low rotation PP, net drive and extra attacker tip; no duplicate records."
+    },
+    {
+      "source_ref": "prior_tbl_fla",
+      "events": [
+        "570-pp1",
+        "570-pp2"
+      ],
+      "note": "TOR conceded flank tip and controlled entry PP against TBL; direct comparable roles not assumed."
+    }
+  ],
+  "comparison": {
+    "team_5v5": "Direct MTL 2 wins (3–2,4–2), concrete mechanisms: pressure exploited TOR errors and point tips/traffic. TOR two distinct scoring pathways survived: low support rotation/give-and-go and initial blue-line keep-in; recent stretch release Roslovic. MTL current roster changes Dach→Larkin (do not carry prior marking assignment forward), Kreider returned. Recent MTL conceded both low pass and touch entry against CBJ. TOR own-zone turnover to WSH, defensive transition to NJD remain relevant.",
+    "team_PP_PK": "TOR Nylander left-circle one-timer and MTL Bolduc right-circle one-timer scored direct Nov7; updated TOR personnel and MTL recent BUF low rotation screen/CBJ slap shot concessions; no scheme-specific frequencies. Late MTL PK Nov7 lead protection counterexample.",
+    "player_vs_player": "Compare current TOR Nylander/Cowan low pairing and Matthews/Roslovic stretch vs actual MTL cover + support decisions. MTL Newhook tipped while battling McCabe and scored on McKenna turnover; Kreider breakaway off McKenna pass; Anderson tip/rebound with Carrier. Dach now DET; Larkin slot recovery/arrival adds different personnel. Verify Guhle injury status and McCabe/MTL pair; Bobrovsky/Dobes/Fowler chance mix conditional.",
+    "coach_vs_coach": "St. Louis described high man coverage with lower support when puck moves near net; reporter connects Sept29 TOR second goal with failed handoff, inference only. Hiller former LAK 1-3-1 is not current TOR verification; last game benching Nylander for not getting puck deep demonstrates expected puck decision. Exact neutral zone arrangements unknown.",
+    "game_state": "TOR scored first Sept29/Dec22, lost lead; November TOR cut 3–0 to 3–2 in 55 seconds, MTL retook cushion via PP; latest TOR trailed 4–1 vs DET, reduced to 4–3 then two EN; MTL led twice vs CBJ but drew 3–3 with late PP unconverted. Separate creation, retention and recovery.",
+    "formation_status": "MTL coach intended high man/low support defensive-zone scheme with source caveat; no fully confirmed shift geometry. TOR current 1-3-1 unverified.",
+    "next_check": "Game-day actual lines/PP roles, Guhle clearance, Kreider ice use, goaltenders and role changes. No forecast."
+  }
+}
