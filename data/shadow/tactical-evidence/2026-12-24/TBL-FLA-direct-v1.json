@@ -1,0 +1,1098 @@
+{
+  "schema": "tactical_evidence_v1",
+  "as_of_kst": "2026-12-24T00:30:00+09:00",
+  "target": {
+    "game_id": 2026020601,
+    "date_kst": "2026-12-27",
+    "away": "TBL",
+    "home": "FLA",
+    "scheduled_kst": "08:00",
+    "state": "FUTURE_NO_PREDICTION",
+    "eligibility": "Nominal boundary; confirm actual puck drop."
+  },
+  "sources": {
+    "direct_game": "https://www.nhl.com/scores/htmlreports/20262027/GS020416.HTM",
+    "direct_TBL": "https://www.nhl.com/lightning/news/mishkins-extra-shift-tampa-bay-lightning-2-florida-panthers-1-nov-28-2026",
+    "direct_FLA": "https://www.nhl.com/panthers/news/topic/recaps/recap-panthers-can-t-muster-enough-offense-in-loss-to-lightning",
+    "direct_recap": "https://www.nhl.com/news/tampa-bay-lightning-florida-panthers-game-recap-november-28-2026",
+    "fla_stl_game": "https://www.nhl.com/scores/htmlreports/20262027/GS020586.HTM",
+    "fla_stl_rec": "https://www.nhl.com/news/st-louis-blues-florida-panthers-game-recap-december-21-2026",
+    "fla_stl_archive": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/b6d70c3c9960b42f9b1dd52754a7691c8aa61c01/data/shadow/daily-archive/2026-12-22/games/2026020586-v1.json",
+    "tbl_stl_game": "https://www.nhl.com/scores/htmlreports/20262027/GS020590.HTM",
+    "tbl_stl_rec": "https://www.nhl.com/news/st-louis-blues-tampa-bay-lightning-game-recap-december-22-2026",
+    "tbl_stl_team": "https://www.nhl.com/lightning/news/the-backcheck-andrei-vasilevskiy-jake-guentzel-help-tampa-bay-lightning-tie-st-louis-blues-late-but-tuesday-ends-in-shootout-loss",
+    "tbl_stl_archive": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/9d257561d4c09720697c50f4b405ac5b20003276/data/shadow/daily-archive/2026-12-23/games/2026020590-v1.json",
+    "tbl_tor_rec": "https://www.nhl.com/news/tampa-bay-lightning-toronto-maple-leafs-game-recap-december-19-2026",
+    "tbl_tor_archive": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/76f6746f2436bb84e7158993828b01b1281f4791/data/shadow/daily-archive/2026-12-20/games/2026020570-v1.json",
+    "pp_coach": "https://www.nhl.com/lightning/news/simplified-lightning-power-play-clicks-with-shooting-mentality-oct-29-2026",
+    "pp_report": "https://www.nhl.com/lightning/news/the-fourcheck-what-stands-out-at-the-quarter-mark-of-26-27-lightning-season",
+    "fixture": "https://www.nhl.com/gamecenter/tbl-vs-fla/2026/12/26/2026020601"
+  },
+  "records": [
+    {
+      "event_id": "416-1",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "16:22",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "extended_zone_retrieval_point_tip",
+      "attack_players": [
+        {
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "name": "G. Goncalves",
+          "nhl_id": 8482201
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Lundell",
+          "nhl_id": 8482113
+        },
+        {
+          "name": "U. Balinskis",
+          "nhl_id": 8484304
+        },
+        {
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "name": "B. Marchand",
+          "nhl_id": 8473419
+        },
+        {
+          "name": "N. Mikkola",
+          "nhl_id": 8478859
+        }
+      ],
+      "goalie": {
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Florida suppressed shots for opening half of period; failed exit led to sustained pressure and Guentzel point shot tipped by Goncalves.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "direct_game",
+        "direct_TBL",
+        "direct_FLA",
+        "direct_recap",
+        "tbl_stl_archive",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "416-2",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 2,
+      "time_elapsed": "07:47",
+      "attacking_team": "FLA",
+      "defending_team": "TBL",
+      "strength": "4v4",
+      "phase": "forecheck",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "behind_net_steal_slot_one_timer",
+      "attack_players": [
+        {
+          "name": "S. Bennett",
+          "nhl_id": 8477935
+        },
+        {
+          "name": "C. Verhaeghe",
+          "nhl_id": 8477409
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "name": "J. Moser",
+          "nhl_id": 8482655
+        },
+        {
+          "name": "G. Goncalves",
+          "nhl_id": 8482201
+        }
+      ],
+      "goalie": {
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Bennett recovered puck below goal line and fed Verhaeghe in slot; 4v4 not 5v5.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "direct_game",
+        "direct_TBL",
+        "direct_FLA",
+        "direct_recap",
+        "tbl_stl_archive",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "416-3",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 2,
+      "time_elapsed": "13:28",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "high_pressure_exploited_low_two_on_one",
+      "attack_players": [
+        {
+          "name": "R. McDonagh",
+          "nhl_id": 8474151
+        },
+        {
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "name": "S. O'Reilly",
+          "nhl_id": 8484770
+        },
+        {
+          "name": "G. Goncalves",
+          "nhl_id": 8482201
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Jones",
+          "nhl_id": 8477495
+        },
+        {
+          "name": "A. Lundell",
+          "nhl_id": 8482113
+        },
+        {
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "name": "B. Marchand",
+          "nhl_id": 8473419
+        },
+        {
+          "name": "N. Mikkola",
+          "nhl_id": 8478859
+        }
+      ],
+      "goalie": {
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "McDonagh and Point retained blue-line possession; Florida challenged high, leaving O'Reilly and Goncalves low. O'Reilly shot rather than pass.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "direct_game",
+        "direct_TBL",
+        "direct_FLA",
+        "direct_recap",
+        "tbl_stl_archive",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "586-1",
+      "game_id": 2026020586,
+      "event_date_et": "2026-12-21",
+      "period": 1,
+      "time_elapsed": "06:07",
+      "attacking_team": "STL",
+      "defending_team": "FLA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "halfwall_shot_screen",
+      "attack_players": [
+        {
+          "name": "P. Buchnevich",
+          "nhl_id": 8477402
+        },
+        {
+          "name": "C. Parayko",
+          "nhl_id": 8476892
+        },
+        {
+          "name": "D. Holloway",
+          "nhl_id": 8482077
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Ekblad",
+          "nhl_id": 8477932
+        },
+        {
+          "name": "A. Lundell",
+          "nhl_id": 8482113
+        },
+        {
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        },
+        {
+          "name": "B. Marchand",
+          "nhl_id": 8473419
+        }
+      ],
+      "goalie": {
+        "name": "J. Markstrom",
+        "nhl_id": 8474593
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Buchnevich scored through traffic, Parayko screened. FLA Forsling/Ekblad on ice.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "fla_stl_game",
+        "fla_stl_rec",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "586-2",
+      "game_id": 2026020586,
+      "event_date_et": "2026-12-21",
+      "period": 1,
+      "time_elapsed": "08:13",
+      "attacking_team": "FLA",
+      "defending_team": "STL",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "tip_rebound_recovery",
+      "attack_players": [
+        {
+          "name": "M. Tkachuk",
+          "nhl_id": 8479314
+        },
+        {
+          "name": "S. Bennett",
+          "nhl_id": 8477935
+        },
+        {
+          "name": "D. Kulikov",
+          "nhl_id": 8475179
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Binnington",
+        "nhl_id": 8476412
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Matthew Tkachuk redirected Bennett attempt, finished ensuing rebound.",
+      "outcome": "GOAL_AFTER_SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "fla_stl_game",
+        "fla_stl_rec",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "586-3",
+      "game_id": 2026020586,
+      "event_date_et": "2026-12-21",
+      "period": 1,
+      "time_elapsed": "16:37",
+      "attacking_team": "FLA",
+      "defending_team": "STL",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_to_point_one_timer",
+      "attack_players": [
+        {
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        },
+        {
+          "name": "A. Ekblad",
+          "nhl_id": 8477932
+        },
+        {
+          "name": "S. Vilmanis",
+          "nhl_id": 8483771
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Binnington",
+        "nhl_id": 8476412
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Forsling finished Ekblad feed from the point.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "fla_stl_game",
+        "fla_stl_rec",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "586-4",
+      "game_id": 2026020586,
+      "event_date_et": "2026-12-21",
+      "period": 1,
+      "time_elapsed": "18:05",
+      "attacking_team": "STL",
+      "defending_team": "FLA",
+      "strength": "5v5",
+      "phase": "forecheck",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "below_net_battle_wrap_rebound",
+      "attack_players": [
+        {
+          "name": "P. Buchnevich",
+          "nhl_id": 8477402
+        },
+        {
+          "name": "D. Holloway",
+          "nhl_id": 8482077
+        },
+        {
+          "name": "A. Kaskimaki",
+          "nhl_id": 8483463
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Jones",
+          "nhl_id": 8477495
+        },
+        {
+          "name": "A. Lundell",
+          "nhl_id": 8482113
+        },
+        {
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "name": "B. Marchand",
+          "nhl_id": 8473419
+        },
+        {
+          "name": "N. Mikkola",
+          "nhl_id": 8478859
+        }
+      ],
+      "goalie": {
+        "name": "J. Markstrom",
+        "nhl_id": 8474593
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Buchnevich won puck below net and attempted wrap; Holloway retrieved rebound. Jones/Mikkola and Lundell/Luostarinen/Marchand on ice.",
+      "outcome": "GOAL_AFTER_SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "fla_stl_game",
+        "fla_stl_rec",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "586-5",
+      "game_id": 2026020586,
+      "event_date_et": "2026-12-21",
+      "period": 1,
+      "time_elapsed": "19:14",
+      "attacking_team": "STL",
+      "defending_team": "FLA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "initial_shot_slot_rebound",
+      "attack_players": [
+        {
+          "name": "J. Snuggerud",
+          "nhl_id": 8483516
+        },
+        {
+          "name": "J. Neighbours",
+          "nhl_id": 8482089
+        },
+        {
+          "name": "R. Thomas",
+          "nhl_id": 8480023
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Jones",
+          "nhl_id": 8477495
+        },
+        {
+          "name": "A. Lundell",
+          "nhl_id": 8482113
+        },
+        {
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "name": "N. Mikkola",
+          "nhl_id": 8478859
+        }
+      ],
+      "goalie": {
+        "name": "J. Markstrom",
+        "nhl_id": 8474593
+      },
+      "score_before_att_def": [
+        2,
+        2
+      ],
+      "detail": "Snuggerud's attempt stopped; Neighbours recovered in slot.",
+      "outcome": "GOAL_AFTER_SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "fla_stl_game",
+        "fla_stl_rec",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "586-7",
+      "game_id": 2026020586,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "13:13",
+      "attacking_team": "FLA",
+      "defending_team": "STL",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_battle_loose_puck",
+      "attack_players": [
+        {
+          "name": "M. Tkachuk",
+          "nhl_id": 8479314
+        },
+        {
+          "name": "B. Tkachuk",
+          "nhl_id": 8480801
+        },
+        {
+          "name": "S. Reinhart",
+          "nhl_id": 8477933
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Binnington",
+        "nhl_id": 8476412
+      },
+      "score_before_att_def": [
+        2,
+        4
+      ],
+      "detail": "Matthew shot, Brady battled for loose puck, Reinhart converted.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "fla_stl_game",
+        "fla_stl_rec",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "586-8",
+      "game_id": 2026020586,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "19:18",
+      "attacking_team": "FLA",
+      "defending_team": "STL",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "faceoff_point_shot_rebound",
+      "attack_players": [
+        {
+          "name": "A. Barkov",
+          "nhl_id": 8477493
+        },
+        {
+          "name": "S. Jones",
+          "nhl_id": 8477495
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Binnington",
+        "nhl_id": 8476412
+      },
+      "score_before_att_def": [
+        3,
+        4
+      ],
+      "detail": "Barkov won draw then collected Jones point-shot return.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "fla_stl_game",
+        "fla_stl_rec",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "586-9",
+      "game_id": 2026020586,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": "02:06",
+      "attacking_team": "FLA",
+      "defending_team": "STL",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_scramble_recovery",
+      "attack_players": [
+        {
+          "name": "C. Verhaeghe",
+          "nhl_id": 8477409
+        },
+        {
+          "name": "B. Marchand",
+          "nhl_id": 8473419
+        },
+        {
+          "name": "S. Bennett",
+          "nhl_id": 8477935
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Binnington",
+        "nhl_id": 8476412
+      },
+      "score_before_att_def": [
+        4,
+        4
+      ],
+      "detail": "Marchand returned loose puck to Verhaeghe above prone goalie.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "fla_stl_game",
+        "fla_stl_rec",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "586-10",
+      "game_id": 2026020586,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": "05:01",
+      "attacking_team": "STL",
+      "defending_team": "FLA",
+      "strength": "5v3",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "low_pass_doorstep_jam",
+      "attack_players": [
+        {
+          "name": "R. Thomas",
+          "nhl_id": 8480023
+        },
+        {
+          "name": "P. Broberg",
+          "nhl_id": 8481598
+        },
+        {
+          "name": "J. Snuggerud",
+          "nhl_id": 8483516
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Ekblad",
+          "nhl_id": 8477932
+        },
+        {
+          "name": "D. Kulikov",
+          "nhl_id": 8475179
+        },
+        {
+          "name": "A. Barkov",
+          "nhl_id": 8477493
+        }
+      ],
+      "goalie": {
+        "name": "J. Markstrom",
+        "nhl_id": 8474593
+      },
+      "score_before_att_def": [
+        4,
+        5
+      ],
+      "detail": "Thomas received Broberg low pass and jammed through Markstrom; 5v3 cannot be compared as 5v4.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "fla_stl_game",
+        "fla_stl_rec",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "586-11",
+      "game_id": 2026020586,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": "15:52",
+      "attacking_team": "STL",
+      "defending_team": "FLA",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "neutral_zone_turnover_cross_ice_breakaway",
+      "attack_players": [
+        {
+          "name": "C. McMichael",
+          "nhl_id": 8481580
+        },
+        {
+          "name": "J. Berggren",
+          "nhl_id": 8481013
+        },
+        {
+          "name": "M. McTavish",
+          "nhl_id": 8482745
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Lundell",
+          "nhl_id": 8482113
+        },
+        {
+          "name": "U. Balinskis",
+          "nhl_id": 8484304
+        },
+        {
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        },
+        {
+          "name": "B. Marchand",
+          "nhl_id": 8473419
+        }
+      ],
+      "goalie": {
+        "name": "J. Markstrom",
+        "nhl_id": 8474593
+      },
+      "score_before_att_def": [
+        5,
+        5
+      ],
+      "detail": "Florida turnover led to Berggren cross-ice setup for McMichael breakaway; no individual turnover assignment.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "fla_stl_game",
+        "fla_stl_rec",
+        "fla_stl_archive"
+      ]
+    },
+    {
+      "event_id": "590-1",
+      "game_id": 2026020590,
+      "event_date_et": "2026-12-22",
+      "period": 1,
+      "time_elapsed": "07:04",
+      "attacking_team": "STL",
+      "defending_team": "TBL",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "rebound_second_chance",
+      "attack_players": [
+        {
+          "name": "P. Suter",
+          "nhl_id": 8480459
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Suter finished own rebound following Vasilevskiy's initial stop.",
+      "outcome": "GOAL_AFTER_SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "tbl_stl_game",
+        "tbl_stl_rec",
+        "tbl_stl_team",
+        "tbl_stl_archive"
+      ]
+    },
+    {
+      "event_id": "590-2",
+      "game_id": 2026020590,
+      "event_date_et": "2026-12-22",
+      "period": 3,
+      "time_elapsed": "19:09",
+      "attacking_team": "TBL",
+      "defending_team": "STL",
+      "strength": "6v5",
+      "phase": "extra_attacker",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "right_circle_shot_netfront_deflection",
+      "attack_players": [
+        {
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        },
+        {
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Hofer",
+        "nhl_id": 8480981
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Kucherov shot deflected off Guentzel and Hofer; regulation draw, not win. 6v5 not normal PP.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "tbl_stl_game",
+        "tbl_stl_rec",
+        "tbl_stl_team",
+        "tbl_stl_archive"
+      ]
+    },
+    {
+      "event_id": "570-pp1",
+      "game_id": 2026020570,
+      "event_date_et": "2026-12-19",
+      "period": 1,
+      "time_elapsed": "18:53",
+      "attacking_team": "TBL",
+      "defending_team": "TOR",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "flank_shot_netfront_tip",
+      "attack_players": [
+        {
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        },
+        {
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "Anthony Stolarz",
+        "nhl_id": null
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Guentzel tipped Kucherov shot near crease; corroborates netfront role but not FLA PK fit.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "tbl_tor_rec",
+        "tbl_tor_archive"
+      ]
+    },
+    {
+      "event_id": "570-pp2",
+      "game_id": 2026020570,
+      "event_date_et": "2026-12-19",
+      "period": 2,
+      "time_elapsed": "18:32",
+      "attacking_team": "TBL",
+      "defending_team": "TOR",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "controlled_entry_slot_rush",
+      "attack_players": [
+        {
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "Anthony Stolarz",
+        "nhl_id": null
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Kucherov carried puck from neutral zone into slot for goal. Not proof of set formation.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "tbl_tor_rec",
+        "tbl_tor_archive"
+      ]
+    }
+  ],
+  "scheme_evidence": [
+    {
+      "team": "TBL",
+      "phase": "power_play",
+      "coach": "Jon Cooper",
+      "assistant": "Rob Zettler",
+      "tenure": "2026-27",
+      "observed_role_report": "At October/November point in season, TBL used two-defenseman setup with D'Astous high and Carlson on left half-wall; Kucherov/Point/Guentzel other top-unit players, Guentzel netfront. Rotation also occurred. Exact 1-3-1 formation and target-day lineup not established.",
+      "player_ids": [
+        8480426,
+        8474590,
+        8476453,
+        8478010,
+        8477404
+      ],
+      "source_refs": [
+        "pp_coach",
+        "pp_report"
+      ],
+      "evidence_type": "REPORTED_SETUP_AND_COACH_ACCOUNT",
+      "formation": "TWO_DEFENSEMEN_ROLE_LAYOUT_NOT_EXACT_GEOMETRY"
+    },
+    {
+      "team": "TBL",
+      "phase": "power_play",
+      "coach": "Rob Zettler",
+      "tenure": "2026-27",
+      "evidence_type": "COACH_INTENTION_AND_REPORTED_EXECUTION",
+      "description": "Late Oct approach shifted from perimeter passing to shots, traffic and second-chance retrieval; multiple setups. Do not treat high percentage as permanent.",
+      "source_refs": [
+        "pp_coach"
+      ],
+      "formation": "UNKNOWN"
+    }
+  ],
+  "coach_context": [
+    {
+      "game_id": 2026020416,
+      "coach": "Jon Cooper",
+      "team": "TBL",
+      "detail": "After injuries, protecting lead through repeated deep puck placement, reliable checking and PK. Team broadcaster report, not proof of exact formation.",
+      "source_refs": [
+        "direct_TBL",
+        "direct_recap"
+      ]
+    },
+    {
+      "game_id": 2026020416,
+      "coach": "Paul Maurice",
+      "team": "FLA",
+      "detail": "Unsuccessful exits and offensive execution; no literal formation inferred. Florida attempted unnecessary plays per coach.",
+      "source_refs": [
+        "direct_FLA"
+      ]
+    },
+    {
+      "game_id": 2026020586,
+      "coach": "Paul Maurice",
+      "team": "FLA",
+      "detail": "Liked early even-strength effort, special-teams-heavy match disrupted rhythm.",
+      "source_refs": [
+        "fla_stl_rec"
+      ]
+    },
+    {
+      "game_id": 2026020590,
+      "coach": "Jon Cooper",
+      "team": "TBL",
+      "detail": "Opponent protected lead, TBL failed to penetrate scoring lanes; 27 STL blocked shots reported by TBL.",
+      "source_refs": [
+        "tbl_stl_rec",
+        "tbl_stl_team"
+      ]
+    }
+  ],
+  "game_denominators": [
+    {
+      "game_id": 2026020416,
+      "metric": "PP_TEAM_GOALS_OPPORTUNITIES",
+      "TBL": [
+        0,
+        4
+      ],
+      "FLA": [
+        0,
+        5
+      ],
+      "FLA_PP_SOG": 3,
+      "source_refs": [
+        "direct_game",
+        "direct_TBL"
+      ],
+      "limitation": "Whole-team counts only, pattern opportunities unknown."
+    },
+    {
+      "game_id": 2026020586,
+      "metric": "PP_TEAM_GOALS_OPPORTUNITIES",
+      "STL": [
+        3,
+        5
+      ],
+      "FLA": [
+        3,
+        8
+      ],
+      "source_refs": [
+        "fla_stl_game"
+      ],
+      "limitation": "Includes 5v3; not scheme-specific."
+    }
+  ],
+  "comparison": {
+    "team_5v5": "TBL direct successful low overload against high FLA pressure plus possession recovery. FLA failed to score at 5v5 in this direct game but threatened from turnover at 4v4. FLA benefited from sustained netfront and point plays against STL; conceded recoveries and transition. TBL against STL had trouble penetrating blocking lanes. A common opponent is not identical defensive structure.",
+    "team_PP_PK": "Direct TBL 0/4 FLA 0/5 with three FLA PP SOG. Since then TBL Kucherov returned; use two-defenseman role possibilities and actual unit. FLA against STL had 3/8, three netfront/point recoveries; conceded 3/5 including a 5v3. Cannot transpose all rates.",
+    "player_vs_player": "TBL Point/Goncalves/O'Reilly vs FLA high pressure, Guentzel tip/deflection threat. Bennett/Verhaeghe steal and slot shot at 4v4. Barkov and Tkachuks recovery threat; current lineup, Kucherov, Cernak, Hedman and goalie need reconfirmation. Schmid direct vs Markstrom recent, not equivalent.",
+    "coach_vs_coach": "Cooper's deep placement lead protection vs Maurice's high pressure/exit risks was successful Nov28; later STL clogged lanes against TBL. Coach evidence is game-conditional, not enduring scheme certainty.",
+    "game_state": "TBL protected direct 2-1 despite Kucherov injury unlike pressure/conversion trouble vs STL, needed extra attacker at 59:09. FLA scored 3 consecutive PP goals from 2-4 deficit then lost lead, and lost tie via turnover. Compare control vs recovery not aggregate scoring.",
+    "formation_status": "Specific role layout for TBL PP confirmed as reported midseason, actual setup geometry by shift and FLA 1-2-2/1-3-1 still UNKNOWN.",
+    "next_check": "Confirm game-time availability and PP personnel; direct prior result not prediction. Verify formation coverage by video or contemporaneous coaching statement; not invented."
+  }
+}
