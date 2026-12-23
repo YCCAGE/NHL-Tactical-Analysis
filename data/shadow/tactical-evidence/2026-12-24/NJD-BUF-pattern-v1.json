@@ -1,0 +1,1394 @@
+{
+  "schema": "tactical_evidence_v1",
+  "as_of_kst": "2026-12-24T02:30:00+09:00",
+  "target": {
+    "game_id": 2026020603,
+    "date_kst": "2026-12-27",
+    "away": "NJD",
+    "home": "BUF",
+    "scheduled_kst": "09:00",
+    "state": "FUTURE_NO_PREDICTION",
+    "h2h": "First meeting of this regular season per NJD official preview; all listed events are other-opponent examples, not established same-formation analogues."
+  },
+  "sources": {
+    "fixture": "https://www.nhl.com/devils/news/topic/game-day/njd-at-buf/12-26-2026/2026020603/",
+    "njd_forecheck": "https://www.nhl.com/devils/news/devils-notebook-12-17-26",
+    "njd_pp": "https://www.nhl.com/devils/news/devils-notebook-11-24-26",
+    "buf_pk": "https://www.nhl.com/sabres/news/buffalo-sabres-practice-josh-doan-penalty-kill-colten-ellis",
+    "g553": "https://www.nhl.com/devils/news/topic/game-day/njd-vs-tor/12-17-2026/2026020553/game-story-2026020553",
+    "g559": "https://www.nhl.com/sabres/news/sabres-canadiens-recap-highlights-zach-benson-overtime",
+    "g579": "https://www.nhl.com/sabres/news/sabres-kings-recap-highlights-zach-benson-josh-doan",
+    "g581": "https://www.nhl.com/news/nashville-predators-new-jersey-devils-game-recap-december-20-2026",
+    "g592": "https://www.nhl.com/news/new-jersey-devils-new-york-rangers-game-recap-december-22-2026",
+    "g593": "https://www.nhl.com/sabres/news/sabres-penguins-recap-benson-polin-danforth-streak",
+    "a553": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4a64b558fca20765e2f21af103704758556c39b6/data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+    "a559": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4a64b558fca20765e2f21af103704758556c39b6/data/shadow/daily-archive/2026-12-19/games/2026020559-v1.json",
+    "a579": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/b2aec50d70c552840a399564aefa06f07e6c0d75/data/shadow/daily-archive/2026-12-21/games/2026020579-v1.json",
+    "a581": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/b2aec50d70c552840a399564aefa06f07e6c0d75/data/shadow/daily-archive/2026-12-21/games/2026020581-v1.json",
+    "a592": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/9d257561d4c09720697c50f4b405ac5b20003276/data/shadow/daily-archive/2026-12-23/games/2026020592-v1.json",
+    "a593": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/9d257561d4c09720697c50f4b405ac5b20003276/data/shadow/daily-archive/2026-12-23/games/2026020593-v1.json"
+  },
+  "records": [
+    {
+      "event_id": "553-1",
+      "game_id": 2026020553,
+      "event_date_et": "2026-12-17",
+      "period": 1,
+      "time_elapsed": "03:22",
+      "attacking_team": "NJD",
+      "defending_team": "TOR",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "exit_evade_forechecker_three_on_two_trailer",
+      "attack_players": [
+        {
+          "name": "L. Evangelista",
+          "nhl_id": 8482146
+        },
+        {
+          "name": "A. Gritsyuk",
+          "nhl_id": 8481721
+        },
+        {
+          "name": "N. Hischier",
+          "nhl_id": 8480002
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "E. Cowan",
+          "nhl_id": 8484158
+        }
+      ],
+      "goalie": {
+        "name": "A. Stolarz",
+        "nhl_id": 8476932
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Evangelista escaped Cowan behind own goal, carried middle lane, passed Gritsyuk who crossed to Hischier trailing; Toronto backcheck did not catch up.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g553",
+        "a553"
+      ]
+    },
+    {
+      "event_id": "559-1",
+      "game_id": 2026020559,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "17:40",
+      "attacking_team": "BUF",
+      "defending_team": "MTL",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "low_rotation_opens_high_one_timer_screen",
+      "attack_players": [
+        {
+          "name": "T. Thompson",
+          "nhl_id": 8479420
+        },
+        {
+          "name": "J. Doan",
+          "nhl_id": 8482659
+        },
+        {
+          "name": "J. Quinn",
+          "nhl_id": 8482097
+        },
+        {
+          "name": "Z. Benson",
+          "nhl_id": 8484145
+        },
+        {
+          "name": "R. Dahlin",
+          "nhl_id": 8480839
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Dobes",
+        "nhl_id": 8482487
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "detail": "Thompson and Doan rotated low, opening Quinn shot through Benson screen. Official assists Dahlin and Doan; role sequence from team report.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g559",
+        "a559"
+      ]
+    },
+    {
+      "event_id": "559-2",
+      "game_id": 2026020559,
+      "event_date_et": "2026-12-18",
+      "period": 3,
+      "time_elapsed": "08:01",
+      "attacking_team": "MTL",
+      "defending_team": "BUF",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "offensive_blueline_misread_odd_man_rush",
+      "attack_players": [
+        {
+          "name": "O. Kapanen",
+          "nhl_id": 8482775
+        },
+        {
+          "name": "D. Larkin",
+          "nhl_id": 8477946
+        },
+        {
+          "name": "A. Newhook",
+          "nhl_id": 8481618
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "R. Dahlin",
+          "nhl_id": 8480839
+        }
+      ],
+      "goalie": {
+        "name": "C. Ellis",
+        "nhl_id": 8481551
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Dahlin's offensive-blue-line read failed, Kapanen scored in rush.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g559",
+        "a559"
+      ]
+    },
+    {
+      "event_id": "559-3",
+      "game_id": 2026020559,
+      "event_date_et": "2026-12-18",
+      "period": 3,
+      "time_elapsed": "10:29",
+      "attacking_team": "BUF",
+      "defending_team": "MTL",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "net_drive_loose_puck_followup",
+      "attack_players": [
+        {
+          "name": "T. Thompson",
+          "nhl_id": 8479420
+        },
+        {
+          "name": "Z. Benson",
+          "nhl_id": 8484145
+        },
+        {
+          "name": "Z. Metsa",
+          "nhl_id": 8484305
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Dobes",
+        "nhl_id": 8482487
+      },
+      "score_before_att_def": [
+        1,
+        3
+      ],
+      "detail": "Thompson drove to net, Metsa recovered loose puck. Official assist Benson.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g559",
+        "a559"
+      ]
+    },
+    {
+      "event_id": "559-4",
+      "game_id": 2026020559,
+      "event_date_et": "2026-12-18",
+      "period": 3,
+      "time_elapsed": "19:00",
+      "attacking_team": "BUF",
+      "defending_team": "MTL",
+      "strength": "6v5",
+      "phase": "extra_attacker",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "high_slot_tip",
+      "attack_players": [
+        {
+          "name": "R. Dahlin",
+          "nhl_id": 8480839
+        },
+        {
+          "name": "T. Thompson",
+          "nhl_id": 8479420
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Dobes",
+        "nhl_id": 8482487
+      },
+      "score_before_att_def": [
+        2,
+        3
+      ],
+      "detail": "Dahlin shot tipped by Thompson, regulation 3-3; not PP or OT win.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g559",
+        "a559"
+      ]
+    },
+    {
+      "event_id": "579-stop",
+      "game_id": 2026020579,
+      "event_date_et": "2026-12-20",
+      "period": 1,
+      "time_elapsed": null,
+      "attacking_team": "BUF",
+      "defending_team": "LAK",
+      "strength": "UNKNOWN",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "low_lateral_feed_netfront",
+      "attack_players": [
+        {
+          "name": "Z. Benson",
+          "nhl_id": 8484145
+        },
+        {
+          "name": "J. Doan",
+          "nhl_id": 8482659
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "C. George",
+        "nhl_id": 8484857
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Previous shift before eventual goal: Benson-to-Doan similar look stopped by George. Exact time/strength not established.",
+      "outcome": "SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g579",
+        "a579"
+      ]
+    },
+    {
+      "event_id": "579-1",
+      "game_id": 2026020579,
+      "event_date_et": "2026-12-20",
+      "period": 1,
+      "time_elapsed": "03:43",
+      "attacking_team": "BUF",
+      "defending_team": "LAK",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "low_lateral_feed_netfront",
+      "attack_players": [
+        {
+          "name": "Z. Benson",
+          "nhl_id": 8484145
+        },
+        {
+          "name": "J. Doan",
+          "nhl_id": 8482659
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "C. George",
+        "nhl_id": 8484857
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Benson disguised pass near crease to Doan for tap-in. Documented prior stop separately.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g579",
+        "a579"
+      ]
+    },
+    {
+      "event_id": "579-fiala-save",
+      "game_id": 2026020579,
+      "event_date_et": "2026-12-20",
+      "period": 1,
+      "time_elapsed": null,
+      "attacking_team": "LAK",
+      "defending_team": "BUF",
+      "strength": "UNKNOWN",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "danger_chance_pad_save",
+      "attack_players": [
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "U. Luukkonen",
+        "nhl_id": 8480045
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Fiala late-first-period chance saved by Luukkonen; no reliable specific shot pattern in recap.",
+      "outcome": "SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g579",
+        "a579"
+      ]
+    },
+    {
+      "event_id": "579-3",
+      "game_id": 2026020579,
+      "event_date_et": "2026-12-20",
+      "period": 2,
+      "time_elapsed": "12:45",
+      "attacking_team": "BUF",
+      "defending_team": "LAK",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "sustained_pressure_tired_pair_rebound",
+      "attack_players": [
+        {
+          "name": "R. Dahlin",
+          "nhl_id": 8480839
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "D. Doughty",
+          "nhl_id": 8474563
+        },
+        {
+          "name": "J. Edmundson",
+          "nhl_id": 8476441
+        }
+      ],
+      "goalie": {
+        "name": "C. George",
+        "nhl_id": 8484857
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Pressure kept Doughty and Edmundson on ice >2 min, Dahlin finished own rebound.",
+      "outcome": "GOAL_AFTER_SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g579",
+        "a579"
+      ]
+    },
+    {
+      "event_id": "579-4",
+      "game_id": 2026020579,
+      "event_date_et": "2026-12-20",
+      "period": 3,
+      "time_elapsed": "05:17",
+      "attacking_team": "BUF",
+      "defending_team": "LAK",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_rebound",
+      "attack_players": [
+        {
+          "name": "Z. Benson",
+          "nhl_id": 8484145
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "D. Doughty",
+          "nhl_id": 8474563
+        }
+      ],
+      "goalie": {
+        "name": "C. George",
+        "nhl_id": 8484857
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Benson recovered puck in crease through Doughty and George.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g579",
+        "a579"
+      ]
+    },
+    {
+      "event_id": "579-5",
+      "game_id": 2026020579,
+      "event_date_et": "2026-12-20",
+      "period": 3,
+      "time_elapsed": "05:34",
+      "attacking_team": "LAK",
+      "defending_team": "BUF",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "breakaway_after_conceding",
+      "attack_players": [
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "U. Luukkonen",
+        "nhl_id": 8480045
+      },
+      "score_before_att_def": [
+        1,
+        3
+      ],
+      "detail": "Fiala scored just 17 seconds after BUF went 3-1 ahead.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g579",
+        "a579"
+      ]
+    },
+    {
+      "event_id": "581-1",
+      "game_id": 2026020581,
+      "event_date_et": "2026-12-20",
+      "period": 1,
+      "time_elapsed": "04:10",
+      "attacking_team": "NJD",
+      "defending_team": "NSH",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "low_circle_short_side_wrist_shot",
+      "attack_players": [
+        {
+          "name": "T. Meier",
+          "nhl_id": 8478414
+        },
+        {
+          "name": "J. Hughes",
+          "nhl_id": 8481559
+        },
+        {
+          "name": "D. Chisholm",
+          "nhl_id": 8480990
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Annunen",
+        "nhl_id": 8481020
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Meier beat Annunen high short-side from low left circle.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g581",
+        "a581"
+      ]
+    },
+    {
+      "event_id": "581-2",
+      "game_id": 2026020581,
+      "event_date_et": "2026-12-20",
+      "period": 2,
+      "time_elapsed": "07:23",
+      "attacking_team": "NSH",
+      "defending_team": "NJD",
+      "strength": "6v5",
+      "phase": "delayed_penalty",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "extended_extra_attacker_high_circle",
+      "attack_players": [
+        {
+          "name": "A. Wilsby",
+          "nhl_id": 8482482
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "C. Hellebuyck",
+        "nhl_id": 8476945
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Wilsby high circle shot during delayed penalty, not normal PP.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g581",
+        "a581"
+      ]
+    },
+    {
+      "event_id": "581-3",
+      "game_id": 2026020581,
+      "event_date_et": "2026-12-20",
+      "period": 2,
+      "time_elapsed": "11:06",
+      "attacking_team": "NJD",
+      "defending_team": "NSH",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "individual_rush_puck_shield",
+      "attack_players": [
+        {
+          "name": "T. Meier",
+          "nhl_id": 8478414
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Kerfoot",
+          "nhl_id": 8477021
+        }
+      ],
+      "goalie": {
+        "name": "J. Annunen",
+        "nhl_id": 8481020
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Meier shielded against Kerfoot and regained puck from skate.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g581",
+        "a581"
+      ]
+    },
+    {
+      "event_id": "581-4",
+      "game_id": 2026020581,
+      "event_date_et": "2026-12-20",
+      "period": 3,
+      "time_elapsed": "09:17",
+      "attacking_team": "NSH",
+      "defending_team": "NJD",
+      "strength": "5v5",
+      "phase": "forecheck",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "defensive_zone_turnover_post_rebound",
+      "attack_players": [
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        },
+        {
+          "name": "N. Hoglander",
+          "nhl_id": 8481535
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "C. Brown",
+          "nhl_id": 8477015
+        }
+      ],
+      "goalie": {
+        "name": "C. Hellebuyck",
+        "nhl_id": 8476945
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Brown turnover, Forsberg found Hoglander behind defender; own rebound at right post.",
+      "outcome": "GOAL_AFTER_SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g581",
+        "a581"
+      ]
+    },
+    {
+      "event_id": "581-5",
+      "game_id": 2026020581,
+      "event_date_et": "2026-12-20",
+      "period": 3,
+      "time_elapsed": "12:09",
+      "attacking_team": "NSH",
+      "defending_team": "NJD",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "goal_line_shot_unset_goalie",
+      "attack_players": [
+        {
+          "name": "S. Wright",
+          "nhl_id": 8483524
+        },
+        {
+          "name": "R. Josi",
+          "nhl_id": 8474600
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "C. Hellebuyck",
+        "nhl_id": 8476945
+      },
+      "score_before_att_def": [
+        2,
+        2
+      ],
+      "detail": "Wright sharp-angle shot banked off Hellebuyck, who reported no view of release; single unusual event.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g581",
+        "a581"
+      ]
+    },
+    {
+      "event_id": "592-1",
+      "game_id": 2026020592,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "04:41",
+      "attacking_team": "NYR",
+      "defending_team": "NJD",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "wall_to_slot_rebound_cross_side",
+      "attack_players": [
+        {
+          "name": "V. Tarasenko",
+          "nhl_id": 8475765
+        },
+        {
+          "name": "P. Dorofeyev",
+          "nhl_id": 8481604
+        },
+        {
+          "name": "A. Lafrenière",
+          "nhl_id": 8482109
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Dillon",
+          "nhl_id": 8475455
+        }
+      ],
+      "goalie": {
+        "name": "C. Hellebuyck",
+        "nhl_id": 8476945
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Tarasenko to Dorofeyev slot, first stopped; puck deflected off Dillon and Lafreniere moved it across.",
+      "outcome": "GOAL_AFTER_SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g592",
+        "a592"
+      ]
+    },
+    {
+      "event_id": "592-2",
+      "game_id": 2026020592,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "10:28",
+      "attacking_team": "NYR",
+      "defending_team": "NJD",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "behind_net_rotation_screen_short_side",
+      "attack_players": [
+        {
+          "name": "P. Dorofeyev",
+          "nhl_id": 8481604
+        },
+        {
+          "name": "J. Miller",
+          "nhl_id": 8476468
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "C. Hellebuyck",
+        "nhl_id": 8476945
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Dorofeyev circled cage to right high circle and scored short side with Miller in front.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g592",
+        "a592"
+      ]
+    },
+    {
+      "event_id": "592-3",
+      "game_id": 2026020592,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "10:58",
+      "attacking_team": "NJD",
+      "defending_team": "NYR",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "middle_entry_cut_left_deflection",
+      "attack_players": [
+        {
+          "name": "J. Hughes",
+          "nhl_id": 8481559
+        },
+        {
+          "name": "L. Hughes",
+          "nhl_id": 8482684
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "V. Gavrikov",
+          "nhl_id": 8478882
+        }
+      ],
+      "goalie": {
+        "name": "J. Korpisalo",
+        "nhl_id": 8476914
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "detail": "Jack Hughes took Luke's neutral-zone feed, cut left, shot deflected off Gavrikov far side.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g592",
+        "a592"
+      ]
+    },
+    {
+      "event_id": "592-4",
+      "game_id": 2026020592,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "15:19",
+      "attacking_team": "NYR",
+      "defending_team": "NJD",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "two_on_one_puck_carrier_deke",
+      "attack_players": [
+        {
+          "name": "M. Zibanejad",
+          "nhl_id": 8476459
+        },
+        {
+          "name": "P. Dorofeyev",
+          "nhl_id": 8481604
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "C. Hellebuyck",
+        "nhl_id": 8476945
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Zibanejad retained puck on odd-man rush rather than passing and finished forehand.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g592",
+        "a592"
+      ]
+    },
+    {
+      "event_id": "592-5",
+      "game_id": 2026020592,
+      "event_date_et": "2026-12-22",
+      "period": 3,
+      "time_elapsed": "06:42",
+      "attacking_team": "NJD",
+      "defending_team": "NYR",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "defender_left_circle_shot_pass",
+      "attack_players": [
+        {
+          "name": "A. Silaev",
+          "nhl_id": 8484987
+        },
+        {
+          "name": "J. Bratt",
+          "nhl_id": 8479407
+        },
+        {
+          "name": "J. Boqvist",
+          "nhl_id": 8480003
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Korpisalo",
+        "nhl_id": 8476914
+      },
+      "score_before_att_def": [
+        1,
+        3
+      ],
+      "detail": "Bratt passed to Silaev in left circle to reduce deficit.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g592",
+        "a592"
+      ]
+    },
+    {
+      "event_id": "593-2",
+      "game_id": 2026020593,
+      "event_date_et": "2026-12-22",
+      "period": 1,
+      "time_elapsed": "05:24",
+      "attacking_team": "BUF",
+      "defending_team": "PIT",
+      "strength": "5v5",
+      "phase": "offensive_zone_faceoff",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "draw_back_point_to_partner",
+      "attack_players": [
+        {
+          "name": "J. Danforth",
+          "nhl_id": 8479941
+        },
+        {
+          "name": "R. Dahlin",
+          "nhl_id": 8480839
+        },
+        {
+          "name": "O. Zellweger",
+          "nhl_id": 8482803
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "S. Murashov",
+        "nhl_id": 8483703
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Danforth draw won, Dahlin fed Zellweger.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g593",
+        "a593"
+      ]
+    },
+    {
+      "event_id": "593-3",
+      "game_id": 2026020593,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "03:02",
+      "attacking_team": "BUF",
+      "defending_team": "PIT",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "chip_pass_runner",
+      "attack_players": [
+        {
+          "name": "B. Malenstyn",
+          "nhl_id": 8479359
+        },
+        {
+          "name": "J. Polin",
+          "nhl_id": 8484255
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "S. Murashov",
+        "nhl_id": 8483703
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Malenstyn chip released Polin ahead of defenders; Polin later had another chance stopped.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g593",
+        "a593"
+      ]
+    },
+    {
+      "event_id": "593-3-stop",
+      "game_id": 2026020593,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": null,
+      "attacking_team": "BUF",
+      "defending_team": "PIT",
+      "strength": "UNKNOWN",
+      "phase": "UNKNOWN",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "unclassified_scoring_chance",
+      "attack_players": [
+        {
+          "name": "J. Polin",
+          "nhl_id": 8484255
+        }
+      ],
+      "defense_players": [],
+      "goalie": {
+        "name": "S. Murashov",
+        "nhl_id": 8483703
+      },
+      "score_before_att_def": null,
+      "detail": "Polin denied later in middle period; exact mechanics and score not reported.",
+      "outcome": "SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g593",
+        "a593"
+      ]
+    },
+    {
+      "event_id": "593-6",
+      "game_id": 2026020593,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "19:50",
+      "attacking_team": "BUF",
+      "defending_team": "PIT",
+      "strength": "5v5",
+      "phase": "offensive_zone_faceoff",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "draw_win_cycle_finish",
+      "attack_players": [
+        {
+          "name": "J. Danforth",
+          "nhl_id": 8479941
+        },
+        {
+          "name": "J. Doan",
+          "nhl_id": 8482659
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Crosby",
+          "nhl_id": 8471675
+        }
+      ],
+      "goalie": {
+        "name": "S. Murashov",
+        "nhl_id": 8483703
+      },
+      "score_before_att_def": [
+        2,
+        3
+      ],
+      "detail": "Danforth beat Crosby at dot, Buffalo cycled to Doan finish.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g593",
+        "a593"
+      ]
+    },
+    {
+      "event_id": "593-block",
+      "game_id": 2026020593,
+      "event_date_et": "2026-12-22",
+      "period": 3,
+      "time_elapsed": null,
+      "attacking_team": "PIT",
+      "defending_team": "BUF",
+      "strength": "UNKNOWN",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_scramble_point_blank",
+      "attack_players": [
+        {
+          "name": "D. Carlile",
+          "nhl_id": 8483398
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. Danforth",
+          "nhl_id": 8479941
+        }
+      ],
+      "goalie": {
+        "name": "C. Ellis",
+        "nhl_id": 8481551
+      },
+      "score_before_att_def": [
+        3,
+        3
+      ],
+      "detail": "Danforth blocked Carlile attempt in crease scramble while tied; exact time/strength unavailable.",
+      "outcome": "BLOCK",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g593",
+        "a593"
+      ]
+    }
+  ],
+  "scheme_evidence": [
+    {
+      "team": "NJD",
+      "coach": "Sheldon Keefe",
+      "tenure": "2026-27",
+      "phase": "offensive_zone_forecheck",
+      "formation": "F1_F2_ROLE_COORDINATION_F3_UNKNOWN",
+      "evidence_type": "PLAYER_AND_TEAM_REPORT",
+      "description": "Evangelista, Boqvist describe F1 press and F2 reading outlets/supporting battle; use deep placement/recovery when rush route blocked. Does not establish fixed 1-2-2 or F3 position.",
+      "player_ids": [
+        8482146,
+        8480003,
+        8479996
+      ],
+      "source_refs": [
+        "njd_forecheck",
+        "njd_pp"
+      ]
+    },
+    {
+      "team": "NJD",
+      "coach": "Sheldon Keefe",
+      "tenure": "2026-27",
+      "phase": "power_play",
+      "formation": "UNKNOWN",
+      "evidence_type": "REPORTED_PRACTICE_ROLES",
+      "description": "Nov24 Bratt reunited with Hughes brothers/Hischier/Brown; Hamilton group Gritsyuk/Meier/Evangelista/Rodrigues. Keefe described shared starting opportunities 1A/1B, not fixed PP1 matching. Verify later personnel.",
+      "player_ids": [
+        8479407,
+        8481559,
+        8482684,
+        8480002,
+        8477015,
+        8476462,
+        8481721,
+        8478414,
+        8482146,
+        8478542
+      ],
+      "source_refs": [
+        "njd_pp"
+      ]
+    },
+    {
+      "team": "BUF",
+      "coach": "Lindy Ruff",
+      "assistant": "Marty Wilford",
+      "tenure": "2026-27",
+      "phase": "penalty_kill",
+      "formation": "UNKNOWN",
+      "evidence_type": "PLAYER_COACH_ROLE_REPORT",
+      "description": "Dec9 practice article describes steering toward aggressive pressure/clears, second group Doan/Krebs/Benson/Carrick; Doan 9:13 SH TOI across ten games after role expanded and one PPG allowed, disproportionately opposing second units. Ryan McLeod subsequently traded; verify replacement.",
+      "player_ids": [
+        8482659,
+        8481522,
+        8484145,
+        8475842
+      ],
+      "source_refs": [
+        "buf_pk"
+      ]
+    },
+    {
+      "team": "BUF",
+      "coach": "Lindy Ruff",
+      "tenure": "2026-27",
+      "phase": "defensive_transition",
+      "formation": "UNKNOWN",
+      "evidence_type": "COACH_INTENTION_NOT_FORMATION",
+      "description": "Dec9 wanted defenders to stay above attacking players after repeated defensive miscues. Recent LAK, MTL rush concessions show gap between intended and actual execution.",
+      "source_refs": [
+        "buf_pk",
+        "g559",
+        "g579"
+      ]
+    }
+  ],
+  "game_denominators": [
+    {
+      "team": "BUF",
+      "game_date_et": "2026-12-09",
+      "metric": "TEAM_PK",
+      "first20": [
+        50,
+        71
+      ],
+      "next10": [
+        19,
+        23
+      ],
+      "shots_against_per_2min": [
+        2,
+        1.86
+      ],
+      "SV_pct": [
+        0.798,
+        0.892
+      ],
+      "source_refs": [
+        "buf_pk"
+      ],
+      "limitations": "Reported Natural Stat Trick sample, goalie and changes in opponents also contribute."
+    },
+    {
+      "team": "BUF",
+      "game_date_et": "2026-12-18",
+      "metric": "TEAM_PK",
+      "game": [
+        2,
+        2
+      ],
+      "recent_four_games": [
+        11,
+        11
+      ],
+      "source_refs": [
+        "g559"
+      ],
+      "limitations": "Whole-team opportunities; not pressure-pattern opportunities."
+    },
+    {
+      "team": "BUF",
+      "game_date_et": "2026-12-20",
+      "metric": "LINE_5V5_5_GAMES",
+      "player_ids": [
+        8484145,
+        8482659,
+        8479420
+      ],
+      "SOG_for_against": [
+        41,
+        22
+      ],
+      "high_danger_for_against": [
+        21,
+        9
+      ],
+      "xGF_pct": 73.9,
+      "source_refs": [
+        "g579"
+      ],
+      "limitations": "Report attributes to Natural Stat Trick; five-game window includes defeated teams, selection bias and score effects."
+    },
+    {
+      "team": "NJD",
+      "game_id": 2026020581,
+      "metric": "TEAM_PK",
+      "killed": [
+        6,
+        6
+      ],
+      "shots_against": 7,
+      "own_PP": [
+        0,
+        2
+      ],
+      "source_refs": [
+        "g581"
+      ],
+      "limitations": "Excellent team PK did not prevent two late 5v5 goals."
+    },
+    {
+      "team": "NJD",
+      "game_id": 2026020592,
+      "metric": "TEAM_PP",
+      "goals_opportunities": [
+        0,
+        4
+      ],
+      "source_refs": [
+        "g592"
+      ],
+      "limitations": "NYR PK not shown equivalent to BUF PK."
+    }
+  ],
+  "comparison": {
+    "team_5v5": "NJD can exit into fast 3-on-2 and has F1/F2 possession alternative, but susceptible to own-zone turnover and 2-on-1. BUF top line uses low lateral feed, sustained pressure, rebound retrieval; depth Danforth creates faceoff possessions. BUF high blue-line activation creates odd-man risk against NJD's transition. These are independently reported examples, not head-to-head proof.",
+    "team_PP_PK": "NJD prior rotating 1A/1B; recent NSH 0/2 PP and NYR 0/4. BUF new PK pressure roles and effective recent kill but mixed quality/goalie contributions; Quinn high screened one-timer created by low rotations, possible test against NJD PK. Game denominators included; no projected conversion.",
+    "player_vs_player": "Compare NJD Hischier/Evangelista/Gritsyuk transition and Glass/Boqvist retrieval against BUF actual backcheck/pairs, especially Dahlin's choices. Compare Doan/Benson/Thompson low feed and rebounds vs NJD defensive exits and netfront marking. Hellebuyck and BUF goalies conditional on chance mix; not sole determinant. Verify actual matchups, no direct player assignment.",
+    "coach_vs_coach": "Keefe favors two offensive paths (fast transition and recovery); Ruff emphasizes pressure without losing defensive position and adapted PK. Both have recent execution counterexamples; neither a fixed formation assignment.",
+    "game_state": "BUF four straight OT wins are four regulation draws then two regulation wins; distinguish response strength and retention. NJD failed to hold third-period advantage against NSH; recent NYR comeback fell short despite pursuit. Do not translate six-game win streak to regulation wins.",
+    "formation_status": "F1/F2 duties and PK aggression reported, geometry unknown. No direct H2H in season.",
+    "next_check": "Starter/line health especially Kulich, Zucker, Samuelsson, Schneider, NJD Pesce and expected PP roles; live evidence required. Current season opponent-specific formation rates unavailable. No forecast."
+  }
+}
