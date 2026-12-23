@@ -1,0 +1,293 @@
+{
+  "schema": "tactical_evidence_pilot_v1",
+  "scope": "Separate research; not a production forecast or a model update",
+  "observed_utc": "2026-12-23T13:01:15.662Z",
+  "target": {
+    "game_id": 2026020598,
+    "kst_date": "2026-12-23",
+    "away": "LAK",
+    "home": "MIN",
+    "pregame_cutoff_utc": "2026-12-22T23:05:56Z",
+    "frozen_report": "https://chatgpt.com/c/6b1115cd-7864-83e8-8885-8bf343b9371b?messageId=e871ddfd-acdf-5dbd-ab9a-a2bbb51841c0",
+    "original_direction": "MIN_REG",
+    "regulation_score": [
+      9,
+      3
+    ]
+  },
+  "taxonomy": {
+    "required": [
+      "strength_state",
+      "phase",
+      "attacking_pattern",
+      "attacking_players",
+      "defending_pattern",
+      "defending_players",
+      "goalie",
+      "event_result",
+      "source",
+      "source_available_before_cutoff",
+      "formation_confidence"
+    ],
+    "formation_rule": "Coach-described base scheme is not proof of actual formation on a given shift. Event time and personnel do not prove shape. Record unknown unless independently observed/in-verbatim coach description. Success-only recap events cannot estimate denominator/rate. Track failed attempts and stops when source covers them.",
+    "phases": [
+      "neutral_zone_forecheck",
+      "entry",
+      "in_zone_pp",
+      "even_strength_rush",
+      "forecheck_recovery",
+      "cycle",
+      "net_front",
+      "penalty_kill"
+    ],
+    "evidence_types": [
+      "coach_system_description",
+      "official_recap_event",
+      "official_box_result",
+      "video_verified",
+      "unknown"
+    ]
+  },
+  "coach_evidence": [
+    {
+      "team": "LAK",
+      "date": "2026-09-25",
+      "strength": "PP",
+      "source_type": "coach_system_description",
+      "coach": "Ray Whitney",
+      "source": "https://lakingsinsider.com/2026/09/25/assistant-coach-ray-whitney-on-successful-power-plays-training-camp-day-9-primer/",
+      "description_ko": "기본 1-3-1을 박스 형태와 오가며 위치를 교환하고 골문 앞 선수를 유지하는 PP 의도. 캠프 사례에서 Clarke가 포인트에서 골문 앞으로 내려가고 Kempe가 중앙/우측에서 위로 올라갔으며 Panarin과 Byfield도 포인트를 순환.",
+      "confidence": "coach-stated design, not regular-game formation measurement",
+      "available_before_cutoff": true
+    },
+    {
+      "team": "LAK",
+      "date": "2026-11",
+      "source_type": "coach_system_description",
+      "source": "https://www.nhl.com/news/insider-alex-laferriere-staking-his-claim-on-top-forward-line-for-los-angeles-kings",
+      "description_ko": "Laferriere가 수비 지역에서 퍽을 운반하고 중립지역에서 수비수를 끌어내 Panarin의 제어 진입을 여는 선수 역할. 기사에서 포어체크 회수 후 Panarin 득점 사례도 설명.",
+      "available_before_cutoff": true,
+      "confidence": "named role and reported examples; lineup-dependent"
+    },
+    {
+      "team": "MIN",
+      "source_type": "unknown",
+      "description_ko": "2026-27 12월 실제 PK 및 5대5 중립지역 배열은 현재 출처에서 독립 확인되지 않음. 과거 시즌 1-2-1 등을 현재 전술로 전이하지 않음.",
+      "available_before_cutoff": false,
+      "confidence": "unknown"
+    }
+  ],
+  "pregame_reconstructed_events": [
+    {
+      "id": 2026020459,
+      "period": 3,
+      "time": "09:57",
+      "strength": "5v4",
+      "attacker": "LAK",
+      "defender": "MIN",
+      "pattern": "cross-slot_pass_one_timer",
+      "players": [
+        "Brandt Clarke",
+        "Artemi Panarin"
+      ],
+      "goalie": "Jesper Wallstedt",
+      "formation": null,
+      "result": "goal",
+      "score_after": [
+        3,
+        3
+      ],
+      "score_order": "LAK-MIN",
+      "source": "https://www.nhl.com/news/minnesota-wild-los-angeles-kings-game-recap-december-3-2026?mint=",
+      "available_before_cutoff": true,
+      "note": "직접 맞대결 PP 횡패스 원타이머 실점. MIN의 실제 PK 모양은 미확인; 경기 전체 MIN 5–3 승(빈골대 포함)."
+    },
+    {
+      "id": 2026020572,
+      "period": 1,
+      "time": "10:03",
+      "strength": "5v4",
+      "attacker": "LAK",
+      "defender": "CBJ",
+      "pattern": "controlled_entry_transition_2on1_PP",
+      "players": [
+        "Artemi Panarin",
+        "Alex Laferriere",
+        "Adrian Kempe"
+      ],
+      "formation": null,
+      "goalie": "Jet Greaves",
+      "result": "goal",
+      "source": "https://www.nhl.com/kings/news/2026-27-final-kings-5-columbus-6-shootout",
+      "available_before_cutoff": true,
+      "note": "Panarin 중립지역 패스, Laferriere 직선 침투, Kempe와 2대1; 공식 팀 기사 제목 오타와 무관하게 본문/아카이브 CBJ 경기임."
+    },
+    {
+      "id": 2026020572,
+      "period": 1,
+      "time": "03:28",
+      "strength": "5v5",
+      "attacker": "LAK",
+      "defender": "CBJ",
+      "pattern": "offensive_zone_recovery_below_goal_line_slot",
+      "players": [
+        "Adrian Kempe",
+        "Artemi Panarin",
+        "Alex Laferriere"
+      ],
+      "formation": null,
+      "result": "goal",
+      "source": "https://www.nhl.com/kings/news/2026-27-final-kings-5-columbus-6-shootout",
+      "available_before_cutoff": true
+    },
+    {
+      "id": 2026020572,
+      "period": 2,
+      "time": "16:14",
+      "strength": "5v5",
+      "attacker": "LAK",
+      "defender": "CBJ",
+      "pattern": "defense_activation_low_to_slot",
+      "players": [
+        "Erik Gustafsson",
+        "Artemi Panarin",
+        "Alex Laferriere"
+      ],
+      "formation": null,
+      "result": "goal",
+      "source": "https://www.nhl.com/kings/news/2026-27-final-kings-5-columbus-6-shootout",
+      "available_before_cutoff": true
+    },
+    {
+      "id": 2026020579,
+      "period": 1,
+      "time": "08:17",
+      "strength": "5v4",
+      "attacker": "LAK",
+      "defender": "BUF",
+      "pattern": "point_shot_rebound_back_post",
+      "players": [
+        "Erik Gustafsson",
+        "Erik Haula",
+        "Mats Zuccarello"
+      ],
+      "formation": null,
+      "result": "goal",
+      "source": "https://www.nhl.com/kings/news/2026-27-final-kings-2-sabres-5",
+      "available_before_cutoff": true,
+      "note": "PP2 득점. LAK 상위 세 공격수는 무득점/무도움; 같은 공격조합이 매 경기 지배하는 것은 아님."
+    },
+    {
+      "id": 2026020573,
+      "period": 3,
+      "time": "06:33",
+      "strength": "5v5",
+      "attacker": "MTL",
+      "defender": "MIN",
+      "pattern": "point_shot_deflection_rebound_net_front",
+      "players": [
+        "Alexandre Carrier",
+        "Oliver Kapanen",
+        "Alex Newhook"
+      ],
+      "goalie": "Jesper Wallstedt",
+      "formation": null,
+      "result": "goal",
+      "source": "https://www.nhl.com/news/montreal-canadiens-minnesota-wild-game-recap-december-19-2026",
+      "available_before_cutoff": true
+    },
+    {
+      "id": 2026020573,
+      "strength": "5v4",
+      "attacker": "MTL",
+      "defender": "MIN",
+      "formation": null,
+      "result": "team_powerplay_0_for_1",
+      "source": "https://www.nhl.com/gamecenter/2026020573",
+      "available_before_cutoff": true,
+      "note": "PK 성공 반례; 공격 방식별 시도 분모 미확인."
+    },
+    {
+      "id": 2026020544,
+      "strength": "5v4",
+      "attacker": "TOR",
+      "defender": "MIN",
+      "formation": null,
+      "result": "team_powerplay_0_for_1",
+      "source": "https://www.nhl.com/mapleleafs/news/recap-leafs-wild-dec-15-2026",
+      "available_before_cutoff": true,
+      "note": "PK 성공 반례; 개별 포메이션/실패 원인 미확인."
+    }
+  ],
+  "target_postgame_only": [
+    {
+      "period": 1,
+      "time": "04:21",
+      "strength": "5v5",
+      "pattern": "turnover_transition_2on1",
+      "players": [
+        "Adrian Kempe",
+        "Artemi Panarin",
+        "Alex Laferriere"
+      ],
+      "defender": "Brock Faber (puck skipped past him)",
+      "goalie": "Jesper Wallstedt",
+      "result": "goal"
+    },
+    {
+      "period": 1,
+      "time": "17:14",
+      "strength": "5v4",
+      "pattern": "PP_rush_give_and_go",
+      "players": [
+        "Adrian Kempe",
+        "Alex Laferriere"
+      ],
+      "goalie": "Filip Gustavsson",
+      "result": "goal"
+    },
+    {
+      "period": 2,
+      "time": "00:34",
+      "strength": "5v4",
+      "pattern": "cross_ice_to_back_post",
+      "players": [
+        "Artemi Panarin",
+        "Adrian Kempe"
+      ],
+      "goalie": "Filip Gustavsson",
+      "result": "goal"
+    },
+    {
+      "period": 2,
+      "time": "06:11",
+      "strength": "5v5",
+      "pattern": "controlled_entry_around_defender_rebound_back_post",
+      "players": [
+        "Quinton Byfield",
+        "Erik Gustafsson",
+        "Mats Zuccarello"
+      ],
+      "defender": "Quinn Hughes (entry)",
+      "goalie": "Filip Gustavsson",
+      "result": "goal"
+    },
+    {
+      "period": 2,
+      "time": "14:51",
+      "strength": "5v4",
+      "pattern": "unknown_from_recap_only",
+      "players": [
+        "Corey Perry"
+      ],
+      "result": "goal"
+    }
+  ],
+  "target_sources": [
+    "https://www.nhl.com/news/los-angeles-kings-minnesota-wild-game-recap-december-22-2026",
+    "https://www.nhl.com/kings/news/2026-27-final-kings-9-wild-3",
+    "https://www.nhl.com/scores/htmlreports/20262027/GS020598.HTM"
+  ],
+  "analysis_ko": "사전 확인 가능했던 실제 역할: LA 상위 라인의 제어 진입, 퍽 회수 후 슬롯 패스, PP 속공과 횡패스 원타이머. MIN은 직접 맞대결에서 동일 PP 횡패스에 실점했고 앞선 MTL전에서는 골문 앞 리바운드로 실점했다. 동시에 TOR·MTL전 PK 무실점, 앞선 LA전 승리, BUF전 LA 상위조합 무득점이라는 반례가 있다. 이 근거는 LA의 공격 경로를 MIN의 일반 수비 xG보다 별도로 평가할 이유를 준다. 정확한 1-3-1/1-2-2 교대별 성공률, 미네소타 현재 포메이션 및 골리 전술별 방어율은 영상 또는 완전한 attempt-level 자료 없이 계산하지 않는다. 9-3 결과를 예측했다는 뜻이 아니다. 전 경기 영상 검증 및 비득점 교대 표본이 필요.",
+  "status": "PILOT_PARTIAL; not verified formation-by-shift; keep original Work unchanged"
+}
