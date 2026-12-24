@@ -1,0 +1,927 @@
+{
+  "schema": "tactical-evidence-defender-enrichment-v1",
+  "status": "RESEARCH_ONLY",
+  "as_of_kst": "2026-12-24T22:30:00+09:00",
+  "base": {
+    "path": "data/shadow/tactical-evidence/2026-12-24/TACTICAL_LOOKUP_PROVISIONAL_V1.json",
+    "commit": "c642c7a6fbb69ddf8e5f639b25b211450710c81f"
+  },
+  "policy": "Apply these to explicit lookup rows only after asserting event ID, game ID, time, defending team match. Original cards preserved. Game-specific GS/PL and RO determine on-ice jerseys and names. Later archive roster used for identity by name only (not later sweater number to assign history). Official profile URLs establish rare player IDs. Never infer assignment. No exact formation, opportunity denominators or forecast added.",
+  "patches": [
+    {
+      "lookup_row": 5,
+      "event_id": "099-1",
+      "game_id": 2026020099,
+      "period": 1,
+      "time_elapsed": "01:50",
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "defense_on_ice_only": [
+        {
+          "jersey": 3,
+          "name": "O. Maatta",
+          "nhl_id": 8476874,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 20,
+          "name": "B. Coleman",
+          "nhl_id": 8476399,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 22,
+          "name": "D. Yurov",
+          "nhl_id": 8483525,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 24,
+          "name": "Z. Bogosian",
+          "nhl_id": 8474567,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 49,
+          "name": "M. Shabanov",
+          "nhl_id": 8485702,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020099.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020099.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role."
+    },
+    {
+      "lookup_row": 6,
+      "event_id": "099-2",
+      "game_id": 2026020099,
+      "period": 1,
+      "time_elapsed": "08:47",
+      "attacking_team": "MIN",
+      "defending_team": "WPG",
+      "defense_on_ice_only": [
+        {
+          "jersey": 2,
+          "name": "Dylan DeMelo",
+          "nhl_id": 8476331,
+          "id_source": {
+            "url": "https://www.nhl.com/jets/player/dylan-demelo-8476331/stats"
+          }
+        },
+        {
+          "jersey": 54,
+          "name": "D. Samberg",
+          "nhl_id": 8480049,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020596-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        },
+        {
+          "jersey": 55,
+          "name": "M. Scheifele",
+          "nhl_id": 8476460,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020596-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        },
+        {
+          "jersey": 81,
+          "name": "K. Connor",
+          "nhl_id": 8478398,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020596-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        },
+        {
+          "jersey": 91,
+          "name": "C. Perfetti",
+          "nhl_id": 8482149,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020596-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020099.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020099.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role.",
+      "explicit_defensive_action": [
+        {
+          "player_id": 8480049,
+          "action": "exit pass intercepted by Kaprizov",
+          "source": "https://www.nhl.com/news/minnesota-wild-winnipeg-jets-game-recap-october-13-2026"
+        }
+      ]
+    },
+    {
+      "lookup_row": 7,
+      "event_id": "099-3",
+      "game_id": 2026020099,
+      "period": 1,
+      "time_elapsed": "17:54",
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "defense_on_ice_only": [
+        {
+          "jersey": 10,
+          "name": "B. Brink",
+          "nhl_id": 8481553,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 24,
+          "name": "Z. Bogosian",
+          "nhl_id": 8474567,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 38,
+          "name": "R. Hartman",
+          "nhl_id": 8477451,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 61,
+          "name": "Rieger Lorenz",
+          "nhl_id": 8483478,
+          "id_source": {
+            "url": "https://www.nhl.com/wild/player/rieger-lorenz-8483478/stats"
+          }
+        },
+        {
+          "jersey": 82,
+          "name": "David Spacek",
+          "nhl_id": 8483766,
+          "id_source": {
+            "url": "https://www.nhl.com/wild/player/david-spacek-8483766/stats"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020099.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020099.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role."
+    },
+    {
+      "lookup_row": 8,
+      "event_id": "099-4",
+      "game_id": 2026020099,
+      "period": 1,
+      "time_elapsed": "18:38",
+      "attacking_team": "MIN",
+      "defending_team": "WPG",
+      "defense_on_ice_only": [
+        {
+          "jersey": 4,
+          "name": "N. Pionk",
+          "nhl_id": 8480145,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020596-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        },
+        {
+          "jersey": 9,
+          "name": "A. Iafallo",
+          "nhl_id": 8480113,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020596-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        },
+        {
+          "jersey": 17,
+          "name": "A. Lowry",
+          "nhl_id": 8476392,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020596-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        },
+        {
+          "jersey": 27,
+          "name": "I. Rosen",
+          "nhl_id": 8482765,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020596-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        },
+        {
+          "jersey": 38,
+          "name": "M. Ferraro",
+          "nhl_id": 8479983,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020596-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020099.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020099.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role."
+    },
+    {
+      "lookup_row": 9,
+      "event_id": "099-5",
+      "game_id": 2026020099,
+      "period": 2,
+      "time_elapsed": "16:36",
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "defense_on_ice_only": [
+        {
+          "jersey": 3,
+          "name": "O. Maatta",
+          "nhl_id": 8476874,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 20,
+          "name": "B. Coleman",
+          "nhl_id": 8476399,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 25,
+          "name": "Jonas Brodin",
+          "nhl_id": 8476463,
+          "id_source": {
+            "url": "https://www.nhl.com/wild/player/jonas-brodin-8476463/stats"
+          }
+        },
+        {
+          "jersey": 47,
+          "name": "M. McCarron",
+          "nhl_id": 8477446,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020099.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020099.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role."
+    },
+    {
+      "lookup_row": 10,
+      "event_id": "099-6",
+      "game_id": 2026020099,
+      "period": 3,
+      "time_elapsed": "04:06",
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "defense_on_ice_only": [
+        {
+          "jersey": 13,
+          "name": "Yakov Trenin",
+          "nhl_id": 8478508,
+          "id_source": {
+            "url": "https://www.nhl.com/wild/player/yakov-trenin-8478508/stats"
+          }
+        },
+        {
+          "jersey": 19,
+          "name": "T. Pitlick",
+          "nhl_id": 8475752,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 24,
+          "name": "Z. Bogosian",
+          "nhl_id": 8474567,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 47,
+          "name": "M. McCarron",
+          "nhl_id": 8477446,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 48,
+          "name": "D. Hunt",
+          "nhl_id": 8482094,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020596-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020099.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020099.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role.",
+      "explicit_defensive_action": [
+        {
+          "player_id": 8475752,
+          "action": "Connor turned away from Pitlick before high-slot shot",
+          "source": "https://www.nhl.com/news/minnesota-wild-winnipeg-jets-game-recap-october-13-2026"
+        }
+      ]
+    },
+    {
+      "lookup_row": 11,
+      "event_id": "099-7",
+      "game_id": 2026020099,
+      "period": 3,
+      "time_elapsed": "14:42",
+      "attacking_team": "WPG",
+      "defending_team": "MIN",
+      "defense_on_ice_only": [
+        {
+          "jersey": 10,
+          "name": "B. Brink",
+          "nhl_id": 8481553,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 25,
+          "name": "Jonas Brodin",
+          "nhl_id": 8476463,
+          "id_source": {
+            "url": "https://www.nhl.com/wild/player/jonas-brodin-8476463/stats"
+          }
+        },
+        {
+          "jersey": 38,
+          "name": "R. Hartman",
+          "nhl_id": 8477451,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 43,
+          "name": "Q. Hughes",
+          "nhl_id": 8480800,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "jersey": 61,
+          "name": "Rieger Lorenz",
+          "nhl_id": 8483478,
+          "id_source": {
+            "url": "https://www.nhl.com/wild/player/rieger-lorenz-8483478/stats"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020099.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020099.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role."
+    },
+    {
+      "lookup_row": 60,
+      "event_id": "002-2",
+      "game_id": 2026020002,
+      "period": 1,
+      "time_elapsed": "10:53",
+      "attacking_team": "MTL",
+      "defending_team": "TOR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 20,
+          "name": "N. Paul",
+          "nhl_id": 8477426,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 34,
+          "name": "A. Matthews",
+          "nhl_id": 8479318,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 43,
+          "name": "D. Raddysh",
+          "nhl_id": 8478178,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 88,
+          "name": "W. Nylander",
+          "nhl_id": 8477939,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 95,
+          "name": "O. Ekman-Larsson",
+          "nhl_id": 8475171,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020002.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020002.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role."
+    },
+    {
+      "lookup_row": 61,
+      "event_id": "002-save",
+      "game_id": 2026020002,
+      "period": 2,
+      "time_elapsed": "00:17",
+      "attacking_team": "TOR",
+      "defending_team": "MTL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 14,
+          "name": "N. Suzuki",
+          "nhl_id": 8480018,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-19/games/2026020559-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "jersey": 13,
+          "name": "C. Caufield",
+          "nhl_id": 8481540,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-19/games/2026020559-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "jersey": 22,
+          "name": "C. Kreider",
+          "nhl_id": 8475184,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020594-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        },
+        {
+          "jersey": 8,
+          "name": "M. Matheson",
+          "nhl_id": 8476875,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-19/games/2026020559-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "jersey": 53,
+          "name": "N. Dobson",
+          "nhl_id": 8480865,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-19/games/2026020559-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/PL020002.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020002.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role.",
+      "strength_verified": "5v5",
+      "official_event_number": 116
+    },
+    {
+      "lookup_row": 62,
+      "event_id": "002-3",
+      "game_id": 2026020002,
+      "period": 2,
+      "time_elapsed": "04:52",
+      "attacking_team": "MTL",
+      "defending_team": "TOR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 43,
+          "name": "D. Raddysh",
+          "nhl_id": 8478178,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 44,
+          "name": "M. Rielly",
+          "nhl_id": 8476853,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 88,
+          "name": "W. Nylander",
+          "nhl_id": 8477939,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 91,
+          "name": "J. Tavares",
+          "nhl_id": 8475166,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 92,
+          "name": "G. McKenna",
+          "nhl_id": 8486067,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020002.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020002.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role."
+    },
+    {
+      "lookup_row": 63,
+      "event_id": "002-4",
+      "game_id": 2026020002,
+      "period": 3,
+      "time_elapsed": "13:12",
+      "attacking_team": "MTL",
+      "defending_team": "TOR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 43,
+          "name": "D. Raddysh",
+          "nhl_id": 8478178,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 44,
+          "name": "M. Rielly",
+          "nhl_id": 8476853,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 88,
+          "name": "W. Nylander",
+          "nhl_id": 8477939,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 91,
+          "name": "J. Tavares",
+          "nhl_id": 8475166,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 92,
+          "name": "G. McKenna",
+          "nhl_id": 8486067,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020002.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020002.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role."
+    },
+    {
+      "lookup_row": 68,
+      "event_id": "268-4",
+      "game_id": 2026020268,
+      "period": 3,
+      "time_elapsed": "06:19",
+      "attacking_team": "TOR",
+      "defending_team": "MTL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 15,
+          "name": "A. Newhook",
+          "nhl_id": 8481618,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-19/games/2026020559-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "jersey": 42,
+          "name": "Adam Engstrom",
+          "nhl_id": 8483686,
+          "id_source": {
+            "url": "https://www.nhl.com/canadiens/player/adam-engstrom-8483686/bio"
+          }
+        },
+        {
+          "jersey": 53,
+          "name": "N. Dobson",
+          "nhl_id": 8480865,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-19/games/2026020559-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "jersey": 77,
+          "name": "K. Dach",
+          "nhl_id": 8481523,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020595-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020268.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020268.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role."
+    },
+    {
+      "lookup_row": 70,
+      "event_id": "268-6",
+      "game_id": 2026020268,
+      "period": 3,
+      "time_elapsed": "12:15",
+      "attacking_team": "MTL",
+      "defending_team": "TOR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 8,
+          "name": "Chris Tanev",
+          "nhl_id": 8475690,
+          "id_source": {
+            "url": "https://www.nhl.com/cs/player/chris-tanev-8475690/stats"
+          }
+        },
+        {
+          "jersey": 20,
+          "name": "N. Paul",
+          "nhl_id": 8477426,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 22,
+          "name": "J. McCabe",
+          "nhl_id": 8476931,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 24,
+          "name": "B. Duhaime",
+          "nhl_id": 8479520,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020268.HTM",
+      "source_game_roster": "https://www.nhl.com/scores/htmlreports/20262027/RO020268.HTM",
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role."
+    },
+    {
+      "lookup_row": 31,
+      "event_id": "570-pp1",
+      "game_id": 2026020570,
+      "period": 1,
+      "time_elapsed": "18:53",
+      "attacking_team": "TBL",
+      "defending_team": "TOR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 20,
+          "name": "N. Paul",
+          "nhl_id": 8477426,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 22,
+          "name": "J. McCabe",
+          "nhl_id": 8476931,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 28,
+          "name": "T. Stecher",
+          "nhl_id": 8479442,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 34,
+          "name": "A. Matthews",
+          "nhl_id": 8479318,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020570.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-20/games/2026020570-v1.json",
+        "commit": "76f6746f2436bb84e7158993828b01b1281f4791"
+      },
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role.",
+      "goalie_patch": {
+        "name": "A. Stolarz",
+        "nhl_id": 8476932,
+        "jersey": 41,
+        "source": {
+          "path": "data/shadow/daily-archive/2026-12-20/games/2026020570-v1.json",
+          "commit": "76f6746f2436bb84e7158993828b01b1281f4791"
+        }
+      }
+    },
+    {
+      "lookup_row": 32,
+      "event_id": "570-pp2",
+      "game_id": 2026020570,
+      "period": 2,
+      "time_elapsed": "18:32",
+      "attacking_team": "TBL",
+      "defending_team": "TOR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 20,
+          "name": "N. Paul",
+          "nhl_id": 8477426,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 24,
+          "name": "B. Duhaime",
+          "nhl_id": 8479520,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 28,
+          "name": "T. Stecher",
+          "nhl_id": 8479442,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        },
+        {
+          "jersey": 44,
+          "name": "M. Rielly",
+          "nhl_id": 8476853,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020585-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020570.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-20/games/2026020570-v1.json",
+        "commit": "76f6746f2436bb84e7158993828b01b1281f4791"
+      },
+      "limitation": "On-ice exposure at recorded event only; no inferred assignment or role.",
+      "goalie_patch": {
+        "name": "A. Stolarz",
+        "nhl_id": 8476932,
+        "jersey": 41,
+        "source": {
+          "path": "data/shadow/daily-archive/2026-12-20/games/2026020570-v1.json",
+          "commit": "76f6746f2436bb84e7158993828b01b1281f4791"
+        }
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "event_id": "517-5",
+      "reason": "Official PL final period last 90s has no Morrissey SOG matching late point-shot narrative; recorded late Perfetti SOG at 19:18, Morrissey SOG at 3:39. Do not equate them. Quarantine 517-5 from exact-clock/player-exposure aggregate unless video or alternate confirmed source clarifies.",
+      "source": "https://www.nhl.com/scores/htmlreports/20262027/PL020517.HTM"
+    },
+    {
+      "event_ids": [
+        "596-1",
+        "596-2",
+        "596-3",
+        "596-4"
+      ],
+      "reason": "Official GS and PL not accessible in web reader, game roster and regulation scoring available in pinned archive but no game-specific at-event opposing player list. Do not infer from joint TOI."
+    },
+    {
+      "event_ids": [
+        "591-pre1",
+        "417-late6v5"
+      ],
+      "reason": "Non-exact/range clock sequence; no unique event-specific roster mapping from GS. Seek exact supporting event separately."
+    }
+  ],
+  "coverage": {
+    "added_defense_rows": 15,
+    "added_direct_rows": 13,
+    "corrected_goalie_ids": 2,
+    "corrected_strength": 1,
+    "missing_defense_after": 86,
+    "missing_direct_defense_after": 3,
+    "original_cards_preserved": true
+  },
+  "retrieval_test": {
+    "query": "MTL attacking vs TOR defending 8478178 Raddysh and 8476853 Rielly, 5v5, offensive zone",
+    "expected_event_ids": [
+      "002-3",
+      "002-4"
+    ],
+    "finding": "Two distinct events within same Sep29 game: Matheson net drive and slot pass to Bolduc, Carrier point shot through traffic, both with Raddysh/Rielly and Nylander/Tavares/McKenna exposed. Not two independent games, no causal assignments or rate. Reciprocal Toronto route: Nylander/Raddysh/Matthews PP 268-4 vs Newhook/Engstrom/Dobson/Dach; Montreal reply 268-6 Bolduc/Hutson/Caufield PP vs Tanev/Paul/McCabe/Duhaime. Check actual projected lineup and special-team roles Dec27 before applying.",
+    "actual_event_ids": [
+      "002-3",
+      "002-4"
+    ]
+  }
+}
