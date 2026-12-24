@@ -1,0 +1,3112 @@
+{
+  "schema": "tactical-matchup-evidence-v1",
+  "as_of_kst": "2026-12-24T18:30:00+09:00",
+  "target": {
+    "game_id": 2026020610,
+    "away": "UTA",
+    "home": "LAK",
+    "start_kst": "2026-12-27T12:00:00+09:00",
+    "coach_by_team": {
+      "UTA": "Andre Tourigny",
+      "LAK": "Peter Laviolette"
+    },
+    "source_refs": [
+      "target"
+    ],
+    "scope": "research only; no forecast"
+  },
+  "sources": {
+    "a474": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/5dbd6112130eb6789b244cfdab9837e9426b6746/data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+      "kind": "pinned_archive"
+    },
+    "g474": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020474.HTM",
+      "kind": "official_game_sheet"
+    },
+    "a507": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/a0e948b6f8eea4509f51f28388d32802c030d007/data/shadow/daily-archive/2026-12-11/games/2026020507-v1.json",
+      "kind": "pinned_archive"
+    },
+    "g507": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020507.HTM",
+      "kind": "official_game_sheet"
+    },
+    "a522": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/fb46175066778f5c3eb5af558dcf9752efa07e50/data/shadow/daily-archive/2026-12-13/games/2026020522-v1.json",
+      "kind": "pinned_archive"
+    },
+    "g522": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020522.HTM",
+      "kind": "official_game_sheet"
+    },
+    "a525": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/fb46175066778f5c3eb5af558dcf9752efa07e50/data/shadow/daily-archive/2026-12-13/games/2026020525-v1.json",
+      "kind": "pinned_archive"
+    },
+    "g525": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020525.HTM",
+      "kind": "official_game_sheet"
+    },
+    "a534": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/19c05235756794140416febe575c258b034d515f/data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+      "kind": "pinned_archive"
+    },
+    "g534": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020534.HTM",
+      "kind": "official_game_sheet"
+    },
+    "a569": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/76f6746f2436bb84e7158993828b01b1281f4791/data/shadow/daily-archive/2026-12-20/games/2026020569-v1.json",
+      "kind": "pinned_archive"
+    },
+    "g569": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020569.HTM",
+      "kind": "official_game_sheet"
+    },
+    "a572": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/76f6746f2436bb84e7158993828b01b1281f4791/data/shadow/daily-archive/2026-12-20/games/2026020572-v1.json",
+      "kind": "pinned_archive"
+    },
+    "g572": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020572.HTM",
+      "kind": "official_game_sheet"
+    },
+    "r474": {
+      "url": "https://www.nhl.com/news/utah-mammoth-los-angeles-kings-game-recap-december-5-2026",
+      "published": "2026-12-06",
+      "kind": "NHL_recap"
+    },
+    "r507": {
+      "url": "https://www.nhl.com/news/st-louis-blues-utah-mammoth-game-recap-december-10-2026",
+      "published": "2026-12-11",
+      "kind": "NHL_recap"
+    },
+    "r522": {
+      "url": "https://www.nhl.com/news/utah-mammoth-chicago-blackhawks-game-recap-december-12-2026",
+      "published": "2026-12-13",
+      "kind": "NHL_recap"
+    },
+    "r525": {
+      "url": "https://www.nhl.com/news/vancouver-canucks-los-angeles-kings-game-recap-december-12-2026",
+      "published": "2026-12-13",
+      "kind": "NHL_recap"
+    },
+    "r534": {
+      "url": "https://www.nhl.com/news/utah-mammoth-colorado-avalanche-game-recap-december-14-2026",
+      "published": "2026-12-15",
+      "kind": "NHL_recap"
+    },
+    "r569": {
+      "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026",
+      "published": "2026-12-20",
+      "kind": "NHL_recap"
+    },
+    "r572": {
+      "url": "https://www.nhl.com/news/los-angeles-kings-columbus-blue-jackets-game-recap-december-19-2026",
+      "published": "2026-12-20",
+      "kind": "NHL_recap"
+    },
+    "target": {
+      "url": "https://www.nhl.com/sv/gamecenter/uta-vs-lak/2026/12/26/2026020610",
+      "published": null,
+      "kind": "official_fixture"
+    },
+    "lock": {
+      "url": "https://lakingsinsider.com/2026/12/05/12-5-preview-kings-straddling-the-comeback-line-speed-attitude-turcotte-forsberg-in-31-on-first-win/",
+      "published": "2026-12-05",
+      "kind": "beat_report_pregame_coach_interview"
+    },
+    "old113": {
+      "url": "https://www.nhl.com/news/utah-dialed-in-mentally-on-quest-to-make-2026-postseason",
+      "published": "2026-03-19",
+      "kind": "historical_coach_system_context"
+    },
+    "team474": {
+      "url": "https://www.nhl.com/utah/news/utah-falls-to-los-angeles-game-story-12-5-26",
+      "published": "2026-12-06",
+      "kind": "team_recap"
+    },
+    "team507": {
+      "url": "https://www.nhl.com/utah/news/utah-bounces-back-with-divisional-win-game-story-12-10-26",
+      "published": "2026-12-11",
+      "kind": "team_recap"
+    },
+    "team572": {
+      "url": "https://www.nhl.com/kings/news/2026-27-final-kings-5-columbus-6-shootout",
+      "published": "2026-12-20",
+      "kind": "team_recap_url_title_error_CBJ_verified"
+    },
+    "schmaltz": {
+      "url": "https://www.nhl.com/news/nick-schmaltz-capitalizing-on-chances-with-utah-mammoth",
+      "published": "2026-10-12",
+      "kind": "player_coach_interview"
+    },
+    "whitney": {
+      "url": "https://lakingsinsider.com/2026/09/25/assistant-coach-ray-whitney-on-successful-power-plays-training-camp-day-9-primer/",
+      "published": "2026-09-25",
+      "kind": "coach_interview"
+    },
+    "colstop": {
+      "url": "https://www.nhl.com/avalanche/news/game-recap-12-14-26",
+      "published": "2026-12-14",
+      "kind": "team_recap"
+    },
+    "pre572": {
+      "url": "https://www.nhl.com/news/los-angeles-kings-columbus-blue-jackets-game-preview-december-19-2026",
+      "published": "2026-12-19",
+      "kind": "official_lineup_status"
+    },
+    "return588": {
+      "url": "https://www.nhl.com/news/utah-mammoth-vancouver-canucks-game-recap-december-21-2026",
+      "published": "2026-12-22",
+      "kind": "NHL_recap"
+    },
+    "boxout": {
+      "url": "https://lakingsinsider.com/2026/12/20/12-20-preview-netfront-battles-a-focus-goaltending-situation-top-line-in-columbus-back-to-backs/",
+      "published": "2026-12-20",
+      "kind": "beat_report_source_search_excerpt"
+    }
+  },
+  "records": [
+    {
+      "event_id": "474-1",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 1,
+      "time_elapsed": "00:43",
+      "attacking_team": "LAK",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "neutral_zone_transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "stretch_pass_outpace_defender",
+      "attack_players": [
+        {
+          "name": "B. Clarke",
+          "nhl_id": 8482730
+        },
+        {
+          "name": "T. Moore",
+          "nhl_id": 8479675
+        },
+        {
+          "name": "B. Dumoulin",
+          "nhl_id": 8475208
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "Z. Jones",
+          "nhl_id": 8481708
+        },
+        {
+          "name": "A. Peeke",
+          "nhl_id": 8479369
+        },
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8475314
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Clarke stretch pass released Moore ahead of Zac Jones; shot from right circle. Preview identified Utah neutral-zone lock, but exact formation during this play not confirmed. Clarke credited assist but not listed scoring on-ice snapshot; do not infer coverage.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g474",
+        "r474",
+        "a474",
+        "lock"
+      ]
+    },
+    {
+      "event_id": "474-2",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 1,
+      "time_elapsed": "01:58",
+      "attacking_team": "LAK",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_delivery_tip",
+      "attack_players": [
+        {
+          "name": "C. Ceci",
+          "nhl_id": 8476879
+        },
+        {
+          "name": "A. Turcotte",
+          "nhl_id": 8481532
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8481732
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "Z. Jones",
+          "nhl_id": 8481708
+        },
+        {
+          "name": "A. Peeke",
+          "nhl_id": 8479369
+        },
+        {
+          "name": "B. Hayton",
+          "nhl_id": 8480849
+        },
+        {
+          "name": "D. But",
+          "nhl_id": 8484388
+        },
+        {
+          "name": "Y. Borikov",
+          "nhl_id": 8485594
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Ceci shot from above right circle tipped by Turcotte. Fourth line's forecheck and net presence supported by coach recap.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g474",
+        "r474",
+        "a474"
+      ]
+    },
+    {
+      "event_id": "474-3",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 1,
+      "time_elapsed": "18:52",
+      "attacking_team": "LAK",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "centering_pass_crease_tip",
+      "attack_players": [
+        {
+          "name": "B. Dumoulin",
+          "nhl_id": 8475208
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8481732
+        },
+        {
+          "name": "A. Turcotte",
+          "nhl_id": 8481532
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. McBain",
+          "nhl_id": 8480855
+        },
+        {
+          "name": "L. O'Brien",
+          "nhl_id": 8477070
+        },
+        {
+          "name": "N. DeSimone",
+          "nhl_id": 8480084
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831
+        },
+        {
+          "name": "A. Duda",
+          "nhl_id": 8483436
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        2,
+        0
+      ],
+      "detail": "Dumoulin centering feed to Andre Lee arriving at top of crease.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g474",
+        "r474",
+        "a474"
+      ]
+    },
+    {
+      "event_id": "474-4",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 2,
+      "time_elapsed": "09:12",
+      "attacking_team": "LAK",
+      "defending_team": "UTA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "high_slot_wrist_shot",
+      "attack_players": [
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960
+        },
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155
+        },
+        {
+          "name": "Q. Byfield",
+          "nhl_id": 8482124
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389
+        },
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        3,
+        0
+      ],
+      "detail": "Kempe high-slot finish; five actual forwards, Byfield and no defensemen at goal. Not evidence 1-3-1 exact geometry.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g474",
+        "r474",
+        "a474"
+      ]
+    },
+    {
+      "event_id": "474-5",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 2,
+      "time_elapsed": "16:50",
+      "attacking_team": "UTA",
+      "defending_team": "LAK",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "high_slot_one_timer",
+      "attack_players": [
+        {
+          "name": "Z. Jones",
+          "nhl_id": 8481708
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "C. Ceci",
+          "nhl_id": 8476879
+        },
+        {
+          "name": "J. Edmundson",
+          "nhl_id": 8476441
+        },
+        {
+          "name": "A. Turcotte",
+          "nhl_id": 8481532
+        },
+        {
+          "name": "S. Laughton",
+          "nhl_id": 8476872
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8481732
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "A. Forsberg",
+        "nhl_id": 8476341
+      },
+      "score_before_att_def": [
+        0,
+        4
+      ],
+      "detail": "Stenlund found Zac Jones in high slot. Utah improved pace late but no third-period goal, 9 shots vs 5.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g474",
+        "r474",
+        "a474"
+      ]
+    },
+    {
+      "event_id": "507-1",
+      "game_id": 2026020507,
+      "event_date_et": "2026-12-10",
+      "period": 1,
+      "time_elapsed": "05:53",
+      "attacking_team": "STL",
+      "defending_team": "UTA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "own_rebound_release",
+      "attack_players": [
+        {
+          "name": "J. Barron",
+          "nhl_id": 8482111
+        },
+        {
+          "name": "P. Buchnevich",
+          "nhl_id": 8477402
+        },
+        {
+          "name": "J. Berggren",
+          "nhl_id": 8481013
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Peeke",
+          "nhl_id": 8479369
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346
+        },
+        {
+          "name": "L. Crouse",
+          "nhl_id": 8478474
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Barron collected own rebound and scored. Utah challenged unsuccessfully.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g507",
+        "r507",
+        "a507"
+      ]
+    },
+    {
+      "event_id": "507-2",
+      "game_id": 2026020507,
+      "event_date_et": "2026-12-10",
+      "period": 1,
+      "time_elapsed": "10:18",
+      "attacking_team": "UTA",
+      "defending_team": "STL",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "behind_defense_receive_in_stride",
+      "attack_players": [
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8475314
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "C. Fowler",
+          "nhl_id": 8475764
+        },
+        {
+          "name": "B. Carlo",
+          "nhl_id": 8478443
+        },
+        {
+          "name": "R. Johnston",
+          "nhl_id": 8477527
+        },
+        {
+          "name": "D. Holloway",
+          "nhl_id": 8482077
+        },
+        {
+          "name": "M. McTavish",
+          "nhl_id": 8482745
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "J. Hofer",
+        "nhl_id": 8480981
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Cooley feed found Guenther behind defense; puck rolled off stick and in off goalie equipment. Creation meaningful, finish fortunate.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g507",
+        "r507",
+        "a507"
+      ]
+    },
+    {
+      "event_id": "507-3",
+      "game_id": 2026020507,
+      "event_date_et": "2026-12-10",
+      "period": 1,
+      "time_elapsed": "12:14",
+      "attacking_team": "UTA",
+      "defending_team": "STL",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "low_right_circle_finish",
+      "attack_players": [
+        {
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "C. Fowler",
+          "nhl_id": 8475764
+        },
+        {
+          "name": "R. Thomas",
+          "nhl_id": 8480023
+        },
+        {
+          "name": "B. Carlo",
+          "nhl_id": 8478443
+        },
+        {
+          "name": "P. Buchnevich",
+          "nhl_id": 8477402
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "J. Hofer",
+        "nhl_id": 8480981
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Schmaltz returned after 13 missed games, scored first PP opportunity. Same top group as 522/534 with Simashev point during Sergachev absence.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g507",
+        "r507",
+        "a507",
+        "team507"
+      ]
+    },
+    {
+      "event_id": "507-4",
+      "game_id": 2026020507,
+      "event_date_et": "2026-12-10",
+      "period": 3,
+      "time_elapsed": "19:59",
+      "attacking_team": "UTA",
+      "defending_team": "STL",
+      "strength": "5v6_EN",
+      "phase": "game_state",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "empty_net_finish",
+      "attack_players": [
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "P. Broberg",
+          "nhl_id": 8481598
+        },
+        {
+          "name": "J. Snuggerud",
+          "nhl_id": 8483516
+        },
+        {
+          "name": "J. Neighbours",
+          "nhl_id": 8482089
+        },
+        {
+          "name": "J. Barron",
+          "nhl_id": 8482111
+        },
+        {
+          "name": "D. Holloway",
+          "nhl_id": 8482077
+        },
+        {
+          "name": "M. McTavish",
+          "nhl_id": 8482745
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": null,
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Cooley empty net after team protected one-goal regulation lead.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g507",
+        "r507",
+        "a507"
+      ]
+    },
+    {
+      "event_id": "522-1",
+      "game_id": 2026020522,
+      "event_date_et": "2026-12-12",
+      "period": 1,
+      "time_elapsed": "06:10",
+      "attacking_team": "CHI",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "tip_off_defender_skate",
+      "attack_players": [
+        {
+          "name": "A. Levshunov",
+          "nhl_id": 8484783
+        },
+        {
+          "name": "T. Teravainen",
+          "nhl_id": 8476882
+        },
+        {
+          "name": "R. Greene",
+          "nhl_id": 8483450
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "Z. Jones",
+          "nhl_id": 8481708
+        },
+        {
+          "name": "A. Peeke",
+          "nhl_id": 8479369
+        },
+        {
+          "name": "K. Yamamoto",
+          "nhl_id": 8479977
+        },
+        {
+          "name": "Y. Borikov",
+          "nhl_id": 8485594
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Levshunov delivery tipped by Teravainen and deflected off Zac Jones skate.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g522",
+        "r522",
+        "a522"
+      ]
+    },
+    {
+      "event_id": "522-2",
+      "game_id": 2026020522,
+      "event_date_et": "2026-12-12",
+      "period": 1,
+      "time_elapsed": "10:20",
+      "attacking_team": "UTA",
+      "defending_team": "CHI",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "endboard_to_slot_D_finish",
+      "attack_players": [
+        {
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        },
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "C. Smith",
+          "nhl_id": 8482062
+        },
+        {
+          "name": "L. Glendening",
+          "nhl_id": 8476822
+        },
+        {
+          "name": "I. Cole",
+          "nhl_id": 8474013
+        },
+        {
+          "name": "A. Vlasic",
+          "nhl_id": 8481568
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "S. Knight",
+        "nhl_id": 8481519
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Schmaltz centered from end boards for Simashev slot wrist shot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g522",
+        "r522",
+        "a522"
+      ]
+    },
+    {
+      "event_id": "522-3",
+      "game_id": 2026020522,
+      "event_date_et": "2026-12-12",
+      "period": 1,
+      "time_elapsed": "18:40",
+      "attacking_team": "UTA",
+      "defending_team": "CHI",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "corner_retrieve_circle_shot",
+      "attack_players": [
+        {
+          "name": "L. Crouse",
+          "nhl_id": 8478474
+        },
+        {
+          "name": "B. Hayton",
+          "nhl_id": 8480849
+        },
+        {
+          "name": "J. McBain",
+          "nhl_id": 8480855
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "R. Donato",
+          "nhl_id": 8477987
+        },
+        {
+          "name": "O. Moore",
+          "nhl_id": 8484197
+        },
+        {
+          "name": "I. Cole",
+          "nhl_id": 8474013
+        },
+        {
+          "name": "W. Kaiser",
+          "nhl_id": 8482176
+        },
+        {
+          "name": "F. Nazar",
+          "nhl_id": 8483493
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "S. Knight",
+        "nhl_id": 8481519
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Crouse retrieved puck right corner, circled and shot short side.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g522",
+        "r522",
+        "a522"
+      ]
+    },
+    {
+      "event_id": "522-4",
+      "game_id": 2026020522,
+      "event_date_et": "2026-12-12",
+      "period": 2,
+      "time_elapsed": "07:45",
+      "attacking_team": "UTA",
+      "defending_team": "CHI",
+      "strength": "4v5",
+      "phase": "penalty_kill_transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_escape_shorthanded_rush",
+      "attack_players": [
+        {
+          "name": "L. Crouse",
+          "nhl_id": 8478474
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Rinzel",
+          "nhl_id": 8483506
+        },
+        {
+          "name": "A. Frondell",
+          "nhl_id": 8485391
+        },
+        {
+          "name": "T. Bertuzzi",
+          "nhl_id": 8477479
+        },
+        {
+          "name": "R. Kantserov",
+          "nhl_id": 8484390
+        },
+        {
+          "name": "F. Nazar",
+          "nhl_id": 8483493
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "S. Knight",
+        "nhl_id": 8481519
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Puck escaped Rinzel at point; Crouse held him off and scored backhand.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g522",
+        "r522",
+        "a522"
+      ]
+    },
+    {
+      "event_id": "522-5",
+      "game_id": 2026020522,
+      "event_date_et": "2026-12-12",
+      "period": 2,
+      "time_elapsed": "08:44",
+      "attacking_team": "UTA",
+      "defending_team": "CHI",
+      "strength": "4v5",
+      "phase": "penalty_kill_transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "shorthanded_breakaway",
+      "attack_players": [
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Frondell",
+          "nhl_id": 8485391
+        },
+        {
+          "name": "A. Levshunov",
+          "nhl_id": 8484783
+        },
+        {
+          "name": "T. Bertuzzi",
+          "nhl_id": 8477479
+        },
+        {
+          "name": "R. Kantserov",
+          "nhl_id": 8484390
+        },
+        {
+          "name": "F. Nazar",
+          "nhl_id": 8483493
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "S. Knight",
+        "nhl_id": 8481519
+      },
+      "score_before_att_def": [
+        3,
+        1
+      ],
+      "detail": "Stenlund breakaway on same CHI PP. Not independent PP opportunities and rare short-handed output.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g522",
+        "r522",
+        "a522"
+      ]
+    },
+    {
+      "event_id": "522-6",
+      "game_id": 2026020522,
+      "event_date_et": "2026-12-12",
+      "period": 3,
+      "time_elapsed": "03:34",
+      "attacking_team": "UTA",
+      "defending_team": "CHI",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "two_on_one_finish",
+      "attack_players": [
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8475314
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Rinzel",
+          "nhl_id": 8483506
+        },
+        {
+          "name": "C. Smith",
+          "nhl_id": 8482062
+        },
+        {
+          "name": "L. Glendening",
+          "nhl_id": 8476822
+        },
+        {
+          "name": "A. Mangiapane",
+          "nhl_id": 8478233
+        },
+        {
+          "name": "A. Vlasic",
+          "nhl_id": 8481568
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "S. Knight",
+        "nhl_id": 8481519
+      },
+      "score_before_att_def": [
+        4,
+        1
+      ],
+      "detail": "Guenther finished Cooley's odd-man rush pass.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g522",
+        "r522",
+        "a522"
+      ]
+    },
+    {
+      "event_id": "522-7",
+      "game_id": 2026020522,
+      "event_date_et": "2026-12-12",
+      "period": 3,
+      "time_elapsed": "07:44",
+      "attacking_team": "UTA",
+      "defending_team": "CHI",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "crease_open_net_finish",
+      "attack_players": [
+        {
+          "name": "B. Hayton",
+          "nhl_id": 8480849
+        },
+        {
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Rinzel",
+          "nhl_id": 8483506
+        },
+        {
+          "name": "C. Smith",
+          "nhl_id": 8482062
+        },
+        {
+          "name": "L. Glendening",
+          "nhl_id": 8476822
+        },
+        {
+          "name": "A. Vlasic",
+          "nhl_id": 8481568
+        },
+        {
+          "name": "T. Teravainen",
+          "nhl_id": 8476882
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "S. Knight",
+        "nhl_id": 8481519
+      },
+      "score_before_att_def": [
+        5,
+        1
+      ],
+      "detail": "Hayton scored from crease with Schmaltz and Keller assists.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g522",
+        "r522",
+        "a522"
+      ]
+    },
+    {
+      "event_id": "522-8",
+      "game_id": 2026020522,
+      "event_date_et": "2026-12-12",
+      "period": 3,
+      "time_elapsed": "12:40",
+      "attacking_team": "UTA",
+      "defending_team": "CHI",
+      "strength": "4v5",
+      "phase": "penalty_kill_transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "shorthanded_feed_finish",
+      "attack_players": [
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389
+        },
+        {
+          "name": "J. McBain",
+          "nhl_id": 8480855
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Rinzel",
+          "nhl_id": 8483506
+        },
+        {
+          "name": "A. Frondell",
+          "nhl_id": 8485391
+        },
+        {
+          "name": "T. Bertuzzi",
+          "nhl_id": 8477479
+        },
+        {
+          "name": "R. Kantserov",
+          "nhl_id": 8484390
+        },
+        {
+          "name": "F. Nazar",
+          "nhl_id": 8483493
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "S. Knight",
+        "nhl_id": 8481519
+      },
+      "score_before_att_def": [
+        6,
+        1
+      ],
+      "detail": "Trocheck converted McBain feed. Three SH goals unusual, do not equal normal 5v5 edge.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g522",
+        "r522",
+        "a522"
+      ]
+    },
+    {
+      "event_id": "534-1",
+      "game_id": 2026020534,
+      "event_date_et": "2026-12-14",
+      "period": 1,
+      "time_elapsed": "06:27",
+      "attacking_team": "UTA",
+      "defending_team": "COL",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "below_net_feed_D_activation",
+      "attack_players": [
+        {
+          "name": "J. McBain",
+          "nhl_id": 8480855
+        },
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "D. Toews",
+          "nhl_id": 8478038
+        },
+        {
+          "name": "C. Makar",
+          "nhl_id": 8480069
+        },
+        {
+          "name": "B. Nelson",
+          "nhl_id": 8475754
+        },
+        {
+          "name": "T. Hughes",
+          "nhl_id": 8486171
+        },
+        {
+          "name": "A. Lehkonen",
+          "nhl_id": 8477476
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "S. Wedgewood",
+        "nhl_id": 8475809
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "McBain circled net, fed Simashev moving from point; puck deflected through goalie paddle. Chance creation distinct from fortunate finish.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g534",
+        "r534",
+        "a534"
+      ]
+    },
+    {
+      "event_id": "534-stop",
+      "game_id": 2026020534,
+      "event_date_et": "2026-12-14",
+      "period": 2,
+      "time_elapsed": "04:28",
+      "attacking_team": "UTA",
+      "defending_team": "COL",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "left_circle_one_timer_denied",
+      "attack_players": [
+        {
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        }
+      ],
+      "defense_players": [],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "S. Wedgewood",
+        "nhl_id": 8475809
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Wedgewood stopped Schmaltz left-circle one-timer. Specific failure, not statistical denominator.",
+      "outcome": "SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g534",
+        "r534",
+        "a534",
+        "colstop"
+      ]
+    },
+    {
+      "event_id": "534-2",
+      "game_id": 2026020534,
+      "event_date_et": "2026-12-14",
+      "period": 2,
+      "time_elapsed": "13:21",
+      "attacking_team": "UTA",
+      "defending_team": "COL",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "middle_one_timer_D_finish",
+      "attack_players": [
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        },
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "D. Toews",
+          "nhl_id": 8478038
+        },
+        {
+          "name": "C. Makar",
+          "nhl_id": 8480069
+        },
+        {
+          "name": "P. Kelly",
+          "nhl_id": 8480448
+        },
+        {
+          "name": "A. Lehkonen",
+          "nhl_id": 8477476
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "S. Wedgewood",
+        "nhl_id": 8475809
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Guenther passed to Simashev between circles; goalie without stick. Do not expect repeat goalie state.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g534",
+        "r534",
+        "a534"
+      ]
+    },
+    {
+      "event_id": "534-3",
+      "game_id": 2026020534,
+      "event_date_et": "2026-12-14",
+      "period": 2,
+      "time_elapsed": "15:54",
+      "attacking_team": "COL",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "D_walk_blue_line_cross_ice",
+      "attack_players": [
+        {
+          "name": "C. Makar",
+          "nhl_id": 8480069
+        },
+        {
+          "name": "D. Toews",
+          "nhl_id": 8478038
+        },
+        {
+          "name": "N. Kadri",
+          "nhl_id": 8475172
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. Marino",
+          "nhl_id": 8478507
+        },
+        {
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389
+        },
+        {
+          "name": "N. Schmidt",
+          "nhl_id": 8477220
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "detail": "Makar walked line then cut down left circle; backhand across to unmarked Toews right dot. Shows potential space against lateral D movement, exact formation unknown.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g534",
+        "r534",
+        "a534"
+      ]
+    },
+    {
+      "event_id": "534-4",
+      "game_id": 2026020534,
+      "event_date_et": "2026-12-14",
+      "period": 3,
+      "time_elapsed": "14:10",
+      "attacking_team": "COL",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "transition_to_slot",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "wing_entry_trailer_high_slot",
+      "attack_players": [
+        {
+          "name": "A. Lehkonen",
+          "nhl_id": 8477476
+        },
+        {
+          "name": "B. Nelson",
+          "nhl_id": 8475754
+        },
+        {
+          "name": "S. Malinski",
+          "nhl_id": 8484258
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Peeke",
+          "nhl_id": 8479369
+        },
+        {
+          "name": "K. Yamamoto",
+          "nhl_id": 8479977
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8475314
+        },
+        {
+          "name": "N. Schmidt",
+          "nhl_id": 8477220
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Lehkonen carried along right wall and fed Nelson high slot for equalizer. UTA failed to retain two-goal lead; regulation draw.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g534",
+        "r534",
+        "a534"
+      ]
+    },
+    {
+      "event_id": "569-1",
+      "game_id": 2026020569,
+      "event_date_et": "2026-12-19",
+      "period": 1,
+      "time_elapsed": "08:25",
+      "attacking_team": "EDM",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "deep_wall_cross_pass_trailer",
+      "attack_players": [
+        {
+          "name": "A. Formenton",
+          "nhl_id": 8480029
+        },
+        {
+          "name": "M. Joseph",
+          "nhl_id": 8478472
+        },
+        {
+          "name": "J. Dickinson",
+          "nhl_id": 8477450
+        },
+        {
+          "name": "C. Murphy",
+          "nhl_id": 8476473
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. Marino",
+          "nhl_id": 8478507
+        },
+        {
+          "name": "J. McBain",
+          "nhl_id": 8480855
+        },
+        {
+          "name": "B. Hayton",
+          "nhl_id": 8480849
+        },
+        {
+          "name": "K. Yamamoto",
+          "nhl_id": 8479977
+        },
+        {
+          "name": "N. Schmidt",
+          "nhl_id": 8477220
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Formenton fed trailing Joseph from deep right wall, prior neutral play by Murphy.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g569",
+        "r569",
+        "a569"
+      ]
+    },
+    {
+      "event_id": "569-2",
+      "game_id": 2026020569,
+      "event_date_et": "2026-12-19",
+      "period": 2,
+      "time_elapsed": "17:16",
+      "attacking_team": "EDM",
+      "defending_team": "UTA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "cross_slot_D_slide_circle",
+      "attack_players": [
+        {
+          "name": "C. McDavid",
+          "nhl_id": 8478402
+        },
+        {
+          "name": "E. Bouchard",
+          "nhl_id": 8480803
+        },
+        {
+          "name": "L. Draisaitl",
+          "nhl_id": 8477934
+        },
+        {
+          "name": "J. Brazeau",
+          "nhl_id": 8479638
+        },
+        {
+          "name": "R. Nugent-Hopkins",
+          "nhl_id": 8476454
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346
+        },
+        {
+          "name": "L. Crouse",
+          "nhl_id": 8478474
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831
+        },
+        {
+          "name": "M. Sergachev",
+          "nhl_id": 8479410
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "McDavid cross-slot pass to moving Bouchard right dot. Exact UTA PK shape not established.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g569",
+        "r569",
+        "a569"
+      ]
+    },
+    {
+      "event_id": "569-3",
+      "game_id": 2026020569,
+      "event_date_et": "2026-12-19",
+      "period": 3,
+      "time_elapsed": "04:20",
+      "attacking_team": "UTA",
+      "defending_team": "EDM",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_failed_clear_carom",
+      "attack_players": [
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "name": "J. Marino",
+          "nhl_id": 8478507
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "E. Bouchard",
+          "nhl_id": 8480803
+        },
+        {
+          "name": "L. Draisaitl",
+          "nhl_id": 8477934
+        },
+        {
+          "name": "V. Podkolzin",
+          "nhl_id": 8481617
+        },
+        {
+          "name": "J. Walman",
+          "nhl_id": 8478013
+        },
+        {
+          "name": "C. McDavid",
+          "nhl_id": 8478402
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "T. Jarry",
+        "nhl_id": 8477465
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "detail": "Keller initial shot stopped; Walman attempted goal-line clearance; puck caromed off Bouchard and sliding Marino. Team forecheck recovered after being pushed outside; lucky goal.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g569",
+        "r569",
+        "a569"
+      ]
+    },
+    {
+      "event_id": "569-4",
+      "game_id": 2026020569,
+      "event_date_et": "2026-12-19",
+      "period": 3,
+      "time_elapsed": "12:36",
+      "attacking_team": "UTA",
+      "defending_team": "EDM",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "D_pair_feed_downhill_circle",
+      "attack_players": [
+        {
+          "name": "N. Schmidt",
+          "nhl_id": 8477220
+        },
+        {
+          "name": "J. Marino",
+          "nhl_id": 8478507
+        },
+        {
+          "name": "J. McBain",
+          "nhl_id": 8480855
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "L. Draisaitl",
+          "nhl_id": 8477934
+        },
+        {
+          "name": "T. Emberson",
+          "nhl_id": 8480834
+        },
+        {
+          "name": "V. Podkolzin",
+          "nhl_id": 8481617
+        },
+        {
+          "name": "J. Walman",
+          "nhl_id": 8478013
+        },
+        {
+          "name": "C. McDavid",
+          "nhl_id": 8478402
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "T. Jarry",
+        "nhl_id": 8477465
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Schmidt found Marino skating downhill from D position, beat goalie far side. UTA recovered two-goal deficit; regulation draw.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g569",
+        "r569",
+        "a569"
+      ]
+    },
+    {
+      "event_id": "525-1",
+      "game_id": 2026020525,
+      "event_date_et": "2026-12-12",
+      "period": 1,
+      "time_elapsed": "05:28",
+      "attacking_team": "VAN",
+      "defending_team": "LAK",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "wraparound_rebound_crease_scramble",
+      "attack_players": [
+        {
+          "name": "L. Karlsson",
+          "nhl_id": 8481024
+        },
+        {
+          "name": "T. Mueller",
+          "nhl_id": 8484406
+        },
+        {
+          "name": "D. O'Connor",
+          "nhl_id": 8482055
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "D. Doughty",
+          "nhl_id": 8474563
+        },
+        {
+          "name": "S. Laughton",
+          "nhl_id": 8476872
+        },
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942
+        },
+        {
+          "name": "M. Zuccarello",
+          "nhl_id": 8475692
+        },
+        {
+          "name": "M. Anderson",
+          "nhl_id": 8479998
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "A. Forsberg",
+        "nhl_id": 8476341
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Karlsson wrap attempt created loose puck and O'Connor stuffed through pads.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g525",
+        "r525",
+        "a525"
+      ]
+    },
+    {
+      "event_id": "525-2",
+      "game_id": 2026020525,
+      "event_date_et": "2026-12-12",
+      "period": 2,
+      "time_elapsed": "00:42",
+      "attacking_team": "LAK",
+      "defending_team": "VAN",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "slot_wrist_after_PK",
+      "attack_players": [
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155
+        },
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960
+        },
+        {
+          "name": "M. Anderson",
+          "nhl_id": 8479998
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "T. Willander",
+          "nhl_id": 8484240
+        },
+        {
+          "name": "B. Boeser",
+          "nhl_id": 8478444
+        },
+        {
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        },
+        {
+          "name": "M. Rossi",
+          "nhl_id": 8482079
+        },
+        {
+          "name": "E. Pettersson",
+          "nhl_id": 8480012
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Lankinen",
+        "nhl_id": 8480947
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Laferriere shot between circles after LAK penalty expired.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g525",
+        "r525",
+        "a525"
+      ]
+    },
+    {
+      "event_id": "525-3",
+      "game_id": 2026020525,
+      "event_date_et": "2026-12-12",
+      "period": 2,
+      "time_elapsed": "06:28",
+      "attacking_team": "VAN",
+      "defending_team": "LAK",
+      "strength": "4v5",
+      "phase": "penalty_kill_transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "blue_line_turnover_three_man_rush",
+      "attack_players": [
+        {
+          "name": "T. Mueller",
+          "nhl_id": 8484406
+        },
+        {
+          "name": "E. Pettersson",
+          "nhl_id": 8480012
+        },
+        {
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155
+        },
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942
+        },
+        {
+          "name": "B. Clarke",
+          "nhl_id": 8482730
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "A. Forsberg",
+        "nhl_id": 8476341
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Mueller forced turnover at defensive blue line, both Petterssons joined passing sequence; defenseman finished. Direct LA PP risk contrast against UTA three SH in CHI; no same formation claim.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g525",
+        "r525",
+        "a525"
+      ]
+    },
+    {
+      "event_id": "525-4",
+      "game_id": 2026020525,
+      "event_date_et": "2026-12-12",
+      "period": 2,
+      "time_elapsed": "16:59",
+      "attacking_team": "LAK",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "behind_net_to_low_circle",
+      "attack_players": [
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155
+        },
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550
+        },
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942
+        },
+        {
+          "name": "B. Clarke",
+          "nhl_id": 8482730
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        },
+        {
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        },
+        {
+          "name": "T. Mueller",
+          "nhl_id": 8484406
+        },
+        {
+          "name": "E. Pettersson",
+          "nhl_id": 8480012
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "K. Lankinen",
+        "nhl_id": 8480947
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Laferriere behind-net feed to Kempe low left circle. Same five LA players as previous SH allowed; actual roles not fixed formation.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g525",
+        "r525",
+        "a525"
+      ]
+    },
+    {
+      "event_id": "525-5",
+      "game_id": 2026020525,
+      "event_date_et": "2026-12-12",
+      "period": 3,
+      "time_elapsed": "14:22",
+      "attacking_team": "VAN",
+      "defending_team": "LAK",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "defense_feed_high_circle_shot",
+      "attack_players": [
+        {
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        },
+        {
+          "name": "M. Rossi",
+          "nhl_id": 8482079
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "D. Doughty",
+          "nhl_id": 8474563
+        },
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155
+        },
+        {
+          "name": "M. Anderson",
+          "nhl_id": 8479998
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "A. Forsberg",
+        "nhl_id": 8476341
+      },
+      "score_before_att_def": [
+        2,
+        2
+      ],
+      "detail": "Oleksiak feed to open Rossi for high-circle wrist shot. Vancouver held lead.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g525",
+        "r525",
+        "a525"
+      ]
+    },
+    {
+      "event_id": "572-3",
+      "game_id": 2026020572,
+      "event_date_et": "2026-12-19",
+      "period": 1,
+      "time_elapsed": "19:57",
+      "attacking_team": "CBJ",
+      "defending_team": "LAK",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "blocked_shot_double_deflection",
+      "attack_players": [
+        {
+          "name": "D. Mateychuk",
+          "nhl_id": 8483485
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Turcotte",
+          "nhl_id": 8481532
+        },
+        {
+          "name": "S. Laughton",
+          "nhl_id": 8476872
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8481732
+        },
+        {
+          "name": "E. Gustafsson",
+          "nhl_id": 8476979
+        },
+        {
+          "name": "B. Clarke",
+          "nhl_id": 8482730
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "A. Forsberg",
+        "nhl_id": 8476341
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "detail": "Mateychuk shot blocked by Andre Lee then deflected by Clarke above Forsberg. Treat as variance, not uncontested chance.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g572",
+        "r572",
+        "a572"
+      ]
+    },
+    {
+      "event_id": "572-5",
+      "game_id": 2026020572,
+      "event_date_et": "2026-12-19",
+      "period": 3,
+      "time_elapsed": "01:46",
+      "attacking_team": "CBJ",
+      "defending_team": "LAK",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_followup",
+      "attack_players": [
+        {
+          "name": "A. Fantilli",
+          "nhl_id": 8484166
+        },
+        {
+          "name": "S. Monahan",
+          "nhl_id": 8477497
+        },
+        {
+          "name": "V. Nichushkin",
+          "nhl_id": 8477501
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155
+        },
+        {
+          "name": "E. Gustafsson",
+          "nhl_id": 8476979
+        },
+        {
+          "name": "B. Clarke",
+          "nhl_id": 8482730
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "A. Forsberg",
+        "nhl_id": 8476341
+      },
+      "score_before_att_def": [
+        1,
+        3
+      ],
+      "detail": "Fantilli scored in front after initial stop; official assists Monahan/Nichushkin; team recap names Werenski pass, not assigned official assist. Do not invent exact pass sequence.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g572",
+        "r572",
+        "a572",
+        "team572"
+      ]
+    },
+    {
+      "event_id": "572-7",
+      "game_id": 2026020572,
+      "event_date_et": "2026-12-19",
+      "period": 3,
+      "time_elapsed": "03:46",
+      "attacking_team": "CBJ",
+      "defending_team": "LAK",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "high_slot_D_shot",
+      "attack_players": [
+        {
+          "name": "D. Severson",
+          "nhl_id": 8476923
+        },
+        {
+          "name": "V. Nichushkin",
+          "nhl_id": 8477501
+        },
+        {
+          "name": "Z. Werenski",
+          "nhl_id": 8478460
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Dumoulin",
+          "nhl_id": 8475208
+        },
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155
+        },
+        {
+          "name": "M. Anderson",
+          "nhl_id": 8479998
+        },
+        {
+          "name": "Q. Byfield",
+          "nhl_id": 8482124
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "A. Forsberg",
+        "nhl_id": 8476341
+      },
+      "score_before_att_def": [
+        2,
+        4
+      ],
+      "detail": "Severson high-slot shot via Nichushkin and Werenski assists.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g572",
+        "r572",
+        "a572"
+      ]
+    },
+    {
+      "event_id": "572-8",
+      "game_id": 2026020572,
+      "event_date_et": "2026-12-19",
+      "period": 3,
+      "time_elapsed": "09:08",
+      "attacking_team": "CBJ",
+      "defending_team": "LAK",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "rotating_forward_point_to_netfront_tip",
+      "attack_players": [
+        {
+          "name": "V. Nichushkin",
+          "nhl_id": 8477501
+        },
+        {
+          "name": "C. Coyle",
+          "nhl_id": 8475745
+        },
+        {
+          "name": "Z. Werenski",
+          "nhl_id": 8478460
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. Edmundson",
+          "nhl_id": 8476441
+        },
+        {
+          "name": "D. Doughty",
+          "nhl_id": 8474563
+        },
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "A. Forsberg",
+        "nhl_id": 8476341
+      },
+      "score_before_att_def": [
+        3,
+        4
+      ],
+      "detail": "Nichushkin point delivery tipped by Coyle; coach reports CBJ forecheck and shot traffic increase, not exact geometry.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g572",
+        "r572",
+        "a572"
+      ]
+    },
+    {
+      "event_id": "572-10",
+      "game_id": 2026020572,
+      "event_date_et": "2026-12-19",
+      "period": 3,
+      "time_elapsed": "15:01",
+      "attacking_team": "CBJ",
+      "defending_team": "LAK",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_shot_crease_tip",
+      "attack_players": [
+        {
+          "name": "D. Mateychuk",
+          "nhl_id": 8483485
+        },
+        {
+          "name": "C. Sillinger",
+          "nhl_id": 8482705
+        },
+        {
+          "name": "V. Nichushkin",
+          "nhl_id": 8477501
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Dumoulin",
+          "nhl_id": 8475208
+        },
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155
+        },
+        {
+          "name": "E. Gustafsson",
+          "nhl_id": 8476979
+        }
+      ],
+      "defense_player_role": "Actual on-ice exposure unless named action described; no man-coverage assignment inferred.",
+      "goalie": {
+        "name": "A. Forsberg",
+        "nhl_id": 8476341
+      },
+      "score_before_att_def": [
+        4,
+        5
+      ],
+      "detail": "Mateychuk point shot deflected by Sillinger; 3rd-period tying goal, regulation draw. Same top LA trio exposed on three third-period goals.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g572",
+        "r572",
+        "a572"
+      ]
+    }
+  ],
+  "scheme_evidence": [
+    {
+      "team": "UTA",
+      "coach": "Andre Tourigny",
+      "phase": "neutral_zone",
+      "formation": "LOCK_UNSPECIFIED",
+      "status": "CURRENT_SEASON_PREGAME_BEAT_REPORT",
+      "claim": "Zach Dooley Dec5 explicitly identified Utah neutral-zone lock, contrasted with earlier opponents' two-man or 1-2-2; Laviolette emphasized Utah's speed and adapting the game. March 2026 NHL report Tourigny identifies 1-1-3 as existing system; historical context only, not proof of current geometry or exact 474-1. Dec5 LA stretch pass and speed supported; actual arrangement not verified.",
+      "source_refs": [
+        "lock",
+        "old113",
+        "r474"
+      ]
+    },
+    {
+      "team": "LAK",
+      "coach": "Peter Laviolette",
+      "assistant": "Ray Whitney",
+      "phase": "power_play",
+      "formation": "1-3-1_TO_BOX",
+      "status": "COACH_STATED_DESIGN_NOT_OBSERVED_FORMATION",
+      "claim": "Whitney Sep25 described rotating base 1-3-1 and box plus netfront role continuity; direct Dec5 actual five forwards, Dec12 Clarke in unit and low feed, but no geometry measured.",
+      "source_refs": [
+        "whitney",
+        "g474",
+        "g525"
+      ]
+    },
+    {
+      "team": "UTA",
+      "coach": "Andre Tourigny",
+      "phase": "power_play",
+      "formation": "UNKNOWN",
+      "status": "PLAYER_COACH_INTERVIEW_AND_ACTUAL_UNIT",
+      "claim": "Schmaltz studied slot finishes by Reinhart/Point and wants immediate shot/read, not static passing. Actual same top PP unit Schmaltz/Keller/Guenther/Cooley/Simashev on goals 507-3,522-2,534-2. Sergachev returned Dec17, changed point role on CAR PP (linked); do not assume Simashev still point. Low feed/slot and one-timer actual, no set geometry.",
+      "source_refs": [
+        "schmaltz",
+        "team507",
+        "g507",
+        "g522",
+        "g534"
+      ]
+    },
+    {
+      "team": "UTA",
+      "coach": "Andre Tourigny",
+      "phase": "offensive_zone_forecheck",
+      "formation": "UNKNOWN",
+      "status": "POSTGAME_COACH_ACCOUNT",
+      "claim": "Against EDM outside pressure, Tourigny chose deep puck recovery and forecheck in third rather than static perimeter play; Marino second goal actual downhill D activation. No proof identical defensive style LAK.",
+      "source_refs": [
+        "r569",
+        "g569"
+      ]
+    },
+    {
+      "team": "LAK",
+      "coach": "Peter Laviolette",
+      "phase": "defensive_zone",
+      "formation": "UNKNOWN",
+      "status": "COACH_PLAYER_REPORTED_ADJUSTMENT",
+      "claim": "Dec19 CBJ had repeated low/point traffic and four third-period goals. Beat excerpt reports Nichushkin high rotation stretched LA coverage, Doughty emphasizes box-outs/shot blocks. Actual point tips and on-ice roster verified, precise assignment not. Kuemper injured/IR Dec19, George played after; prioritize skaters, not raw GA.",
+      "source_refs": [
+        "r572",
+        "g572",
+        "boxout",
+        "pre572"
+      ]
+    },
+    {
+      "team": "UTA",
+      "coach": "Andre Tourigny",
+      "phase": "line_deployment",
+      "formation": "UNKNOWN",
+      "status": "OFFICIAL_TEAM_REPORT_ROSTER_CHANGE",
+      "claim": "Dec5 without Schmaltz/Sergachev/Marino/Schmidt; Dec10 Schmaltz and Marino/Schmidt returned, coach acknowledged problem solving, pair reunited, both 20+ mins. Sergachev returned Dec17 and Cooley returned Dec21 after missing EDM. Recheck target lineup; Dec5 personnel are stale.",
+      "source_refs": [
+        "lock",
+        "team507",
+        "return588",
+        "r569"
+      ]
+    }
+  ],
+  "unit_exposure_examples": {
+    "game_id": 2026020474,
+    "source_ref": "a474",
+    "units": [
+      {
+        "UTA_ids": [
+          8476389,
+          8478474,
+          8479343
+        ],
+        "LAK_ids": [
+          8474563,
+          8479998
+        ],
+        "seconds_5v5": 330
+      },
+      {
+        "UTA_ids": [
+          8476389,
+          8478474,
+          8479343
+        ],
+        "LAK_ids": [
+          8475208,
+          8482730
+        ],
+        "seconds_5v5": 255
+      },
+      {
+        "UTA_ids": [
+          8480084,
+          8484386
+        ],
+        "LAK_ids": [
+          8475287,
+          8476469,
+          8479675
+        ],
+        "seconds_5v5": 201
+      },
+      {
+        "UTA_ids": [
+          8475314,
+          8482699,
+          8483431
+        ],
+        "LAK_ids": [
+          8476441,
+          8476879
+        ],
+        "seconds_5v5": 189
+      },
+      {
+        "UTA_ids": [
+          8480849,
+          8484388,
+          8485594
+        ],
+        "LAK_ids": [
+          8476441,
+          8476879
+        ],
+        "seconds_5v5": 183
+      },
+      {
+        "UTA_ids": [
+          8477070,
+          8478831,
+          8480855
+        ],
+        "LAK_ids": [
+          8476441,
+          8476879
+        ],
+        "seconds_5v5": 181
+      },
+      {
+        "UTA_ids": [
+          8479369,
+          8483436
+        ],
+        "LAK_ids": [
+          8477960,
+          8478550,
+          8482155
+        ],
+        "seconds_5v5": 174
+      },
+      {
+        "UTA_ids": [
+          8475314,
+          8482699,
+          8483431
+        ],
+        "LAK_ids": [
+          8474563,
+          8479998
+        ],
+        "seconds_5v5": 157
+      }
+    ],
+    "limitation": "UTA Keller/Trocheck/Crouse vs Anderson/Doughty 330s; Cooley/Guenther/Lee vs Edmundson/Ceci 189s. Joint exposure only. Moore opening goal actual Jones/Peeke; 474-1 assist Clarke not on snapshot."
+  },
+  "game_denominators": [
+    {
+      "game_id": 2026020474,
+      "regulation_away_home": [
+        1,
+        4
+      ],
+      "PP_away_home": [
+        "0/3",
+        "1/5"
+      ],
+      "sog_away_home": [
+        24,
+        36
+      ],
+      "source_refs": [
+        "g474"
+      ],
+      "limitation": "Official revised 36 LA shots vs team recap 35."
+    },
+    {
+      "game_id": 2026020507,
+      "regulation_away_home": [
+        1,
+        3
+      ],
+      "PP_away_home": [
+        "1/3",
+        "1/3"
+      ],
+      "sog_away_home": [
+        26,
+        24
+      ],
+      "source_refs": [
+        "g507"
+      ]
+    },
+    {
+      "game_id": 2026020522,
+      "regulation_away_home": [
+        7,
+        1
+      ],
+      "PP_away_home": [
+        "1/4",
+        "0/6"
+      ],
+      "sog_away_home": [
+        31,
+        19
+      ],
+      "source_refs": [
+        "g522"
+      ],
+      "limitation": "Three UTA SH goals, 2 on same PP."
+    },
+    {
+      "game_id": 2026020534,
+      "regulation_away_home": [
+        2,
+        2
+      ],
+      "PP_away_home": [
+        "1/4",
+        "0/5"
+      ],
+      "regulation_sog_away_home": [
+        16,
+        22
+      ],
+      "source_refs": [
+        "g534"
+      ]
+    },
+    {
+      "game_id": 2026020569,
+      "regulation_away_home": [
+        2,
+        2
+      ],
+      "PP_away_home": [
+        "0/3",
+        "1/3"
+      ],
+      "regulation_sog_away_home": [
+        20,
+        26
+      ],
+      "source_refs": [
+        "g569"
+      ]
+    },
+    {
+      "game_id": 2026020525,
+      "regulation_away_home": [
+        3,
+        2
+      ],
+      "PP_away_home": [
+        "0/1",
+        "1/2"
+      ],
+      "sog_away_home": [
+        32,
+        26
+      ],
+      "source_refs": [
+        "g525"
+      ]
+    },
+    {
+      "game_id": 2026020572,
+      "regulation_away_home": [
+        5,
+        5
+      ],
+      "PP_away_home": [
+        "1/2",
+        "0/1"
+      ],
+      "regulation_sog_away_home": [
+        33,
+        29
+      ],
+      "source_refs": [
+        "g572"
+      ]
+    }
+  ],
+  "linked_evidence": [
+    {
+      "file": "LAK-MIN pilot",
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/a7d1d6292adc9e7797e507bbb7be82e8022e6d21/data/shadow/tactical-evidence/2026-12-23/LAK-MIN-pilot-v1.json",
+      "game_ids": [
+        2026020459,
+        2026020572,
+        2026020579,
+        2026020598
+      ],
+      "use": "LAK PP lateral and entry routes, OZ low feed and activation, 598 9–3 prior game now usable Dec27 not for Dec23 pregame."
+    },
+    {
+      "game_id": 2026020588,
+      "event_ids": [
+        "588-1",
+        "588-2",
+        "588-3",
+        "588-4",
+        "588-5",
+        "588-pk1a",
+        "588-pk1b",
+        "588-pk1c",
+        "588-pk2a",
+        "588-pk3a",
+        "588-pk3b"
+      ],
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/f9bc694a05f4a877a857ee3ce1945a4f7fe61bc7/data/shadow/tactical-evidence/2026-12-24/VAN-CGY-direct-v1.json",
+      "use": "UTA 0/3 PP versus VAN pressure and switches; Cooley chance/denied seam and at 5v5 Guenther goal. UTA had Cooley back; no duplicate."
+    },
+    {
+      "game_id": 2026020558,
+      "event_ids": [
+        "558-1",
+        "558-stop1",
+        "558-stop2",
+        "558-stop3"
+      ],
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/fe210d1000c478cbee6272dfcebc56b3835e82a6/data/shadow/tactical-evidence/2026-12-24/PIT-CAR-pattern-v1.json",
+      "use": "Cooley PP with Sergachev returned, UTA denied CAR; compare against VAN PP failure."
+    },
+    {
+      "game_id": 2026020579,
+      "event_ids": [
+        "579-1",
+        "579-3",
+        "579-4",
+        "579-5",
+        "579-stop"
+      ],
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4c1eab4d2509fdde5ad646bf7b7521996fb4ba95/data/shadow/tactical-evidence/2026-12-24/NJD-BUF-pattern-v1.json",
+      "use": "BUF forecheck pinned LAK and created low/rebound goals; stop prior chance and Fiala response. No duplication."
+    }
+  ],
+  "comparison": [
+    {
+      "row": "5v5 team vs team",
+      "evidence": [
+        "474-1",
+        "474-2",
+        "474-3",
+        "474-5",
+        "507-2",
+        "522-6",
+        "534-1",
+        "534-3",
+        "534-4",
+        "569-1",
+        "569-4",
+        "525-1",
+        "572-8",
+        "572-10"
+      ],
+      "contrast": "LAK stretch and quick defense deliveries bypassed Utah's injury-hit roster, depth forecheck converted. Utah returns D pair and scoring role, attacks via Cooley/Guenther rush, D activation, rebounds. LAK netfront conceded against CBJ; exact Utah lock at play unproven."
+    },
+    {
+      "row": "PP/PK",
+      "evidence": [
+        "474-4",
+        "507-3",
+        "522-2",
+        "522-4",
+        "522-5",
+        "522-8",
+        "534-stop",
+        "534-2",
+        "569-2",
+        "525-3",
+        "525-4"
+      ],
+      "contrast": "LA rotating PP high slot and behind-net/low circle; conceded short-handed rush after turnover. Utah PK exploit point losses vs CHI, not measured LA fit; UTA PP same 5 unit successful earlier, Sergachev return and recent VAN 0/3. Need current actual units and competing low/middle routes."
+    },
+    {
+      "row": "player vs player",
+      "evidence": [
+        "474-1",
+        "474-2",
+        "474-3",
+        "507-2",
+        "569-4",
+        "572-8",
+        "572-10"
+      ],
+      "contrast": "Moore speed against Jones/Peeke vs current D returns, Turcotte/Andre Lee netfront. Cooley–Guenther vs LA pairs and Marino/Schmidt low feed ability. LA Panarin/Laferriere/Kempe can create but were exposed at three third-period goals in CBJ; don't equate scoring to suppression."
+    },
+    {
+      "row": "coach vs coach",
+      "evidence": [
+        "474-1",
+        "474-3",
+        "569-3",
+        "569-4",
+        "572-8",
+        "572-10"
+      ],
+      "contrast": "Laviolette planned speed/direct forecheck against lock, Tourigny used recoveries against Edmonton outside pressure. Current team shape and D role verified as intention/description only; no measured formation-match results."
+    },
+    {
+      "row": "regulation state",
+      "evidence": [
+        "474-1",
+        "474-2",
+        "474-3",
+        "534-3",
+        "534-4",
+        "569-3",
+        "569-4",
+        "525-5",
+        "572-5",
+        "572-7",
+        "572-8",
+        "572-10"
+      ],
+      "contrast": "LAK held 4–0 lead in direct game but let CBJ equalize several times; UTA both lost 2–0 lead vs COL and recovered 0–2 vs EDM, both regulation draws. Distinguish chance creation from retention, no OT-based claim."
+    }
+  ],
+  "limitations": [
+    "No verified exact shape during any regular season recorded play. Utah NZ lock current report and historical 1-1-3 separate; LAK PP base design only.",
+    "Selected episodes, no pattern attempts or success denominators. Goalies are response variables; unusual caroms and 3 short-handed goals not regular finishing rate.",
+    "Dec5 personnel injured, Utah nine games in 15 days. Now post-break roster differs; update actual projected units before inference. Historical 1–4 result does not establish target outcome.",
+    "Prior game events only, no forecast. Linked pilot postgame material not available before its own target; permissible pre-Dec27 only."
+  ]
+}
