@@ -1,0 +1,2785 @@
+{
+  "schema": "tactical-matchup-evidence-v1",
+  "as_of_kst": "2026-12-24T10:30:00+09:00",
+  "target": {
+    "game_id": 2026020607,
+    "away": "DET",
+    "home": "NSH",
+    "start_kst": "2026-12-27T09:00:00+09:00",
+    "source_refs": [
+      "target"
+    ],
+    "scope": "pre-target evidence only; no forecast"
+  },
+  "sources": {
+    "g417": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020417.HTM",
+      "kind": "official_game_sheet"
+    },
+    "r417": {
+      "url": "https://www.nhl.com/news/nashville-predators-detroit-red-wings-game-recap-november-28-2026",
+      "kind": "official_recap"
+    },
+    "g477": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020477.HTM",
+      "kind": "official_game_sheet"
+    },
+    "r477": {
+      "url": "https://www.nhl.com/news/nashville-predators-st-louis-blues-game-recap-december-6-2026",
+      "kind": "official_recap"
+    },
+    "a477": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/5dbd6112130eb6789b244cfdab9837e9426b6746/data/shadow/daily-archive/2026-12-07/games/2026020477-v1.json",
+      "kind": "pinned_archive"
+    },
+    "g555": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020555.HTM",
+      "kind": "official_game_sheet"
+    },
+    "r555": {
+      "url": "https://www.nhl.com/redwings/news/recap-detroit-s-fathers-and-mentors-don-t-have-to-be-quiet-on-the-bus-after-4-1-win-against-washington",
+      "kind": "official_recap"
+    },
+    "a555": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4a64b558fca20765e2f21af103704758556c39b6/data/shadow/daily-archive/2026-12-18/games/2026020555-v1.json",
+      "kind": "pinned_archive"
+    },
+    "g561": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020561.HTM",
+      "kind": "official_game_sheet"
+    },
+    "r561": {
+      "url": "https://www.nhl.com/news/nashville-predators-new-york-rangers-game-recap-december-18-2026",
+      "kind": "official_recap"
+    },
+    "a561": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4a64b558fca20765e2f21af103704758556c39b6/data/shadow/daily-archive/2026-12-19/games/2026020561-v1.json",
+      "kind": "pinned_archive"
+    },
+    "g562": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020562.HTM",
+      "kind": "official_game_sheet"
+    },
+    "r562": {
+      "url": "https://www.nhl.com/redwings/news/recap-red-wings-conclude-fathers-and-mentors-trip-with-5-2-loss-to-flyers-see-four-game-point-streak-end",
+      "kind": "official_recap"
+    },
+    "a562": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4a64b558fca20765e2f21af103704758556c39b6/data/shadow/daily-archive/2026-12-19/games/2026020562-v1.json",
+      "kind": "pinned_archive"
+    },
+    "g578": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020578.HTM",
+      "kind": "official_game_sheet"
+    },
+    "r578": {
+      "url": "https://www.nhl.com/news/tampa-bay-lightning-detroit-red-wings-game-recap-december-20-2026",
+      "kind": "official_recap"
+    },
+    "a578": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/b2aec50d70c552840a399564aefa06f07e6c0d75/data/shadow/daily-archive/2026-12-21/games/2026020578-v1.json",
+      "kind": "pinned_archive"
+    },
+    "ro417": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/RO020417.HTM",
+      "kind": "official_roster"
+    },
+    "englund": {
+      "url": "https://www.nhl.com/redwings/player/andreas-englund-8477971/bio",
+      "kind": "official_player_id"
+    },
+    "det1": {
+      "url": "https://www.nhl.com/redwings/news/preview-red-wings-host-blues-for-hockeytown-halloween-on-saturday-afternoon",
+      "kind": "coach_and_player_interview"
+    },
+    "det131a": {
+      "url": "https://sports.yahoo.com/articles/red-wings-bought-system-early-175004270.html",
+      "kind": "secondary_beat_report_search_excerpt"
+    },
+    "det131b": {
+      "url": "https://insidetherink.com/will-todd-mclellans-1-3-1-work-for-the-red-wings/",
+      "kind": "secondary_tactical_analysis_search_excerpt"
+    },
+    "det131c": {
+      "url": "https://thehockeywriters.com/red-wings-team-first-mentality/",
+      "kind": "secondary_analysis_search_excerpt"
+    },
+    "nshpp": {
+      "url": "https://www.nhl.com/predators/news/preds-start-trip-with-overtime-loss-to-blues-2026-12-06",
+      "kind": "team_recap"
+    },
+    "nshpk": {
+      "url": "https://www.nhl.com/predators/news/topic/game-previews/game-day-jets-vs-preds-december-22-2026-12-15",
+      "kind": "team_pregame_denominator"
+    },
+    "nshteam": {
+      "url": "https://www.nhl.com/predators/news/preds-bounce-back-score-five-to-beat-rangers-2026-12-18",
+      "kind": "team_recap"
+    },
+    "target": {
+      "url": "https://www.nhl.com/sv/gamecenter/det-vs-nsh/2026/12/26/2026020607",
+      "kind": "official_schedule"
+    },
+    "nshcoach": {
+      "url": "https://www.nhl.com/predators/news/preds-enter-holiday-break-with-shootout-loss-to-jets-2026-12-22",
+      "kind": "coach_interview"
+    },
+    "nsh5": {
+      "url": "https://lowerbroadhockey.substack.com/p/how-predators-want-to-spruce-up-on",
+      "kind": "reported_primary_player_quote_search_excerpt"
+    },
+    "edvinsson": {
+      "url": "https://www.nhl.com/news/red-wings-simon-edvinsson-could-make-season-debut-wednesday",
+      "kind": "official_personnel_update"
+    },
+    "englundtrade": {
+      "url": "https://www.nhl.com/news/flames-claim-englund-off-waivers-07-12-26",
+      "kind": "official_roster_change"
+    }
+  },
+  "records": [
+    {
+      "event_id": "417-1",
+      "game_id": 2026020417,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "02:05",
+      "attacking_team": "NSH",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "battle_loss_recovery_pass_circle",
+      "attack_players": [
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        },
+        {
+          "name": "N. Hoglander",
+          "nhl_id": 8481535
+        },
+        {
+          "name": "N. Hague",
+          "nhl_id": 8479980
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "K. Dach",
+          "nhl_id": 8481523
+        },
+        {
+          "name": "A. Englund",
+          "nhl_id": 8477971
+        },
+        {
+          "name": "M. Brandsegg-Nygård",
+          "nhl_id": 8484794
+        },
+        {
+          "name": "J. Compher",
+          "nhl_id": 8477456
+        },
+        {
+          "name": "A. Johansson",
+          "nhl_id": 8483679
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Gibson",
+        "nhl_id": 8476434
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Forsberg found Hoglander at right circle; McLellan identifies missed puck battle and weak recovery. Englund later departed DET.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g417",
+        "r417",
+        "ro417",
+        "a555",
+        "a562",
+        "a561",
+        "englund",
+        "englundtrade"
+      ]
+    },
+    {
+      "event_id": "417-2",
+      "game_id": 2026020417,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "03:13",
+      "attacking_team": "NSH",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_traffic_double_deflection",
+      "attack_players": [
+        {
+          "name": "A. Wilsby",
+          "nhl_id": 8482482
+        },
+        {
+          "name": "R. Josi",
+          "nhl_id": 8474600
+        },
+        {
+          "name": "S. Stamkos",
+          "nhl_id": 8474564
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Chiarot",
+          "nhl_id": 8475279
+        },
+        {
+          "name": "A. Copp",
+          "nhl_id": 8477429
+        },
+        {
+          "name": "L. Raymond",
+          "nhl_id": 8482078
+        },
+        {
+          "name": "J. Faulk",
+          "nhl_id": 8475753
+        },
+        {
+          "name": "A. DeBrincat",
+          "nhl_id": 8479337
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Gibson",
+        "nhl_id": 8476434
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Wilsby's shot struck DeBrincat's stick then Stamkos' ankle; deflection goal, not set play proof. No intention inferred from double deflection.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g417",
+        "r417",
+        "ro417",
+        "a555",
+        "a562",
+        "a561",
+        "englund"
+      ]
+    },
+    {
+      "event_id": "417-3",
+      "game_id": 2026020417,
+      "event_date_et": "2026-11-28",
+      "period": 2,
+      "time_elapsed": "00:17",
+      "attacking_team": "DET",
+      "defending_team": "NSH",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "own_zone_recovery_wide_rush",
+      "attack_players": [
+        {
+          "name": "L. Raymond",
+          "nhl_id": 8482078
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Wilsby",
+          "nhl_id": 8482482
+        },
+        {
+          "name": "M. Bourque",
+          "nhl_id": 8482145
+        },
+        {
+          "name": "R. Josi",
+          "nhl_id": 8474600
+        },
+        {
+          "name": "R. O'Reilly",
+          "nhl_id": 8475158
+        },
+        {
+          "name": "S. Stamkos",
+          "nhl_id": 8474564
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Annunen",
+        "nhl_id": 8481020
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "detail": "Raymond collected puck in own end, carried right and scored.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g417",
+        "r417",
+        "ro417",
+        "a555",
+        "a562",
+        "a561",
+        "englund"
+      ]
+    },
+    {
+      "event_id": "417-4",
+      "game_id": 2026020417,
+      "event_date_et": "2026-11-28",
+      "period": 2,
+      "time_elapsed": "18:13",
+      "attacking_team": "NSH",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "blue_line_steal_high_slot",
+      "attack_players": [
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Chiarot",
+          "nhl_id": 8475279
+        },
+        {
+          "name": "V. Arvidsson",
+          "nhl_id": 8478042
+        },
+        {
+          "name": "M. Seider",
+          "nhl_id": 8481542
+        },
+        {
+          "name": "E. Finnie",
+          "nhl_id": 8484471
+        },
+        {
+          "name": "M. Kasper",
+          "nhl_id": 8483464
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Gibson",
+        "nhl_id": 8476434
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Forsberg took puck from Finnie at blue line and reached high slot; no proof which formation in place.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g417",
+        "r417",
+        "ro417",
+        "a555",
+        "a562",
+        "a561",
+        "englund"
+      ]
+    },
+    {
+      "event_id": "417-5",
+      "game_id": 2026020417,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "15:53",
+      "attacking_team": "DET",
+      "defending_team": "NSH",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "pass_deflection_netfront",
+      "attack_players": [
+        {
+          "name": "A. Copp",
+          "nhl_id": 8477429
+        },
+        {
+          "name": "L. Raymond",
+          "nhl_id": 8482078
+        },
+        {
+          "name": "B. Chiarot",
+          "nhl_id": 8475279
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        },
+        {
+          "name": "M. Bourque",
+          "nhl_id": 8482145
+        },
+        {
+          "name": "N. Perbix",
+          "nhl_id": 8480246
+        },
+        {
+          "name": "B. Skjei",
+          "nhl_id": 8476869
+        },
+        {
+          "name": "R. O'Reilly",
+          "nhl_id": 8475158
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Annunen",
+        "nhl_id": 8481020
+      },
+      "score_before_att_def": [
+        1,
+        3
+      ],
+      "detail": "Raymond pass deflected off Forsberg to Copp in front.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g417",
+        "r417",
+        "ro417",
+        "a555",
+        "a562",
+        "a561",
+        "englund"
+      ]
+    },
+    {
+      "event_id": "477-1",
+      "game_id": 2026020477,
+      "event_date_et": "2026-12-06",
+      "period": 1,
+      "time_elapsed": "08:08",
+      "attacking_team": "NSH",
+      "defending_team": "STL",
+      "strength": "5v4",
+      "phase": "PP",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "left_circle_one_timer",
+      "attack_players": [
+        {
+          "name": "S. Stamkos",
+          "nhl_id": 8474564
+        },
+        {
+          "name": "R. O'Reilly",
+          "nhl_id": 8475158
+        },
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        },
+        {
+          "name": "R. Josi",
+          "nhl_id": 8474600
+        },
+        {
+          "name": "J. Marchessault",
+          "nhl_id": 8476539
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "P. Broberg",
+          "nhl_id": 8481598
+        },
+        {
+          "name": "A. Toropchenko",
+          "nhl_id": 8480281
+        },
+        {
+          "name": "P. Suter",
+          "nhl_id": 8480459
+        },
+        {
+          "name": "C. Parayko",
+          "nhl_id": 8476892
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Binnington",
+        "nhl_id": 8476412
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "O'Reilly fed Stamkos low in left circle. Official 08:08; recap reports 08:01, use sheet.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g477",
+        "r477",
+        "a477"
+      ]
+    },
+    {
+      "event_id": "477-2",
+      "game_id": 2026020477,
+      "event_date_et": "2026-12-06",
+      "period": 1,
+      "time_elapsed": "12:59",
+      "attacking_team": "NSH",
+      "defending_team": "STL",
+      "strength": "5v4",
+      "phase": "PP",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "entry_middle_pass_D_finish",
+      "attack_players": [
+        {
+          "name": "R. Josi",
+          "nhl_id": 8474600
+        },
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        },
+        {
+          "name": "S. Stamkos",
+          "nhl_id": 8474564
+        },
+        {
+          "name": "R. O'Reilly",
+          "nhl_id": 8475158
+        },
+        {
+          "name": "J. Marchessault",
+          "nhl_id": 8476539
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "P. Broberg",
+          "nhl_id": 8481598
+        },
+        {
+          "name": "P. Suter",
+          "nhl_id": 8480459
+        },
+        {
+          "name": "C. Parayko",
+          "nhl_id": 8476892
+        },
+        {
+          "name": "C. McMichael",
+          "nhl_id": 8481580
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Binnington",
+        "nhl_id": 8476412
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Forsberg fed Josi on entry through middle; tight-angle D goal.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g477",
+        "r477",
+        "a477"
+      ]
+    },
+    {
+      "event_id": "477-3",
+      "game_id": 2026020477,
+      "event_date_et": "2026-12-06",
+      "period": 2,
+      "time_elapsed": "00:12",
+      "attacking_team": "STL",
+      "defending_team": "NSH",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "blue_line_keep_circle_shot",
+      "attack_players": [
+        {
+          "name": "J. Neighbours",
+          "nhl_id": 8482089
+        },
+        {
+          "name": "L. Mailloux",
+          "nhl_id": 8482733
+        },
+        {
+          "name": "R. Thomas",
+          "nhl_id": 8480023
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Wilsby",
+          "nhl_id": 8482482
+        },
+        {
+          "name": "M. Bourque",
+          "nhl_id": 8482145
+        },
+        {
+          "name": "R. Josi",
+          "nhl_id": 8474600
+        },
+        {
+          "name": "R. O'Reilly",
+          "nhl_id": 8475158
+        },
+        {
+          "name": "S. Stamkos",
+          "nhl_id": 8474564
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Annunen",
+        "nhl_id": 8481020
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "detail": "Mailloux kept puck in, Neighbours scored from upper right circle.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g477",
+        "r477",
+        "a477"
+      ]
+    },
+    {
+      "event_id": "477-4",
+      "game_id": 2026020477,
+      "event_date_et": "2026-12-06",
+      "period": 2,
+      "time_elapsed": "03:57",
+      "attacking_team": "STL",
+      "defending_team": "NSH",
+      "strength": "4v5",
+      "phase": "PK",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "wall_clear_short_handed_2on1",
+      "attack_players": [
+        {
+          "name": "P. Suter",
+          "nhl_id": 8480459
+        },
+        {
+          "name": "C. Parayko",
+          "nhl_id": 8476892
+        },
+        {
+          "name": "A. Toropchenko",
+          "nhl_id": 8480281
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        },
+        {
+          "name": "R. Josi",
+          "nhl_id": 8474600
+        },
+        {
+          "name": "J. Marchessault",
+          "nhl_id": 8476539
+        },
+        {
+          "name": "R. O'Reilly",
+          "nhl_id": 8475158
+        },
+        {
+          "name": "S. Stamkos",
+          "nhl_id": 8474564
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Annunen",
+        "nhl_id": 8481020
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "detail": "Parayko poked puck up wall; Suter kept it on 2-on-1 with Toropchenko and scored. Same NSH PP skaters exposed as goals.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g477",
+        "r477",
+        "a477"
+      ]
+    },
+    {
+      "event_id": "477-5",
+      "game_id": 2026020477,
+      "event_date_et": "2026-12-06",
+      "period": 2,
+      "time_elapsed": "07:09",
+      "attacking_team": "STL",
+      "defending_team": "NSH",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "draw_point_traffic",
+      "attack_players": [
+        {
+          "name": "C. Parayko",
+          "nhl_id": 8476892
+        },
+        {
+          "name": "R. Thomas",
+          "nhl_id": 8480023
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. Struble",
+          "nhl_id": 8481593
+        },
+        {
+          "name": "A. Kerfoot",
+          "nhl_id": 8477021
+        },
+        {
+          "name": "N. Hague",
+          "nhl_id": 8479980
+        },
+        {
+          "name": "R. Schaefer",
+          "nhl_id": 8483513
+        },
+        {
+          "name": "J. Marchessault",
+          "nhl_id": 8476539
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Annunen",
+        "nhl_id": 8481020
+      },
+      "score_before_att_def": [
+        2,
+        2
+      ],
+      "detail": "Thomas won right-circle draw, Parayko shot through traffic.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g477",
+        "r477",
+        "a477"
+      ]
+    },
+    {
+      "event_id": "477-6",
+      "game_id": 2026020477,
+      "event_date_et": "2026-12-06",
+      "period": 3,
+      "time_elapsed": "02:33",
+      "attacking_team": "NSH",
+      "defending_team": "STL",
+      "strength": "5v4",
+      "phase": "PP",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_feed",
+      "attack_players": [
+        {
+          "name": "J. Marchessault",
+          "nhl_id": 8476539
+        },
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        },
+        {
+          "name": "R. Josi",
+          "nhl_id": 8474600
+        },
+        {
+          "name": "R. O'Reilly",
+          "nhl_id": 8475158
+        },
+        {
+          "name": "S. Stamkos",
+          "nhl_id": 8474564
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "P. Broberg",
+          "nhl_id": 8481598
+        },
+        {
+          "name": "R. Thomas",
+          "nhl_id": 8480023
+        },
+        {
+          "name": "A. Kaskimaki",
+          "nhl_id": 8483463
+        },
+        {
+          "name": "C. Parayko",
+          "nhl_id": 8476892
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Binnington",
+        "nhl_id": 8476412
+      },
+      "score_before_att_def": [
+        2,
+        3
+      ],
+      "detail": "Forsberg found Marchessault at crease for close finish.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g477",
+        "r477",
+        "a477"
+      ]
+    },
+    {
+      "event_id": "477-7",
+      "game_id": 2026020477,
+      "event_date_et": "2026-12-06",
+      "period": 3,
+      "time_elapsed": "04:37",
+      "attacking_team": "STL",
+      "defending_team": "NSH",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "below_goal_line_to_D_circle",
+      "attack_players": [
+        {
+          "name": "C. Parayko",
+          "nhl_id": 8476892
+        },
+        {
+          "name": "P. Broberg",
+          "nhl_id": 8481598
+        },
+        {
+          "name": "O. Stenberg",
+          "nhl_id": 8484230
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Wilsby",
+          "nhl_id": 8482482
+        },
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        },
+        {
+          "name": "J. Drury",
+          "nhl_id": 8480835
+        },
+        {
+          "name": "N. Hoglander",
+          "nhl_id": 8481535
+        },
+        {
+          "name": "R. Josi",
+          "nhl_id": 8474600
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Annunen",
+        "nhl_id": 8481020
+      },
+      "score_before_att_def": [
+        3,
+        3
+      ],
+      "detail": "Broberg pass from below goal line to Parayko, who finished right dot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g477",
+        "r477",
+        "a477"
+      ]
+    },
+    {
+      "event_id": "477-8",
+      "game_id": 2026020477,
+      "event_date_et": "2026-12-06",
+      "period": 3,
+      "time_elapsed": "19:11",
+      "attacking_team": "NSH",
+      "defending_team": "STL",
+      "strength": "6v5",
+      "phase": "extra_attacker",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_late_equalizer",
+      "attack_players": [
+        {
+          "name": "R. Josi",
+          "nhl_id": 8474600
+        },
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        },
+        {
+          "name": "R. O'Reilly",
+          "nhl_id": 8475158
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "P. Broberg",
+          "nhl_id": 8481598
+        },
+        {
+          "name": "R. Thomas",
+          "nhl_id": 8480023
+        },
+        {
+          "name": "J. Snuggerud",
+          "nhl_id": 8483516
+        },
+        {
+          "name": "A. Kaskimaki",
+          "nhl_id": 8483463
+        },
+        {
+          "name": "C. Parayko",
+          "nhl_id": 8476892
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Binnington",
+        "nhl_id": 8476412
+      },
+      "score_before_att_def": [
+        3,
+        4
+      ],
+      "detail": "Josi tied from point with goalie pulled; correct 6v5 based on official on-ice count and archive.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g477",
+        "r477",
+        "a477",
+        "nshpp"
+      ]
+    },
+    {
+      "event_id": "555-1",
+      "game_id": 2026020555,
+      "event_date_et": "2026-12-17",
+      "period": 1,
+      "time_elapsed": "01:18",
+      "attacking_team": "DET",
+      "defending_team": "WSH",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "breakout_mishandle_slot_counter",
+      "attack_players": [
+        {
+          "name": "A. DeBrincat",
+          "nhl_id": 8479337
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Roy",
+          "nhl_id": 8478911
+        },
+        {
+          "name": "A. Protas",
+          "nhl_id": 8481656
+        },
+        {
+          "name": "J. Kyrou",
+          "nhl_id": 8479385
+        },
+        {
+          "name": "R. Sandin",
+          "nhl_id": 8480873
+        },
+        {
+          "name": "P. Dubois",
+          "nhl_id": 8479400
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "L. Thompson",
+        "nhl_id": 8480313
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Protas fumbled breakout near bench; DeBrincat converted slot chance.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g555",
+        "r555",
+        "a555"
+      ]
+    },
+    {
+      "event_id": "555-2",
+      "game_id": 2026020555,
+      "event_date_et": "2026-12-17",
+      "period": 1,
+      "time_elapsed": "03:25",
+      "attacking_team": "DET",
+      "defending_team": "WSH",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "behind_net_backhand_to_circle",
+      "attack_players": [
+        {
+          "name": "L. Raymond",
+          "nhl_id": 8482078
+        },
+        {
+          "name": "A. Copp",
+          "nhl_id": 8477429
+        },
+        {
+          "name": "V. Arvidsson",
+          "nhl_id": 8478042
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "R. Leonard",
+          "nhl_id": 8484186
+        },
+        {
+          "name": "M. Fehérváry",
+          "nhl_id": 8480796
+        },
+        {
+          "name": "I. Protas",
+          "nhl_id": 8484999
+        },
+        {
+          "name": "V. Desharnais",
+          "nhl_id": 8479576
+        },
+        {
+          "name": "A. Tuch",
+          "nhl_id": 8477949
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "L. Thompson",
+        "nhl_id": 8480313
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Copp sent no-look backhand from behind net to Raymond; Arvidsson in support.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g555",
+        "r555",
+        "a555"
+      ]
+    },
+    {
+      "event_id": "555-3",
+      "game_id": 2026020555,
+      "event_date_et": "2026-12-17",
+      "period": 2,
+      "time_elapsed": "07:26",
+      "attacking_team": "WSH",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "UNKNOWN",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "backhand_goal_unspecified_setup",
+      "attack_players": [
+        {
+          "name": "J. Kyrou",
+          "nhl_id": 8479385
+        },
+        {
+          "name": "P. Dubois",
+          "nhl_id": 8479400
+        },
+        {
+          "name": "R. Sandin",
+          "nhl_id": 8480873
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Copp",
+          "nhl_id": 8477429
+        },
+        {
+          "name": "A. Johansson",
+          "nhl_id": 8481607
+        },
+        {
+          "name": "L. Raymond",
+          "nhl_id": 8482078
+        },
+        {
+          "name": "V. Arvidsson",
+          "nhl_id": 8478042
+        },
+        {
+          "name": "M. Seider",
+          "nhl_id": 8481542
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "M. Postava",
+        "nhl_id": 8485545
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "detail": "Kyrou scored backhand in WSH comeback pressure period; precise preceding pattern unknown.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g555",
+        "r555",
+        "a555"
+      ]
+    },
+    {
+      "event_id": "555-4",
+      "game_id": 2026020555,
+      "event_date_et": "2026-12-17",
+      "period": 3,
+      "time_elapsed": "07:03",
+      "attacking_team": "DET",
+      "defending_team": "WSH",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "unintended_official_deflection",
+      "attack_players": [
+        {
+          "name": "M. Brandsegg-Nygård",
+          "nhl_id": 8484794
+        },
+        {
+          "name": "J. Faulk",
+          "nhl_id": 8475753
+        },
+        {
+          "name": "S. Edvinsson",
+          "nhl_id": 8482762
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Protas",
+          "nhl_id": 8481656
+        },
+        {
+          "name": "J. Kyrou",
+          "nhl_id": 8479385
+        },
+        {
+          "name": "T. Liljegren",
+          "nhl_id": 8480043
+        },
+        {
+          "name": "R. Sandin",
+          "nhl_id": 8480873
+        },
+        {
+          "name": "P. Dubois",
+          "nhl_id": 8479400
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "L. Thompson",
+        "nhl_id": 8480313
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Faulk dump hit linesman then Brandsegg-Nygard in slot; fortuitous event, not repeatable tactic.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g555",
+        "r555",
+        "a555"
+      ]
+    },
+    {
+      "event_id": "561-1",
+      "game_id": 2026020561,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "06:02",
+      "attacking_team": "NSH",
+      "defending_team": "NYR",
+      "strength": "4v4",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "rebound_cross_slot_D_finish",
+      "attack_players": [
+        {
+          "name": "A. Wilsby",
+          "nhl_id": 8482482
+        },
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        },
+        {
+          "name": "B. Skjei",
+          "nhl_id": 8476869
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Durzi",
+          "nhl_id": 8480434
+        },
+        {
+          "name": "J. Miller",
+          "nhl_id": 8476468
+        },
+        {
+          "name": "T. Kartye",
+          "nhl_id": 8481789
+        },
+        {
+          "name": "M. Pettersson",
+          "nhl_id": 8477969
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Korpisalo",
+        "nhl_id": 8476914
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Skjei shot stopped, Forsberg redirected rebound across slot for Wilsby backhand; 4v4.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g561",
+        "r561",
+        "a561"
+      ]
+    },
+    {
+      "event_id": "561-2",
+      "game_id": 2026020561,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "11:16",
+      "attacking_team": "NYR",
+      "defending_team": "NSH",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "flank_shot_slot_rebound",
+      "attack_players": [
+        {
+          "name": "M. Zibanejad",
+          "nhl_id": 8476459
+        },
+        {
+          "name": "V. Gavrikov",
+          "nhl_id": 8478882
+        },
+        {
+          "name": "A. Lafrenière",
+          "nhl_id": 8482109
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Bourque",
+          "nhl_id": 8482145
+        },
+        {
+          "name": "D. Hunt",
+          "nhl_id": 8482094
+        },
+        {
+          "name": "B. Skjei",
+          "nhl_id": 8476869
+        },
+        {
+          "name": "R. O'Reilly",
+          "nhl_id": 8475158
+        },
+        {
+          "name": "S. Stamkos",
+          "nhl_id": 8474564
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Saros",
+        "nhl_id": 8477424
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Gavrikov shot, Zibanejad converted rebound.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g561",
+        "r561",
+        "a561"
+      ]
+    },
+    {
+      "event_id": "561-3",
+      "game_id": 2026020561,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "18:10",
+      "attacking_team": "NSH",
+      "defending_team": "NYR",
+      "strength": "5v4",
+      "phase": "PP",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "D_pass_flank_walk_in",
+      "attack_players": [
+        {
+          "name": "F. Forsberg",
+          "nhl_id": 8476887
+        },
+        {
+          "name": "R. Josi",
+          "nhl_id": 8474600
+        },
+        {
+          "name": "R. O'Reilly",
+          "nhl_id": 8475158
+        },
+        {
+          "name": "J. Marchessault",
+          "nhl_id": 8476539
+        },
+        {
+          "name": "S. Stamkos",
+          "nhl_id": 8474564
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Pettersson",
+          "nhl_id": 8477969
+        },
+        {
+          "name": "M. Robertson",
+          "nhl_id": 8481525
+        },
+        {
+          "name": "R. McLeod",
+          "nhl_id": 8480802
+        },
+        {
+          "name": "M. Zibanejad",
+          "nhl_id": 8476459
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Korpisalo",
+        "nhl_id": 8476914
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Josi sent puck to Forsberg right side; walked in and scored.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g561",
+        "r561",
+        "a561"
+      ]
+    },
+    {
+      "event_id": "561-4",
+      "game_id": 2026020561,
+      "event_date_et": "2026-12-18",
+      "period": 3,
+      "time_elapsed": "00:27",
+      "attacking_team": "NSH",
+      "defending_team": "NYR",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "opponent_pinch_no_forward_reload_2on1",
+      "attack_players": [
+        {
+          "name": "J. Drury",
+          "nhl_id": 8480835
+        },
+        {
+          "name": "A. Edstrom",
+          "nhl_id": 8481726
+        },
+        {
+          "name": "R. Colton",
+          "nhl_id": 8479525
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Durzi",
+          "nhl_id": 8480434
+        },
+        {
+          "name": "T. Raddysh",
+          "nhl_id": 8479390
+        },
+        {
+          "name": "M. Pettersson",
+          "nhl_id": 8477969
+        },
+        {
+          "name": "N. Laba",
+          "nhl_id": 8483690
+        },
+        {
+          "name": "M. Rempe",
+          "nhl_id": 8482460
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Korpisalo",
+        "nhl_id": 8476914
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Durzi pinched without getting deep, missing forward cover; Edstrom/Drury two-on-one give-go.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g561",
+        "r561",
+        "a561"
+      ]
+    },
+    {
+      "event_id": "561-5",
+      "game_id": 2026020561,
+      "event_date_et": "2026-12-18",
+      "period": 3,
+      "time_elapsed": "10:05",
+      "attacking_team": "NSH",
+      "defending_team": "NYR",
+      "strength": "4v5",
+      "phase": "PK",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "below_goal_line_SH_net_drive",
+      "attack_players": [
+        {
+          "name": "M. Bourque",
+          "nhl_id": 8482145
+        },
+        {
+          "name": "A. Kerfoot",
+          "nhl_id": 8477021
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Durzi",
+          "nhl_id": 8480434
+        },
+        {
+          "name": "T. Kartye",
+          "nhl_id": 8481789
+        },
+        {
+          "name": "V. Gavrikov",
+          "nhl_id": 8478882
+        },
+        {
+          "name": "R. McLeod",
+          "nhl_id": 8480802
+        },
+        {
+          "name": "V. Tarasenko",
+          "nhl_id": 8475765
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Korpisalo",
+        "nhl_id": 8476914
+      },
+      "score_before_att_def": [
+        3,
+        1
+      ],
+      "detail": "Bourque drove net to redirect Kerfoot low pass before PK expired.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g561",
+        "r561",
+        "a561"
+      ]
+    },
+    {
+      "event_id": "562-1",
+      "game_id": 2026020562,
+      "event_date_et": "2026-12-18",
+      "period": 1,
+      "time_elapsed": "01:57",
+      "attacking_team": "DET",
+      "defending_team": "PHI",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "center_ice_feed_right_wing",
+      "attack_players": [
+        {
+          "name": "J. Compher",
+          "nhl_id": 8477456
+        },
+        {
+          "name": "K. Kolesar",
+          "nhl_id": 8478434
+        },
+        {
+          "name": "K. Dach",
+          "nhl_id": 8481523
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "C. York",
+          "nhl_id": 8481546
+        },
+        {
+          "name": "N. Seeler",
+          "nhl_id": 8476372
+        },
+        {
+          "name": "N. Cates",
+          "nhl_id": 8480220
+        },
+        {
+          "name": "M. Michkov",
+          "nhl_id": 8484387
+        },
+        {
+          "name": "M. Bunting",
+          "nhl_id": 8478047
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Woll",
+        "nhl_id": 8479361
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Kolesar fed Compher at center ice for right-side finish.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g562",
+        "r562",
+        "a562"
+      ]
+    },
+    {
+      "event_id": "562-2",
+      "game_id": 2026020562,
+      "event_date_et": "2026-12-18",
+      "period": 1,
+      "time_elapsed": "17:14",
+      "attacking_team": "PHI",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "post_PP_loose_puck_counter",
+      "attack_players": [
+        {
+          "name": "C. Dvorak",
+          "nhl_id": 8477989
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "K. Dach",
+          "nhl_id": 8481523
+        },
+        {
+          "name": "A. Copp",
+          "nhl_id": 8477429
+        },
+        {
+          "name": "J. Compher",
+          "nhl_id": 8477456
+        },
+        {
+          "name": "J. Faulk",
+          "nhl_id": 8475753
+        },
+        {
+          "name": "M. Kasper",
+          "nhl_id": 8483464
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Gibson",
+        "nhl_id": 8476434
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Dvorak picked up loose puck in own end as Foerster exited box, scored off rush. 5v5 per game sheet.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g562",
+        "r562",
+        "a562"
+      ]
+    },
+    {
+      "event_id": "562-3",
+      "game_id": 2026020562,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "03:22",
+      "attacking_team": "PHI",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "caught_line_change_give_go",
+      "attack_players": [
+        {
+          "name": "D. Barkey",
+          "nhl_id": 8484142
+        },
+        {
+          "name": "C. Knuble",
+          "nhl_id": 8483787
+        },
+        {
+          "name": "J. Drysdale",
+          "nhl_id": 8482142
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Chiarot",
+          "nhl_id": 8475279
+        },
+        {
+          "name": "L. Raymond",
+          "nhl_id": 8482078
+        },
+        {
+          "name": "V. Arvidsson",
+          "nhl_id": 8478042
+        },
+        {
+          "name": "A. Johansson",
+          "nhl_id": 8483679
+        },
+        {
+          "name": "M. Kasper",
+          "nhl_id": 8483464
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Gibson",
+        "nhl_id": 8476434
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Barkey exploited DET line change and finished give-and-go.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g562",
+        "r562",
+        "a562"
+      ]
+    },
+    {
+      "event_id": "562-4",
+      "game_id": 2026020562,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "11:52",
+      "attacking_team": "PHI",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "front_pass_one_timer",
+      "attack_players": [
+        {
+          "name": "D. Barkey",
+          "nhl_id": 8484142
+        },
+        {
+          "name": "S. Benoit",
+          "nhl_id": 8481122
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "K. Dach",
+          "nhl_id": 8481523
+        },
+        {
+          "name": "A. Johansson",
+          "nhl_id": 8481607
+        },
+        {
+          "name": "J. Compher",
+          "nhl_id": 8477456
+        },
+        {
+          "name": "M. Seider",
+          "nhl_id": 8481542
+        },
+        {
+          "name": "K. Kolesar",
+          "nhl_id": 8478434
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Gibson",
+        "nhl_id": 8476434
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Barkey one-timed feed from in front.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g562",
+        "r562",
+        "a562"
+      ]
+    },
+    {
+      "event_id": "562-5",
+      "game_id": 2026020562,
+      "event_date_et": "2026-12-18",
+      "period": 2,
+      "time_elapsed": "14:58",
+      "attacking_team": "DET",
+      "defending_team": "PHI",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "two_on_one_low_circle_one_timer",
+      "attack_players": [
+        {
+          "name": "K. Kolesar",
+          "nhl_id": 8478434
+        },
+        {
+          "name": "J. Compher",
+          "nhl_id": 8477456
+        },
+        {
+          "name": "K. Dach",
+          "nhl_id": 8481523
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "C. York",
+          "nhl_id": 8481546
+        },
+        {
+          "name": "N. Seeler",
+          "nhl_id": 8476372
+        },
+        {
+          "name": "C. Knuble",
+          "nhl_id": 8483787
+        },
+        {
+          "name": "T. Foerster",
+          "nhl_id": 8482159
+        },
+        {
+          "name": "D. Barkey",
+          "nhl_id": 8484142
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Woll",
+        "nhl_id": 8479361
+      },
+      "score_before_att_def": [
+        1,
+        3
+      ],
+      "detail": "Compher/Kolesar converted 2-on-1 on low left-circle shot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g562",
+        "r562",
+        "a562"
+      ]
+    },
+    {
+      "event_id": "562-6",
+      "game_id": 2026020562,
+      "event_date_et": "2026-12-18",
+      "period": 3,
+      "time_elapsed": "00:25",
+      "attacking_team": "PHI",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "screened_circle_snap",
+      "attack_players": [
+        {
+          "name": "T. Foerster",
+          "nhl_id": 8482159
+        },
+        {
+          "name": "D. Barkey",
+          "nhl_id": 8484142
+        },
+        {
+          "name": "C. Knuble",
+          "nhl_id": 8483787
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Copp",
+          "nhl_id": 8477429
+        },
+        {
+          "name": "L. Raymond",
+          "nhl_id": 8482078
+        },
+        {
+          "name": "V. Arvidsson",
+          "nhl_id": 8478042
+        },
+        {
+          "name": "J. Faulk",
+          "nhl_id": 8475753
+        },
+        {
+          "name": "S. Edvinsson",
+          "nhl_id": 8482762
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Gibson",
+        "nhl_id": 8476434
+      },
+      "score_before_att_def": [
+        3,
+        2
+      ],
+      "detail": "Foerster shot through screen early in third.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g562",
+        "r562",
+        "a562"
+      ]
+    },
+    {
+      "event_id": "562-7",
+      "game_id": 2026020562,
+      "event_date_et": "2026-12-18",
+      "period": 3,
+      "time_elapsed": "15:55",
+      "attacking_team": "PHI",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "rebound_finish",
+      "attack_players": [
+        {
+          "name": "T. Zegras",
+          "nhl_id": 8481533
+        },
+        {
+          "name": "C. Knuble",
+          "nhl_id": 8483787
+        },
+        {
+          "name": "C. Dvorak",
+          "nhl_id": 8477989
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Chiarot",
+          "nhl_id": 8475279
+        },
+        {
+          "name": "M. Brandsegg-Nygård",
+          "nhl_id": 8484794
+        },
+        {
+          "name": "M. Seider",
+          "nhl_id": 8481542
+        },
+        {
+          "name": "E. Finnie",
+          "nhl_id": 8484471
+        },
+        {
+          "name": "A. DeBrincat",
+          "nhl_id": 8479337
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "J. Gibson",
+        "nhl_id": 8476434
+      },
+      "score_before_att_def": [
+        4,
+        2
+      ],
+      "detail": "Zegras scored rebound.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g562",
+        "r562",
+        "a562"
+      ]
+    },
+    {
+      "event_id": "578-1",
+      "game_id": 2026020578,
+      "event_date_et": "2026-12-20",
+      "period": 2,
+      "time_elapsed": "09:41",
+      "attacking_team": "TBL",
+      "defending_team": "DET",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "pass_intercept_breakaway",
+      "attack_players": [
+        {
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Copp",
+          "nhl_id": 8477429
+        },
+        {
+          "name": "L. Raymond",
+          "nhl_id": 8482078
+        },
+        {
+          "name": "V. Arvidsson",
+          "nhl_id": 8478042
+        },
+        {
+          "name": "A. Johansson",
+          "nhl_id": 8483679
+        },
+        {
+          "name": "W. Wallinder",
+          "nhl_id": 8482171
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "M. Postava",
+        "nhl_id": 8485545
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Kucherov intercepted Copp pass and converted breakaway. Recap says first but official sheet and archive second.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g578",
+        "r578",
+        "a578"
+      ]
+    },
+    {
+      "event_id": "578-2",
+      "game_id": 2026020578,
+      "event_date_et": "2026-12-20",
+      "period": 2,
+      "time_elapsed": "11:42",
+      "attacking_team": "DET",
+      "defending_team": "TBL",
+      "strength": "5v4",
+      "phase": "PP",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "high_right_circle_D_shot",
+      "attack_players": [
+        {
+          "name": "J. Faulk",
+          "nhl_id": 8475753
+        },
+        {
+          "name": "A. Copp",
+          "nhl_id": 8477429
+        },
+        {
+          "name": "K. Dach",
+          "nhl_id": 8481523
+        },
+        {
+          "name": "J. Compher",
+          "nhl_id": 8477456
+        },
+        {
+          "name": "M. Kasper",
+          "nhl_id": 8483464
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "R. McDonagh",
+          "nhl_id": 8474151
+        },
+        {
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "name": "E. Cernak",
+          "nhl_id": 8478416
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "M. Sogaard",
+        "nhl_id": 8481544
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Copp fed Faulk high right circle; Dach secondary.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g578",
+        "r578",
+        "a578"
+      ]
+    },
+    {
+      "event_id": "578-3",
+      "game_id": 2026020578,
+      "event_date_et": "2026-12-20",
+      "period": 2,
+      "time_elapsed": "16:37",
+      "attacking_team": "DET",
+      "defending_team": "TBL",
+      "strength": "5v5",
+      "phase": "OZ",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "D_to_D_long_rebound",
+      "attack_players": [
+        {
+          "name": "S. Edvinsson",
+          "nhl_id": 8482762
+        },
+        {
+          "name": "M. Seider",
+          "nhl_id": 8481542
+        },
+        {
+          "name": "L. Raymond",
+          "nhl_id": 8482078
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        },
+        {
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        },
+        {
+          "name": "I. Mikheyev",
+          "nhl_id": 8481624
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "M. Sogaard",
+        "nhl_id": 8481544
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Edvinsson one-timed long rebound from Seider shot; reunion shift, not usual partner assignment. Seider assisted; Faulk was not on ice for this goal.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g578",
+        "r578",
+        "a578"
+      ]
+    },
+    {
+      "event_id": "578-4",
+      "game_id": 2026020578,
+      "event_date_et": "2026-12-20",
+      "period": 3,
+      "time_elapsed": "13:46",
+      "attacking_team": "DET",
+      "defending_team": "TBL",
+      "strength": "5v4",
+      "phase": "PP",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "low_feed_crease_finish",
+      "attack_players": [
+        {
+          "name": "J. Compher",
+          "nhl_id": 8477456
+        },
+        {
+          "name": "K. Dach",
+          "nhl_id": 8481523
+        },
+        {
+          "name": "J. Faulk",
+          "nhl_id": 8475753
+        },
+        {
+          "name": "A. Copp",
+          "nhl_id": 8477429
+        },
+        {
+          "name": "M. Kasper",
+          "nhl_id": 8483464
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "R. McDonagh",
+          "nhl_id": 8474151
+        },
+        {
+          "name": "E. Cernak",
+          "nhl_id": 8478416
+        },
+        {
+          "name": "G. Goncalves",
+          "nhl_id": 8482201
+        },
+        {
+          "name": "I. Mikheyev",
+          "nhl_id": 8481624
+        }
+      ],
+      "defense_player_role": "on-ice exposure, explicit action only if described",
+      "goalie": {
+        "name": "M. Sogaard",
+        "nhl_id": 8481544
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Dach found Compher at crease; same PP skaters as earlier Faulk goal.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g578",
+        "r578",
+        "a578"
+      ]
+    },
+    {
+      "event_id": "417-late6v5",
+      "game_id": 2026020417,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "17:51–20:00",
+      "attacking_team": "DET",
+      "defending_team": "NSH",
+      "strength": "6v5",
+      "phase": "extra_attacker",
+      "pattern": "extra_attacker_danger_denied",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "attack_players": [],
+      "defense_players": [],
+      "goalie": {
+        "name": "J. Annunen",
+        "nhl_id": 8481020
+      },
+      "score_before_att_def": [
+        2,
+        3
+      ],
+      "detail": "DET pulled Gibson with 2:09 left but did not produce a good chance per NHL recap; Brunette credits late defensive plays. Not exhaustive attempt count.",
+      "outcome": "NO_GOOD_CHANCE_REPORTED",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "r417",
+        "g417",
+        "ro417",
+        "a561"
+      ]
+    }
+  ],
+  "scheme_evidence": [
+    {
+      "team": "DET",
+      "coach": "Todd McLellan",
+      "tenure": "since Dec 2024",
+      "phase": "neutral_zone",
+      "formation": "1-3-1",
+      "status": "REPORTED_CURRENT_SEASON_SECONDARY_NOT_SHIFT_VERIFIED",
+      "claim": "Multiple current-season beat/tactical reports identify NZ 1–3–1 introduced at camp. Full first two articles inaccessible, search excerpts only. Official coach Oct30 independently confirms improved neutral-zone checking and exits, not exact shape. Treat as reported system, not specific event proof; video verification still needed.",
+      "source_refs": [
+        "det131a",
+        "det131b",
+        "det131c",
+        "det1"
+      ]
+    },
+    {
+      "team": "DET",
+      "coach": "Todd McLellan",
+      "phase": "5v5 roles",
+      "status": "COACH_REPORTED",
+      "formation": "UNKNOWN",
+      "claim": "Dec17 McLellan described Copp as faceoff/reads center, Raymond as two-way puck mover/finisher and Arvidsson as retrieval/netfront player. Dec20 Edvinsson usually with Faulk; coach praised their defensive disruption/crease recovery and PK, but scoring shift with Seider.",
+      "source_refs": [
+        "r555",
+        "r578",
+        "edvinsson"
+      ]
+    },
+    {
+      "team": "NSH",
+      "coach": "Andrew Brunette",
+      "tenure": "since 2023",
+      "phase": "PP",
+      "formation": "UNKNOWN",
+      "status": "VERIFIED_GOAL_UNIT_NOT_FULL_FORMATION",
+      "claim": "Stamkos/O'Reilly/Forsberg/Josi/Marchessault share 5-on-4 scoring unit in 477 and 561. Alternate finish from left circle, right flank, early entry or crease. Same group conceded short-handed rush 477. Dec20 0/6 vs NJD; cross-reference 581. No inference of full geometric alignment.",
+      "source_refs": [
+        "g477",
+        "g561",
+        "r477",
+        "r561",
+        "nshpp"
+      ]
+    },
+    {
+      "team": "NSH",
+      "coach": "Andrew Brunette",
+      "phase": "5v5",
+      "status": "REPORTED_PLAYER_VIEW",
+      "formation": "UNKNOWN",
+      "claim": "Marchessault October interview stressed five-man breakout and forecheck, sources not independent video. Brunette latest WPG postgame noted unreliable movement/puck predictability initially. Dec18 Drury explicitly says continued attack with lead.",
+      "source_refs": [
+        "nsh5",
+        "nshcoach",
+        "r561"
+      ]
+    }
+  ],
+  "game_denominators": [
+    {
+      "game_id": 2026020417,
+      "teams": [
+        "NSH",
+        "DET"
+      ],
+      "regulation_away_home": [
+        3,
+        2
+      ],
+      "PP_away_home": [
+        "0/1",
+        "0/0"
+      ],
+      "sog_away_home": [
+        21,
+        34
+      ],
+      "period3_sog_away_home": [
+        5,
+        18
+      ],
+      "source_refs": [
+        "g417"
+      ],
+      "limitation": "both back-to-back; cannot treat shot quantity as pattern efficiency"
+    },
+    {
+      "game_id": 2026020477,
+      "teams": [
+        "NSH",
+        "STL"
+      ],
+      "regulation_away_home": [
+        4,
+        4
+      ],
+      "PP": {
+        "category": "powerPlay",
+        "awayValue": "3/4",
+        "homeValue": "0/4"
+      },
+      "sog": {
+        "category": "sog",
+        "awayValue": 35,
+        "homeValue": 28
+      },
+      "source_refs": [
+        "a477",
+        "g477"
+      ],
+      "limitation": "game denominators only; 477 includes OT shots; not complete sample of pattern attempts"
+    },
+    {
+      "game_id": 2026020555,
+      "teams": [
+        "DET",
+        "WSH"
+      ],
+      "regulation_away_home": [
+        4,
+        1
+      ],
+      "PP": {
+        "category": "powerPlay",
+        "awayValue": "0/1",
+        "homeValue": "0/1"
+      },
+      "sog": {
+        "category": "sog",
+        "awayValue": 23,
+        "homeValue": 24
+      },
+      "source_refs": [
+        "a555",
+        "g555"
+      ],
+      "limitation": "game denominators only; 477 includes OT shots; not complete sample of pattern attempts"
+    },
+    {
+      "game_id": 2026020561,
+      "teams": [
+        "NSH",
+        "NYR"
+      ],
+      "regulation_away_home": [
+        5,
+        1
+      ],
+      "PP": {
+        "category": "powerPlay",
+        "awayValue": "1/3",
+        "homeValue": "0/4"
+      },
+      "sog": {
+        "category": "sog",
+        "awayValue": 23,
+        "homeValue": 19
+      },
+      "source_refs": [
+        "a561",
+        "g561"
+      ],
+      "limitation": "game denominators only; 477 includes OT shots; not complete sample of pattern attempts"
+    },
+    {
+      "game_id": 2026020562,
+      "teams": [
+        "DET",
+        "PHI"
+      ],
+      "regulation_away_home": [
+        2,
+        5
+      ],
+      "PP": {
+        "category": "powerPlay",
+        "awayValue": "0/1",
+        "homeValue": "0/3"
+      },
+      "sog": {
+        "category": "sog",
+        "awayValue": 30,
+        "homeValue": 21
+      },
+      "source_refs": [
+        "a562",
+        "g562"
+      ],
+      "limitation": "game denominators only; 477 includes OT shots; not complete sample of pattern attempts"
+    },
+    {
+      "game_id": 2026020578,
+      "teams": [
+        "TBL",
+        "DET"
+      ],
+      "regulation_away_home": [
+        1,
+        4
+      ],
+      "PP": {
+        "category": "powerPlay",
+        "awayValue": "0/2",
+        "homeValue": "2/3"
+      },
+      "sog": {
+        "category": "sog",
+        "awayValue": 23,
+        "homeValue": 28
+      },
+      "source_refs": [
+        "a578",
+        "g578"
+      ],
+      "limitation": "game denominators only; 477 includes OT shots; not complete sample of pattern attempts"
+    }
+  ],
+  "linked_evidence": [
+    {
+      "game_id": 2026020596,
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/c80ca1eee33347b23f9f46ee00ba509560ceb776/data/shadow/tactical-evidence/2026-12-23/WPG-MIN-direct-v1.json",
+      "use": "NSH came back from 0–2 with O'Reilly rush and Niederreiter recovery; regulation draw."
+    },
+    {
+      "game_id": 2026020581,
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4c1eab4d2509fdde5ad646bf7b7521996fb4ba95/data/shadow/tactical-evidence/2026-12-24/NJD-BUF-pattern-v1.json",
+      "use": "NSH 5v5 reply and 0/6 PP vs NJD; existing evidence."
+    },
+    {
+      "game_id": 2026020595,
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/9e3e8bc727f3be357f9f7ace2d84cbf337d484d3/data/shadow/tactical-evidence/2026-12-24/TOR-MTL-direct-v1.json",
+      "use": "DET recent 4–1 lead shrank to 4–3 against TOR; empty net goals and direct countercase."
+    }
+  ],
+  "comparison": [
+    {
+      "row": "5v5 team versus team",
+      "evidence": [
+        "417-1",
+        "417-4",
+        "417-3",
+        "555-1",
+        "561-4",
+        "562-3",
+        "578-1"
+      ],
+      "contrast": "Nashville previously punished DET failed recoveries and blue-line possession; DET recent transition counters and behind-net retrieval create reciprocal threats. Latest exact trap geometry unobserved. Distinguish attacking broken structure from demonstrably defeating set 1–3–1."
+    },
+    {
+      "row": "PP vs PK",
+      "evidence": [
+        "477-1",
+        "477-2",
+        "477-4",
+        "477-6",
+        "561-3",
+        "561-5",
+        "578-2",
+        "578-4"
+      ],
+      "contrast": "NSH first unit multiple routes but exposed on turnover; DET PP same unit produced D high shot and low feed against TBL, NSH PK high aggregate (44/48 since Oct31 before WPG, not route-specific). Direct 417 DET no PP, do not claim head-to-head PP comparison verified."
+    },
+    {
+      "row": "player vs player",
+      "evidence": [
+        "417-4",
+        "417-1",
+        "417-5",
+        "555-2",
+        "562-1",
+        "562-5",
+        "578-3"
+      ],
+      "contrast": "Specific Finnie loss to Forsberg; Copp/Raymond/Arvidsson roles and Dach/Compher/Kolesar transition alternatives; Edvinsson returned and changes D availability. Keep goalie only conditional to chance mix."
+    },
+    {
+      "row": "coach vs coach",
+      "evidence": [
+        "det131a",
+        "det1",
+        "r555",
+        "r561",
+        "nshcoach"
+      ],
+      "contrast": "Reported DET 1–3–1 versus NSH five-man support; not proven clash at event level. Test NZ entry and exits with today's units."
+    },
+    {
+      "row": "score state",
+      "evidence": [
+        "417-late6v5",
+        "477-3",
+        "477-4",
+        "477-8",
+        "561-4",
+        "562-3",
+        "578-2"
+      ],
+      "contrast": "NSH protected 3–2 in direct meeting but surrendered a 2–0 lead vs STL, tied late; DET has both rebound wins and early lead loss. Linked 596/595 add regulation draw and late chase context."
+    }
+  ],
+  "limitations": [
+    "417 absent from daily archive index; official GS/RO source, player IDs reconciled from later archived rosters; Englund verified NHL profile, now CGY. Both sides on back-to-back.",
+    "Source issue: 578 Kucherov period and 477 Stamkos clock corrected to official game sheet rather than narrative.",
+    "No complete route denominators; no exact 1–3–1 or 1–2–2 formation for observed goals. 1–3–1 reported state only.",
+    "No forecast or production change."
+  ]
+}
