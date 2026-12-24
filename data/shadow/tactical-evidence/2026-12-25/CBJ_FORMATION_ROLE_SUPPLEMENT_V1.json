@@ -1,0 +1,1019 @@
+{
+  "schema": "tactical-scheme-evidence-supplement-v1",
+  "status": "RESEARCH_ONLY",
+  "as_of_kst": "2026-12-25T06:30:00+09:00",
+  "targets": [
+    2026020605,
+    2026020602,
+    2026020603
+  ],
+  "sources": {
+    "film262": "https://pocketcbj.substack.com/p/how-buffalo-exploited-cbjs-d-zone",
+    "film336": "https://pocketcbj.substack.com/p/cbj-vs-nyi-film-room-rush-tactics",
+    "gs336": "https://www.nhl.com/scores/htmlreports/20262027/GS020336.HTM",
+    "ro336": "https://www.nhl.com/scores/htmlreports/20262027/RO020336.HTM",
+    "nyirecap": "https://www.nhl.com/islanders/news/takeaways-islanders-cbj-nov-17-2026",
+    "bowness": "https://thehockeywriters.com/2026-blue-jackets-preseason-qa-with-head-coach-rick-bowness-identity-taking-ownership-reaching-potential/",
+    "topline": "https://pocketcbj.substack.com/p/breaking-down-cbjs-new-top-line",
+    "johnson": "https://www.nhl.com/news/kent-johnson-bouncing-back-for-columbus-blue-jackets",
+    "film528": "https://pocketcbj.substack.com/p/cbj-vs-nyr-film-room",
+    "gs528": "https://www.nhl.com/scores/htmlreports/20262027/GS020528.HTM",
+    "ro528": "https://www.nhl.com/scores/htmlreports/20262027/RO020528.HTM",
+    "pl528": "https://www.nhl.com/scores/htmlreports/20262027/PL020528.HTM",
+    "rec528": "https://www.nhl.com/bluejackets/news/columbus-blue-jackets-new-york-rangers-game-recap-december-13-2026-x6786",
+    "film378": "https://pocketcbj.substack.com/p/cbj-vs-new-jersey-doubleheader-chance",
+    "gs378": "https://www.nhl.com/scores/htmlreports/20262027/GS020378.HTM",
+    "ro378": "https://www.nhl.com/scores/htmlreports/20262027/RO020378.HTM",
+    "pl378": "https://www.nhl.com/scores/htmlreports/20262027/PL020378.HTM",
+    "rec378": "https://www.nhl.com/devils/news/topic/game-day/njd-vs-cbj/11-23-2026/2026020378/game-story-2026020378",
+    "line1222": "https://www.nhl.com/news/montreal-canadiens-columbus-blue-jackets-game-preview-december-22-2026",
+    "granato": "https://www.nhl.com/news/los-angeles-kings-columbus-blue-jackets-game-preview-december-19-2026",
+    "horvatIR": "https://www.nhl.com/islanders/news/topic/isles-day-to-day/isles-day-to-day-bo-horvat-placed-on-injured-reserve-dec-21-2026",
+    "wsh585": "https://www.nhl.com/capitals/news/topic/dump-n-chase/caps-blank-leafs-ahead-of-break",
+    "wshcoach": "https://www.nhl.com/capitals/news/caps-seek-defensive-solutions",
+    "wshline": "https://www.nhl.com/capitals/news/caps-look-to-fall-in-line-ahead-of-holiday-break"
+  },
+  "parent": {
+    "path": "data/shadow/tactical-evidence/2026-12-24/CBJ-WSH-pattern-v1.json",
+    "commit": "5aaddb579c555f0a2c7bd24bafc22461a755d492"
+  },
+  "events": [
+    {
+      "event_id": "528-nyr-close",
+      "game_id": 2026020528,
+      "event_date_et": "2026-12-13",
+      "period": 3,
+      "time_elapsed": "13:18",
+      "attacking_team": "NYR",
+      "defending_team": "CBJ",
+      "strength": "5v5",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "reentry_slot_cut_backdoor_pass",
+      "attack_players": [
+        {
+          "name": "M. Zibanejad",
+          "nhl_id": 8476459,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "V. Tarasenko",
+          "nhl_id": 8475765,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "A. Lafrenière",
+          "nhl_id": 8482109,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "C. Sillinger",
+          "nhl_id": 8482705,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "D. Mateychuk",
+          "nhl_id": 8483485,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "D. Fabbro",
+          "nhl_id": 8479371,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "I. Lundestrom",
+          "nhl_id": 8480806,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "J. Williams",
+          "nhl_id": 8485469,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        }
+      ],
+      "defense_player_role": "At-event opposing list, not causal assignments",
+      "goalie": {
+        "name": "J. Greaves",
+        "nhl_id": 8482982,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+          "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+        }
+      },
+      "explicit_actions": [],
+      "outcome": "GOAL",
+      "opportunities": null,
+      "detail": "Zibanejad passed to open Tarasenko after moving across slot; analyst attributes preceding re-entry trouble to Lundestrom/Fabbro and help by Mateychuk, not independently verified geometry.",
+      "source_refs": [
+        "gs528",
+        "ro528",
+        "rec528",
+        "film528"
+      ],
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE"
+    },
+    {
+      "event_id": "528-fox-block",
+      "game_id": 2026020528,
+      "event_date_et": "2026-12-13",
+      "period": 3,
+      "time_elapsed": "04:20",
+      "attacking_team": "CBJ",
+      "defending_team": "NYR",
+      "strength": "5v5",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "high_cycle_bump_shot_block",
+      "attack_players": [
+        {
+          "name": "D. Mateychuk",
+          "nhl_id": 8483485,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "R. McLeod",
+          "nhl_id": 8480802,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "J. Chmelar",
+          "nhl_id": 8482877,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "T. Kartye",
+          "nhl_id": 8481789,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "A. Fox",
+          "nhl_id": 8479323,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "V. Gavrikov",
+          "nhl_id": 8478882,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        }
+      ],
+      "defense_player_role": "At-event opposing list, not causal assignments",
+      "goalie": {
+        "name": "D. Garand",
+        "nhl_id": 8482193,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+          "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+        }
+      },
+      "explicit_actions": [
+        {
+          "player_id": 8479323,
+          "action": "blocked shot",
+          "verified": "official_PL"
+        }
+      ],
+      "outcome": "BLOCK",
+      "opportunities": null,
+      "detail": "PL event 233 confirms Fox blocked Mateychuk; analyst reports preceding high cycle.",
+      "source_refs": [
+        "pl528",
+        "ro528",
+        "film528"
+      ],
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE"
+    },
+    {
+      "event_id": "528-cbj-pp",
+      "game_id": 2026020528,
+      "event_date_et": "2026-12-13",
+      "period": 1,
+      "time_elapsed": "04:36",
+      "attacking_team": "CBJ",
+      "defending_team": "NYR",
+      "strength": "5v4",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_loose_puck_backdoor",
+      "attack_players": [
+        {
+          "name": "L. Del Bel Belluz",
+          "nhl_id": 8483432,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "M. Knies",
+          "nhl_id": 8482720,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "C. Coyle",
+          "nhl_id": 8475745,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Fox",
+          "nhl_id": 8479323,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "T. Kartye",
+          "nhl_id": 8481789,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "V. Gavrikov",
+          "nhl_id": 8478882,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "R. McLeod",
+          "nhl_id": 8480802,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        }
+      ],
+      "defense_player_role": "At-event opposing list, not causal assignments",
+      "goalie": {
+        "name": "D. Garand",
+        "nhl_id": 8482193,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+          "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+        }
+      },
+      "explicit_actions": [],
+      "outcome": "GOAL",
+      "opportunities": null,
+      "detail": "Knies retained Coyle's pass at crease and fed Del Bel Belluz on right side.",
+      "source_refs": [
+        "gs528",
+        "ro528",
+        "rec528"
+      ],
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE"
+    },
+    {
+      "event_id": "378-njd-rush",
+      "game_id": 2026020378,
+      "event_date_et": "2026-11-23",
+      "period": 2,
+      "time_elapsed": "14:41",
+      "attacking_team": "NJD",
+      "defending_team": "CBJ",
+      "strength": "5v5",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "rush_backside_decoy_short_side",
+      "attack_players": [
+        {
+          "name": "C. Brown",
+          "nhl_id": 8477015,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "name": "D. Hamilton",
+          "nhl_id": 8476462,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "name": "J. Siegenthaler",
+          "nhl_id": 8478399,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "name": "T. Meier",
+          "nhl_id": 8478412,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          },
+          "role": "player-reported off-puck far-post decoy, on ice via GS roster"
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "Z. Werenski",
+          "nhl_id": 8478460,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "I. Lundestrom",
+          "nhl_id": 8480806,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "D. Severson",
+          "nhl_id": 8476923,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "M. Pyyhtia",
+          "nhl_id": 8482451,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "R. Lomberg",
+          "nhl_id": 8479066,
+          "id_source": {
+            "url": "https://www.nhl.com/bluejackets/player/ryan-lomberg-8479066/stats"
+          }
+        }
+      ],
+      "defense_player_role": "At-event opposing list, not causal assignments",
+      "goalie": {
+        "name": "C. Talbot",
+        "nhl_id": 8475660,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+          "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+        }
+      },
+      "explicit_actions": [],
+      "outcome": "GOAL",
+      "opportunities": null,
+      "detail": "Brown reported Meier pulled defenders toward far post during 3-on-2, allowing near-side finish.",
+      "source_refs": [
+        "gs378",
+        "ro378",
+        "rec378"
+      ],
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE"
+    },
+    {
+      "event_id": "378-cbj-save",
+      "game_id": 2026020378,
+      "event_date_et": "2026-11-23",
+      "period": 1,
+      "time_elapsed": "04:32",
+      "attacking_team": "CBJ",
+      "defending_team": "NJD",
+      "strength": "5v5",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_attempt_saved",
+      "attack_players": [
+        {
+          "name": "L. Del Bel Belluz",
+          "nhl_id": 8483432,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "N. Hischier",
+          "nhl_id": 8480002,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "name": "A. Gritsyuk",
+          "nhl_id": 8481721,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "name": "J. Bratt",
+          "nhl_id": 8479407,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "name": "B. Pesce",
+          "nhl_id": 8477488,
+          "id_source": {
+            "url": "https://www.nhl.com/devils/player/brett-pesce-8477488/bio"
+          }
+        },
+        {
+          "name": "L. Hughes",
+          "nhl_id": 8482684,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        }
+      ],
+      "defense_player_role": "At-event opposing list, not causal assignments",
+      "goalie": {
+        "name": "C. Hellebuyck",
+        "nhl_id": 8476945,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+          "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+        }
+      },
+      "explicit_actions": [],
+      "outcome": "SAVE",
+      "opportunities": null,
+      "detail": "PL event 26 verifies 6-foot wrist shot; recap confirms early glove save.",
+      "source_refs": [
+        "pl378",
+        "ro378",
+        "rec378"
+      ],
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE"
+    },
+    {
+      "event_id": "378-cbj-sh",
+      "game_id": 2026020378,
+      "event_date_et": "2026-11-23",
+      "period": 2,
+      "time_elapsed": "19:46",
+      "attacking_team": "CBJ",
+      "defending_team": "NJD",
+      "strength": "4v5",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "shorthanded_scoring",
+      "attack_players": [
+        {
+          "name": "M. Pyyhtia",
+          "nhl_id": 8482451,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "D. Severson",
+          "nhl_id": 8476923,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "J. Williams",
+          "nhl_id": 8485469,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "E. Rodrigues",
+          "nhl_id": 8478542,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "name": "T. Meier",
+          "nhl_id": 8478414,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "name": "L. Hughes",
+          "nhl_id": 8482684,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "name": "J. Bratt",
+          "nhl_id": 8479407,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "name": "L. Evangelista",
+          "nhl_id": 8482146,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        }
+      ],
+      "defense_player_role": "At-event opposing list, not causal assignments",
+      "goalie": {
+        "name": "C. Hellebuyck",
+        "nhl_id": 8476945,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+          "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+        }
+      },
+      "explicit_actions": [],
+      "outcome": "GOAL",
+      "opportunities": null,
+      "detail": "Official SH goal. Analyst describes new CBJ NZ PK countering double-drop entries during series; no event-specific formation or entry link.",
+      "source_refs": [
+        "gs378",
+        "ro378",
+        "rec378",
+        "film378"
+      ],
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE"
+    },
+    {
+      "event_id": "378-pesce-block",
+      "game_id": 2026020378,
+      "event_date_et": "2026-11-23",
+      "period": 3,
+      "time_elapsed": "12:14",
+      "attacking_team": "CBJ",
+      "defending_team": "NJD",
+      "strength": "5v4",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_shot_block",
+      "attack_players": [
+        {
+          "name": "K. Johnson",
+          "nhl_id": 8482660,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "C. Glass",
+          "nhl_id": 8479996,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020592-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        },
+        {
+          "name": "C. Brown",
+          "nhl_id": 8477015,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        },
+        {
+          "name": "B. Pesce",
+          "nhl_id": 8477488,
+          "id_source": {
+            "url": "https://www.nhl.com/devils/player/brett-pesce-8477488/bio"
+          }
+        },
+        {
+          "name": "L. Hughes",
+          "nhl_id": 8482684,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+            "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+          }
+        }
+      ],
+      "defense_player_role": "At-event opposing list, not causal assignments",
+      "goalie": {
+        "name": "C. Hellebuyck",
+        "nhl_id": 8476945,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+          "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+        }
+      },
+      "explicit_actions": [
+        {
+          "player_id": 8477488,
+          "action": "blocked shot",
+          "verified": "official_PL"
+        }
+      ],
+      "outcome": "BLOCK",
+      "opportunities": null,
+      "detail": "PL event 237 confirms Pesce block; other official remarks indicate pressure/inside denial. Exact formation unknown.",
+      "source_refs": [
+        "pl378",
+        "ro378",
+        "rec378"
+      ],
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE"
+    }
+  ],
+  "scheme_context": [
+    {
+      "team": "CBJ",
+      "coach": "Rick Bowness",
+      "game_ids": [
+        2026020262,
+        2026020336
+      ],
+      "phase": "neutral_zone_5v5",
+      "reported_formation": "1-2-2",
+      "status": "NAMED_ANALYST_DESCRIBES_MULTIPLE_GAMES_NOT_INDEPENDENTLY_VIEWED",
+      "publication_dates": [
+        "2026-11-08",
+        "2026-11-18"
+      ],
+      "detail": "Same analyst identifies repeated conservative 1-2-2, with forward/defender gap handoffs. In 336, Schaefer initiated deep regroup and NYI drove a middle lane beyond Kent Johnson; a Maccelli-to-Barzal release after Gudbranson pinch stretched Provorov and Knies. No exact clock or independent geometry for these clips. Analyst reports chances without rush goals, and Werenski/Voronkov defensive recoveries; these are useful counterexamples but not quantified. Official games/rosters confirm personnel and final results only.",
+      "source_refs": [
+        "film262",
+        "film336",
+        "gs336",
+        "ro336",
+        "nyirecap"
+      ],
+      "participants": {
+        "attacking": [
+          {
+            "name": "M. Schaefer",
+            "nhl_id": 8485366,
+            "id_source": {
+              "path": "data/shadow/daily-archive/2026-12-23/games/2026020591-v1.json",
+              "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+            }
+          },
+          {
+            "name": "M. Maccelli",
+            "nhl_id": 8481711,
+            "id_source": {
+              "path": "data/shadow/daily-archive/2026-12-23/games/2026020591-v1.json",
+              "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+            }
+          },
+          {
+            "name": "M. Barzal",
+            "nhl_id": 8478445,
+            "id_source": {
+              "path": "data/shadow/daily-archive/2026-12-23/games/2026020591-v1.json",
+              "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+            }
+          },
+          {
+            "name": "B. Horvat",
+            "nhl_id": 8477500,
+            "id_source": {
+              "url": "https://www.nhl.com/islanders/player/bo-horvat-8477500/stats"
+            }
+          }
+        ],
+        "defending": [
+          {
+            "name": "K. Johnson",
+            "nhl_id": 8482660,
+            "id_source": {
+              "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+              "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+            }
+          },
+          {
+            "name": "E. Gudbranson",
+            "nhl_id": 8475790,
+            "id_source": {
+              "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+              "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+            }
+          },
+          {
+            "name": "I. Provorov",
+            "nhl_id": 8478500,
+            "id_source": {
+              "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+              "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+            }
+          },
+          {
+            "name": "M. Knies",
+            "nhl_id": 8482720,
+            "id_source": {
+              "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+              "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+            }
+          },
+          {
+            "name": "D. Mateychuk",
+            "nhl_id": 8483485,
+            "id_source": {
+              "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+              "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+            }
+          },
+          {
+            "name": "Z. Werenski",
+            "nhl_id": 8478460,
+            "id_source": {
+              "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+              "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+            }
+          },
+          {
+            "name": "D. Voronkov",
+            "nhl_id": 8481716,
+            "id_source": {
+              "path": "data/shadow/daily-archive/2026-12-23/games/2026020594-v1.json",
+              "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+            }
+          }
+        ]
+      },
+      "outcome": "CHANCES_REPORTED_NO_RUSH_GOALS_AND_RECOVERIES",
+      "opportunities": null
+    },
+    {
+      "team": "CBJ",
+      "coach": "Bowness/acting Don Granato",
+      "phase": "OZ+transition",
+      "reported_formation": "ROLE_CHANGE_NOT_FIXED_GEOMETRY",
+      "status": "ANALYST_DESCRIPTION_AND_LATER_OFFICIAL_LINEUP_CONFLICT",
+      "detail": "Dec11 account describes Johnson and Del Bel Belluz alternating below net while Knies occupies higher ice; earlier Granato offensive adjustment frees weak-side wing to overlap strong side. Analyst notes vulnerable recovery and dependence on Werenski-Severson. Not itself current unit: Dec22 projection placed Knies with Fantilli/Garland and Johnson with Del Bel Belluz/Sillinger; verify actual line and acting coach. Bowness preseason interview confirms planned NZ/rush alterations but did not specify shape.",
+      "source_refs": [
+        "topline",
+        "bowness",
+        "johnson",
+        "line1222",
+        "granato"
+      ],
+      "players": [
+        {
+          "name": "K. Johnson",
+          "nhl_id": 8482660,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "L. Del Bel Belluz",
+          "nhl_id": 8483432,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "M. Knies",
+          "nhl_id": 8482720,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "Z. Werenski",
+          "nhl_id": 8478460,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "D. Severson",
+          "nhl_id": 8476923,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        },
+        {
+          "name": "C. Sillinger",
+          "nhl_id": 8482705,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+            "commit": "474032edeaf75268bc02d7c69623ef107f56396c"
+          }
+        }
+      ]
+    },
+    {
+      "team": "CBJ",
+      "coach": "Rick Bowness",
+      "phase": "NZ_penalty_kill",
+      "reported_formation": "DOUBLE_DROP_DISRUPTION_UNSPECIFIED",
+      "status": "ANALYST_REPORTED_SERIES_TACTIC",
+      "source_refs": [
+        "film378",
+        "gs378",
+        "rec378"
+      ],
+      "detail": "NJD went 0/3 in 6 minutes of PP in 378, conceded SH goal. No event-level drop-pass count or exact PK shape. NJD defended own PK 0/2 against CBJ with explicit Pesce block and pressure. Team-level counts not scheme rate."
+    }
+  ],
+  "conditional_matchup_transfer": [
+    {
+      "target": 2026020605,
+      "attack": "WSH",
+      "defense": "CBJ",
+      "evidence": "Existing 585-2 Sourdif entering central space vs sagging TOR gaps and 585-3 Tuch turnover-to-Protas inside counter; compare with CBJ 262-1, analyst-described 336 and exact 528-nyr-close. Not proof WSH faced same 1-2-2. Check current CBJ actual scheme/coach and WSH Sourdif/Protas/Tuch units after Jenner injury.",
+      "source_refs": [
+        "wsh585",
+        "wshline",
+        "film336",
+        "film528"
+      ],
+      "linked_ids": [
+        "585-2",
+        "585-3",
+        "262-1",
+        "528-nyr-close"
+      ],
+      "countercase": "CBJ's Werenski/Voronkov recovery examples, WSH coach identified F3/odd rush exposure; CBJ top-line pattern changed, 528 CBJ PP goal and Fox shot block show two sides.",
+      "source_counter_refs": [
+        "film336",
+        "topline",
+        "wshcoach",
+        "rec528"
+      ]
+    },
+    {
+      "target": 2026020602,
+      "attack": "NYI",
+      "defense": "BOS",
+      "evidence": "NYI Schaefer and Barzal rush mechanisms observed by analyst vs CBJ; no evidence BOS uses identical scheme. Horvat out 4–6 weeks after Dec18 injury; remove early-stretch role transfer unless current replacement evidence.",
+      "source_refs": [
+        "film336",
+        "horvatIR"
+      ],
+      "countercase": "Do not label Nov17 5-1 as five rush goals; analyst specifically distinguished chance generation from finishing."
+    },
+    {
+      "target": 2026020603,
+      "attack": "NJD",
+      "defense": "BUF",
+      "evidence": "NJD Brown deep-recovery with Hughes/Meier and far-post decoy vs CBJ are documented; compare with actual BUF defensive examples, not generic 5v5 rank. 378 CBJ 5v5 netfront chance and SH goal, NJD Pesce block counter. Verify personnel, phase and rotation.",
+      "source_refs": [
+        "rec378",
+        "pl378",
+        "film378"
+      ]
+    }
+  ],
+  "team_denominators": [
+    {
+      "game_id": 2026020336,
+      "regulation_away_home": [
+        1,
+        5
+      ],
+      "sog_away_home": [
+        29,
+        41
+      ],
+      "PP_away_home": [
+        "0/0",
+        "1/2"
+      ],
+      "source_refs": [
+        "gs336"
+      ],
+      "limitation": "All situation game total, not rush/1-2-2 attempt count."
+    },
+    {
+      "game_id": 2026020378,
+      "regulation_away_home": [
+        2,
+        3
+      ],
+      "PP_away_home": [
+        "0/2",
+        "0/3"
+      ],
+      "PP_minutes_away_home": [
+        4,
+        6
+      ],
+      "SH_goals_away_home": [
+        1,
+        0
+      ],
+      "source_refs": [
+        "gs378"
+      ],
+      "limitation": "Team-level PP opportunities, not entry attempts or system denominator."
+    },
+    {
+      "game_id": 2026020528,
+      "regulation_away_home": [
+        1,
+        2
+      ],
+      "PP_away_home": [
+        "1/3",
+        "0/2"
+      ],
+      "source_refs": [
+        "gs528"
+      ],
+      "limitation": "Team-level counts, not geometry."
+    }
+  ],
+  "limitations": [
+    "Independent video geometry not viewed. Analyst same author across all scheme reports, not independent verification. Exact events independently verified by official sheets and rosters; role descriptions separately attributed.",
+    "No formation attempt denominator, no success rates, no target forecast.",
+    "Prior 317-event lookup remains unchanged; these seven exact events are new scheme supplement, not counted into existing totals. Reconcile at final integration."
+  ],
+  "audit": {
+    "new_exact_event_count": 7,
+    "new_goal_events": 4,
+    "new_non_goal_events": 3,
+    "existing_index_collision_count": 0,
+    "scheme_records": 3,
+    "verified_actual_geometry": 0,
+    "pattern_denominators": 0,
+    "source_ref_valid": true
+  }
+}
