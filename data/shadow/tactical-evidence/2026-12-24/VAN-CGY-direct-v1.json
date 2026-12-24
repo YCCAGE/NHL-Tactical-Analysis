@@ -1,0 +1,2410 @@
+{
+  "schema": "tactical-matchup-evidence-v1",
+  "as_of_kst": "2026-12-24T14:30:00+09:00",
+  "target": {
+    "game_id": 2026020609,
+    "event_date_et": "2026-12-26",
+    "date_kst": "2026-12-27",
+    "teams": [
+      "VAN",
+      "CGY"
+    ],
+    "coach_by_team": {
+      "VAN": "Manny Malhotra",
+      "CGY": "Ryan Huska"
+    },
+    "source_ref": "target"
+  },
+  "sources": {
+    "g033": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020033.HTM",
+      "type": "official_game_summary",
+      "status": "READ"
+    },
+    "g552": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020552.HTM",
+      "type": "official_game_summary",
+      "status": "READ"
+    },
+    "a552": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/4a64b558fca20765e2f21af103704758556c39b6/data/shadow/daily-archive/2026-12-18/games/2026020552-v1.json",
+      "type": "pinned_archive"
+    },
+    "g588": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020588.HTM",
+      "type": "official_game_summary",
+      "status": "READ"
+    },
+    "a588": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/b6d70c3c9960b42f9b1dd52754a7691c8aa61c01/data/shadow/daily-archive/2026-12-22/games/2026020588-v1.json",
+      "type": "pinned_archive"
+    },
+    "g568": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020568.HTM",
+      "type": "official_game_summary",
+      "status": "READ"
+    },
+    "a568": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/76f6746f2436bb84e7158993828b01b1281f4791/data/shadow/daily-archive/2026-12-20/games/2026020568-v1.json",
+      "type": "pinned_archive"
+    },
+    "a597": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/9d257561d4c09720697c50f4b405ac5b20003276/data/shadow/daily-archive/2026-12-23/games/2026020597-v1.json",
+      "type": "pinned_archive"
+    },
+    "ro033": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/RO020033.HTM",
+      "type": "official_roster"
+    },
+    "r033": {
+      "url": "https://www.nhl.com/news/calgary-flames-vancouver-canucks-game-recap-october-3-2026",
+      "published": "2026-10-04",
+      "type": "NHL_recap"
+    },
+    "r552": {
+      "url": "https://www.nhl.com/news/calgary-flames-tampa-bay-lightning-game-recap-december-17-2026",
+      "published": "2026-12-18",
+      "type": "NHL_recap"
+    },
+    "c552": {
+      "url": "https://www.nhl.com/flames/news/flames-drop-ot-decision-to-lightning",
+      "published": "2026-12-18",
+      "type": "team_recap"
+    },
+    "r588": {
+      "url": "https://www.nhl.com/news/utah-mammoth-vancouver-canucks-game-recap-december-21-2026",
+      "published": "2026-12-22",
+      "type": "NHL_recap"
+    },
+    "tape588": {
+      "url": "https://canucksarmy.com/news/tape-what-went-right-vancouver-canucks-pk-utah-mammoth",
+      "published": "2026-12-23",
+      "type": "named_analyst_film_description_not_independently_viewed"
+    },
+    "r597": {
+      "url": "https://www.nhl.com/news/calgary-flames-dallas-stars-game-recap-december-22-2026",
+      "published": "2026-12-23",
+      "type": "NHL_recap"
+    },
+    "c597": {
+      "url": "https://www.nhl.com/flames/news/flames-defeated-by-stars-22-12-26",
+      "published": "2026-12-23",
+      "type": "team_recap"
+    },
+    "es597": {
+      "url": "https://www.nhl.com/scores/htmlreports/20262027/ES020597.HTM",
+      "type": "official_event_summary"
+    },
+    "r568": {
+      "url": "https://www.nhl.com/flames/news/topic/scotia-place/flames-defeated-by-panthers-19-12-26",
+      "published": "2026-12-19",
+      "type": "team_recap"
+    },
+    "coachCGY": {
+      "url": "https://frontend.d3.nhle.com/flames/news/5-things-flames-panthers-19-12-26",
+      "published": "2026-12-18",
+      "type": "team_coach_interview_practice"
+    },
+    "coachCGY2": {
+      "url": "https://www.sportsnet.ca/nhl/article/flames-huska-looking-for-team-to-turn-hard-work-into-offensive-growth/",
+      "type": "reported_coach_interview"
+    },
+    "target": {
+      "url": "https://www.nhl.com/gamecenter/van-vs-cgy/2026/12/26/2026020609",
+      "type": "official_schedule"
+    },
+    "counter": {
+      "url": "https://canucksarmy.com/news/breaking-down-how-vancouver-canucks-success-counterattack",
+      "type": "named_analyst_early_season_goal_review",
+      "limitation": "Includes preseason example Sasson who has since been traded; sample of goals only."
+    },
+    "a525": {
+      "url": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/fb46175066778f5c3eb5af558dcf9752efa07e50/data/shadow/daily-archive/2026-12-13/games/2026020525-v1.json",
+      "type": "pinned_archive_player_identity"
+    },
+    "raty": {
+      "url": "https://www.nhl.com/mapleleafs/player/aatu-raty-8482691/bio",
+      "type": "official_player_identity_transaction"
+    },
+    "bahl": {
+      "url": "https://www.nhl.com/flames/player/kevin-bahl-8480860/bio",
+      "type": "official_player_identity"
+    },
+    "injuryCGY": {
+      "url": "https://www.nhl.com/flames/team/injury-report",
+      "type": "official_injury_report"
+    },
+    "injury597": {
+      "url": "https://www.nhl.com/news/calgary-flames-dallas-stars-game-preview-december-22-2026",
+      "type": "official_pregame_status",
+      "published": "2026-12-22"
+    },
+    "bufcomeback": {
+      "url": "https://www.nhl.com/flames/news/flames-rally-to-earn-point-in-buffalo",
+      "type": "team_recap",
+      "published": "2026-12-16"
+    }
+  },
+  "records": [
+    {
+      "event_id": "033-1",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 1,
+      "time_elapsed": "14:51",
+      "attacking_team": "CGY",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "wrist_shot_blocker_side",
+      "attack_players": [
+        {
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "name": "Z. Parekh",
+          "nhl_id": 8484768
+        },
+        {
+          "name": "J. Farabee",
+          "nhl_id": 8480797
+        },
+        {
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        },
+        {
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        },
+        {
+          "name": "P. Cotter",
+          "nhl_id": 8481032
+        },
+        {
+          "name": "A. Raty",
+          "nhl_id": 8482691
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Coronato converted after Parekh and Farabee assists. Actual unit known; precise set formation unknown.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_CURRENT_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g033",
+        "r033",
+        "ro033",
+        "a552",
+        "a588",
+        "a525",
+        "raty"
+      ]
+    },
+    {
+      "event_id": "033-2",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 3,
+      "time_elapsed": "01:28",
+      "attacking_team": "VAN",
+      "defending_team": "CGY",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "rush_tip_rebound",
+      "attack_players": [
+        {
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        },
+        {
+          "name": "P. Cotter",
+          "nhl_id": 8481032
+        },
+        {
+          "name": "T. Willander",
+          "nhl_id": 8484240
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "name": "J. Hanley",
+          "nhl_id": 8477810
+        },
+        {
+          "name": "S. Nemec",
+          "nhl_id": 8483495
+        },
+        {
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Cooley",
+        "nhl_id": 8482445
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Ohgren followed his initial rush deflection and scored on second attempt; review upheld goal.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_CURRENT_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g033",
+        "r033",
+        "ro033",
+        "a552",
+        "a588",
+        "a525"
+      ]
+    },
+    {
+      "event_id": "033-3",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 3,
+      "time_elapsed": "09:04",
+      "attacking_team": "VAN",
+      "defending_team": "CGY",
+      "strength": "4v4",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "defense_activation_inside",
+      "attack_players": [
+        {
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        },
+        {
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        },
+        {
+          "name": "T. Willander",
+          "nhl_id": 8484240
+        },
+        {
+          "name": "P. Cotter",
+          "nhl_id": 8481032
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "name": "J. Hanley",
+          "nhl_id": 8477810
+        },
+        {
+          "name": "S. Nemec",
+          "nhl_id": 8483495
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Cooley",
+        "nhl_id": 8482445
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Ohgren found defenseman Pettersson joining from point; backhand finish. Four skaters per side, not 5v5.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_CURRENT_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g033",
+        "r033",
+        "ro033",
+        "a552",
+        "a588",
+        "a525"
+      ]
+    },
+    {
+      "event_id": "033-4",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 3,
+      "time_elapsed": "16:33",
+      "attacking_team": "VAN",
+      "defending_team": "CGY",
+      "strength": "5v5",
+      "phase": "neutral_zone_transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "physical_turnover_odd_man_rush",
+      "attack_players": [
+        {
+          "name": "E. Pettersson",
+          "nhl_id": 8480012
+        },
+        {
+          "name": "L. Karlsson",
+          "nhl_id": 8481024
+        },
+        {
+          "name": "D. O'Connor",
+          "nhl_id": 8482055
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "K. Bahl",
+          "nhl_id": 8480860
+        },
+        {
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "name": "Z. Parekh",
+          "nhl_id": 8484768
+        },
+        {
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Cooley",
+        "nhl_id": 8482445
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Center Pettersson hit Parekh in middle zone, Karlsson and O'Connor attacked two on one. Center Pettersson injured week to week Dec22; Parekh absent after injury Dec17. Do not assume repeat personnel. Bahl season-ending Achilles injury per current team report.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_CURRENT_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g033",
+        "r033",
+        "ro033",
+        "a552",
+        "a588",
+        "a525",
+        "bahl",
+        "injuryCGY",
+        "injury597",
+        "r588"
+      ]
+    },
+    {
+      "event_id": "033-5",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 3,
+      "time_elapsed": "17:16",
+      "attacking_team": "VAN",
+      "defending_team": "CGY",
+      "strength": "5v6_EN",
+      "phase": "game_state",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "empty_net_finish",
+      "attack_players": [
+        {
+          "name": "A. Raty",
+          "nhl_id": 8482691
+        },
+        {
+          "name": "L. Karlsson",
+          "nhl_id": 8481024
+        },
+        {
+          "name": "E. Pettersson",
+          "nhl_id": 8480012
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "name": "Y. Sharangovich",
+          "nhl_id": 8481068
+        },
+        {
+          "name": "Z. Parekh",
+          "nhl_id": 8484768
+        },
+        {
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "name": "S. Nemec",
+          "nhl_id": 8483495
+        },
+        {
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": null,
+      "score_before_att_def": [
+        3,
+        1
+      ],
+      "detail": "Raty scored empty-netter; traded Oct15, not regular 5v5 evidence.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "DIRECT_CURRENT_SEASON",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g033",
+        "r033",
+        "ro033",
+        "a552",
+        "a588",
+        "a525",
+        "raty"
+      ]
+    },
+    {
+      "event_id": "552-1",
+      "game_id": 2026020552,
+      "event_date_et": "2026-12-17",
+      "period": 1,
+      "time_elapsed": "17:52",
+      "attacking_team": "TBL",
+      "defending_team": "CGY",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "hashmark_one_timer",
+      "attack_players": [
+        {
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Backlund",
+          "nhl_id": 8474150
+        },
+        {
+          "name": "Y. Sharangovich",
+          "nhl_id": 8481068
+        },
+        {
+          "name": "R. Strome",
+          "nhl_id": 8476458
+        },
+        {
+          "name": "Z. Whitecloud",
+          "nhl_id": 8480727
+        },
+        {
+          "name": "J. Middleton",
+          "nhl_id": 8478136
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Wolf",
+        "nhl_id": 8481692
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Crozier passed to Guentzel for quick release.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g552",
+        "r552",
+        "a552"
+      ]
+    },
+    {
+      "event_id": "552-2",
+      "game_id": 2026020552,
+      "event_date_et": "2026-12-17",
+      "period": 2,
+      "time_elapsed": "03:29",
+      "attacking_team": "CGY",
+      "defending_team": "TBL",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "defensive_stick_turnover_odd_man_rush",
+      "attack_players": [
+        {
+          "name": "S. Nemec",
+          "nhl_id": 8483495
+        },
+        {
+          "name": "A. Suniev",
+          "nhl_id": 8484234
+        },
+        {
+          "name": "A. Klapka",
+          "nhl_id": 8483609
+        },
+        {
+          "name": "M. Backlund",
+          "nhl_id": 8474150
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "name": "R. McDonagh",
+          "nhl_id": 8474151
+        },
+        {
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        },
+        {
+          "name": "I. Mikheyev",
+          "nhl_id": 8481624
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Hildeby",
+        "nhl_id": 8483710
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Nemec disrupted entry, Suniev advanced puck to Klapka who found Backlund in middle. Actual finishing group differs normal line.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g552",
+        "r552",
+        "a552",
+        "c552"
+      ]
+    },
+    {
+      "event_id": "552-3",
+      "game_id": 2026020552,
+      "event_date_et": "2026-12-17",
+      "period": 2,
+      "time_elapsed": "08:17",
+      "attacking_team": "CGY",
+      "defending_team": "TBL",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "cross_ice_low_feed_netfront_drive",
+      "attack_players": [
+        {
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        },
+        {
+          "name": "J. Huberdeau",
+          "nhl_id": 8476456
+        },
+        {
+          "name": "M. Pospisil",
+          "nhl_id": 8481028
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        },
+        {
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        },
+        {
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        },
+        {
+          "name": "G. Goncalves",
+          "nhl_id": 8482201
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Hildeby",
+        "nhl_id": 8483710
+      },
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "detail": "Gridin changed side to Huberdeau, who fed Pospisil charging crease; skate redirect.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g552",
+        "r552",
+        "a552",
+        "c552"
+      ]
+    },
+    {
+      "event_id": "552-4",
+      "game_id": 2026020552,
+      "event_date_et": "2026-12-17",
+      "period": 2,
+      "time_elapsed": "18:46",
+      "attacking_team": "CGY",
+      "defending_team": "TBL",
+      "strength": "5v5",
+      "phase": "offensive_zone_forecheck",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "forced_turnover_one_timer",
+      "attack_players": [
+        {
+          "name": "J. Farabee",
+          "nhl_id": 8480797
+        },
+        {
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "R. McDonagh",
+          "nhl_id": 8474151
+        },
+        {
+          "name": "Z. Girgensons",
+          "nhl_id": 8476878
+        },
+        {
+          "name": "Y. Gourde",
+          "nhl_id": 8476826
+        },
+        {
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        },
+        {
+          "name": "I. Mikheyev",
+          "nhl_id": 8481624
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Hildeby",
+        "nhl_id": 8483710
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "detail": "Farabee pressured D'Astous turnover; Coronato return pass found Farabee shot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g552",
+        "r552",
+        "a552"
+      ]
+    },
+    {
+      "event_id": "552-5",
+      "game_id": 2026020552,
+      "event_date_et": "2026-12-17",
+      "period": 3,
+      "time_elapsed": "11:53",
+      "attacking_team": "TBL",
+      "defending_team": "CGY",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_tip_slot",
+      "attack_players": [
+        {
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        },
+        {
+          "name": "S. O'Reilly",
+          "nhl_id": 8484770
+        },
+        {
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Englund",
+          "nhl_id": 8477971
+        },
+        {
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "name": "S. Nemec",
+          "nhl_id": 8483495
+        },
+        {
+          "name": "J. Farabee",
+          "nhl_id": 8480797
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Wolf",
+        "nhl_id": 8481692
+      },
+      "score_before_att_def": [
+        1,
+        3
+      ],
+      "detail": "O'Reilly redirected D'Astous shot from point through slot.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g552",
+        "r552",
+        "a552"
+      ]
+    },
+    {
+      "event_id": "552-6",
+      "game_id": 2026020552,
+      "event_date_et": "2026-12-17",
+      "period": 3,
+      "time_elapsed": "19:04",
+      "attacking_team": "TBL",
+      "defending_team": "CGY",
+      "strength": "6v5",
+      "phase": "late_extra_attacker",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "rebound_netfront_equalizer",
+      "attack_players": [
+        {
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        },
+        {
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        },
+        {
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. Huberdeau",
+          "nhl_id": 8476456
+        },
+        {
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "name": "Y. Kuznetsov",
+          "nhl_id": 8482165
+        },
+        {
+          "name": "S. Nemec",
+          "nhl_id": 8483495
+        },
+        {
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Wolf",
+        "nhl_id": 8481692
+      },
+      "score_before_att_def": [
+        2,
+        3
+      ],
+      "detail": "TBL recovered after Calgary could not convert empty-net opportunities. Cirelli finished loose puck after Kucherov shot. Regulation tie despite Wolf saves.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g552",
+        "r552",
+        "a552",
+        "c552"
+      ]
+    },
+    {
+      "event_id": "552-block",
+      "game_id": 2026020552,
+      "event_date_et": "2026-12-17",
+      "period": 1,
+      "time_elapsed": null,
+      "attacking_team": "TBL",
+      "defending_team": "CGY",
+      "strength": null,
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "shot_lane_body_block",
+      "attack_players": [
+        {
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Englund",
+          "nhl_id": 8477971
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Wolf",
+        "nhl_id": 8481692
+      },
+      "score_before_att_def": null,
+      "detail": "Englund blocked Kucherov attempt with helmet; time and strength not established from recap, not a repeatability metric.",
+      "outcome": "BLOCKED",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g552",
+        "r552",
+        "a552",
+        "c552"
+      ]
+    },
+    {
+      "event_id": "568-4",
+      "game_id": 2026020568,
+      "event_date_et": "2026-12-19",
+      "period": 2,
+      "time_elapsed": "01:59",
+      "attacking_team": "CGY",
+      "defending_team": "FLA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "netfront_second_chance",
+      "attack_players": [
+        {
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        },
+        {
+          "name": "J. Huberdeau",
+          "nhl_id": 8476456
+        },
+        {
+          "name": "M. Pospisil",
+          "nhl_id": 8481028
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "S. Jones",
+          "nhl_id": 8477495
+        },
+        {
+          "name": "D. Kulikov",
+          "nhl_id": 8475179
+        },
+        {
+          "name": "S. Bennett",
+          "nhl_id": 8477935
+        },
+        {
+          "name": "M. Tkachuk",
+          "nhl_id": 8479314
+        },
+        {
+          "name": "C. Verhaeghe",
+          "nhl_id": 8477409
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "J. Markstrom",
+        "nhl_id": 8474593
+      },
+      "score_before_att_def": [
+        0,
+        3
+      ],
+      "detail": "Gridin converted following Huberdeau and Pospisil offensive zone work. Same trio as TBL goal, second-chance route differs.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g568",
+        "r568",
+        "a568"
+      ]
+    },
+    {
+      "event_id": "588-1",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 1,
+      "time_elapsed": "07:52",
+      "attacking_team": "VAN",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "wall_to_point_traffic_deflection",
+      "attack_players": [
+        {
+          "name": "J. Quillan",
+          "nhl_id": 8484901
+        },
+        {
+          "name": "B. Gallagher",
+          "nhl_id": 8475848
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. Marino",
+          "nhl_id": 8478507
+        },
+        {
+          "name": "K. Yamamoto",
+          "nhl_id": 8479977
+        },
+        {
+          "name": "Y. Borikov",
+          "nhl_id": 8485594
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831
+        },
+        {
+          "name": "N. Schmidt",
+          "nhl_id": 8477220
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Quillan moved up right wall and shot; puck caromed off Schmidt while Gallagher contested netfront.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588"
+      ]
+    },
+    {
+      "event_id": "588-2",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "05:46",
+      "attacking_team": "VAN",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "defense_activation_behind_net_feed",
+      "attack_players": [
+        {
+          "name": "T. Willander",
+          "nhl_id": 8484240
+        },
+        {
+          "name": "B. Boeser",
+          "nhl_id": 8478444
+        },
+        {
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389
+        },
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        },
+        {
+          "name": "B. Hayton",
+          "nhl_id": 8480849
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8475314
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Willander carried behind cage and found Boeser at inside edge of left circle.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588"
+      ]
+    },
+    {
+      "event_id": "588-3",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "18:52",
+      "attacking_team": "VAN",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "traffic_rebound_slot",
+      "attack_players": [
+        {
+          "name": "L. Karlsson",
+          "nhl_id": 8481024
+        },
+        {
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "name": "A. Peeke",
+          "nhl_id": 8479369
+        },
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8475314
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        2,
+        0
+      ],
+      "detail": "Karlsson collected rebound from shot through bodies and finished.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588"
+      ]
+    },
+    {
+      "event_id": "588-4",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": "04:25",
+      "attacking_team": "VAN",
+      "defending_team": "UTA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "inside_circle_wrist_shot",
+      "attack_players": [
+        {
+          "name": "J. Lekkerimäki",
+          "nhl_id": 8483476
+        },
+        {
+          "name": "M. Rossi",
+          "nhl_id": 8482079
+        },
+        {
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        },
+        {
+          "name": "B. Boeser",
+          "nhl_id": 8478444
+        },
+        {
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346
+        },
+        {
+          "name": "L. Crouse",
+          "nhl_id": 8478474
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        3,
+        0
+      ],
+      "detail": "Lekkerimaki scored with Rossi and Ohgren assists. No verified set geometry.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588"
+      ]
+    },
+    {
+      "event_id": "588-5",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": "06:05",
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "one_timer_hashmarks",
+      "attack_players": [
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "name": "J. Marino",
+          "nhl_id": 8478507
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "L. Schenn",
+          "nhl_id": 8474568
+        },
+        {
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        },
+        {
+          "name": "B. Gallagher",
+          "nhl_id": 8475848
+        },
+        {
+          "name": "J. Quillan",
+          "nhl_id": 8484901
+        },
+        {
+          "name": "J. Lekkerimäki",
+          "nhl_id": 8483476
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        4
+      ],
+      "detail": "Cooley found Guenther at right hashmarks; successful release despite earlier PK stops.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588"
+      ]
+    },
+    {
+      "event_id": "588-6",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": "17:51",
+      "attacking_team": "VAN",
+      "defending_team": "UTA",
+      "strength": "5v6_EN",
+      "phase": "game_state",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "empty_net_finish",
+      "attack_players": [
+        {
+          "name": "M. Rossi",
+          "nhl_id": 8482079
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346
+        },
+        {
+          "name": "Y. Borikov",
+          "nhl_id": 8485594
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8475314
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": null,
+      "score_before_att_def": [
+        4,
+        1
+      ],
+      "detail": "Rossi clinched with empty net; not conventional even-strength goal.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588"
+      ]
+    },
+    {
+      "event_id": "588-ps",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": "19:59",
+      "attacking_team": "VAN",
+      "defending_team": "UTA",
+      "strength": "penalty_shot",
+      "phase": "breakaway",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "deke_denied",
+      "attack_players": [
+        {
+          "name": "P. Cotter",
+          "nhl_id": 8481032
+        }
+      ],
+      "defense_players": [],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "S. Cossa",
+        "nhl_id": 8482657
+      },
+      "score_before_att_def": [
+        5,
+        1
+      ],
+      "detail": "Cossa stopped Cotter penalty shot after Schmidt hook; not 5v5.",
+      "outcome": "SAVE",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588"
+      ]
+    },
+    {
+      "event_id": "588-pk1a",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": null,
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play_entry",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "outside_entry_low_return",
+      "attack_players": [
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "T. Mueller",
+          "nhl_id": 8484406
+        },
+        {
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "First kill: Cooley bypassed Mueller, drew defenseman Pettersson low, returned to Keller for chance requiring save. Exact clock unknown; kill window 03:04–05:04.",
+      "outcome": "CHANCE_ALLOWED",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "NAMED_ANALYST_CLIP_DESCRIPTION_NOT_INDEPENDENTLY_VIEWED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588",
+        "tape588"
+      ]
+    },
+    {
+      "event_id": "588-pk1b",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": null,
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play_set",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "seam_pass_denial",
+      "attack_players": [
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "T. Mueller",
+          "nhl_id": 8484406
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Mueller delayed stick movement and intercepted Cooley's middle pass at first kill; exact target inferred by analyst, exact clock unknown.",
+      "outcome": "PASS_DENIED",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "NAMED_ANALYST_CLIP_DESCRIPTION_NOT_INDEPENDENTLY_VIEWED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588",
+        "tape588"
+      ]
+    },
+    {
+      "event_id": "588-pk1c",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": null,
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play_set",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "pressure_switch_middle_bumper_cover",
+      "attack_players": [
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "name": "M. Sergachev",
+          "nhl_id": 8479410
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "C. Wouters",
+          "nhl_id": 8481163
+        },
+        {
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "detail": "Keller tried outside lane, Wouters altered it; Sergachev held puck in, Wouters and Ohgren alternated perimeter pressure with central coverage. One reported sequence, not quantified.",
+      "outcome": "SEQUENCE_CONTAINED",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "NAMED_ANALYST_CLIP_DESCRIPTION_NOT_INDEPENDENTLY_VIEWED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588",
+        "tape588"
+      ]
+    },
+    {
+      "event_id": "588-pk2a",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": null,
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play_set",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "perimeter_pressure_clear",
+      "attack_players": [
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "T. Mueller",
+          "nhl_id": 8484406
+        },
+        {
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        },
+        {
+          "name": "D. O'Connor",
+          "nhl_id": 8482055
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "detail": "Second kill (11:43–13:43): Mueller poked puck free; Oleksiak and O'Connor guarded seams. O'Connor later pinned puck deep; Mueller disrupted last entry.",
+      "outcome": "CLEAR",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "NAMED_ANALYST_CLIP_DESCRIPTION_NOT_INDEPENDENTLY_VIEWED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588",
+        "tape588"
+      ]
+    },
+    {
+      "event_id": "588-pk3a",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": null,
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play_entry",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "slot_lane_denial",
+      "attack_players": [
+        {
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "T. Mueller",
+          "nhl_id": 8484406
+        },
+        {
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        3
+      ],
+      "detail": "Third kill began 19:36: after a clear and quick return, Mueller slid into shot lane and defenseman Pettersson contested followup; Cooley missed.",
+      "outcome": "SHOT_MISSED",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "NAMED_ANALYST_CLIP_DESCRIPTION_NOT_INDEPENDENTLY_VIEWED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588",
+        "tape588"
+      ]
+    },
+    {
+      "event_id": "588-pk3b",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": null,
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play_set",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "clearance_failure_recovery_block",
+      "attack_players": [
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        },
+        {
+          "name": "C. Wouters",
+          "nhl_id": 8481163
+        },
+        {
+          "name": "L. Schenn",
+          "nhl_id": 8474568
+        },
+        {
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        }
+      ],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        3
+      ],
+      "detail": "Oleksiak disrupted low play, Wouters cleared; on re-entry Oleksiak disrupted Keller rim, Schenn recovered, Ohgren failed clear, Oleksiak blocked Cooley. One reported sequence in third kill, not full denominator.",
+      "outcome": "BLOCKED",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "NAMED_ANALYST_CLIP_DESCRIPTION_NOT_INDEPENDENTLY_VIEWED",
+      "source_refs": [
+        "g588",
+        "r588",
+        "a588",
+        "tape588"
+      ]
+    },
+    {
+      "event_id": "597-1",
+      "game_id": 2026020597,
+      "event_date_et": "2026-12-22",
+      "period": 1,
+      "time_elapsed": "07:47",
+      "attacking_team": "DAL",
+      "defending_team": "CGY",
+      "strength": "5v5",
+      "phase": "offensive_zone_faceoff",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "lost_draw_middle_drive_crease",
+      "attack_players": [
+        {
+          "name": "J. Hryckowian",
+          "nhl_id": 8484829
+        },
+        {
+          "name": "W. Johnston",
+          "nhl_id": 8482740
+        }
+      ],
+      "defense_players": [],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Wolf",
+        "nhl_id": 8481692
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "detail": "Hryckowian won attacking-zone draw; Johnston reached middle, moved around crease and tucked in. Huska identified draw-loss coverage as problem. No individual defenders established from available summary.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "a597",
+        "r597",
+        "es597"
+      ]
+    },
+    {
+      "event_id": "597-2",
+      "game_id": 2026020597,
+      "event_date_et": "2026-12-22",
+      "period": 1,
+      "time_elapsed": "14:36",
+      "attacking_team": "DAL",
+      "defending_team": "CGY",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "own_rebound_behind_net_far_side",
+      "attack_players": [
+        {
+          "name": "J. Robertson",
+          "nhl_id": 8480027
+        }
+      ],
+      "defense_players": [],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Wolf",
+        "nhl_id": 8481692
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "detail": "Robertson recovered rebound off Wolf mask, circled cage and shot across from low circle.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "a597",
+        "r597",
+        "es597"
+      ]
+    },
+    {
+      "event_id": "597-3",
+      "game_id": 2026020597,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "09:51",
+      "attacking_team": "DAL",
+      "defending_team": "CGY",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "point_tip_low",
+      "attack_players": [
+        {
+          "name": "T. Myers",
+          "nhl_id": 8474574
+        },
+        {
+          "name": "J. Kiviranta",
+          "nhl_id": 8481641
+        }
+      ],
+      "defense_players": [],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Wolf",
+        "nhl_id": 8481692
+      },
+      "score_before_att_def": [
+        2,
+        0
+      ],
+      "detail": "Kiviranta deflected Myers point shot; goalie-interference challenge failed.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "a597",
+        "r597",
+        "es597"
+      ]
+    },
+    {
+      "event_id": "597-4",
+      "game_id": 2026020597,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "13:59",
+      "attacking_team": "CGY",
+      "defending_team": "DAL",
+      "strength": "6v5_delayed_penalty",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "low_slot_defense_activation",
+      "attack_players": [
+        {
+          "name": "M. Backlund",
+          "nhl_id": 8474150
+        },
+        {
+          "name": "J. Middleton",
+          "nhl_id": 8478136
+        }
+      ],
+      "defense_players": [],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "J. Oettinger",
+        "nhl_id": 8479979
+      },
+      "score_before_att_def": [
+        0,
+        3
+      ],
+      "detail": "Backlund quickly fed Middleton at crease during extra attacker before penalty. Not normal power play.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "a597",
+        "r597",
+        "es597"
+      ]
+    },
+    {
+      "event_id": "597-5",
+      "game_id": 2026020597,
+      "event_date_et": "2026-12-22",
+      "period": 2,
+      "time_elapsed": "19:07",
+      "attacking_team": "DAL",
+      "defending_team": "CGY",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "below_goal_line_slot_one_timer",
+      "attack_players": [
+        {
+          "name": "W. Johnston",
+          "nhl_id": 8482740
+        },
+        {
+          "name": "J. Benn",
+          "nhl_id": 8473994
+        }
+      ],
+      "defense_players": [],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Wolf",
+        "nhl_id": 8481692
+      },
+      "score_before_att_def": [
+        3,
+        1
+      ],
+      "detail": "Johnston passed from below goal line to Benn for immediate slot release.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "a597",
+        "r597",
+        "es597"
+      ]
+    },
+    {
+      "event_id": "597-6",
+      "game_id": 2026020597,
+      "event_date_et": "2026-12-22",
+      "period": 3,
+      "time_elapsed": "02:12",
+      "attacking_team": "DAL",
+      "defending_team": "CGY",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "circle_shot_rebound",
+      "attack_players": [
+        {
+          "name": "T. Harley",
+          "nhl_id": 8481581
+        },
+        {
+          "name": "O. Bäck",
+          "nhl_id": 8480840
+        }
+      ],
+      "defense_players": [],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "D. Wolf",
+        "nhl_id": 8481692
+      },
+      "score_before_att_def": [
+        4,
+        1
+      ],
+      "detail": "Back converted rebound after Harley's circle attempt.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "a597",
+        "r597",
+        "es597"
+      ]
+    },
+    {
+      "event_id": "597-7",
+      "game_id": 2026020597,
+      "event_date_et": "2026-12-22",
+      "period": 3,
+      "time_elapsed": "08:51",
+      "attacking_team": "CGY",
+      "defending_team": "DAL",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "cross_crease_backpost",
+      "attack_players": [
+        {
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        }
+      ],
+      "defense_players": [],
+      "defense_player_role": "Named involvement when stated; remaining players only on-ice exposure. No assignment inferred.",
+      "goalie": {
+        "name": "J. Oettinger",
+        "nhl_id": 8479979
+      },
+      "score_before_att_def": [
+        1,
+        5
+      ],
+      "detail": "Frost sent puck across crease to Gridin back post. Specific attack route, no full PP formation established.",
+      "outcome": "GOAL",
+      "opportunities": null,
+      "successes": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "confidence": "OBSERVED_REPORTED",
+      "source_refs": [
+        "a597",
+        "r597",
+        "es597",
+        "c597"
+      ]
+    }
+  ],
+  "scheme_evidence": [
+    {
+      "team": "VAN",
+      "coach": "Manny Malhotra",
+      "phase": "penalty_kill",
+      "formation": "UNKNOWN",
+      "status": "COACH_INTENT_AND_NAMED_ANALYST_SPECIFIC_SHIFT_REPORT",
+      "claim": "Malhotra credits assistant Jordan Smith for cues around puck pressure and lane denial. Ford Dec23 describes hybrid man/space responsibilities, sequential Wouters–Ohgren switches protecting bumper, Mueller reading seam; also conceded entries/chance and missed clear. Individual episodes lack exact clocks; no independent film viewing.",
+      "source_refs": [
+        "tape588",
+        "g588"
+      ]
+    },
+    {
+      "team": "VAN",
+      "coach": "Manny Malhotra",
+      "phase": "transition",
+      "formation": "UNKNOWN",
+      "status": "NAMED_ANALYST_EARLY_SEASON_DESCRIPTION_AND_DIRECT_EXAMPLE",
+      "claim": "Early counterattack article describes spread defense with up-ice runner plus strong-side support and reports 14/19 goals as counters, not opportunities/efficiency. Direct 033-4 confirms actual rush from NZ turnover but injured center Pettersson and Parekh uncertain. Do not assume previous Tocchet/Foote formations apply.",
+      "source_refs": [
+        "counter",
+        "r033",
+        "r588"
+      ]
+    },
+    {
+      "team": "CGY",
+      "coach": "Ryan Huska",
+      "phase": "offensive_zone_forecheck",
+      "formation": "UNKNOWN",
+      "status": "COACH_INTENT",
+      "claim": "Huska wants sustained OZ possession and stronger forecheck pressure; training emphasized quicker shooting and netfront traffic. Huberdeau–Pospisil–Gridin has real two routes 552-3/568-4, not proof generic system performance.",
+      "source_refs": [
+        "coachCGY",
+        "coachCGY2",
+        "c552",
+        "r568"
+      ]
+    },
+    {
+      "team": "CGY",
+      "coach": "Ryan Huska",
+      "phase": "defensive_zone_neutral_zone",
+      "formation": "UNKNOWN",
+      "status": "COACH_POSTGAME_DIAGNOSIS",
+      "claim": "After Dallas game Huska pointed to lost faceoff coverage, neutral zone and own-zone structure. Concrete Dallas draw, low-feed and point-tip goals support checking specific responses; no exact CGY NZ formation proven.",
+      "source_refs": [
+        "r597",
+        "a597"
+      ]
+    },
+    {
+      "team": "CGY",
+      "coach": "Ryan Huska",
+      "phase": "power_play",
+      "formation": "UNKNOWN",
+      "status": "REPORTED_PRACTICE_ROLES",
+      "claim": "Dec18 skate reported Nemec at point replacing Parekh, five-forward second unit including Huberdeau; practice not game TOI or target confirmation. Gridin from Frost backpost Dec22 actual goal.",
+      "source_refs": [
+        "coachCGY",
+        "c597"
+      ]
+    }
+  ],
+  "game_denominators": [
+    {
+      "game_id": 2026020033,
+      "regulation_away_home": [
+        1,
+        4
+      ],
+      "PP_away_home": [
+        "1/2",
+        "0/5"
+      ],
+      "sog_away_home": [
+        24,
+        26
+      ],
+      "source_refs": [
+        "g033"
+      ]
+    },
+    {
+      "game_id": 2026020552,
+      "regulation_away_home": [
+        3,
+        3
+      ],
+      "PP_away_home": [
+        "0/2",
+        "0/2"
+      ],
+      "regulation_sog_away_home": [
+        24,
+        39
+      ],
+      "source_refs": [
+        "g552"
+      ]
+    },
+    {
+      "game_id": 2026020568,
+      "regulation_away_home": [
+        1,
+        4
+      ],
+      "PP_away_home": [
+        "0/3",
+        "0/1"
+      ],
+      "sog_away_home": [
+        31,
+        29
+      ],
+      "source_refs": [
+        "g568"
+      ]
+    },
+    {
+      "game_id": 2026020588,
+      "regulation_away_home": [
+        1,
+        5
+      ],
+      "PP_away_home": [
+        "0/3",
+        "1/1"
+      ],
+      "sog_away_home": [
+        32,
+        21
+      ],
+      "source_refs": [
+        "g588"
+      ],
+      "limitation": "PK three opportunities, two SOG against; distinct analyst sequences not all possessions."
+    },
+    {
+      "game_id": 2026020597,
+      "regulation_away_home": [
+        2,
+        5
+      ],
+      "source_refs": [
+        "a597",
+        "r597"
+      ],
+      "limitation": "Official GS unavailable through search; use archive and league/team recap, no defender on-ice claim."
+    }
+  ],
+  "comparison": [
+    {
+      "row": "5v5 team vs team",
+      "evidence": [
+        "033-2",
+        "033-4",
+        "552-2",
+        "552-3",
+        "552-4",
+        "568-4",
+        "588-2",
+        "588-3",
+        "597-1",
+        "597-5"
+      ],
+      "contrast": "VAN direct counter/second chance and D activation potential vs Calgary recent low coverage issues, but CGY can attack by stick turnover and pressure of its own. Neither exact 1-2-2/1-3-1 verified."
+    },
+    {
+      "row": "PP/PK",
+      "evidence": [
+        "033-1",
+        "588-pk1a",
+        "588-pk1b",
+        "588-pk1c",
+        "588-pk2a",
+        "588-pk3a",
+        "588-pk3b",
+        "597-7",
+        "588-4"
+      ],
+      "contrast": "CGY backpost feed vs VAN recent pressure-and-central-cover; verify actual unit and see whether CGY exploits pressure-created lane as Keller did. VAN 0/5 direct PP vs recent 1/1; do not label fixed."
+    },
+    {
+      "row": "player vs player",
+      "evidence": [
+        "033-4",
+        "552-3",
+        "568-4",
+        "588-2",
+        "588-pk1b",
+        "588-pk3b",
+        "597-7"
+      ],
+      "contrast": "Separate injured forward Pettersson 8480012 from defenseman 8483678. Compare current CGY Huberdeau/Pospisil/Gridin roles versus VAN defenders; Mueller/Wouters/Oleksiak PK vs Frost/Gridin seam, need actual usage; no direct individual rate."
+    },
+    {
+      "row": "coach vs coach",
+      "evidence": [
+        "033-4",
+        "597-1",
+        "588-pk1c"
+      ],
+      "contrast": "Malhotra direct play plus PK cues; Huska forecheck/netfront intended, recent structure admission. Current personnel differ substantially from Oct3."
+    },
+    {
+      "row": "regulation state",
+      "evidence": [
+        "033-2",
+        "033-3",
+        "033-4",
+        "552-5",
+        "552-6",
+        "588-5",
+        "588-6",
+        "597-1"
+      ],
+      "contrast": "Direct VAN overturned 0–1 while Calgary lost 3–1 lead in Tampa, but Calgary also mounted comeback in Buffalo (Dec15 team report). Keep draws and lead retention separate; no extra-time result as regulation win.",
+      "source_refs": [
+        "bufcomeback",
+        "g033",
+        "g552",
+        "g588",
+        "r597"
+      ]
+    }
+  ],
+  "limitations": [
+    "Only one direct current-season game, early October. Selected reports bias toward goal events; no pattern frequency or success denominator.",
+    "Analyst-described PK clips have no exact event clock; no independent film view; don't treat individual clips as unique exact tracked events until corroborated.",
+    "No future target outcome, forecast or odds used.",
+    "October players Raty (traded), Bahl (season-ending injury), Parekh (Dec22 upper-body injury), center Pettersson (week-to-week) must not be assumed in target. Recheck current lineups and role continuity.",
+    "Direct roster and current player IDs matched from known later archives; date-specific actual exposure only from official GS. 597 individual defensive assignments unavailable."
+  ]
+}
