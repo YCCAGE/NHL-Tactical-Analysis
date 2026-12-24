@@ -1,0 +1,1434 @@
+{
+  "schema": "tactical-scheme-evidence-supplement-v1",
+  "status": "RESEARCH_ONLY",
+  "as_of_kst": "2026-12-25T08:30:00+09:00",
+  "target": 2026020611,
+  "parent": {
+    "path": "data/shadow/tactical-evidence/2026-12-24/VGK-SJS-direct-v1.json",
+    "commit": "80203ecd799327813e2c072c9cda0a9d2ce24b65"
+  },
+  "sources": {
+    "gs425": "https://www.nhl.com/scores/htmlreports/20262027/GS020425.HTM",
+    "es425": "https://www.nhl.com/scores/htmlreports/20262027/ES020425.HTM",
+    "pl425": "https://www.nhl.com/scores/htmlreports/20262027/PL020425.HTM",
+    "ro425": "https://www.nhl.com/scores/htmlreports/20262027/RO020425.HTM",
+    "gs437": "https://www.nhl.com/scores/htmlreports/20262027/GS020437.HTM",
+    "es437": "https://www.nhl.com/scores/htmlreports/20262027/ES020437.HTM",
+    "gs550": "https://www.nhl.com/scores/htmlreports/20262027/GS020550.HTM",
+    "es550": "https://www.nhl.com/scores/htmlreports/20262027/ES020550.HTM",
+    "pl550": "https://www.nhl.com/scores/htmlreports/20262027/PL020550.HTM",
+    "ro550": "https://www.nhl.com/scores/htmlreports/20262027/RO020550.HTM",
+    "gs535": "https://www.nhl.com/scores/htmlreports/20262027/GS020535.HTM",
+    "es535": "https://www.nhl.com/scores/htmlreports/20262027/ES020535.HTM",
+    "gs599": "https://www.nhl.com/scores/htmlreports/20262027/GS020599.HTM",
+    "gs600": "https://www.nhl.com/scores/htmlreports/20262027/GS020600.HTM",
+    "graf425": "https://sanjosehockeynow.com/san-jose-sharks-kesselring-smith-graf-locker-room/",
+    "scout437": "https://sanjosehockeynow.com/san-jose-sharks-jack-han-penalty-kill-new-jersey-devils-insight-30/",
+    "wennberg437": "https://plus.sanjosehockeynow.com/articles/sharks-locker-room-what-smith-liked-about-his-game-praise-for-toffoli-nearing-10",
+    "dec4": "https://sanjosehockeynow.com/san-jose-sharks-grier-warsofsky-new-york-rangers-insight-31/",
+    "vgkcoach": "https://www.nhl.com/goldenknights/news/vegas-golden-knights-name-ryan-craig-as-team-s-head-coach",
+    "vgk1221": "https://www.nhl.com/goldenknights/news/topic/prospects/morning-skate-report-dec-21-2026",
+    "sea1222": "https://www.nhl.com/kraken/news/final-buzzer-seattle-kraken-vs-san-jose-sharks-game-recap-122226"
+  },
+  "events": [
+    {
+      "event_id": "425-pp-save85",
+      "game_id": 2026020425,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "14:27",
+      "attacking_team": "COL",
+      "defending_team": "SJS",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "T. Hughes",
+          "nhl_id": 8486171,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        }
+      ],
+      "attack_on_ice": [
+        {
+          "name": "B. Nelson",
+          "nhl_id": 8475754,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "T. Hughes",
+          "nhl_id": 8486171,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "A. Lehkonen",
+          "nhl_id": 8477476,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "J. Schwartz",
+          "nhl_id": 8475768,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "D. Toews",
+          "nhl_id": 8478038,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "T. Dellandrea",
+          "nhl_id": 8480848,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "B. Goodrow",
+          "nhl_id": 8476624,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "N. Allan",
+          "nhl_id": 8482700,
+          "id_source": {
+            "url": "https://www.nhl.com/sharks/player/nolan-allan-8482700/stats"
+          }
+        },
+        {
+          "name": "D. Nurse",
+          "nhl_id": 8477498,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "A. Nedeljkovic",
+        "nhl_id": 8477968,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+          "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+        }
+      },
+      "shot_distance_ft": 26,
+      "outcome": "SAVE",
+      "score_before_att_def": [
+        2,
+        0
+      ],
+      "official_event_number": 85,
+      "opportunities": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "source_refs": [
+        "pl425",
+        "ro425",
+        "gs425",
+        "es425"
+      ],
+      "limitation": "Official on-goal non-scoring shot with same-game listed players; exact route, shot location beyond reported distance, formation and defensive assignment unknown."
+    },
+    {
+      "event_id": "425-pp-save88",
+      "game_id": 2026020425,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "14:42",
+      "attacking_team": "COL",
+      "defending_team": "SJS",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "C. Makar",
+          "nhl_id": 8480069,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        }
+      ],
+      "attack_on_ice": [
+        {
+          "name": "N. Roy",
+          "nhl_id": 8478462,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "N. Kadri",
+          "nhl_id": 8475172,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "A. Beckman",
+          "nhl_id": 8481550,
+          "id_source": {
+            "url": "https://www.nhl.com/avalanche/player/adam-beckman-8481550/stats"
+          }
+        },
+        {
+          "name": "G. Landeskog",
+          "nhl_id": 8476455,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "C. Makar",
+          "nhl_id": 8480069,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "Z. Ostapchuk",
+          "nhl_id": 8482859,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "C. Graf",
+          "nhl_id": 8484911,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "N. Allan",
+          "nhl_id": 8482700,
+          "id_source": {
+            "url": "https://www.nhl.com/sharks/player/nolan-allan-8482700/stats"
+          }
+        },
+        {
+          "name": "D. Nurse",
+          "nhl_id": 8477498,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "A. Nedeljkovic",
+        "nhl_id": 8477968,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+          "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+        }
+      },
+      "shot_distance_ft": 50,
+      "outcome": "SAVE",
+      "score_before_att_def": [
+        2,
+        0
+      ],
+      "official_event_number": 88,
+      "opportunities": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "source_refs": [
+        "pl425",
+        "ro425",
+        "gs425",
+        "es425"
+      ],
+      "limitation": "Official on-goal non-scoring shot with same-game listed players; exact route, shot location beyond reported distance, formation and defensive assignment unknown."
+    },
+    {
+      "event_id": "425-pp-save89",
+      "game_id": 2026020425,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "14:43",
+      "attacking_team": "COL",
+      "defending_team": "SJS",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "G. Landeskog",
+          "nhl_id": 8476455,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        }
+      ],
+      "attack_on_ice": [
+        {
+          "name": "N. Roy",
+          "nhl_id": 8478462,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "N. Kadri",
+          "nhl_id": 8475172,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "A. Beckman",
+          "nhl_id": 8481550,
+          "id_source": {
+            "url": "https://www.nhl.com/avalanche/player/adam-beckman-8481550/stats"
+          }
+        },
+        {
+          "name": "G. Landeskog",
+          "nhl_id": 8476455,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "C. Makar",
+          "nhl_id": 8480069,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "Z. Ostapchuk",
+          "nhl_id": 8482859,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "C. Graf",
+          "nhl_id": 8484911,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "N. Allan",
+          "nhl_id": 8482700,
+          "id_source": {
+            "url": "https://www.nhl.com/sharks/player/nolan-allan-8482700/stats"
+          }
+        },
+        {
+          "name": "D. Nurse",
+          "nhl_id": 8477498,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "A. Nedeljkovic",
+        "nhl_id": 8477968,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+          "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+        }
+      },
+      "shot_distance_ft": 10,
+      "outcome": "SAVE",
+      "score_before_att_def": [
+        2,
+        0
+      ],
+      "official_event_number": 89,
+      "opportunities": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "source_refs": [
+        "pl425",
+        "ro425",
+        "gs425",
+        "es425"
+      ],
+      "limitation": "Official on-goal non-scoring shot with same-game listed players; exact route, shot location beyond reported distance, formation and defensive assignment unknown."
+    },
+    {
+      "event_id": "425-pp-save90",
+      "game_id": 2026020425,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "15:38",
+      "attacking_team": "COL",
+      "defending_team": "SJS",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "C. Makar",
+          "nhl_id": 8480069,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        }
+      ],
+      "attack_on_ice": [
+        {
+          "name": "N. Roy",
+          "nhl_id": 8478462,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "N. Kadri",
+          "nhl_id": 8475172,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "A. Beckman",
+          "nhl_id": 8481550,
+          "id_source": {
+            "url": "https://www.nhl.com/avalanche/player/adam-beckman-8481550/stats"
+          }
+        },
+        {
+          "name": "G. Landeskog",
+          "nhl_id": 8476455,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "C. Makar",
+          "nhl_id": 8480069,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Wennberg",
+          "nhl_id": 8477505,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "B. Goodrow",
+          "nhl_id": 8476624,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Kesselring",
+          "nhl_id": 8480891,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "D. Nurse",
+          "nhl_id": 8477498,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "A. Nedeljkovic",
+        "nhl_id": 8477968,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+          "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+        }
+      },
+      "shot_distance_ft": 54,
+      "outcome": "SAVE",
+      "score_before_att_def": [
+        2,
+        0
+      ],
+      "official_event_number": 90,
+      "opportunities": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "source_refs": [
+        "pl425",
+        "ro425",
+        "gs425",
+        "es425"
+      ],
+      "limitation": "Official on-goal non-scoring shot with same-game listed players; exact route, shot location beyond reported distance, formation and defensive assignment unknown."
+    },
+    {
+      "event_id": "425-pp-save217",
+      "game_id": 2026020425,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "01:40",
+      "attacking_team": "COL",
+      "defending_team": "SJS",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "N. Roy",
+          "nhl_id": 8478462,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        }
+      ],
+      "attack_on_ice": [
+        {
+          "name": "N. Roy",
+          "nhl_id": 8478462,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "N. Kadri",
+          "nhl_id": 8475172,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "A. Beckman",
+          "nhl_id": 8481550,
+          "id_source": {
+            "url": "https://www.nhl.com/avalanche/player/adam-beckman-8481550/stats"
+          }
+        },
+        {
+          "name": "G. Landeskog",
+          "nhl_id": 8476455,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        },
+        {
+          "name": "D. Toews",
+          "nhl_id": 8478038,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+            "commit": "19c05235756794140416febe575c258b034d515f"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Goodrow",
+          "nhl_id": 8476624,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "Z. Ostapchuk",
+          "nhl_id": 8482859,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Kesselring",
+          "nhl_id": 8480891,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "D. Orlov",
+          "nhl_id": 8475200,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "A. Nedeljkovic",
+        "nhl_id": 8477968,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+          "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+        }
+      },
+      "shot_distance_ft": 4,
+      "outcome": "SAVE",
+      "score_before_att_def": [
+        2,
+        2
+      ],
+      "official_event_number": 217,
+      "opportunities": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "source_refs": [
+        "pl425",
+        "ro425",
+        "gs425",
+        "es425"
+      ],
+      "limitation": "Official on-goal non-scoring shot with same-game listed players; exact route, shot location beyond reported distance, formation and defensive assignment unknown."
+    },
+    {
+      "event_id": "550-pp-save22",
+      "game_id": 2026020550,
+      "event_date_et": "2026-12-16",
+      "period": 1,
+      "time_elapsed": "05:05",
+      "attacking_team": "VGK",
+      "defending_team": "SJS",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "T. Connelly",
+          "nhl_id": 8484803,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "attack_on_ice": [
+        {
+          "name": "J. Eichel",
+          "nhl_id": 8478403,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "T. Hertl",
+          "nhl_id": 8476881,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Stone",
+          "nhl_id": 8475913,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Marner",
+          "nhl_id": 8478483,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "T. Connelly",
+          "nhl_id": 8484803,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Wennberg",
+          "nhl_id": 8477505,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "C. Graf",
+          "nhl_id": 8484911,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "D. Nurse",
+          "nhl_id": 8477498,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "J. Trouba",
+          "nhl_id": 8476885,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "Y. Askarov",
+        "nhl_id": 8482137,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+          "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+        }
+      },
+      "shot_distance_ft": 27,
+      "outcome": "SAVE",
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "official_event_number": 22,
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "pl550",
+        "ro550",
+        "gs550",
+        "es550"
+      ],
+      "limitation": "Official on-goal non-scoring shot with same-game listed players; exact route, shot location beyond reported distance, formation and defensive assignment unknown."
+    },
+    {
+      "event_id": "550-pp-save25",
+      "game_id": 2026020550,
+      "event_date_et": "2026-12-16",
+      "period": 1,
+      "time_elapsed": "06:03",
+      "attacking_team": "VGK",
+      "defending_team": "SJS",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "M. Stone",
+          "nhl_id": 8475913,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "attack_on_ice": [
+        {
+          "name": "J. Eichel",
+          "nhl_id": 8478403,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "T. Hertl",
+          "nhl_id": 8476881,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Stone",
+          "nhl_id": 8475913,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Marner",
+          "nhl_id": 8478483,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "T. Connelly",
+          "nhl_id": 8484803,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Goodrow",
+          "nhl_id": 8476624,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "K. Sherwood",
+          "nhl_id": 8480748,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "S. Dickinson",
+          "nhl_id": 8484806,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Kesselring",
+          "nhl_id": 8480891,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "Y. Askarov",
+        "nhl_id": 8482137,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+          "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+        }
+      },
+      "shot_distance_ft": 8,
+      "outcome": "SAVE",
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "official_event_number": 25,
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "pl550",
+        "ro550",
+        "gs550",
+        "es550"
+      ],
+      "limitation": "Official on-goal non-scoring shot with same-game listed players; exact route, shot location beyond reported distance, formation and defensive assignment unknown."
+    },
+    {
+      "event_id": "550-pp-save37",
+      "game_id": 2026020550,
+      "event_date_et": "2026-12-16",
+      "period": 1,
+      "time_elapsed": "08:56",
+      "attacking_team": "VGK",
+      "defending_team": "SJS",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "J. Eichel",
+          "nhl_id": 8478403,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "attack_on_ice": [
+        {
+          "name": "J. Eichel",
+          "nhl_id": 8478403,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "T. Hertl",
+          "nhl_id": 8476881,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Stone",
+          "nhl_id": 8475913,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Marner",
+          "nhl_id": 8478483,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "T. Connelly",
+          "nhl_id": 8484803,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "A. Wennberg",
+          "nhl_id": 8477505,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "C. Graf",
+          "nhl_id": 8484911,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Kesselring",
+          "nhl_id": 8480891,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "D. Nurse",
+          "nhl_id": 8477498,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "Y. Askarov",
+        "nhl_id": 8482137,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+          "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+        }
+      },
+      "shot_distance_ft": 37,
+      "outcome": "SAVE",
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "official_event_number": 37,
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "pl550",
+        "ro550",
+        "gs550",
+        "es550"
+      ],
+      "limitation": "Official on-goal non-scoring shot with same-game listed players; exact route, shot location beyond reported distance, formation and defensive assignment unknown."
+    },
+    {
+      "event_id": "550-pp-save39",
+      "game_id": 2026020550,
+      "event_date_et": "2026-12-16",
+      "period": 1,
+      "time_elapsed": "09:41",
+      "attacking_team": "VGK",
+      "defending_team": "SJS",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "T. Connelly",
+          "nhl_id": 8484803,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "attack_on_ice": [
+        {
+          "name": "J. Eichel",
+          "nhl_id": 8478403,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "T. Hertl",
+          "nhl_id": 8476881,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Stone",
+          "nhl_id": 8475913,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Marner",
+          "nhl_id": 8478483,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "T. Connelly",
+          "nhl_id": 8484803,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Goodrow",
+          "nhl_id": 8476624,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "K. Sherwood",
+          "nhl_id": 8480748,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Kesselring",
+          "nhl_id": 8480891,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "D. Nurse",
+          "nhl_id": 8477498,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "Y. Askarov",
+        "nhl_id": 8482137,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+          "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+        }
+      },
+      "shot_distance_ft": 25,
+      "outcome": "SAVE",
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "official_event_number": 39,
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "pl550",
+        "ro550",
+        "gs550",
+        "es550"
+      ],
+      "limitation": "Official on-goal non-scoring shot with same-game listed players; exact route, shot location beyond reported distance, formation and defensive assignment unknown."
+    },
+    {
+      "event_id": "550-pp-save40",
+      "game_id": 2026020550,
+      "event_date_et": "2026-12-16",
+      "period": 1,
+      "time_elapsed": "10:08",
+      "attacking_team": "VGK",
+      "defending_team": "SJS",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "M. Marner",
+          "nhl_id": 8478483,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "attack_on_ice": [
+        {
+          "name": "J. Eichel",
+          "nhl_id": 8478403,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "T. Hertl",
+          "nhl_id": 8476881,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Stone",
+          "nhl_id": 8475913,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Marner",
+          "nhl_id": 8478483,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "T. Connelly",
+          "nhl_id": 8484803,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Goodrow",
+          "nhl_id": 8476624,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "K. Sherwood",
+          "nhl_id": 8480748,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "M. Kesselring",
+          "nhl_id": 8480891,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        },
+        {
+          "name": "D. Nurse",
+          "nhl_id": 8477498,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+            "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "Y. Askarov",
+        "nhl_id": 8482137,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+          "commit": "6218b7bc163dade76041366dfcc747733bddb961"
+        }
+      },
+      "shot_distance_ft": 61,
+      "outcome": "SAVE",
+      "score_before_att_def": [
+        1,
+        1
+      ],
+      "official_event_number": 40,
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "pl550",
+        "ro550",
+        "gs550",
+        "es550"
+      ],
+      "limitation": "Official on-goal non-scoring shot with same-game listed players; exact route, shot location beyond reported distance, formation and defensive assignment unknown."
+    }
+  ],
+  "team_PP_observed_denominators": [
+    {
+      "game_id": 2026020425,
+      "attacking_team": "COL",
+      "defending_team": "SJS",
+      "PP_goals": 0,
+      "PP_opportunities": 4,
+      "PP_seconds": 480,
+      "PP_SOG": 7,
+      "PP_SOG_per_120s": 1.75,
+      "PP_goal_per_opportunity": 0,
+      "source_refs": [
+        "gs425",
+        "es425"
+      ],
+      "notes": "Graf reported shift toward diamond/flank pressure in postgame; no proof each shift. Two near-net saved shots at 10 and 4 ft; clean kill not total suppression."
+    },
+    {
+      "game_id": 2026020437,
+      "attacking_team": "NJD",
+      "defending_team": "SJS",
+      "PP_goals": 3,
+      "PP_opportunities": 5,
+      "PP_seconds": 493,
+      "PP_SOG": 10,
+      "PP_SOG_per_120s": 2.43,
+      "PP_goal_per_opportunity": 0.6,
+      "source_refs": [
+        "gs437",
+        "es437"
+      ],
+      "notes": "Named analyst and Wennberg identify 437-2 bumper lapse. Official opportunity count 5, not strength occurrence count 4; no formation-specific conversion."
+    },
+    {
+      "game_id": 2026020550,
+      "attacking_team": "VGK",
+      "defending_team": "SJS",
+      "PP_goals": 2,
+      "PP_opportunities": 3,
+      "PP_seconds": 321,
+      "PP_SOG": 8,
+      "PP_SOG_per_120s": 2.99,
+      "PP_goal_per_opportunity": 0.6666666666666666,
+      "source_refs": [
+        "gs550",
+        "es550"
+      ],
+      "notes": "Direct matchup. 5F Connelly goal followed short-handed rush denial, Theodore goal different unit. Five new saved shots all same VGK 5F, not exhaustive all six saves."
+    },
+    {
+      "game_id": 2026020535,
+      "attacking_team": "VAN",
+      "defending_team": "SJS",
+      "PP_goals": 1,
+      "PP_opportunities": 3,
+      "PP_seconds": 280,
+      "PP_SOG": 8,
+      "PP_SOG_per_120s": 3.43,
+      "PP_goal_per_opportunity": 0.3333333333333333,
+      "source_refs": [
+        "gs535",
+        "es535"
+      ],
+      "notes": "Includes 6v4 goal; GS/ES team PP label includes 6v4, do not pool as pure 5v4."
+    },
+    {
+      "game_id": 2026020599,
+      "attacking_team": "SEA",
+      "defending_team": "SJS",
+      "PP_goals": 1,
+      "PP_opportunities": 3,
+      "PP_seconds": 266,
+      "PP_SOG": 6,
+      "PP_SOG_per_120s": 2.71,
+      "PP_goal_per_opportunity": 0.3333333333333333,
+      "source_refs": [
+        "gs599"
+      ],
+      "notes": "PP shots from pinned official box goalie `powerPlayShotsAgainst` 5/6; cross-check on 550 where ES equals goalie sum. ES unavailable.",
+      "archived_official_box": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020599-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      }
+    },
+    {
+      "game_id": 2026020600,
+      "attacking_team": "VGK",
+      "defending_team": "ANA",
+      "PP_goals": 1,
+      "PP_opportunities": 3,
+      "PP_seconds": 249,
+      "PP_SOG": 4,
+      "PP_SOG_per_120s": 1.93,
+      "PP_goal_per_opportunity": 0.3333333333333333,
+      "source_refs": [
+        "gs600"
+      ],
+      "notes": "PP shots from pinned official box goalie `powerPlayShotsAgainst` 3/4; ES unavailable.",
+      "archived_official_box": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020600-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      }
+    }
+  ],
+  "scheme_context": [
+    {
+      "team": "SJS",
+      "coach": "Ryan Warsofsky, Doug Houda PK",
+      "reported_formation": "DIAMOND",
+      "phase": "penalty_kill",
+      "game_ids": [
+        2026020425,
+        2026020437
+      ],
+      "source_refs": [
+        "graf425",
+        "scout437",
+        "wennberg437",
+        "dec4"
+      ],
+      "status": "PLAYER_REPORTED_CURRENT_SEASON_TWO_GAME_CONTEXT_SPECIFIC_CLIP_NOT_INDEPENDENTLY_VIEWED",
+      "detail": "Graf after Nov28 detailed switching toward diamond and flank pressure, while recognizing spaces elsewhere. Dec1 Wennberg confirmed challenge defending bumper; Jack Han tied specific Brown goal to that gap. Dec4 same reporter noted no sustained improvement. These are two distinct game contexts and player accounts but same reporter; no independent geometric measurement. 425 clean kill conceded 7 SOG, including at least two near-net stops; 437 allowed 3 on 10 SOG."
+    },
+    {
+      "team": "VGK",
+      "coach": "Ryan Craig",
+      "reported_formation": "FIVE_FORWARD_PERSONNEL_NOT_GEOMETRY",
+      "phase": "power_play",
+      "game_ids": [
+        2026020550,
+        2026020600
+      ],
+      "source_refs": [
+        "vgkcoach",
+        "vgk1221",
+        "gs550",
+        "pl550",
+        "gs600"
+      ],
+      "status": "ACTUAL_UNIT_AND_REPORTED_ROLE",
+      "detail": "Five-forward unit Eichel/Marner/Stone/Hertl/Connelly had at least five saved shots + the 550 Connelly goal; Theodore goal from different unit. 600 Hertl netfront rebound with same five. Verified direct PP attack and countercases; no formation-specific denominator, no inference exact positions from roster."
+    }
+  ],
+  "conditional_matchup": {
+    "target": 2026020611,
+    "mechanism": "Check if current SJS diamond remains and compare low seam/bumper/netfront attack against current VGK 5F and 2D unit separately. 437-2/5 and 599-3 show interior vulnerability with varying PK units, 550-3 is counterrush after Marner denied SH not set attack, 550-5 traffic shot from other unit, 600-3 netfront recovery vs ANA different opponent. Five direct failed SOG include Stone 8ft and Connelly mid-range; do not treat high opportunity volume as automatic goal. Current lineup/coach/PK assignment must be refreshed.",
+    "source_refs": [
+      "scout437",
+      "graf425",
+      "gs550",
+      "pl550",
+      "gs600"
+    ],
+    "opportunities": null,
+    "success_rate": null
+  },
+  "audit": {
+    "new_exact_events": 10,
+    "all_non_goal": true,
+    "team_denominators": 6,
+    "actual_formation_verified": 0,
+    "formation_specific_denominator": 0,
+    "notes": "Distance is official shot attempt proxy only, not original HDCF provider metric. Do not call 5 selected saves a measured defensive success rate. Official summaries override SEA team recap's inconsistent SJS PP 3 claim; GS599 and official box show 2.",
+    "existing_index_collision_count": 0,
+    "source_ref_valid": true
+  }
+}
