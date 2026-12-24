@@ -1,0 +1,2911 @@
+{
+  "schema": "tactical-evidence-defender-enrichment-v2",
+  "status": "RESEARCH_ONLY",
+  "as_of_kst": "2026-12-25T00:30:00+09:00",
+  "base": {
+    "path": "data/shadow/tactical-evidence/2026-12-24/TACTICAL_LOOKUP_PROVISIONAL_V1.json",
+    "commit": "c642c7a6fbb69ddf8e5f639b25b211450710c81f"
+  },
+  "prior_patch": {
+    "path": "data/shadow/tactical-evidence/2026-12-24/DEFENDER_EXPOSURE_ENRICHMENT_V1.json",
+    "commit": "cb4f97300a7833a6dd10bea0d0034d2560372434"
+  },
+  "policy": "GS date/time/scoring team matched against raw card and pinned official archive regulation goal log. Game-specific archived roster resolves each jersey and goalie's identity. PL non-goals require exact shot event and matching named shooter. Verified strength from actual skater counts, preserving special contexts. Exposure not assignment. No target predictions, formations or causal inference.",
+  "patches": [
+    {
+      "lookup_row": 20,
+      "event_id": "586-2",
+      "game_id": 2026020586,
+      "period": 1,
+      "time_elapsed": "08:13",
+      "attacking_team": "FLA",
+      "defending_team": "STL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 13,
+          "name": "A. Toropchenko",
+          "nhl_id": 8480281,
+          "pos": "R"
+        },
+        {
+          "jersey": 22,
+          "name": "P. Suter",
+          "nhl_id": 8480459,
+          "pos": "C"
+        },
+        {
+          "jersey": 23,
+          "name": "L. Mailloux",
+          "nhl_id": 8482733,
+          "pos": "D"
+        },
+        {
+          "jersey": 28,
+          "name": "O. Stenberg",
+          "nhl_id": 8484230,
+          "pos": "C"
+        },
+        {
+          "jersey": 72,
+          "name": "J. Barron",
+          "nhl_id": 8482111,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 50,
+        "name": "J. Binnington",
+        "nhl_id": 8476412,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 7,
+          "name": "D. Kulikov",
+          "nhl_id": 8475179,
+          "pos": "D"
+        },
+        {
+          "jersey": 9,
+          "name": "S. Bennett",
+          "nhl_id": 8477935,
+          "pos": "C"
+        },
+        {
+          "jersey": 19,
+          "name": "M. Tkachuk",
+          "nhl_id": 8479314,
+          "pos": "L"
+        },
+        {
+          "jersey": 23,
+          "name": "C. Verhaeghe",
+          "nhl_id": 8477409,
+          "pos": "C"
+        },
+        {
+          "jersey": 26,
+          "name": "U. Balinskis",
+          "nhl_id": 8484304,
+          "pos": "D"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020586.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-22/games/2026020586-v1.json",
+        "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+      },
+      "official_event_number": 2,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 21,
+      "event_id": "586-3",
+      "game_id": 2026020586,
+      "period": 1,
+      "time_elapsed": "16:37",
+      "attacking_team": "FLA",
+      "defending_team": "STL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 13,
+          "name": "A. Toropchenko",
+          "nhl_id": 8480281,
+          "pos": "R"
+        },
+        {
+          "jersey": 22,
+          "name": "P. Suter",
+          "nhl_id": 8480459,
+          "pos": "C"
+        },
+        {
+          "jersey": 23,
+          "name": "L. Mailloux",
+          "nhl_id": 8482733,
+          "pos": "D"
+        },
+        {
+          "jersey": 28,
+          "name": "O. Stenberg",
+          "nhl_id": 8484230,
+          "pos": "C"
+        },
+        {
+          "jersey": 55,
+          "name": "C. Parayko",
+          "nhl_id": 8476892,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 50,
+        "name": "J. Binnington",
+        "nhl_id": 8476412,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 5,
+          "name": "A. Ekblad",
+          "nhl_id": 8477932,
+          "pos": "D"
+        },
+        {
+          "jersey": 20,
+          "name": "L. Eller",
+          "nhl_id": 8474189,
+          "pos": "C"
+        },
+        {
+          "jersey": 21,
+          "name": "G. Hathaway",
+          "nhl_id": 8477903,
+          "pos": "R"
+        },
+        {
+          "jersey": 42,
+          "name": "G. Forsling",
+          "nhl_id": 8478055,
+          "pos": "D"
+        },
+        {
+          "jersey": 95,
+          "name": "S. Vilmanis",
+          "nhl_id": 8483771,
+          "pos": "L"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020586.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-22/games/2026020586-v1.json",
+        "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+      },
+      "official_event_number": 3,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 24,
+      "event_id": "586-7",
+      "game_id": 2026020586,
+      "period": 2,
+      "time_elapsed": "13:13",
+      "attacking_team": "FLA",
+      "defending_team": "STL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 6,
+          "name": "P. Broberg",
+          "nhl_id": 8481598,
+          "pos": "D"
+        },
+        {
+          "jersey": 13,
+          "name": "A. Toropchenko",
+          "nhl_id": 8480281,
+          "pos": "R"
+        },
+        {
+          "jersey": 22,
+          "name": "P. Suter",
+          "nhl_id": 8480459,
+          "pos": "C"
+        },
+        {
+          "jersey": 55,
+          "name": "C. Parayko",
+          "nhl_id": 8476892,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 50,
+        "name": "J. Binnington",
+        "nhl_id": 8476412,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 3,
+          "name": "S. Jones",
+          "nhl_id": 8477495,
+          "pos": "D"
+        },
+        {
+          "jersey": 8,
+          "name": "B. Tkachuk",
+          "nhl_id": 8480801,
+          "pos": "L"
+        },
+        {
+          "jersey": 13,
+          "name": "S. Reinhart",
+          "nhl_id": 8477933,
+          "pos": "C"
+        },
+        {
+          "jersey": 16,
+          "name": "A. Barkov",
+          "nhl_id": 8477493,
+          "pos": "C"
+        },
+        {
+          "jersey": 19,
+          "name": "M. Tkachuk",
+          "nhl_id": 8479314,
+          "pos": "L"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020586.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-22/games/2026020586-v1.json",
+        "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+      },
+      "official_event_number": 7,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v4",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 25,
+      "event_id": "586-8",
+      "game_id": 2026020586,
+      "period": 2,
+      "time_elapsed": "19:18",
+      "attacking_team": "FLA",
+      "defending_team": "STL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 6,
+          "name": "P. Broberg",
+          "nhl_id": 8481598,
+          "pos": "D"
+        },
+        {
+          "jersey": 18,
+          "name": "R. Thomas",
+          "nhl_id": 8480023,
+          "pos": "C"
+        },
+        {
+          "jersey": 55,
+          "name": "C. Parayko",
+          "nhl_id": 8476892,
+          "pos": "D"
+        },
+        {
+          "jersey": 89,
+          "name": "P. Buchnevich",
+          "nhl_id": 8477402,
+          "pos": "L"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 50,
+        "name": "J. Binnington",
+        "nhl_id": 8476412,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 3,
+          "name": "S. Jones",
+          "nhl_id": 8477495,
+          "pos": "D"
+        },
+        {
+          "jersey": 8,
+          "name": "B. Tkachuk",
+          "nhl_id": 8480801,
+          "pos": "L"
+        },
+        {
+          "jersey": 13,
+          "name": "S. Reinhart",
+          "nhl_id": 8477933,
+          "pos": "C"
+        },
+        {
+          "jersey": 16,
+          "name": "A. Barkov",
+          "nhl_id": 8477493,
+          "pos": "C"
+        },
+        {
+          "jersey": 19,
+          "name": "M. Tkachuk",
+          "nhl_id": 8479314,
+          "pos": "L"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020586.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-22/games/2026020586-v1.json",
+        "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+      },
+      "official_event_number": 8,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v4",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 26,
+      "event_id": "586-9",
+      "game_id": 2026020586,
+      "period": 3,
+      "time_elapsed": "02:06",
+      "attacking_team": "FLA",
+      "defending_team": "STL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 25,
+          "name": "B. Carlo",
+          "nhl_id": 8478443,
+          "pos": "D"
+        },
+        {
+          "jersey": 41,
+          "name": "A. Kaskimaki",
+          "nhl_id": 8483463,
+          "pos": "C"
+        },
+        {
+          "jersey": 55,
+          "name": "C. Parayko",
+          "nhl_id": 8476892,
+          "pos": "D"
+        },
+        {
+          "jersey": 89,
+          "name": "P. Buchnevich",
+          "nhl_id": 8477402,
+          "pos": "L"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 50,
+        "name": "J. Binnington",
+        "nhl_id": 8476412,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 5,
+          "name": "A. Ekblad",
+          "nhl_id": 8477932,
+          "pos": "D"
+        },
+        {
+          "jersey": 9,
+          "name": "S. Bennett",
+          "nhl_id": 8477935,
+          "pos": "C"
+        },
+        {
+          "jersey": 15,
+          "name": "A. Lundell",
+          "nhl_id": 8482113,
+          "pos": "C"
+        },
+        {
+          "jersey": 23,
+          "name": "C. Verhaeghe",
+          "nhl_id": 8477409,
+          "pos": "C"
+        },
+        {
+          "jersey": 63,
+          "name": "B. Marchand",
+          "nhl_id": 8473419,
+          "pos": "L"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020586.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-22/games/2026020586-v1.json",
+        "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+      },
+      "official_event_number": 9,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v4",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 54,
+      "event_id": "593-2",
+      "game_id": 2026020593,
+      "period": 1,
+      "time_elapsed": "05:24",
+      "attacking_team": "BUF",
+      "defending_team": "PIT",
+      "defense_on_ice_only": [
+        {
+          "jersey": 6,
+          "name": "K. Korczak",
+          "nhl_id": 8481527,
+          "pos": "D"
+        },
+        {
+          "jersey": 14,
+          "name": "N. Robertson",
+          "nhl_id": 8481582,
+          "pos": "L"
+        },
+        {
+          "jersey": 22,
+          "name": "H. Lapierre",
+          "nhl_id": 8482148,
+          "pos": "C"
+        },
+        {
+          "jersey": 25,
+          "name": "E. Soderblom",
+          "nhl_id": 8481725,
+          "pos": "L"
+        },
+        {
+          "jersey": 77,
+          "name": "N. Blankenburg",
+          "nhl_id": 8483565,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 1,
+        "name": "S. Murashov",
+        "nhl_id": 8483703,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 8,
+          "name": "O. Zellweger",
+          "nhl_id": 8482803,
+          "pos": "D"
+        },
+        {
+          "jersey": 9,
+          "name": "J. Norris",
+          "nhl_id": 8480064,
+          "pos": "C"
+        },
+        {
+          "jersey": 15,
+          "name": "J. Danforth",
+          "nhl_id": 8479941,
+          "pos": "R"
+        },
+        {
+          "jersey": 26,
+          "name": "R. Dahlin",
+          "nhl_id": 8480839,
+          "pos": "D"
+        },
+        {
+          "jersey": 48,
+          "name": "T. Kozak",
+          "nhl_id": 8482896,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020593.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020593-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 2,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 55,
+      "event_id": "593-3",
+      "game_id": 2026020593,
+      "period": 2,
+      "time_elapsed": "03:02",
+      "attacking_team": "BUF",
+      "defending_team": "PIT",
+      "defense_on_ice_only": [
+        {
+          "jersey": 6,
+          "name": "K. Korczak",
+          "nhl_id": 8481527,
+          "pos": "D"
+        },
+        {
+          "jersey": 19,
+          "name": "C. Dewar",
+          "nhl_id": 8480980,
+          "pos": "C"
+        },
+        {
+          "jersey": 77,
+          "name": "N. Blankenburg",
+          "nhl_id": 8483565,
+          "pos": "D"
+        },
+        {
+          "jersey": 84,
+          "name": "A. Calvert",
+          "nhl_id": 8483833,
+          "pos": "C"
+        },
+        {
+          "jersey": 87,
+          "name": "S. Crosby",
+          "nhl_id": 8471675,
+          "pos": "C"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 1,
+        "name": "S. Murashov",
+        "nhl_id": 8483703,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 4,
+          "name": "B. Schneider",
+          "nhl_id": 8482073,
+          "pos": "D"
+        },
+        {
+          "jersey": 10,
+          "name": "S. Carrick",
+          "nhl_id": 8475842,
+          "pos": "C"
+        },
+        {
+          "jersey": 25,
+          "name": "O. Power",
+          "nhl_id": 8482671,
+          "pos": "D"
+        },
+        {
+          "jersey": 29,
+          "name": "B. Malenstyn",
+          "nhl_id": 8479359,
+          "pos": "L"
+        },
+        {
+          "jersey": 41,
+          "name": "J. Polin",
+          "nhl_id": 8484255,
+          "pos": "R"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020593.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020593-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 3,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 72,
+      "event_id": "594-1",
+      "game_id": 2026020594,
+      "period": 1,
+      "time_elapsed": "19:35",
+      "attacking_team": "MTL",
+      "defending_team": "CBJ",
+      "defense_on_ice_only": [
+        {
+          "jersey": 5,
+          "name": "D. Mateychuk",
+          "nhl_id": 8483485,
+          "pos": "D"
+        },
+        {
+          "jersey": 9,
+          "name": "I. Provorov",
+          "nhl_id": 8478500,
+          "pos": "D"
+        },
+        {
+          "jersey": 89,
+          "name": "M. Knies",
+          "nhl_id": 8482720,
+          "pos": "L"
+        },
+        {
+          "jersey": 91,
+          "name": "K. Johnson",
+          "nhl_id": 8482660,
+          "pos": "C"
+        },
+        {
+          "jersey": 93,
+          "name": "L. Del Bel Belluz",
+          "nhl_id": 8483432,
+          "pos": "C"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 73,
+        "name": "J. Greaves",
+        "nhl_id": 8482982,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 8,
+          "name": "M. Matheson",
+          "nhl_id": 8476875,
+          "pos": "D"
+        },
+        {
+          "jersey": 15,
+          "name": "A. Newhook",
+          "nhl_id": 8481618,
+          "pos": "C"
+        },
+        {
+          "jersey": 48,
+          "name": "L. Hutson",
+          "nhl_id": 8483457,
+          "pos": "D"
+        },
+        {
+          "jersey": 89,
+          "name": "D. Larkin",
+          "nhl_id": 8477946,
+          "pos": "C"
+        },
+        {
+          "jersey": 91,
+          "name": "O. Kapanen",
+          "nhl_id": 8482775,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020594.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020594-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 1,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 73,
+      "event_id": "594-2",
+      "game_id": 2026020594,
+      "period": 2,
+      "time_elapsed": "01:04",
+      "attacking_team": "CBJ",
+      "defending_team": "MTL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 13,
+          "name": "C. Caufield",
+          "nhl_id": 8481540,
+          "pos": "R"
+        },
+        {
+          "jersey": 14,
+          "name": "N. Suzuki",
+          "nhl_id": 8480018,
+          "pos": "C"
+        },
+        {
+          "jersey": 20,
+          "name": "J. Slafkovský",
+          "nhl_id": 8483515,
+          "pos": "L"
+        },
+        {
+          "jersey": 45,
+          "name": "A. Carrier",
+          "nhl_id": 8478851,
+          "pos": "D"
+        },
+        {
+          "jersey": 48,
+          "name": "L. Hutson",
+          "nhl_id": 8483457,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 32,
+        "name": "J. Fowler",
+        "nhl_id": 8484170,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 3,
+          "name": "C. Coyle",
+          "nhl_id": 8475745,
+          "pos": "C"
+        },
+        {
+          "jersey": 4,
+          "name": "C. Sillinger",
+          "nhl_id": 8482705,
+          "pos": "C"
+        },
+        {
+          "jersey": 8,
+          "name": "Z. Werenski",
+          "nhl_id": 8478460,
+          "pos": "D"
+        },
+        {
+          "jersey": 9,
+          "name": "I. Provorov",
+          "nhl_id": 8478500,
+          "pos": "D"
+        },
+        {
+          "jersey": 43,
+          "name": "V. Nichushkin",
+          "nhl_id": 8477501,
+          "pos": "R"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020594.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020594-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 2,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 74,
+      "event_id": "594-3",
+      "game_id": 2026020594,
+      "period": 2,
+      "time_elapsed": "02:25",
+      "attacking_team": "MTL",
+      "defending_team": "CBJ",
+      "defense_on_ice_only": [
+        {
+          "jersey": 2,
+          "name": "J. Christiansen",
+          "nhl_id": 8481161,
+          "pos": "D"
+        },
+        {
+          "jersey": 15,
+          "name": "D. Fabbro",
+          "nhl_id": 8479371,
+          "pos": "D"
+        },
+        {
+          "jersey": 89,
+          "name": "M. Knies",
+          "nhl_id": 8482720,
+          "pos": "L"
+        },
+        {
+          "jersey": 91,
+          "name": "K. Johnson",
+          "nhl_id": 8482660,
+          "pos": "C"
+        },
+        {
+          "jersey": 93,
+          "name": "L. Del Bel Belluz",
+          "nhl_id": 8483432,
+          "pos": "C"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 73,
+        "name": "J. Greaves",
+        "nhl_id": 8482982,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 17,
+          "name": "J. Anderson",
+          "nhl_id": 8476981,
+          "pos": "R"
+        },
+        {
+          "jersey": 22,
+          "name": "C. Kreider",
+          "nhl_id": 8475184,
+          "pos": "L"
+        },
+        {
+          "jersey": 48,
+          "name": "L. Hutson",
+          "nhl_id": 8483457,
+          "pos": "D"
+        },
+        {
+          "jersey": 64,
+          "name": "D. Reinbacher",
+          "nhl_id": 8484220,
+          "pos": "D"
+        },
+        {
+          "jersey": 71,
+          "name": "J. Evans",
+          "nhl_id": 8478133,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020594.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020594-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 3,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 75,
+      "event_id": "594-4",
+      "game_id": 2026020594,
+      "period": 2,
+      "time_elapsed": "08:39",
+      "attacking_team": "CBJ",
+      "defending_team": "MTL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 8,
+          "name": "M. Matheson",
+          "nhl_id": 8476875,
+          "pos": "D"
+        },
+        {
+          "jersey": 14,
+          "name": "N. Suzuki",
+          "nhl_id": 8480018,
+          "pos": "C"
+        },
+        {
+          "jersey": 15,
+          "name": "A. Newhook",
+          "nhl_id": 8481618,
+          "pos": "C"
+        },
+        {
+          "jersey": 45,
+          "name": "A. Carrier",
+          "nhl_id": 8478851,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 32,
+        "name": "J. Fowler",
+        "nhl_id": 8484170,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 9,
+          "name": "I. Provorov",
+          "nhl_id": 8478500,
+          "pos": "D"
+        },
+        {
+          "jersey": 23,
+          "name": "S. Monahan",
+          "nhl_id": 8477497,
+          "pos": "C"
+        },
+        {
+          "jersey": 43,
+          "name": "V. Nichushkin",
+          "nhl_id": 8477501,
+          "pos": "R"
+        },
+        {
+          "jersey": 78,
+          "name": "D. Severson",
+          "nhl_id": 8476923,
+          "pos": "D"
+        },
+        {
+          "jersey": 83,
+          "name": "C. Garland",
+          "nhl_id": 8478856,
+          "pos": "R"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020594.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020594-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 4,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v4",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 76,
+      "event_id": "594-5",
+      "game_id": 2026020594,
+      "period": 2,
+      "time_elapsed": "12:52",
+      "attacking_team": "CBJ",
+      "defending_team": "MTL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 17,
+          "name": "J. Anderson",
+          "nhl_id": 8476981,
+          "pos": "R"
+        },
+        {
+          "jersey": 24,
+          "name": "P. Danault",
+          "nhl_id": 8476479,
+          "pos": "C"
+        },
+        {
+          "jersey": 45,
+          "name": "A. Carrier",
+          "nhl_id": 8478851,
+          "pos": "D"
+        },
+        {
+          "jersey": 71,
+          "name": "J. Evans",
+          "nhl_id": 8478133,
+          "pos": "C"
+        },
+        {
+          "jersey": 72,
+          "name": "A. Xhekaj",
+          "nhl_id": 8482964,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 32,
+        "name": "J. Fowler",
+        "nhl_id": 8484170,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 5,
+          "name": "D. Mateychuk",
+          "nhl_id": 8483485,
+          "pos": "D"
+        },
+        {
+          "jersey": 9,
+          "name": "I. Provorov",
+          "nhl_id": 8478500,
+          "pos": "D"
+        },
+        {
+          "jersey": 21,
+          "name": "I. Lundestrom",
+          "nhl_id": 8480806,
+          "pos": "C"
+        },
+        {
+          "jersey": 89,
+          "name": "M. Knies",
+          "nhl_id": 8482720,
+          "pos": "L"
+        },
+        {
+          "jersey": 91,
+          "name": "K. Johnson",
+          "nhl_id": 8482660,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020594.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020594-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 5,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 77,
+      "event_id": "594-6",
+      "game_id": 2026020594,
+      "period": 3,
+      "time_elapsed": "02:20",
+      "attacking_team": "MTL",
+      "defending_team": "CBJ",
+      "defense_on_ice_only": [
+        {
+          "jersey": 5,
+          "name": "D. Mateychuk",
+          "nhl_id": 8483485,
+          "pos": "D"
+        },
+        {
+          "jersey": 9,
+          "name": "I. Provorov",
+          "nhl_id": 8478500,
+          "pos": "D"
+        },
+        {
+          "jersey": 21,
+          "name": "I. Lundestrom",
+          "nhl_id": 8480806,
+          "pos": "C"
+        },
+        {
+          "jersey": 83,
+          "name": "C. Garland",
+          "nhl_id": 8478856,
+          "pos": "R"
+        },
+        {
+          "jersey": 89,
+          "name": "M. Knies",
+          "nhl_id": 8482720,
+          "pos": "L"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 73,
+        "name": "J. Greaves",
+        "nhl_id": 8482982,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 45,
+          "name": "A. Carrier",
+          "nhl_id": 8478851,
+          "pos": "D"
+        },
+        {
+          "jersey": 72,
+          "name": "A. Xhekaj",
+          "nhl_id": 8482964,
+          "pos": "D"
+        },
+        {
+          "jersey": 76,
+          "name": "Z. Bolduc",
+          "nhl_id": 8482737,
+          "pos": "R"
+        },
+        {
+          "jersey": 89,
+          "name": "D. Larkin",
+          "nhl_id": 8477946,
+          "pos": "C"
+        },
+        {
+          "jersey": 91,
+          "name": "O. Kapanen",
+          "nhl_id": 8482775,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020594.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020594-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 6,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 78,
+      "event_id": "595-1",
+      "game_id": 2026020595,
+      "period": 1,
+      "time_elapsed": "00:35",
+      "attacking_team": "TOR",
+      "defending_team": "DET",
+      "defense_on_ice_only": [
+        {
+          "jersey": 18,
+          "name": "A. Copp",
+          "nhl_id": 8477429,
+          "pos": "C"
+        },
+        {
+          "jersey": 23,
+          "name": "L. Raymond",
+          "nhl_id": 8482078,
+          "pos": "L"
+        },
+        {
+          "jersey": 33,
+          "name": "V. Arvidsson",
+          "nhl_id": 8478042,
+          "pos": "L"
+        },
+        {
+          "jersey": 72,
+          "name": "J. Faulk",
+          "nhl_id": 8475753,
+          "pos": "D"
+        },
+        {
+          "jersey": 77,
+          "name": "S. Edvinsson",
+          "nhl_id": 8482762,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 35,
+        "name": "M. Postava",
+        "nhl_id": 8485545,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 22,
+          "name": "J. McCabe",
+          "nhl_id": 8476931,
+          "pos": "D"
+        },
+        {
+          "jersey": 34,
+          "name": "A. Matthews",
+          "nhl_id": 8479318,
+          "pos": "C"
+        },
+        {
+          "jersey": 43,
+          "name": "D. Raddysh",
+          "nhl_id": 8478178,
+          "pos": "D"
+        },
+        {
+          "jersey": 86,
+          "name": "K. Marchenko",
+          "nhl_id": 8480893,
+          "pos": "R"
+        },
+        {
+          "jersey": 96,
+          "name": "J. Roslovic",
+          "nhl_id": 8478458,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020595.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020595-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 1,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 79,
+      "event_id": "595-2",
+      "game_id": 2026020595,
+      "period": 1,
+      "time_elapsed": "01:49",
+      "attacking_team": "DET",
+      "defending_team": "TOR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 15,
+          "name": "C. Sissons",
+          "nhl_id": 8476925,
+          "pos": "C"
+        },
+        {
+          "jersey": 36,
+          "name": "D. Mermis",
+          "nhl_id": 8477541,
+          "pos": "D"
+        },
+        {
+          "jersey": 38,
+          "name": "B. Danford",
+          "nhl_id": 8484805,
+          "pos": "D"
+        },
+        {
+          "jersey": 88,
+          "name": "W. Nylander",
+          "nhl_id": 8477939,
+          "pos": "R"
+        },
+        {
+          "jersey": 92,
+          "name": "G. McKenna",
+          "nhl_id": 8486067,
+          "pos": "L"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 72,
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 17,
+          "name": "K. Dach",
+          "nhl_id": 8481523,
+          "pos": "C"
+        },
+        {
+          "jersey": 37,
+          "name": "J. Compher",
+          "nhl_id": 8477456,
+          "pos": "L"
+        },
+        {
+          "jersey": 42,
+          "name": "A. Johansson",
+          "nhl_id": 8483679,
+          "pos": "D"
+        },
+        {
+          "jersey": 54,
+          "name": "W. Wallinder",
+          "nhl_id": 8482171,
+          "pos": "D"
+        },
+        {
+          "jersey": 55,
+          "name": "K. Kolesar",
+          "nhl_id": 8478434,
+          "pos": "R"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020595.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020595-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 2,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 81,
+      "event_id": "595-4",
+      "game_id": 2026020595,
+      "period": 2,
+      "time_elapsed": "15:43",
+      "attacking_team": "DET",
+      "defending_team": "TOR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 20,
+          "name": "N. Paul",
+          "nhl_id": 8477426,
+          "pos": "L"
+        },
+        {
+          "jersey": 22,
+          "name": "J. McCabe",
+          "nhl_id": 8476931,
+          "pos": "D"
+        },
+        {
+          "jersey": 38,
+          "name": "B. Danford",
+          "nhl_id": 8484805,
+          "pos": "D"
+        },
+        {
+          "jersey": 81,
+          "name": "D. Joshua",
+          "nhl_id": 8478057,
+          "pos": "C"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 72,
+        "name": "S. Bobrovsky",
+        "nhl_id": 8475683,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 17,
+          "name": "K. Dach",
+          "nhl_id": 8481523,
+          "pos": "C"
+        },
+        {
+          "jersey": 18,
+          "name": "A. Copp",
+          "nhl_id": 8477429,
+          "pos": "C"
+        },
+        {
+          "jersey": 37,
+          "name": "J. Compher",
+          "nhl_id": 8477456,
+          "pos": "L"
+        },
+        {
+          "jersey": 72,
+          "name": "J. Faulk",
+          "nhl_id": 8475753,
+          "pos": "D"
+        },
+        {
+          "jersey": 92,
+          "name": "M. Kasper",
+          "nhl_id": 8483464,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020595.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020595-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 4,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v4",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 83,
+      "event_id": "595-7",
+      "game_id": 2026020595,
+      "period": 3,
+      "time_elapsed": "17:30",
+      "attacking_team": "TOR",
+      "defending_team": "DET",
+      "defense_on_ice_only": [
+        {
+          "jersey": 20,
+          "name": "A. Johansson",
+          "nhl_id": 8481607,
+          "pos": "D"
+        },
+        {
+          "jersey": 29,
+          "name": "N. Danielson",
+          "nhl_id": 8484160,
+          "pos": "C"
+        },
+        {
+          "jersey": 34,
+          "name": "C. Mazur",
+          "nhl_id": 8482802,
+          "pos": "L"
+        },
+        {
+          "jersey": 53,
+          "name": "M. Seider",
+          "nhl_id": 8481542,
+          "pos": "D"
+        },
+        {
+          "jersey": 92,
+          "name": "M. Kasper",
+          "nhl_id": 8483464,
+          "pos": "C"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 35,
+        "name": "M. Postava",
+        "nhl_id": 8485545,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 20,
+          "name": "N. Paul",
+          "nhl_id": 8477426,
+          "pos": "L"
+        },
+        {
+          "jersey": 43,
+          "name": "D. Raddysh",
+          "nhl_id": 8478178,
+          "pos": "D"
+        },
+        {
+          "jersey": 44,
+          "name": "M. Rielly",
+          "nhl_id": 8476853,
+          "pos": "D"
+        },
+        {
+          "jersey": 53,
+          "name": "E. Cowan",
+          "nhl_id": 8484158,
+          "pos": "R"
+        },
+        {
+          "jersey": 91,
+          "name": "J. Tavares",
+          "nhl_id": 8475166,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020595.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020595-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 7,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 87,
+      "event_id": "558-1",
+      "game_id": 2026020558,
+      "period": 2,
+      "time_elapsed": "05:25",
+      "attacking_team": "UTA",
+      "defending_team": "CAR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 5,
+          "name": "J. Chatfield",
+          "nhl_id": 8478970,
+          "pos": "D"
+        },
+        {
+          "jersey": 11,
+          "name": "J. Staal",
+          "nhl_id": 8473533,
+          "pos": "C"
+        },
+        {
+          "jersey": 48,
+          "name": "J. Martinook",
+          "nhl_id": 8476921,
+          "pos": "L"
+        },
+        {
+          "jersey": 74,
+          "name": "J. Slavin",
+          "nhl_id": 8476958,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 32,
+        "name": "B. Bussi",
+        "nhl_id": 8483548,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951,
+          "pos": "C"
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343,
+          "pos": "R"
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699,
+          "pos": "R"
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431,
+          "pos": "C"
+        },
+        {
+          "jersey": 98,
+          "name": "M. Sergachev",
+          "nhl_id": 8479410,
+          "pos": "D"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020558.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-18/games/2026020558-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+      },
+      "official_event_number": 1,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v4",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 91,
+      "event_id": "563-1",
+      "game_id": 2026020563,
+      "period": 1,
+      "time_elapsed": "02:41",
+      "attacking_team": "PIT",
+      "defending_team": "SEA",
+      "defense_on_ice_only": [
+        {
+          "jersey": 26,
+          "name": "R. Winterton",
+          "nhl_id": 8482751,
+          "pos": "C"
+        },
+        {
+          "jersey": 29,
+          "name": "V. Dunn",
+          "nhl_id": 8478407,
+          "pos": "D"
+        },
+        {
+          "jersey": 41,
+          "name": "R. Evans",
+          "nhl_id": 8482858,
+          "pos": "D"
+        },
+        {
+          "jersey": 57,
+          "name": "J. Firkus",
+          "nhl_id": 8483442,
+          "pos": "R"
+        },
+        {
+          "jersey": 71,
+          "name": "M. Wood",
+          "nhl_id": 8484241,
+          "pos": "R"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 35,
+        "name": "J. Daccord",
+        "nhl_id": 8478916,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 14,
+          "name": "N. Robertson",
+          "nhl_id": 8481582,
+          "pos": "L"
+        },
+        {
+          "jersey": 22,
+          "name": "H. Lapierre",
+          "nhl_id": 8482148,
+          "pos": "C"
+        },
+        {
+          "jersey": 25,
+          "name": "E. Soderblom",
+          "nhl_id": 8481725,
+          "pos": "L"
+        },
+        {
+          "jersey": 49,
+          "name": "S. Girard",
+          "nhl_id": 8479398,
+          "pos": "D"
+        },
+        {
+          "jersey": 58,
+          "name": "K. Letang",
+          "nhl_id": 8471724,
+          "pos": "D"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020563.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-19/games/2026020563-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+      },
+      "official_event_number": 1,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 92,
+      "event_id": "563-2",
+      "game_id": 2026020563,
+      "period": 1,
+      "time_elapsed": "11:03",
+      "attacking_team": "SEA",
+      "defending_team": "PIT",
+      "defense_on_ice_only": [
+        {
+          "jersey": 17,
+          "name": "B. Rust",
+          "nhl_id": 8475810,
+          "pos": "R"
+        },
+        {
+          "jersey": 18,
+          "name": "T. Novak",
+          "nhl_id": 8478438,
+          "pos": "C"
+        },
+        {
+          "jersey": 58,
+          "name": "K. Letang",
+          "nhl_id": 8471724,
+          "pos": "D"
+        },
+        {
+          "jersey": 72,
+          "name": "D. Carlile",
+          "nhl_id": 8483398,
+          "pos": "D"
+        },
+        {
+          "jersey": 81,
+          "name": "B. Kindel",
+          "nhl_id": 8485414,
+          "pos": "C"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 37,
+        "name": "A. Silovs",
+        "nhl_id": 8481668,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 7,
+          "name": "J. Eberle",
+          "nhl_id": 8474586,
+          "pos": "R"
+        },
+        {
+          "jersey": 10,
+          "name": "M. Beniers",
+          "nhl_id": 8482665,
+          "pos": "C"
+        },
+        {
+          "jersey": 29,
+          "name": "V. Dunn",
+          "nhl_id": 8478407,
+          "pos": "D"
+        },
+        {
+          "jersey": 41,
+          "name": "R. Evans",
+          "nhl_id": 8482858,
+          "pos": "D"
+        },
+        {
+          "jersey": 84,
+          "name": "K. Kakko",
+          "nhl_id": 8481554,
+          "pos": "R"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020563.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-19/games/2026020563-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+      },
+      "official_event_number": 2,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 93,
+      "event_id": "563-3",
+      "game_id": 2026020563,
+      "period": 1,
+      "time_elapsed": "14:00",
+      "attacking_team": "PIT",
+      "defending_team": "SEA",
+      "defense_on_ice_only": [
+        {
+          "jersey": 28,
+          "name": "J. Mahura",
+          "nhl_id": 8479372,
+          "pos": "D"
+        },
+        {
+          "jersey": 59,
+          "name": "B. Meyers",
+          "nhl_id": 8483570,
+          "pos": "C"
+        },
+        {
+          "jersey": 62,
+          "name": "B. Montour",
+          "nhl_id": 8477986,
+          "pos": "D"
+        },
+        {
+          "jersey": 63,
+          "name": "J. Melanson",
+          "nhl_id": 8482874,
+          "pos": "R"
+        },
+        {
+          "jersey": 74,
+          "name": "B. McMann",
+          "nhl_id": 8482259,
+          "pos": "C"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 35,
+        "name": "J. Daccord",
+        "nhl_id": 8478916,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 6,
+          "name": "K. Korczak",
+          "nhl_id": 8481527,
+          "pos": "D"
+        },
+        {
+          "jersey": 17,
+          "name": "B. Rust",
+          "nhl_id": 8475810,
+          "pos": "R"
+        },
+        {
+          "jersey": 18,
+          "name": "T. Novak",
+          "nhl_id": 8478438,
+          "pos": "C"
+        },
+        {
+          "jersey": 49,
+          "name": "S. Girard",
+          "nhl_id": 8479398,
+          "pos": "D"
+        },
+        {
+          "jersey": 87,
+          "name": "S. Crosby",
+          "nhl_id": 8471675,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020563.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-19/games/2026020563-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+      },
+      "official_event_number": 3,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 94,
+      "event_id": "563-4",
+      "game_id": 2026020563,
+      "period": 2,
+      "time_elapsed": "07:23",
+      "attacking_team": "SEA",
+      "defending_team": "PIT",
+      "defense_on_ice_only": [
+        {
+          "jersey": 6,
+          "name": "K. Korczak",
+          "nhl_id": 8481527,
+          "pos": "D"
+        },
+        {
+          "jersey": 19,
+          "name": "C. Dewar",
+          "nhl_id": 8480980,
+          "pos": "C"
+        },
+        {
+          "jersey": 49,
+          "name": "S. Girard",
+          "nhl_id": 8479398,
+          "pos": "D"
+        },
+        {
+          "jersey": 81,
+          "name": "B. Kindel",
+          "nhl_id": 8485414,
+          "pos": "C"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 37,
+        "name": "A. Silovs",
+        "nhl_id": 8481668,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 7,
+          "name": "J. Eberle",
+          "nhl_id": 8474586,
+          "pos": "R"
+        },
+        {
+          "jersey": 9,
+          "name": "C. Stephenson",
+          "nhl_id": 8476905,
+          "pos": "C"
+        },
+        {
+          "jersey": 10,
+          "name": "M. Beniers",
+          "nhl_id": 8482665,
+          "pos": "C"
+        },
+        {
+          "jersey": 19,
+          "name": "J. McCann",
+          "nhl_id": 8477955,
+          "pos": "L"
+        },
+        {
+          "jersey": 29,
+          "name": "V. Dunn",
+          "nhl_id": 8478407,
+          "pos": "D"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020563.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-19/games/2026020563-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+      },
+      "official_event_number": 4,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v4",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 95,
+      "event_id": "563-6",
+      "game_id": 2026020563,
+      "period": 2,
+      "time_elapsed": "18:36",
+      "attacking_team": "PIT",
+      "defending_team": "SEA",
+      "defense_on_ice_only": [
+        {
+          "jersey": 6,
+          "name": "A. Larsson",
+          "nhl_id": 8476457,
+          "pos": "D"
+        },
+        {
+          "jersey": 26,
+          "name": "R. Winterton",
+          "nhl_id": 8482751,
+          "pos": "C"
+        },
+        {
+          "jersey": 55,
+          "name": "R. Lindgren",
+          "nhl_id": 8479324,
+          "pos": "D"
+        },
+        {
+          "jersey": 57,
+          "name": "J. Firkus",
+          "nhl_id": 8483442,
+          "pos": "R"
+        },
+        {
+          "jersey": 71,
+          "name": "M. Wood",
+          "nhl_id": 8484241,
+          "pos": "R"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 35,
+        "name": "J. Daccord",
+        "nhl_id": 8478916,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 2,
+          "name": "R. McGroarty",
+          "nhl_id": 8483487,
+          "pos": "R"
+        },
+        {
+          "jersey": 41,
+          "name": "V. Koivunen",
+          "nhl_id": 8482758,
+          "pos": "R"
+        },
+        {
+          "jersey": 49,
+          "name": "S. Girard",
+          "nhl_id": 8479398,
+          "pos": "D"
+        },
+        {
+          "jersey": 65,
+          "name": "E. Karlsson",
+          "nhl_id": 8474578,
+          "pos": "D"
+        },
+        {
+          "jersey": 81,
+          "name": "B. Kindel",
+          "nhl_id": 8485414,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020563.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-19/games/2026020563-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+      },
+      "official_event_number": 6,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 96,
+      "event_id": "563-8",
+      "game_id": 2026020563,
+      "period": 3,
+      "time_elapsed": "05:07",
+      "attacking_team": "PIT",
+      "defending_team": "SEA",
+      "defense_on_ice_only": [
+        {
+          "jersey": 6,
+          "name": "A. Larsson",
+          "nhl_id": 8476457,
+          "pos": "D"
+        },
+        {
+          "jersey": 9,
+          "name": "C. Stephenson",
+          "nhl_id": 8476905,
+          "pos": "C"
+        },
+        {
+          "jersey": 19,
+          "name": "J. McCann",
+          "nhl_id": 8477955,
+          "pos": "L"
+        },
+        {
+          "jersey": 55,
+          "name": "R. Lindgren",
+          "nhl_id": 8479324,
+          "pos": "D"
+        },
+        {
+          "jersey": 89,
+          "name": "F. Gaudreau",
+          "nhl_id": 8477919,
+          "pos": "C"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 35,
+        "name": "J. Daccord",
+        "nhl_id": 8478916,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 2,
+          "name": "R. McGroarty",
+          "nhl_id": 8483487,
+          "pos": "R"
+        },
+        {
+          "jersey": 24,
+          "name": "S. Stastney",
+          "nhl_id": 8481056,
+          "pos": "D"
+        },
+        {
+          "jersey": 41,
+          "name": "V. Koivunen",
+          "nhl_id": 8482758,
+          "pos": "R"
+        },
+        {
+          "jersey": 65,
+          "name": "E. Karlsson",
+          "nhl_id": 8474578,
+          "pos": "D"
+        },
+        {
+          "jersey": 81,
+          "name": "B. Kindel",
+          "nhl_id": 8485414,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020563.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-19/games/2026020563-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+      },
+      "official_event_number": 8,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 97,
+      "event_id": "565-1",
+      "game_id": 2026020565,
+      "period": 2,
+      "time_elapsed": "01:19",
+      "attacking_team": "COL",
+      "defending_team": "CAR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 5,
+          "name": "J. Chatfield",
+          "nhl_id": 8478970,
+          "pos": "D"
+        },
+        {
+          "jersey": 20,
+          "name": "S. Aho",
+          "nhl_id": 8478427,
+          "pos": "C"
+        },
+        {
+          "jersey": 28,
+          "name": "W. Carrier",
+          "nhl_id": 8477478,
+          "pos": "L"
+        },
+        {
+          "jersey": 37,
+          "name": "A. Svechnikov",
+          "nhl_id": 8480830,
+          "pos": "R"
+        },
+        {
+          "jersey": 74,
+          "name": "J. Slavin",
+          "nhl_id": 8476958,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 52,
+        "name": "P. Kochetkov",
+        "nhl_id": 8481611,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 7,
+          "name": "D. Toews",
+          "nhl_id": 8478038,
+          "pos": "D"
+        },
+        {
+          "jersey": 11,
+          "name": "B. Nelson",
+          "nhl_id": 8475754,
+          "pos": "C"
+        },
+        {
+          "jersey": 13,
+          "name": "T. Hughes",
+          "nhl_id": 8486171,
+          "pos": "R"
+        },
+        {
+          "jersey": 62,
+          "name": "A. Lehkonen",
+          "nhl_id": 8477476,
+          "pos": "L"
+        },
+        {
+          "jersey": 70,
+          "name": "S. Malinski",
+          "nhl_id": 8484258,
+          "pos": "D"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020565.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-19/games/2026020565-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+      },
+      "official_event_number": 1,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 98,
+      "event_id": "565-2",
+      "game_id": 2026020565,
+      "period": 2,
+      "time_elapsed": "10:34",
+      "attacking_team": "CAR",
+      "defending_team": "COL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 8,
+          "name": "C. Makar",
+          "nhl_id": 8480069,
+          "pos": "D"
+        },
+        {
+          "jersey": 27,
+          "name": "B. Kulak",
+          "nhl_id": 8476967,
+          "pos": "D"
+        },
+        {
+          "jersey": 88,
+          "name": "M. Necas",
+          "nhl_id": 8480039,
+          "pos": "C"
+        },
+        {
+          "jersey": 91,
+          "name": "N. Kadri",
+          "nhl_id": 8475172,
+          "pos": "C"
+        },
+        {
+          "jersey": 92,
+          "name": "G. Landeskog",
+          "nhl_id": 8476455,
+          "pos": "L"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 41,
+        "name": "S. Wedgewood",
+        "nhl_id": 8475809,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 5,
+          "name": "J. Chatfield",
+          "nhl_id": 8478970,
+          "pos": "D"
+        },
+        {
+          "jersey": 11,
+          "name": "J. Staal",
+          "nhl_id": 8473533,
+          "pos": "C"
+        },
+        {
+          "jersey": 24,
+          "name": "S. Jarvis",
+          "nhl_id": 8482093,
+          "pos": "R"
+        },
+        {
+          "jersey": 27,
+          "name": "N. Ehlers",
+          "nhl_id": 8477940,
+          "pos": "L"
+        },
+        {
+          "jersey": 74,
+          "name": "J. Slavin",
+          "nhl_id": 8476958,
+          "pos": "D"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020565.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-19/games/2026020565-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+      },
+      "official_event_number": 2,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 99,
+      "event_id": "565-3",
+      "game_id": 2026020565,
+      "period": 2,
+      "time_elapsed": "16:13",
+      "attacking_team": "COL",
+      "defending_team": "CAR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 5,
+          "name": "J. Chatfield",
+          "nhl_id": 8478970,
+          "pos": "D"
+        },
+        {
+          "jersey": 20,
+          "name": "S. Aho",
+          "nhl_id": 8478427,
+          "pos": "C"
+        },
+        {
+          "jersey": 24,
+          "name": "S. Jarvis",
+          "nhl_id": 8482093,
+          "pos": "R"
+        },
+        {
+          "jersey": 37,
+          "name": "A. Svechnikov",
+          "nhl_id": 8480830,
+          "pos": "R"
+        },
+        {
+          "jersey": 74,
+          "name": "J. Slavin",
+          "nhl_id": 8476958,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 52,
+        "name": "P. Kochetkov",
+        "nhl_id": 8481611,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 7,
+          "name": "D. Toews",
+          "nhl_id": 8478038,
+          "pos": "D"
+        },
+        {
+          "jersey": 11,
+          "name": "B. Nelson",
+          "nhl_id": 8475754,
+          "pos": "C"
+        },
+        {
+          "jersey": 13,
+          "name": "T. Hughes",
+          "nhl_id": 8486171,
+          "pos": "R"
+        },
+        {
+          "jersey": 62,
+          "name": "A. Lehkonen",
+          "nhl_id": 8477476,
+          "pos": "L"
+        },
+        {
+          "jersey": 71,
+          "name": "J. Schwartz",
+          "nhl_id": 8475768,
+          "pos": "L"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020565.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-19/games/2026020565-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+      },
+      "official_event_number": 3,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 102,
+      "event_id": "565-6",
+      "game_id": 2026020565,
+      "period": 3,
+      "time_elapsed": "19:43",
+      "attacking_team": "COL",
+      "defending_team": "CAR",
+      "defense_on_ice_only": [
+        {
+          "jersey": 5,
+          "name": "J. Chatfield",
+          "nhl_id": 8478970,
+          "pos": "D"
+        },
+        {
+          "jersey": 11,
+          "name": "J. Staal",
+          "nhl_id": 8473533,
+          "pos": "C"
+        },
+        {
+          "jersey": 48,
+          "name": "J. Martinook",
+          "nhl_id": 8476921,
+          "pos": "L"
+        },
+        {
+          "jersey": 74,
+          "name": "J. Slavin",
+          "nhl_id": 8476958,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 52,
+        "name": "P. Kochetkov",
+        "nhl_id": 8481611,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 8,
+          "name": "C. Makar",
+          "nhl_id": 8480069,
+          "pos": "D"
+        },
+        {
+          "jersey": 11,
+          "name": "B. Nelson",
+          "nhl_id": 8475754,
+          "pos": "C"
+        },
+        {
+          "jersey": 13,
+          "name": "T. Hughes",
+          "nhl_id": 8486171,
+          "pos": "R"
+        },
+        {
+          "jersey": 62,
+          "name": "A. Lehkonen",
+          "nhl_id": 8477476,
+          "pos": "L"
+        },
+        {
+          "jersey": 91,
+          "name": "N. Kadri",
+          "nhl_id": 8475172,
+          "pos": "C"
+        },
+        {
+          "jersey": 92,
+          "name": "G. Landeskog",
+          "nhl_id": 8476455,
+          "pos": "L"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020565.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-19/games/2026020565-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6"
+      },
+      "official_event_number": 6,
+      "official_event_type": "GOAL",
+      "strength_verified": "6v4",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 107,
+      "event_id": "593-4",
+      "game_id": 2026020593,
+      "period": 2,
+      "time_elapsed": "04:31",
+      "attacking_team": "PIT",
+      "defending_team": "BUF",
+      "defense_on_ice_only": [
+        {
+          "jersey": 4,
+          "name": "B. Schneider",
+          "nhl_id": 8482073,
+          "pos": "D"
+        },
+        {
+          "jersey": 9,
+          "name": "J. Norris",
+          "nhl_id": 8480064,
+          "pos": "C"
+        },
+        {
+          "jersey": 19,
+          "name": "P. Krebs",
+          "nhl_id": 8481522,
+          "pos": "C"
+        },
+        {
+          "jersey": 22,
+          "name": "J. Quinn",
+          "nhl_id": 8482097,
+          "pos": "R"
+        },
+        {
+          "jersey": 25,
+          "name": "O. Power",
+          "nhl_id": 8482671,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 92,
+        "name": "C. Ellis",
+        "nhl_id": 8481551,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 14,
+          "name": "N. Robertson",
+          "nhl_id": 8481582,
+          "pos": "L"
+        },
+        {
+          "jersey": 22,
+          "name": "H. Lapierre",
+          "nhl_id": 8482148,
+          "pos": "C"
+        },
+        {
+          "jersey": 25,
+          "name": "E. Soderblom",
+          "nhl_id": 8481725,
+          "pos": "L"
+        },
+        {
+          "jersey": 58,
+          "name": "K. Letang",
+          "nhl_id": 8471724,
+          "pos": "D"
+        },
+        {
+          "jersey": 72,
+          "name": "D. Carlile",
+          "nhl_id": 8483398,
+          "pos": "D"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020593.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020593-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 4,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 108,
+      "event_id": "593-5",
+      "game_id": 2026020593,
+      "period": 2,
+      "time_elapsed": "14:39",
+      "attacking_team": "PIT",
+      "defending_team": "BUF",
+      "defense_on_ice_only": [
+        {
+          "jersey": 4,
+          "name": "B. Schneider",
+          "nhl_id": 8482073,
+          "pos": "D"
+        },
+        {
+          "jersey": 9,
+          "name": "J. Norris",
+          "nhl_id": 8480064,
+          "pos": "C"
+        },
+        {
+          "jersey": 19,
+          "name": "P. Krebs",
+          "nhl_id": 8481522,
+          "pos": "C"
+        },
+        {
+          "jersey": 22,
+          "name": "J. Quinn",
+          "nhl_id": 8482097,
+          "pos": "R"
+        },
+        {
+          "jersey": 25,
+          "name": "O. Power",
+          "nhl_id": 8482671,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 92,
+        "name": "C. Ellis",
+        "nhl_id": 8481551,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 6,
+          "name": "K. Korczak",
+          "nhl_id": 8481527,
+          "pos": "D"
+        },
+        {
+          "jersey": 19,
+          "name": "C. Dewar",
+          "nhl_id": 8480980,
+          "pos": "C"
+        },
+        {
+          "jersey": 23,
+          "name": "B. Zonnon",
+          "nhl_id": 8485351,
+          "pos": "R"
+        },
+        {
+          "jersey": 77,
+          "name": "N. Blankenburg",
+          "nhl_id": 8483565,
+          "pos": "D"
+        },
+        {
+          "jersey": 84,
+          "name": "A. Calvert",
+          "nhl_id": 8483833,
+          "pos": "C"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020593.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020593-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 5,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 110,
+      "event_id": "593-7",
+      "game_id": 2026020593,
+      "period": 3,
+      "time_elapsed": "12:59",
+      "attacking_team": "BUF",
+      "defending_team": "PIT",
+      "defense_on_ice_only": [
+        {
+          "jersey": 6,
+          "name": "K. Korczak",
+          "nhl_id": 8481527,
+          "pos": "D"
+        },
+        {
+          "jersey": 17,
+          "name": "B. Rust",
+          "nhl_id": 8475810,
+          "pos": "R"
+        },
+        {
+          "jersey": 18,
+          "name": "T. Novak",
+          "nhl_id": 8478438,
+          "pos": "C"
+        },
+        {
+          "jersey": 77,
+          "name": "N. Blankenburg",
+          "nhl_id": 8483565,
+          "pos": "D"
+        },
+        {
+          "jersey": 87,
+          "name": "S. Crosby",
+          "nhl_id": 8471675,
+          "pos": "C"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 1,
+        "name": "S. Murashov",
+        "nhl_id": 8483703,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 6,
+          "name": "Z. Benson",
+          "nhl_id": 8484145,
+          "pos": "L"
+        },
+        {
+          "jersey": 21,
+          "name": "C. Timmins",
+          "nhl_id": 8479982,
+          "pos": "D"
+        },
+        {
+          "jersey": 25,
+          "name": "O. Power",
+          "nhl_id": 8482671,
+          "pos": "D"
+        },
+        {
+          "jersey": 72,
+          "name": "T. Thompson",
+          "nhl_id": 8479420,
+          "pos": "C"
+        },
+        {
+          "jersey": 91,
+          "name": "J. Doan",
+          "nhl_id": 8482659,
+          "pos": "R"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/GS020593.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-23/games/2026020593-v1.json",
+        "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+      },
+      "official_event_number": 7,
+      "official_event_type": "GOAL",
+      "strength_verified": "5v5",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 299,
+      "event_id": "534-stop",
+      "game_id": 2026020534,
+      "period": 2,
+      "time_elapsed": "04:28",
+      "attacking_team": "UTA",
+      "defending_team": "COL",
+      "defense_on_ice_only": [
+        {
+          "jersey": 11,
+          "name": "B. Nelson",
+          "nhl_id": 8475754,
+          "pos": "C"
+        },
+        {
+          "jersey": 62,
+          "name": "A. Lehkonen",
+          "nhl_id": 8477476,
+          "pos": "L"
+        },
+        {
+          "jersey": 7,
+          "name": "D. Toews",
+          "nhl_id": 8478038,
+          "pos": "D"
+        },
+        {
+          "jersey": 8,
+          "name": "C. Makar",
+          "nhl_id": 8480069,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 41,
+        "name": "S. Wedgewood",
+        "nhl_id": 8475809,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951,
+          "pos": "C"
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431,
+          "pos": "C"
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343,
+          "pos": "R"
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699,
+          "pos": "R"
+        },
+        {
+          "jersey": 26,
+          "name": "D. Simashev",
+          "nhl_id": 8484386,
+          "pos": "D"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/PL020534.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+        "commit": "19c05235756794140416febe575c258b034d515f"
+      },
+      "official_event_number": 108,
+      "official_event_type": "SHOT_ON_GOAL_SAVE",
+      "strength_verified": "5v4",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    },
+    {
+      "lookup_row": 142,
+      "event_id": "567-mittelstadt-save",
+      "game_id": 2026020567,
+      "period": 2,
+      "time_elapsed": "11:46",
+      "attacking_team": "BOS",
+      "defending_team": "NJD",
+      "defense_on_ice_only": [
+        {
+          "jersey": 86,
+          "name": "J. Hughes",
+          "nhl_id": 8481559,
+          "pos": "C"
+        },
+        {
+          "jersey": 63,
+          "name": "J. Bratt",
+          "nhl_id": 8479407,
+          "pos": "L"
+        },
+        {
+          "jersey": 43,
+          "name": "L. Hughes",
+          "nhl_id": 8482684,
+          "pos": "D"
+        },
+        {
+          "jersey": 71,
+          "name": "J. Siegenthaler",
+          "nhl_id": 8478399,
+          "pos": "D"
+        }
+      ],
+      "goalie_at_event": {
+        "jersey": 34,
+        "name": "J. Allen",
+        "nhl_id": 8474596,
+        "pos": "G"
+      },
+      "attack_on_ice": [
+        {
+          "jersey": 11,
+          "name": "C. Mittelstadt",
+          "nhl_id": 8479999,
+          "pos": "C"
+        },
+        {
+          "jersey": 10,
+          "name": "J. Peterka",
+          "nhl_id": 8482175,
+          "pos": "R"
+        },
+        {
+          "jersey": 20,
+          "name": "H. Jokiharju",
+          "nhl_id": 8480035,
+          "pos": "D"
+        },
+        {
+          "jersey": 42,
+          "name": "F. Brunet",
+          "nhl_id": 8483017,
+          "pos": "D"
+        }
+      ],
+      "source_game_sheet": "https://www.nhl.com/scores/htmlreports/20262027/PL020567.HTM",
+      "source_game_roster": {
+        "path": "data/shadow/daily-archive/2026-12-20/games/2026020567-v1.json",
+        "commit": "76f6746f2436bb84e7158993828b01b1281f4791"
+      },
+      "official_event_number": 189,
+      "official_event_type": "SHOT_ON_GOAL_SAVE",
+      "strength_verified": "4v4",
+      "limitation": "At-event exposure only; not a coverage assignment or causal effect."
+    }
+  ],
+  "unresolved": [
+    {
+      "event_id": "558-stop2",
+      "reason": "Official PL 3rd 08:30 Staal shot recorded as wide right (MISS), 08:31 save narrative not matched; do not treat this as confirmed goalie save. The close chance may reflect recap but event conflict remains.",
+      "source": "https://www.nhl.com/scores/htmlreports/20262027/PL020558.HTM"
+    },
+    {
+      "event_id": "540-disallowed",
+      "reason": "Official PL overturned offside at 00:48 instead of raw 00:54; no exact time match and no same-game structured roster in archive. Preserve original, verify separately.",
+      "source": "https://www.nhl.com/scores/htmlreports/20262027/PL020540.HTM"
+    },
+    {
+      "event_ids": [
+        "596-1",
+        "596-2",
+        "596-3",
+        "596-4",
+        "597-1",
+        "597-2",
+        "597-3",
+        "597-4",
+        "597-5",
+        "597-6",
+        "597-7",
+        "600-post"
+      ],
+      "reason": "GS/PL not accessible via web reader; retain gaps."
+    }
+  ],
+  "coverage": {
+    "new_defense_rows": 33,
+    "goals": 31,
+    "confirmed_non_goal_events": 2,
+    "total_missing_after": 53,
+    "prior_missing_direct": 3,
+    "raw_count": 317
+  },
+  "retrieval_test": {
+    "query": {
+      "attacking_team": "FLA",
+      "defending_team": "STL",
+      "strength": "5v4",
+      "defender_id": 8476892
+    },
+    "event_ids": [
+      "586-7",
+      "586-8",
+      "586-9"
+    ],
+    "interpretation": "Three PP goals in same game with Parayko present: Reinhart loose puck/netfront, Barkov faceoff and point rebound, Verhaeghe scramble recovery. Different defensive units, not a proven individual weakness or rate; use as a conditional netfront-recovery mechanism, not a pick. Verified stopped example 534-stop UTA Schmaltz one-timer on COL Nelson/Lehkonen/Toews/Makar PK as separate matchup case; not same-system proof."
+  }
+}
