@@ -1,0 +1,1549 @@
+{
+  "schema": "tactical-scheme-evidence-supplement-v1",
+  "status": "RESEARCH_ONLY",
+  "as_of_kst": "2026-12-25T12:30:00+09:00",
+  "target": 2026020610,
+  "parent": {
+    "path": "data/shadow/tactical-evidence/2026-12-24/UTA-LAK-direct-v1.json",
+    "commit": "69f519f2617c9c505063111796fc5a2ac4e9c933"
+  },
+  "sources": {
+    "whitney": "https://lakingsinsider.com/2026/09/25/assistant-coach-ray-whitney-on-successful-power-plays-training-camp-day-9-primer/",
+    "preseason": "https://mayorsmanor.com/2026/09/xs-and-os-an-early-look-at-the-kings-all-new-power-play/",
+    "lock": "https://lakingsinsider.com/2026/12/05/12-5-preview-kings-straddling-the-comeback-line-speed-attitude-turcotte-forsberg-in-31-on-first-win/",
+    "old113": "https://www.nhl.com/news/utah-dialed-in-mentally-on-quest-to-make-2026-postseason",
+    "team396": "https://www.nhl.com/utah/news/full-team-effort-leads-utah-to-4-3-win-over-minnesota-game-story-11-25-26",
+    "rec396": "https://www.nhl.com/wild/news/utah-mammoth-minnesota-wild-game-recap-november-25-2026-x7205",
+    "team507": "https://www.nhl.com/utah/news/utah-bounces-back-with-divisional-win-game-story-12-10-26",
+    "line1222": "https://lakingsinsider.com/2026/12/22/12-22-preview-forsberg-starts-final-game-before-break-fiala-out-perry-in-tonights-mentality-zuccarello-returns/",
+    "practice1111": "https://lakingsinsider.com/2026/11/11/11-11-practice-notes-forward-line-combinations-zuccarello-talks-return-to-lineup-doughty-gustafsson-dont-practice/",
+    "gs396": "https://www.nhl.com/scores/htmlreports/20262027/GS020396.HTM",
+    "ro396": "https://www.nhl.com/scores/htmlreports/20262027/RO020396.HTM",
+    "es396": "https://www.nhl.com/scores/htmlreports/20262027/ES020396.HTM",
+    "gs474": "https://www.nhl.com/scores/htmlreports/20262027/GS020474.HTM",
+    "ro474": "https://www.nhl.com/scores/htmlreports/20262027/RO020474.HTM",
+    "es474": "https://www.nhl.com/scores/htmlreports/20262027/ES020474.HTM",
+    "pl474": "https://www.nhl.com/scores/htmlreports/20262027/PL020474.HTM"
+  },
+  "events": [
+    {
+      "event_id": "474-fiala-save41",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 1,
+      "time_elapsed": "07:00",
+      "attacking_team": "LAK",
+      "defending_team": "UTA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+          "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "SAVE",
+      "detail": "35-ft slap shot denied, different LAK unit.",
+      "score_before_att_def": [
+        2,
+        0
+      ],
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "gs474",
+        "ro474",
+        "pl474"
+      ],
+      "shot_distance_ft": 35,
+      "official_event_number": 41,
+      "attack_on_ice": [
+        {
+          "name": "M. Zuccarello",
+          "nhl_id": 8475692,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "J. Armia",
+          "nhl_id": 8476469,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "E. Haula",
+          "nhl_id": 8475287,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "D. Doughty",
+          "nhl_id": 8474563,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ]
+    },
+    {
+      "event_id": "474-fiala-save158",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 2,
+      "time_elapsed": "07:48",
+      "attacking_team": "LAK",
+      "defending_team": "UTA",
+      "strength": "5v3",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_tip_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+          "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "SAVE",
+      "detail": "8-ft tip-in denied while two men up.",
+      "score_before_att_def": [
+        3,
+        0
+      ],
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "gs474",
+        "ro474",
+        "pl474"
+      ],
+      "shot_distance_ft": 8,
+      "official_event_number": 158,
+      "attack_on_ice": [
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "Q. Byfield",
+          "nhl_id": 8482124,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ]
+    },
+    {
+      "event_id": "474-fiala-save159",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 2,
+      "time_elapsed": "07:56",
+      "attacking_team": "LAK",
+      "defending_team": "UTA",
+      "strength": "5v3",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+          "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "SAVE",
+      "detail": "11-ft wrist shot stopped.",
+      "score_before_att_def": [
+        3,
+        0
+      ],
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "gs474",
+        "ro474",
+        "pl474"
+      ],
+      "shot_distance_ft": 11,
+      "official_event_number": 159,
+      "attack_on_ice": [
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "Q. Byfield",
+          "nhl_id": 8482124,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ]
+    },
+    {
+      "event_id": "474-panarin-save162",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 2,
+      "time_elapsed": "08:35",
+      "attacking_team": "LAK",
+      "defending_team": "UTA",
+      "strength": "5v3",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+          "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "SAVE",
+      "detail": "45-ft wrist shot stopped.",
+      "score_before_att_def": [
+        3,
+        0
+      ],
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "gs474",
+        "ro474",
+        "pl474"
+      ],
+      "shot_distance_ft": 45,
+      "official_event_number": 162,
+      "attack_on_ice": [
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "Q. Byfield",
+          "nhl_id": 8482124,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ]
+    },
+    {
+      "event_id": "474-laferriere-miss163",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 2,
+      "time_elapsed": "08:42",
+      "attacking_team": "LAK",
+      "defending_team": "UTA",
+      "strength": "5v3",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_missed_shot",
+      "attack_players": [
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+          "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "SHOT_MISSED",
+      "detail": "29-ft slap shot flubbed wide; not goalie save or block.",
+      "score_before_att_def": [
+        3,
+        0
+      ],
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "gs474",
+        "ro474",
+        "pl474"
+      ],
+      "shot_distance_ft": 29,
+      "official_event_number": 163,
+      "attack_on_ice": [
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "Q. Byfield",
+          "nhl_id": 8482124,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ]
+    },
+    {
+      "event_id": "474-fiala-save164",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 2,
+      "time_elapsed": "09:05",
+      "attacking_team": "LAK",
+      "defending_team": "UTA",
+      "strength": "5v3",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_tip_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Stenlund",
+          "nhl_id": 8478831,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "M. Weegar",
+          "nhl_id": 8477346,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+          "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "SAVE",
+      "detail": "7-ft tip-in denied; Kempe goal seven seconds later is official 5v4 with Simashev back on ice.",
+      "score_before_att_def": [
+        3,
+        0
+      ],
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "gs474",
+        "ro474",
+        "pl474"
+      ],
+      "shot_distance_ft": 7,
+      "official_event_number": 164,
+      "attack_on_ice": [
+        {
+          "name": "A. Kempe",
+          "nhl_id": 8477960,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Laferriere",
+          "nhl_id": 8482155,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "Q. Byfield",
+          "nhl_id": 8482124,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Panarin",
+          "nhl_id": 8478550,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Fiala",
+          "nhl_id": 8477942,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ]
+    },
+    {
+      "event_id": "474-guenther-save107",
+      "game_id": 2026020474,
+      "event_date_et": "2026-12-05",
+      "period": 1,
+      "time_elapsed": "19:19",
+      "attacking_team": "UTA",
+      "defending_team": "LAK",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "PP_SOG_saved_distance_proxy",
+      "attack_players": [
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "Q. Byfield",
+          "nhl_id": 8482124,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8481732,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "D. Doughty",
+          "nhl_id": 8474563,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "M. Anderson",
+          "nhl_id": 8479998,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "A. Forsberg",
+        "nhl_id": 8476341,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+          "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "SAVE",
+      "detail": "14-ft wrist shot stopped; UTA point player Simashev then, not later returning Sergachev.",
+      "score_before_att_def": [
+        0,
+        3
+      ],
+      "opportunities": null,
+      "evidence_type": "DIRECT_SAME_SEASON",
+      "source_refs": [
+        "gs474",
+        "ro474",
+        "pl474"
+      ],
+      "shot_distance_ft": 14,
+      "official_event_number": 107,
+      "attack_on_ice": [
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ]
+    },
+    {
+      "event_id": "396-crouse-tip",
+      "game_id": 2026020396,
+      "event_date_et": "2026-11-25",
+      "period": 1,
+      "time_elapsed": "06:17",
+      "attacking_team": "UTA",
+      "defending_team": "MIN",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "high_circle_shot_netfront_tip",
+      "attack_players": [
+        {
+          "name": "L. Crouse",
+          "nhl_id": 8478474,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Peeke",
+          "nhl_id": 8479369,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Brink",
+          "nhl_id": 8481553,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "B. Coleman",
+          "nhl_id": 8476399,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "M. Kiersted",
+          "nhl_id": 8482641,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "J. Spurgeon",
+          "nhl_id": 8474716,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "M. McCarron",
+          "nhl_id": 8477446,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "J. Wallstedt",
+        "nhl_id": 8482661,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+          "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "GOAL",
+      "detail": "Trocheck shot redirected by Crouse at net. Coach game-wide entry denial and forecheck praise; no exact shape for this goal.",
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "opportunities": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "source_refs": [
+        "gs396",
+        "ro396",
+        "rec396"
+      ]
+    },
+    {
+      "event_id": "396-cooley-PP",
+      "game_id": 2026020396,
+      "event_date_et": "2026-11-25",
+      "period": 2,
+      "time_elapsed": "02:44",
+      "attacking_team": "UTA",
+      "defending_team": "MIN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "early_PP_short_side_finish",
+      "attack_players": [
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "M. Sergachev",
+          "nhl_id": 8479410,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020588-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "B. Coleman",
+          "nhl_id": 8476399,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "D. Yurov",
+          "nhl_id": 8483525,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "J. Brodin",
+          "nhl_id": 8476463,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020598-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        },
+        {
+          "name": "J. Spurgeon",
+          "nhl_id": 8474716,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "J. Wallstedt",
+        "nhl_id": 8482661,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+          "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "GOAL",
+      "detail": "Cooley scored 10 seconds into PP, actual Sergachev and Trocheck then instead of December5 Simashev and no Schmaltz.",
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "opportunities": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "source_refs": [
+        "gs396",
+        "ro396",
+        "rec396"
+      ],
+      "attack_on_ice": [
+        {
+          "name": "C. Keller",
+          "nhl_id": 8479343,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "V. Trocheck",
+          "nhl_id": 8476389,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "M. Sergachev",
+          "nhl_id": 8479410,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020588-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        }
+      ]
+    },
+    {
+      "event_id": "396-coleman-rush",
+      "game_id": 2026020396,
+      "event_date_et": "2026-11-25",
+      "period": 2,
+      "time_elapsed": "08:11",
+      "attacking_team": "MIN",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "transition",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "breakaway_own_rebound",
+      "attack_players": [
+        {
+          "name": "B. Coleman",
+          "nhl_id": 8476399,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "J. Brodin",
+          "nhl_id": 8476463,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020598-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        },
+        {
+          "name": "M. McCarron",
+          "nhl_id": 8477446,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "J. McBain",
+          "nhl_id": 8480855,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "B. Hayton",
+          "nhl_id": 8480849,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "K. Yamamoto",
+          "nhl_id": 8479977,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-11/games/2026020507-v1.json",
+            "commit": "a0e948b6f8eea4509f51f28388d32802c030d007"
+          }
+        },
+        {
+          "name": "N. DeSimone",
+          "nhl_id": 8480084,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "M. Sergachev",
+          "nhl_id": 8479410,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-22/games/2026020588-v1.json",
+            "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+          "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "GOAL",
+      "detail": "Coleman broke in alone and finished own rebound; despite coach entry-denial report UTA conceded this transition.",
+      "score_before_att_def": [
+        1,
+        3
+      ],
+      "opportunities": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "source_refs": [
+        "gs396",
+        "ro396",
+        "rec396"
+      ]
+    },
+    {
+      "event_id": "396-guenther-turnover",
+      "game_id": 2026020396,
+      "event_date_et": "2026-11-25",
+      "period": 2,
+      "time_elapsed": "19:11",
+      "attacking_team": "UTA",
+      "defending_team": "MIN",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "opponent_DZ_turnover_low_circle_one_timer",
+      "attack_players": [
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8475314,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "M. Boldy",
+          "nhl_id": 8481557,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "J. Eriksson Ek",
+          "nhl_id": 8478493,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "J. Spurgeon",
+          "nhl_id": 8474716,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "D. Spacek",
+          "nhl_id": 8483766,
+          "id_source": {
+            "url": "https://www.nhl.com/wild/player/david-spacek-8483766/stats"
+          }
+        },
+        {
+          "name": "K. Kaprizov",
+          "nhl_id": 8478864,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-23/games/2026020598-v1.json",
+            "commit": "9d257561d4c09720697c50f4b405ac5b20003276"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "J. Wallstedt",
+        "nhl_id": 8482661,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+          "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "GOAL",
+      "detail": "Guenther one-timer from low left circle after MIN defensive-zone turnover.",
+      "score_before_att_def": [
+        3,
+        2
+      ],
+      "opportunities": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "source_refs": [
+        "gs396",
+        "ro396",
+        "rec396"
+      ]
+    },
+    {
+      "event_id": "396-coleman-tip",
+      "game_id": 2026020396,
+      "event_date_et": "2026-11-25",
+      "period": 3,
+      "time_elapsed": "15:56",
+      "attacking_team": "MIN",
+      "defending_team": "UTA",
+      "strength": "5v5",
+      "phase": "offensive_zone",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "pattern": "slot_shot_netfront_deflection",
+      "attack_players": [
+        {
+          "name": "B. Coleman",
+          "nhl_id": 8476399,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "D. Yurov",
+          "nhl_id": 8483525,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+            "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50"
+          }
+        },
+        {
+          "name": "Y. Trenin",
+          "nhl_id": 8478508,
+          "id_source": {
+            "url": "https://www.nhl.com/wild/player/yakov-trenin-8478508/stats"
+          }
+        }
+      ],
+      "defense_players": [
+        {
+          "name": "D. Guenther",
+          "nhl_id": 8482699,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "D. Simashev",
+          "nhl_id": 8484386,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "N. DeSimone",
+          "nhl_id": 8480084,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "A. Lee",
+          "nhl_id": 8475314,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        },
+        {
+          "name": "L. Cooley",
+          "nhl_id": 8483431,
+          "id_source": {
+            "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+            "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+          }
+        }
+      ],
+      "goalie": {
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872,
+        "id_source": {
+          "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+          "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746"
+        }
+      },
+      "defense_player_role": "Actual on-ice opposition, no inferred assignment.",
+      "outcome": "GOAL",
+      "detail": "Yurov shot deflected by Coleman cut lead to one; UTA later held.",
+      "score_before_att_def": [
+        2,
+        4
+      ],
+      "opportunities": null,
+      "evidence_type": "OTHER_OPPONENT_PATTERN_EXAMPLE",
+      "source_refs": [
+        "gs396",
+        "ro396",
+        "rec396"
+      ]
+    }
+  ],
+  "scheme_context": [
+    {
+      "team": "UTA",
+      "coach": "Andre Tourigny",
+      "phase": "neutral_zone",
+      "reported_formation": "LOCK_UNSPECIFIED",
+      "status": "CURRENT_PRIMARY_COACH_ENTRY_DENIAL_AND_BEAT_DESCRIPTION_HISTORICAL_1-1-3_ONLY",
+      "detail": "Tourigny Nov25 reports zone-entry denial, D-zone battles and pace versus MIN. Dooley Dec5 describes lock different from 1-2-2 and two-man forecheck; prior March coach 1-1-3 not current verification. 396 Coleman solo counter proves entry denial not universal. Direct 474 early LA stretch-pass goal, but Dec5 injured D personnel differs from return Marino/Schmidt/Sergachev. Do not treat lock as verified 1-1-3 today.",
+      "source_refs": [
+        "team396",
+        "rec396",
+        "lock",
+        "old113",
+        "team507"
+      ],
+      "linked_event_ids": [
+        "474-1",
+        "396-coleman-rush",
+        "396-guenther-turnover"
+      ]
+    },
+    {
+      "team": "LAK",
+      "coach": "Peter Laviolette; Ray Whitney",
+      "phase": "power_play",
+      "reported_formation": "1-3-1_TO_BOX",
+      "status": "COACH_INTENT_AND_PRESEASON_NAMED_TACTICAL_DESCRIPTION",
+      "detail": "Whitney September described variable base shapes. Mayor's Manor preseason Anaheim analysis describes rotation and low/cross-slot feed to Zuccarello, plus double-drop with Clarke then Kempe/Panarin. Preseason, not a regular-season timing/geometry verification. Nov11 practice five forwards; direct 474 same five at 5v3 and at Kempe 5v4 goal, but Fiala missed Dec22, verify current line. Don't assign all five positions from on-ice list.",
+      "source_refs": [
+        "whitney",
+        "preseason",
+        "practice1111",
+        "line1222",
+        "pl474"
+      ],
+      "linked_event_ids": [
+        "474-4",
+        "474-fiala-save158",
+        "474-fiala-save159",
+        "474-fiala-save164"
+      ]
+    }
+  ],
+  "team_PP_observed_denominators": [
+    {
+      "game_id": 2026020396,
+      "attacking_team": "UTA",
+      "defending_team": "MIN",
+      "goals": 1,
+      "opportunities": 2,
+      "PP_seconds": 130,
+      "PP_SOG": 2,
+      "PP_SOG_per_120s": 1.85,
+      "source_refs": [
+        "gs396",
+        "es396"
+      ],
+      "notes": "Normal team PP totals."
+    },
+    {
+      "game_id": 2026020396,
+      "attacking_team": "MIN",
+      "defending_team": "UTA",
+      "goals": 1,
+      "opportunities": 6,
+      "PP_seconds": 569,
+      "PP_SOG": 4,
+      "PP_SOG_per_120s": 0.84,
+      "source_refs": [
+        "gs396",
+        "es396"
+      ],
+      "notes": "Includes 4v3 period; total does not measure geometry."
+    },
+    {
+      "game_id": 2026020474,
+      "attacking_team": "UTA",
+      "defending_team": "LAK",
+      "goals": 0,
+      "opportunities": 3,
+      "PP_seconds": 261,
+      "PP_SOG": 3,
+      "PP_SOG_per_120s": 1.38,
+      "source_refs": [
+        "gs474",
+        "es474"
+      ],
+      "notes": "Team 5v4 shots."
+    },
+    {
+      "game_id": 2026020474,
+      "attacking_team": "LAK",
+      "defending_team": "UTA",
+      "goals": 1,
+      "opportunities": 5,
+      "PP_seconds": 384,
+      "PP_SOG": 11,
+      "PP_SOG_per_120s": 3.44,
+      "source_refs": [
+        "gs474",
+        "es474"
+      ],
+      "notes": "Split 5v4 1 goal/7 SOG in 4:43, 5v3 0/4 SOG in 1:41. GS official opportunities are team total, do not sum strength-occurrence subtotals as equivalent."
+    }
+  ],
+  "bounded_5v3": {
+    "game_id": 2026020474,
+    "period": 2,
+    "attacking_team": "LAK",
+    "defending_team": "UTA",
+    "duration_seconds": 101,
+    "shots_on_goal": 4,
+    "goals": 0,
+    "linked_all_SOG_event_ids": [
+      "474-fiala-save158",
+      "474-fiala-save159",
+      "474-panarin-save162",
+      "474-fiala-save164"
+    ],
+    "other_observed_attempts": [
+      "474-laferriere-miss163"
+    ],
+    "note": "Official ES confirms these four are all 5v3 SOG. One additional miss verified; not asserted all attempts. Three PK skaters Trocheck/Stenlund/Weegar and same five LA attackers; three close attempts 7/8/11 ft saved. Not proof of effective shape or a chance-denial rate; same team scores seconds later at 5v4."
+  },
+  "conditional_matchup": {
+    "target": 2026020610,
+    "attack_vs_defense": "LA speed/stretch pass and interior attack vs Utah lock; compare actual present D pair after return and reciprocal Utah forecheck/low-circle finishes. Separate LA five-forward 5v4 from 5v3 and UTA PP point player changes. Check Fiala availability after Dec22 and fresh expected line. Direct 474 score from early 3-0, NOT all strengths equally repeatable. UTA 396 pace/entry denial with countercases, 474 clean 5v3 kill yielded close shots even with no goals. No route labeled same exact shape without evidence; do not infer final result."
+  },
+  "audit": {
+    "new_exact_events": 12,
+    "goals": 5,
+    "non_goals": 7,
+    "verified_actual_geometry": 0,
+    "formation_specific_denominator": 0,
+    "team_PP_rows": 4,
+    "observed_5v3_SOG_all_verified": true,
+    "existing_index_collision_count": 0,
+    "source_ref_valid": true
+  }
+}
