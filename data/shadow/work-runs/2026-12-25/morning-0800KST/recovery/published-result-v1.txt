@@ -1,0 +1,5 @@
+**12월 25일 NHL 경기 없음**
+
+크리스마스 휴식기로 오늘은 분석 대상이 없어. 공식 일정 재확인 결과 다음 경기는 12월 27일 오전 8시 탬파베이 @ 플로리다이며, 이날 총 11경기가 예정돼 있어. genui{"citation":{"refs":["turn175521903search1","turn311609047sports0"]}}
+
+오늘은 적중률 집계에서 제외했어. [NHL_2026-12-25_Single_Chat_Full_Slate.md](sandbox:/workspace/scratch/8ba6525c53c1/NHL_2026-12-25_Single_Chat_Full_Slate.md) 저장 및 재확인 완료.
