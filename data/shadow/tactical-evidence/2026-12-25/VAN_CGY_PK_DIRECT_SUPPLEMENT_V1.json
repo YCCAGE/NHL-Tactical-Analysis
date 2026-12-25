@@ -1,0 +1,2467 @@
+{
+  "schema": "tactical_evidence_supplement_v1",
+  "as_of_kst": "2026-12-25T16:30:00+09:00",
+  "target": {
+    "game_id": 2026020609,
+    "date_kst": "2026-12-27",
+    "away": "VAN",
+    "home": "CGY",
+    "state": "RESEARCH_ONLY_NO_FORECAST"
+  },
+  "base": {
+    "path": "data/shadow/tactical-evidence/2026-12-24/VAN-CGY-direct-v1.json",
+    "commit": "f9bc694a05f4a877a857ee3ce1945a4f7fe61bc7"
+  },
+  "sources": {
+    "tape588": "https://canucksarmy.com/news/tape-what-went-right-vancouver-canucks-pk-utah-mammoth",
+    "r033": "https://www.nhl.com/news/calgary-flames-vancouver-canucks-game-recap-october-3-2026",
+    "injuries": "https://www.nhl.com/news/calgary-flames-dallas-stars-game-preview-december-22-2026",
+    "a597": "https://github.com/YCCAGE/NHL-Tactical-Analysis/blob/9d257561d4c09720697c50f4b405ac5b20003276/data/shadow/daily-archive/2026-12-23/games/2026020597-v1.json",
+    "pl588": "https://www.nhl.com/scores/htmlreports/20262027/PL020588.HTM",
+    "ro588": "https://www.nhl.com/scores/htmlreports/20262027/RO020588.HTM",
+    "gs588": "https://www.nhl.com/scores/htmlreports/20262027/GS020588.HTM",
+    "es588": "https://www.nhl.com/scores/htmlreports/20262027/ES020588.HTM",
+    "pl33": "https://www.nhl.com/scores/htmlreports/20262027/PL020033.HTM",
+    "ro33": "https://www.nhl.com/scores/htmlreports/20262027/RO020033.HTM",
+    "gs33": "https://www.nhl.com/scores/htmlreports/20262027/GS020033.HTM",
+    "es33": "https://www.nhl.com/scores/htmlreports/20262027/ES020033.HTM"
+  },
+  "identity_refs": {
+    "VAN:2": {
+      "name": "L. Schenn",
+      "nhl_id": 8474568,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:4": {
+      "name": "J. Oleksiak",
+      "nhl_id": 8476467,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:5": {
+      "name": "T. Willander",
+      "nhl_id": 8484240,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:6": {
+      "name": "B. Boeser",
+      "nhl_id": 8478444,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:7": {
+      "name": "B. Gallagher",
+      "nhl_id": 8475848,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-15/games/2026020535-v1.json",
+        "commit": "19c05235756794140416febe575c258b034d515f",
+        "date_kst": "2026-12-15",
+        "teams": [
+          "VAN",
+          "SJS"
+        ]
+      }
+    },
+    "VAN:8": {
+      "name": "Z. Buium",
+      "nhl_id": 8484798,
+      "url": "https://www.nhl.com/canucks/player/zeev-buium-8484798/stats"
+    },
+    "VAN:17": {
+      "name": "F. Hronek",
+      "nhl_id": 8479425,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:18": {
+      "name": "D. O'Connor",
+      "nhl_id": 8482055,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:21": {
+      "name": "C. Wouters",
+      "nhl_id": 8481163,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:23": {
+      "name": "M. Rossi",
+      "nhl_id": 8482079,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:25": {
+      "name": "E. Pettersson",
+      "nhl_id": 8483678,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:31": {
+      "name": "L. Meriläinen",
+      "nhl_id": 8482447,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:39": {
+      "name": "T. Mueller",
+      "nhl_id": 8484406,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:40": {
+      "name": "E. Pettersson C",
+      "nhl_id": 8480012,
+      "url": "https://www.nhl.com/canucks/player/elias-pettersson-8480012/home"
+    },
+    "VAN:47": {
+      "name": "P. Cotter",
+      "nhl_id": 8481032,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:54": {
+      "name": "A. Räty",
+      "nhl_id": 8482691,
+      "url": "https://www.nhl.com/mapleleafs/player/aatu-raty-8482691/bio"
+    },
+    "VAN:59": {
+      "name": "K. Kudryavtsev",
+      "nhl_id": 8483467,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:62": {
+      "name": "J. Quillan",
+      "nhl_id": 8484901,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:63": {
+      "name": "M. Sasson",
+      "nhl_id": 8484136,
+      "url": "https://www.nhl.com/rangers/player/max-sasson-8484136/stats"
+    },
+    "VAN:88": {
+      "name": "J. Lekkerimäki",
+      "nhl_id": 8483476,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:92": {
+      "name": "L. Ohgren",
+      "nhl_id": 8483499,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "VAN:94": {
+      "name": "L. Karlsson",
+      "nhl_id": 8481024,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    "CGY:1": {
+      "name": "D. Cooley",
+      "nhl_id": 8482445,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "CGY:7": {
+      "name": "K. Bahl",
+      "nhl_id": 8480860,
+      "url": "https://www.nhl.com/flames/player/kevin-bahl-8480860/bio"
+    },
+    "CGY:11": {
+      "name": "M. Backlund",
+      "nhl_id": 8474150,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "CGY:16": {
+      "name": "M. Frost",
+      "nhl_id": 8480028,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "CGY:17": {
+      "name": "Y. Sharangovich",
+      "nhl_id": 8481068,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "CGY:19": {
+      "name": "Z. Parekh",
+      "nhl_id": 8484768,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "CGY:22": {
+      "name": "R. Strome",
+      "nhl_id": 8476458,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "CGY:27": {
+      "name": "M. Coronato",
+      "nhl_id": 8482679,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "CGY:28": {
+      "name": "Z. Whitecloud",
+      "nhl_id": 8480727,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "CGY:71": {
+      "name": "S. Nemec",
+      "nhl_id": 8483495,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "CGY:72": {
+      "name": "M. Tsyplakov",
+      "nhl_id": 8484958,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "CGY:78": {
+      "name": "B. Othmann",
+      "nhl_id": 8482747,
+      "url": "https://www.nhl.com/flames/player/brennan-othmann-8482747/bio"
+    },
+    "CGY:86": {
+      "name": "J. Farabee",
+      "nhl_id": 8480797,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "CGY:92": {
+      "name": "M. Gridin",
+      "nhl_id": 8484860,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    "UTA:6": {
+      "name": "J. Marino",
+      "nhl_id": 8478507,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020507-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "STL",
+          "UTA"
+        ]
+      }
+    },
+    "UTA:8": {
+      "name": "N. Schmaltz",
+      "nhl_id": 8477951,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020507-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "STL",
+          "UTA"
+        ]
+      }
+    },
+    "UTA:9": {
+      "name": "C. Keller",
+      "nhl_id": 8479343,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "UTA",
+          "LAK"
+        ]
+      }
+    },
+    "UTA:11": {
+      "name": "D. Guenther",
+      "nhl_id": 8482699,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "UTA",
+          "LAK"
+        ]
+      }
+    },
+    "UTA:16": {
+      "name": "V. Trocheck",
+      "nhl_id": 8476389,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "UTA",
+          "LAK"
+        ]
+      }
+    },
+    "UTA:26": {
+      "name": "D. Simashev",
+      "nhl_id": 8484386,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "UTA",
+          "LAK"
+        ]
+      }
+    },
+    "UTA:27": {
+      "name": "B. Hayton",
+      "nhl_id": 8480849,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "UTA",
+          "LAK"
+        ]
+      }
+    },
+    "UTA:56": {
+      "name": "K. Yamamoto",
+      "nhl_id": 8479977,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020507-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "STL",
+          "UTA"
+        ]
+      }
+    },
+    "UTA:70": {
+      "name": "K. Vejmelka",
+      "nhl_id": 8478872,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "UTA",
+          "LAK"
+        ]
+      }
+    },
+    "UTA:72": {
+      "name": "A. Lee",
+      "nhl_id": 8475314,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "UTA",
+          "LAK"
+        ]
+      }
+    },
+    "UTA:88": {
+      "name": "N. Schmidt",
+      "nhl_id": 8477220,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020507-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "STL",
+          "UTA"
+        ]
+      }
+    },
+    "UTA:92": {
+      "name": "L. Cooley",
+      "nhl_id": 8483431,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "UTA",
+          "LAK"
+        ]
+      }
+    },
+    "UTA:98": {
+      "name": "M. Sergachev",
+      "nhl_id": 8479410,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-22/games/2026020588-v1.json",
+        "commit": "b6d70c3c9960b42f9b1dd52754a7691c8aa61c01",
+        "date_kst": "2026-12-22",
+        "teams": [
+          "UTA",
+          "VAN"
+        ]
+      }
+    }
+  },
+  "records": [
+    {
+      "event_id": "588-pl122",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "3:22",
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 8,
+        "name": "N. Schmaltz",
+        "nhl_id": 8477951
+      },
+      "attack_players": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "jersey": 98,
+          "name": "M. Sergachev",
+          "nhl_id": 8479410
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 39,
+          "name": "T. Mueller",
+          "nhl_id": 8484406
+        },
+        {
+          "jersey": 18,
+          "name": "D. O'Connor",
+          "nhl_id": 8482055
+        },
+        {
+          "jersey": 17,
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        },
+        {
+          "jersey": 25,
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "shot_distance_ft": 23,
+      "outcome": "SAVE",
+      "detail": "Schmaltz recorded shooter; analyst describes a Keller chance during first kill, exact match not established.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ]
+    },
+    {
+      "event_id": "588-pl123",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "3:31",
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "GIVEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 92,
+        "name": "L. Cooley",
+        "nhl_id": 8483431
+      },
+      "attack_players": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "jersey": 98,
+          "name": "M. Sergachev",
+          "nhl_id": 8479410
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 39,
+          "name": "T. Mueller",
+          "nhl_id": 8484406
+        },
+        {
+          "jersey": 18,
+          "name": "D. O'Connor",
+          "nhl_id": 8482055
+        },
+        {
+          "jersey": 17,
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        },
+        {
+          "jersey": 25,
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "shot_distance_ft": null,
+      "outcome": "GIVEAWAY",
+      "detail": "Cooley offensive-zone giveaway; Mueller intercept reported, no official defender attribution or exact link.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ]
+    },
+    {
+      "event_id": "588-pl124",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "3:53",
+      "attacking_team": "VAN",
+      "defending_team": "UTA",
+      "strength": "4v5",
+      "phase": "penalty_kill",
+      "pattern": "GIVEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 2,
+        "name": "L. Schenn",
+        "nhl_id": 8474568
+      },
+      "attack_players": [
+        {
+          "jersey": 21,
+          "name": "C. Wouters",
+          "nhl_id": 8481163
+        },
+        {
+          "jersey": 92,
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        },
+        {
+          "jersey": 2,
+          "name": "L. Schenn",
+          "nhl_id": 8474568
+        },
+        {
+          "jersey": 4,
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "jersey": 98,
+          "name": "M. Sergachev",
+          "nhl_id": 8479410
+        }
+      ],
+      "goalie": {
+        "jersey": 70,
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        1,
+        0
+      ],
+      "shot_distance_ft": null,
+      "outcome": "GIVEAWAY",
+      "detail": "Schenn defensive-zone giveaway; PK counterexample.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ]
+    },
+    {
+      "event_id": "588-pl125",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "4:40",
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 11,
+        "name": "D. Guenther",
+        "nhl_id": 8482699
+      },
+      "attack_players": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "jersey": 98,
+          "name": "M. Sergachev",
+          "nhl_id": 8479410
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 21,
+          "name": "C. Wouters",
+          "nhl_id": 8481163
+        },
+        {
+          "jersey": 94,
+          "name": "L. Karlsson",
+          "nhl_id": 8481024
+        },
+        {
+          "jersey": 2,
+          "name": "L. Schenn",
+          "nhl_id": 8474568
+        },
+        {
+          "jersey": 4,
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        1
+      ],
+      "shot_distance_ft": 38,
+      "outcome": "SAVE",
+      "detail": "Guenther slap shot stopped; remaining first-kill SOG.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ]
+    },
+    {
+      "event_id": "588-pl170",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "12:02",
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "GIVEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 9,
+        "name": "C. Keller",
+        "nhl_id": 8479343
+      },
+      "attack_players": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "jersey": 98,
+          "name": "M. Sergachev",
+          "nhl_id": 8479410
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 39,
+          "name": "T. Mueller",
+          "nhl_id": 8484406
+        },
+        {
+          "jersey": 18,
+          "name": "D. O'Connor",
+          "nhl_id": 8482055
+        },
+        {
+          "jersey": 2,
+          "name": "L. Schenn",
+          "nhl_id": 8474568
+        },
+        {
+          "jersey": 4,
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "shot_distance_ft": null,
+      "outcome": "GIVEAWAY",
+      "detail": "Keller offensive-zone giveaway with Mueller on ice. Analyst's named poke-check plausible temporal join but no official defender credit.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ],
+      "reported_parent": "588-pk2a"
+    },
+    {
+      "event_id": "588-pl171",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "12:32",
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "MISS",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 8,
+        "name": "N. Schmaltz",
+        "nhl_id": 8477951
+      },
+      "attack_players": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "jersey": 98,
+          "name": "M. Sergachev",
+          "nhl_id": 8479410
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 94,
+          "name": "L. Karlsson",
+          "nhl_id": 8481024
+        },
+        {
+          "jersey": 92,
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        },
+        {
+          "jersey": 2,
+          "name": "L. Schenn",
+          "nhl_id": 8474568
+        },
+        {
+          "jersey": 4,
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "shot_distance_ft": 25,
+      "outcome": "MISS",
+      "detail": "Schmaltz missed high/wide.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ]
+    },
+    {
+      "event_id": "588-pl172",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "13:26",
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "TAKEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 26,
+        "name": "D. Simashev",
+        "nhl_id": 8484386
+      },
+      "attack_players": [
+        {
+          "jersey": 16,
+          "name": "V. Trocheck",
+          "nhl_id": 8476389
+        },
+        {
+          "jersey": 27,
+          "name": "B. Hayton",
+          "nhl_id": 8480849
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "jersey": 56,
+          "name": "K. Yamamoto",
+          "nhl_id": 8479977
+        },
+        {
+          "jersey": 26,
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 62,
+          "name": "J. Quillan",
+          "nhl_id": 8484901
+        },
+        {
+          "jersey": 47,
+          "name": "P. Cotter",
+          "nhl_id": 8481032
+        },
+        {
+          "jersey": 5,
+          "name": "T. Willander",
+          "nhl_id": 8484240
+        },
+        {
+          "jersey": 25,
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "shot_distance_ft": null,
+      "outcome": "TAKEAWAY",
+      "detail": "Simashev defensive-zone takeaway.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ]
+    },
+    {
+      "event_id": "588-pl173",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "13:40",
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "GIVEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 16,
+        "name": "V. Trocheck",
+        "nhl_id": 8476389
+      },
+      "attack_players": [
+        {
+          "jersey": 16,
+          "name": "V. Trocheck",
+          "nhl_id": 8476389
+        },
+        {
+          "jersey": 27,
+          "name": "B. Hayton",
+          "nhl_id": 8480849
+        },
+        {
+          "jersey": 56,
+          "name": "K. Yamamoto",
+          "nhl_id": 8479977
+        },
+        {
+          "jersey": 72,
+          "name": "A. Lee",
+          "nhl_id": 8475314
+        },
+        {
+          "jersey": 26,
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 62,
+          "name": "J. Quillan",
+          "nhl_id": 8484901
+        },
+        {
+          "jersey": 47,
+          "name": "P. Cotter",
+          "nhl_id": 8481032
+        },
+        {
+          "jersey": 5,
+          "name": "T. Willander",
+          "nhl_id": 8484240
+        },
+        {
+          "jersey": 25,
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        2
+      ],
+      "shot_distance_ft": null,
+      "outcome": "GIVEAWAY",
+      "detail": "Trocheck offensive-zone giveaway.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ]
+    },
+    {
+      "event_id": "588-pl210",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 2,
+      "time_elapsed": "19:52",
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "MISS",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 92,
+        "name": "L. Cooley",
+        "nhl_id": 8483431
+      },
+      "attack_players": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "jersey": 26,
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 39,
+          "name": "T. Mueller",
+          "nhl_id": 8484406
+        },
+        {
+          "jersey": 18,
+          "name": "D. O'Connor",
+          "nhl_id": 8482055
+        },
+        {
+          "jersey": 17,
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        },
+        {
+          "jersey": 25,
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        3
+      ],
+      "shot_distance_ft": 26,
+      "outcome": "MISS",
+      "detail": "Cooley missed above crossbar; analyst reports Mueller and defenseman Pettersson contested lane. Exact miss and personnel align; geometry reported, not independently viewed.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ],
+      "reported_parent": "588-pk3a"
+    },
+    {
+      "event_id": "588-pl214",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": "1:06",
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "GIVEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 8,
+        "name": "N. Schmaltz",
+        "nhl_id": 8477951
+      },
+      "attack_players": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "jersey": 26,
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 21,
+          "name": "C. Wouters",
+          "nhl_id": 8481163
+        },
+        {
+          "jersey": 92,
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        },
+        {
+          "jersey": 2,
+          "name": "L. Schenn",
+          "nhl_id": 8474568
+        },
+        {
+          "jersey": 4,
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        3
+      ],
+      "shot_distance_ft": null,
+      "outcome": "GIVEAWAY",
+      "detail": "Schmaltz giveaway; analyst reports own passing/retrieval error.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ]
+    },
+    {
+      "event_id": "588-pl216",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": "1:29",
+      "attacking_team": "VAN",
+      "defending_team": "UTA",
+      "strength": "4v5",
+      "phase": "penalty_kill",
+      "pattern": "GIVEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 92,
+        "name": "L. Ohgren",
+        "nhl_id": 8483499
+      },
+      "attack_players": [
+        {
+          "jersey": 21,
+          "name": "C. Wouters",
+          "nhl_id": 8481163
+        },
+        {
+          "jersey": 92,
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        },
+        {
+          "jersey": 2,
+          "name": "L. Schenn",
+          "nhl_id": 8474568
+        },
+        {
+          "jersey": 4,
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "jersey": 26,
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        }
+      ],
+      "goalie": {
+        "jersey": 70,
+        "name": "K. Vejmelka",
+        "nhl_id": 8478872
+      },
+      "score_before_att_def": [
+        3,
+        0
+      ],
+      "shot_distance_ft": null,
+      "outcome": "GIVEAWAY",
+      "detail": "Ohgren defensive-zone giveaway after attempted clearance; analyst sequence temporally aligns with next block.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ],
+      "reported_parent": "588-pk3b"
+    },
+    {
+      "event_id": "588-pl217",
+      "game_id": 2026020588,
+      "event_date_et": "2026-12-21",
+      "period": 3,
+      "time_elapsed": "1:31",
+      "attacking_team": "UTA",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "BLOCK",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 92,
+        "name": "L. Cooley",
+        "nhl_id": 8483431
+      },
+      "attack_players": [
+        {
+          "jersey": 8,
+          "name": "N. Schmaltz",
+          "nhl_id": 8477951
+        },
+        {
+          "jersey": 92,
+          "name": "L. Cooley",
+          "nhl_id": 8483431
+        },
+        {
+          "jersey": 9,
+          "name": "C. Keller",
+          "nhl_id": 8479343
+        },
+        {
+          "jersey": 11,
+          "name": "D. Guenther",
+          "nhl_id": 8482699
+        },
+        {
+          "jersey": 26,
+          "name": "D. Simashev",
+          "nhl_id": 8484386
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 21,
+          "name": "C. Wouters",
+          "nhl_id": 8481163
+        },
+        {
+          "jersey": 92,
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        },
+        {
+          "jersey": 2,
+          "name": "L. Schenn",
+          "nhl_id": 8474568
+        },
+        {
+          "jersey": 4,
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        3
+      ],
+      "shot_distance_ft": null,
+      "outcome": "BLOCK",
+      "detail": "Oleksiak officially credited block vs Cooley, two seconds after Ohgren giveaway. PL SH label refers to defending team; actual shot 5v4.",
+      "evidence_type": "ANALOGUE_OTHER_OPPONENT",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl588",
+        "ro588",
+        "gs588",
+        "es588"
+      ],
+      "reported_parent": "588-pk3b",
+      "explicit_defender": {
+        "jersey": 4,
+        "name": "J. Oleksiak",
+        "nhl_id": 8476467
+      }
+    },
+    {
+      "event_id": "33-pl8",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 1,
+      "time_elapsed": "0:48",
+      "attacking_team": "CGY",
+      "defending_team": "VAN",
+      "strength": "5v5",
+      "phase": "open_play",
+      "pattern": "MISS_POST",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 92,
+        "name": "M. Gridin",
+        "nhl_id": 8484860
+      },
+      "attack_players": [
+        {
+          "jersey": 16,
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "jersey": 27,
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "jersey": 92,
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        },
+        {
+          "jersey": 28,
+          "name": "Z. Whitecloud",
+          "nhl_id": 8480727
+        },
+        {
+          "jersey": 71,
+          "name": "S. Nemec",
+          "nhl_id": 8483495
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 23,
+          "name": "M. Rossi",
+          "nhl_id": 8482079
+        },
+        {
+          "jersey": 40,
+          "name": "E. Pettersson C",
+          "nhl_id": 8480012
+        },
+        {
+          "jersey": 94,
+          "name": "L. Karlsson",
+          "nhl_id": 8481024
+        },
+        {
+          "jersey": 8,
+          "name": "Z. Buium",
+          "nhl_id": 8484798
+        },
+        {
+          "jersey": 17,
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "shot_distance_ft": 24,
+      "outcome": "MISS_POST",
+      "detail": "Gridin deflection hit right post, direct non-goal.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl33",
+        "ro33",
+        "gs33",
+        "es33"
+      ]
+    },
+    {
+      "event_id": "33-pl9",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 1,
+      "time_elapsed": "0:57",
+      "attacking_team": "CGY",
+      "defending_team": "VAN",
+      "strength": "5v5",
+      "phase": "open_play",
+      "pattern": "BLOCK",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 27,
+        "name": "M. Coronato",
+        "nhl_id": 8482679
+      },
+      "attack_players": [
+        {
+          "jersey": 11,
+          "name": "M. Backlund",
+          "nhl_id": 8474150
+        },
+        {
+          "jersey": 27,
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "jersey": 92,
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        },
+        {
+          "jersey": 28,
+          "name": "Z. Whitecloud",
+          "nhl_id": 8480727
+        },
+        {
+          "jersey": 71,
+          "name": "S. Nemec",
+          "nhl_id": 8483495
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 23,
+          "name": "M. Rossi",
+          "nhl_id": 8482079
+        },
+        {
+          "jersey": 40,
+          "name": "E. Pettersson C",
+          "nhl_id": 8480012
+        },
+        {
+          "jersey": 94,
+          "name": "L. Karlsson",
+          "nhl_id": 8481024
+        },
+        {
+          "jersey": 8,
+          "name": "Z. Buium",
+          "nhl_id": 8484798
+        },
+        {
+          "jersey": 17,
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "shot_distance_ft": null,
+      "outcome": "BLOCK",
+      "detail": "Hronek blocked Coronato tip.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl33",
+        "ro33",
+        "gs33",
+        "es33"
+      ],
+      "explicit_defender": {
+        "jersey": 17,
+        "name": "F. Hronek",
+        "nhl_id": 8479425
+      }
+    },
+    {
+      "event_id": "33-pl334",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 3,
+      "time_elapsed": "14:05",
+      "attacking_team": "CGY",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "GIVEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 86,
+        "name": "J. Farabee",
+        "nhl_id": 8480797
+      },
+      "attack_players": [
+        {
+          "jersey": 16,
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "jersey": 27,
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "jersey": 92,
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        },
+        {
+          "jersey": 86,
+          "name": "J. Farabee",
+          "nhl_id": 8480797
+        },
+        {
+          "jersey": 19,
+          "name": "Z. Parekh",
+          "nhl_id": 8484768
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 63,
+          "name": "M. Sasson",
+          "nhl_id": 8484136
+        },
+        {
+          "jersey": 18,
+          "name": "D. O'Connor",
+          "nhl_id": 8482055
+        },
+        {
+          "jersey": 17,
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        },
+        {
+          "jersey": 25,
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "shot_distance_ft": null,
+      "outcome": "GIVEAWAY",
+      "detail": "Farabee offensive-zone giveaway; no individual defender credit.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl33",
+        "ro33",
+        "gs33",
+        "es33"
+      ]
+    },
+    {
+      "event_id": "33-pl335",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 3,
+      "time_elapsed": "14:10",
+      "attacking_team": "VAN",
+      "defending_team": "CGY",
+      "strength": "4v5",
+      "phase": "penalty_kill",
+      "pattern": "MISS",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 18,
+        "name": "D. O'Connor",
+        "nhl_id": 8482055
+      },
+      "attack_players": [
+        {
+          "jersey": 63,
+          "name": "M. Sasson",
+          "nhl_id": 8484136
+        },
+        {
+          "jersey": 18,
+          "name": "D. O'Connor",
+          "nhl_id": 8482055
+        },
+        {
+          "jersey": 2,
+          "name": "L. Schenn",
+          "nhl_id": 8474568
+        },
+        {
+          "jersey": 4,
+          "name": "J. Oleksiak",
+          "nhl_id": 8476467
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 16,
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "jersey": 27,
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "jersey": 92,
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        },
+        {
+          "jersey": 86,
+          "name": "J. Farabee",
+          "nhl_id": 8480797
+        },
+        {
+          "jersey": 19,
+          "name": "Z. Parekh",
+          "nhl_id": 8484768
+        }
+      ],
+      "goalie": {
+        "jersey": 1,
+        "name": "D. Cooley",
+        "nhl_id": 8482445
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "shot_distance_ft": 26,
+      "outcome": "MISS",
+      "detail": "O'Connor SH wrist shot above crossbar, direct lead-protection counter attack.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl33",
+        "ro33",
+        "gs33",
+        "es33"
+      ]
+    },
+    {
+      "event_id": "33-pl336",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 3,
+      "time_elapsed": "15:02",
+      "attacking_team": "CGY",
+      "defending_team": "VAN",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "GIVEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 78,
+        "name": "B. Othmann",
+        "nhl_id": 8482747
+      },
+      "attack_players": [
+        {
+          "jersey": 17,
+          "name": "Y. Sharangovich",
+          "nhl_id": 8481068
+        },
+        {
+          "jersey": 22,
+          "name": "R. Strome",
+          "nhl_id": 8476458
+        },
+        {
+          "jersey": 72,
+          "name": "M. Tsyplakov",
+          "nhl_id": 8484958
+        },
+        {
+          "jersey": 78,
+          "name": "B. Othmann",
+          "nhl_id": 8482747
+        },
+        {
+          "jersey": 71,
+          "name": "S. Nemec",
+          "nhl_id": 8483495
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 40,
+          "name": "E. Pettersson C",
+          "nhl_id": 8480012
+        },
+        {
+          "jersey": 92,
+          "name": "L. Ohgren",
+          "nhl_id": 8483499
+        },
+        {
+          "jersey": 17,
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        },
+        {
+          "jersey": 25,
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "shot_distance_ft": null,
+      "outcome": "GIVEAWAY",
+      "detail": "Othmann offensive-zone giveaway.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl33",
+        "ro33",
+        "gs33",
+        "es33"
+      ]
+    },
+    {
+      "event_id": "33-pl340",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 3,
+      "time_elapsed": "16:06",
+      "attacking_team": "CGY",
+      "defending_team": "VAN",
+      "strength": "5v5",
+      "phase": "open_play",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 92,
+        "name": "M. Gridin",
+        "nhl_id": 8484860
+      },
+      "attack_players": [
+        {
+          "jersey": 16,
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "jersey": 27,
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "jersey": 92,
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        },
+        {
+          "jersey": 7,
+          "name": "K. Bahl",
+          "nhl_id": 8480860
+        },
+        {
+          "jersey": 19,
+          "name": "Z. Parekh",
+          "nhl_id": 8484768
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 40,
+          "name": "E. Pettersson C",
+          "nhl_id": 8480012
+        },
+        {
+          "jersey": 54,
+          "name": "A. Räty",
+          "nhl_id": 8482691
+        },
+        {
+          "jersey": 94,
+          "name": "L. Karlsson",
+          "nhl_id": 8481024
+        },
+        {
+          "jersey": 17,
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        },
+        {
+          "jersey": 25,
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "goalie": {
+        "jersey": 31,
+        "name": "L. Meriläinen",
+        "nhl_id": 8482447
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "shot_distance_ft": 65,
+      "outcome": "SAVE",
+      "detail": "Gridin long-range shot after PK.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl33",
+        "ro33",
+        "gs33",
+        "es33"
+      ]
+    },
+    {
+      "event_id": "33-pl343",
+      "game_id": 2026020033,
+      "event_date_et": "2026-10-03",
+      "period": 3,
+      "time_elapsed": "16:27",
+      "attacking_team": "VAN",
+      "defending_team": "CGY",
+      "strength": "5v5",
+      "phase": "open_play",
+      "pattern": "HIT",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 40,
+        "name": "E. Pettersson C",
+        "nhl_id": 8480012
+      },
+      "attack_players": [
+        {
+          "jersey": 40,
+          "name": "E. Pettersson C",
+          "nhl_id": 8480012
+        },
+        {
+          "jersey": 94,
+          "name": "L. Karlsson",
+          "nhl_id": 8481024
+        },
+        {
+          "jersey": 18,
+          "name": "D. O'Connor",
+          "nhl_id": 8482055
+        },
+        {
+          "jersey": 17,
+          "name": "F. Hronek",
+          "nhl_id": 8479425
+        },
+        {
+          "jersey": 25,
+          "name": "E. Pettersson",
+          "nhl_id": 8483678
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 16,
+          "name": "M. Frost",
+          "nhl_id": 8480028
+        },
+        {
+          "jersey": 27,
+          "name": "M. Coronato",
+          "nhl_id": 8482679
+        },
+        {
+          "jersey": 92,
+          "name": "M. Gridin",
+          "nhl_id": 8484860
+        },
+        {
+          "jersey": 7,
+          "name": "K. Bahl",
+          "nhl_id": 8480860
+        },
+        {
+          "jersey": 19,
+          "name": "Z. Parekh",
+          "nhl_id": 8484768
+        }
+      ],
+      "goalie": {
+        "jersey": 1,
+        "name": "D. Cooley",
+        "nhl_id": 8482445
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "shot_distance_ft": null,
+      "outcome": "HIT",
+      "detail": "Center Pettersson hit Parekh neutral zone, six seconds before 033-4 O'Connor goal. Link to prior goal, not another goal.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl33",
+        "ro33",
+        "gs33",
+        "es33"
+      ],
+      "reported_parent": "033-4",
+      "explicit_target": {
+        "jersey": 19,
+        "name": "Z. Parekh",
+        "nhl_id": 8484768
+      }
+    }
+  ],
+  "bounded_windows": [
+    {
+      "game_id": 2026020588,
+      "attacking_team": "UTA",
+      "period": 2,
+      "interval": "3:04–5:04",
+      "goals": 0,
+      "attempts": 2,
+      "sog": 2,
+      "miss": 0,
+      "block": 0,
+      "score_before_UTA_VAN": [
+        0,
+        1
+      ],
+      "event_ids": [
+        122,
+        125
+      ]
+    },
+    {
+      "game_id": 2026020588,
+      "attacking_team": "UTA",
+      "period": 2,
+      "interval": "11:43–13:43",
+      "goals": 0,
+      "attempts": 1,
+      "sog": 0,
+      "miss": 1,
+      "block": 0,
+      "score_before_UTA_VAN": [
+        0,
+        2
+      ],
+      "event_ids": [
+        171
+      ]
+    },
+    {
+      "game_id": 2026020588,
+      "attacking_team": "UTA",
+      "period": "2–3",
+      "interval": "P2 19:36–P3 1:36",
+      "goals": 0,
+      "attempts": 2,
+      "sog": 0,
+      "miss": 1,
+      "block": 1,
+      "score_before_UTA_VAN": [
+        0,
+        3
+      ],
+      "event_ids": [
+        210,
+        217
+      ]
+    },
+    {
+      "game_id": 2026020033,
+      "attacking_team": "CGY",
+      "period": 3,
+      "interval": "13:40–15:40",
+      "goals": 0,
+      "attempts": 0,
+      "sog": 0,
+      "miss": 0,
+      "block": 0,
+      "score_before_CGY_VAN": [
+        1,
+        2
+      ],
+      "other_events": [
+        333,
+        334,
+        335,
+        336
+      ],
+      "limitation": "One early-season direct PK sequence; VAN SH miss 14:10; both sides' personnel changed."
+    }
+  ],
+  "denominators": [
+    {
+      "game_id": 2026020588,
+      "team": "UTA",
+      "pp": [
+        0,
+        3
+      ],
+      "pp_sog": 2,
+      "pp_time": "06:00",
+      "pp_sog_per120": 0.6666666666666666
+    },
+    {
+      "game_id": 2026020033,
+      "team": "CGY",
+      "pp": [
+        1,
+        2
+      ],
+      "pp_sog": 2,
+      "pp_time": "02:34",
+      "pp_sog_per120": 1.5584415584415585
+    },
+    {
+      "game_id": 2026020033,
+      "team": "VAN",
+      "pp": [
+        0,
+        5
+      ],
+      "pp_sog": 3,
+      "pp_time": "10:00",
+      "pp_sog_per120": 0.6
+    }
+  ],
+  "reported_role_context": [
+    {
+      "source": "tape588",
+      "coach": "Manny Malhotra",
+      "assistant": "Jordan Smith",
+      "date": "2026-12-23",
+      "mechanism": "Coach described adopting active sticks, disruptive lanes, timely pressure triggers. Analyst described hybrid man/space coverage, Wouters/Ohgren perimeter rotation with bumper covered and Mueller stick interception. Actual events verify shot results not formation or all passing actions. The first-kill article describes Keller chance but official credited shooters Schmaltz/Guenther; do not identify exact shot or attribute an unlogged block. P2 19:52 miss and P3 1:29 giveaway/1:31 block align uniquely; link qualitative rows, no double count."
+    }
+  ],
+  "comparison_questions": [
+    "VAN PK vs CGY Frost/Gridin backpost route (597-7): recent UTA kill denied volume through active sticks/pressure with 5 total attempts over three PPs; note 2 SOG, 2 misses, 1 block. Oleksiak recovery after Ohgren failed clear is named actual interaction. Check same PK roles and CGY seam pattern rather than simply VAN PK% or goalie.",
+    "Direct Oct3 match Calgary 1/2 PP and no attempts on late PP at 1–2, including O'Connor SH miss. Scoring and current personnel differ: Raty/Sasson traded, center Pettersson injured, Bahl/Parekh unavailable as last report. Do not assign old unit success if key players gone. Current CGY backpost/netfront combination may pressure weak side even with recent VAN PK improvement.",
+    "VAN 5v5 direct goals from second chance and neutral-zone turnover, corroborated 16:27 hit Parekh, not independent new scoring event. CGY Gridin post and Coronato blocked tip provide direct failure countercases; CGY recent Huberdeau/Pospisil/Gridin routes are actual other-opponent evidence. Don't confuse Oct direct result with today's matchup."
+  ],
+  "limitations": [
+    "PL and ES supply team-level and bounded attempt denominators, no formation-specific rate. Non-shot events list opponent goalie exposure, not goalie credited action. Player IDs matched from archive or official bios; historical jerseys from RO.",
+    "Historical analyst descriptions linked to exact official outcomes only when plausible and explicit; no claim independent film review. Do not count qualitative parent rows as additional attempts."
+  ]
+}
