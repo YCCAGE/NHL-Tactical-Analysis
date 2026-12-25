@@ -1,0 +1,279 @@
+{
+  "schema": "tactical_compact_retrieval_acceptance_v1",
+  "status": "RESEARCH_ONLY_RETRIEVAL_PASS_NOT_PREDICTIVE_VALIDATION",
+  "checked_kst": "2026-12-25T20:30:00+09:00",
+  "input": {
+    "path": "data/shadow/tactical-evidence/2026-12-25/COMPACT_MATCHUP_HANDOFF_V1_RESEARCH.json",
+    "commit": "6b93c912761c99566440c053e150077330be3976",
+    "lookup": {
+      "path": "data/shadow/tactical-evidence/2026-12-25/TACTICAL_LOOKUP_V2_RESEARCH.json",
+      "commit": "e1a0f93fdd5e760550d79affadb1670d560748d5"
+    }
+  },
+  "checks": {
+    "allRefs": 400,
+    "uniqueRefs": 248,
+    "sourceRefCount": 1326,
+    "baseRows": 317,
+    "suppRows": 72,
+    "baseExact": 288,
+    "dupes": [],
+    "errors": [],
+    "counts": {
+      "2026020601": {
+        "matchup": "TBL-FLA",
+        "D": 21,
+        "A": 17
+      },
+      "2026020602": {
+        "matchup": "NYI-BOS",
+        "D": 15,
+        "A": 20
+      },
+      "2026020603": {
+        "matchup": "NJD-BUF",
+        "D": 0,
+        "A": 29
+      },
+      "2026020604": {
+        "matchup": "TOR-MTL",
+        "D": 20,
+        "A": 13
+      },
+      "2026020605": {
+        "matchup": "CBJ-WSH",
+        "D": 0,
+        "A": 34
+      },
+      "2026020606": {
+        "matchup": "PIT-CAR",
+        "D": 0,
+        "A": 30
+      },
+      "2026020607": {
+        "matchup": "DET-NSH",
+        "D": 11,
+        "A": 24
+      },
+      "2026020608": {
+        "matchup": "WPG-MIN",
+        "D": 22,
+        "A": 4
+      },
+      "2026020609": {
+        "matchup": "VAN-CGY",
+        "D": 15,
+        "A": 28
+      },
+      "2026020610": {
+        "matchup": "UTA-LAK",
+        "D": 20,
+        "A": 27
+      },
+      "2026020611": {
+        "matchup": "VGK-SJS",
+        "D": 26,
+        "A": 24
+      }
+    },
+    "asOf": "2026-12-25T18:32:41+09:00",
+    "dateCut": "2026-12-25",
+    "source_ref_check": "All 1326 raw event source reference occurrences resolve to declared source records; not a fresh content audit of every external page.",
+    "dates": "All 389 underlying event dates precede 2026-12-25 ET; no game IDs in target slate or later. Source existence verified in pinned manifests; exact publication timestamp not independently verified for every article.",
+    "target_cutoff": {
+      "before_artifact": "REJECT: 2026-12-23 forecast cannot use artifact created 2026-12-25T18:32:41+09:00",
+      "eligible_date": "2026-12-27 KST only; 11 fixtures official schedule confirms times; TBL-FLA at 08:00 boundary requires actual pre-puck freeze or exclusion, no pretend timestamp.",
+      "actual_puck_drop": "Cannot verify future actual puck drop during this research pass.",
+      "schedule_source": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
+    },
+    "first_meetings": [
+      {
+        "id": "2026020603",
+        "matchup": "NJD-BUF",
+        "direct_ref_occurrences": 0,
+        "analogue_ref_occurrences": 29
+      },
+      {
+        "id": "2026020605",
+        "matchup": "CBJ-WSH",
+        "direct_ref_occurrences": 0,
+        "analogue_ref_occurrences": 34
+      },
+      {
+        "id": "2026020606",
+        "matchup": "PIT-CAR",
+        "direct_ref_occurrences": 0,
+        "analogue_ref_occurrences": 30
+      }
+    ],
+    "bounded_sequence_parent_counts": "Do not sum qualitative parent with exact supplemental events. Exact event uniqueness is not a complete attempt sample."
+  },
+  "retrieval_example": {
+    "target": "2026020601 TBL-FLA",
+    "old_base_direct_rows": 3,
+    "new_direct_supplement_rows": 17,
+    "comparison_insert": {
+      "fivev5": "Prior direct 2–1 TBL, 2/14 5v5 goals/SOG vs FLA 0/11; FLA 4v4 goal separated. One failed FLA exit and high-pressure low overload. Prior injuries and B2B prevent mechanical transfer.",
+      "special": "TBL 0/4 PP and FLA 0/5. TBL third P full 5v4 2:08–4:08: 8 attempts, 5 SOG, 3 misses (one post), zero goals. Florida killed but yielded near-net chances; separately two first-P Marchand SH SOG. In current line check compare recent 4F+Carlson with historical substitute 2D, don't assume either configuration. FLA PP attack also needs current two-way check.",
+      "personnel": "Recent December 19 4F+Carlson PP scoring units vs November 28 substitute unit; Gourde out, current Hagel availability not assumed.",
+      "coach": "Pressure vs controlled exit by current skaters; historical F1/F2 reported geometry not proof of current shift shape.",
+      "state": "Previous TBL held 2–1; FLA 4v4 score and later TBL 6v5 tying example vs STL are separate. Test each 60-minute win/draw path rather than treating previous result as predicted.",
+      "counter": "Winning team had PP failures and conceded two SH shots; 5v5 result alone cannot dismiss opponent route."
+    },
+    "bounded_attempts": {
+      "attempts": 8,
+      "sog": 5,
+      "misses": 3,
+      "goals": 0,
+      "blocks": 0
+    },
+    "exact_rows": [
+      {
+        "id": "416-pl221",
+        "time": "2:13",
+        "actor": "G. Goncalves",
+        "outcome": "SAVE",
+        "distance_ft": 60,
+        "unit": [
+          "B. Point",
+          "J. Guentzel",
+          "A. Cirelli",
+          "G. Goncalves",
+          "J. Carlson"
+        ]
+      },
+      {
+        "id": "416-pl224",
+        "time": "2:23",
+        "actor": "B. Point",
+        "outcome": "MISS_POST",
+        "distance_ft": 16,
+        "unit": [
+          "B. Point",
+          "J. Guentzel",
+          "G. Goncalves",
+          "S. O'Reilly",
+          "J. Carlson"
+        ]
+      },
+      {
+        "id": "416-pl227",
+        "time": "2:28",
+        "actor": "A. Cirelli",
+        "outcome": "SAVE",
+        "distance_ft": 24,
+        "unit": [
+          "B. Point",
+          "J. Guentzel",
+          "A. Cirelli",
+          "G. Goncalves",
+          "J. Carlson"
+        ]
+      },
+      {
+        "id": "416-pl230",
+        "time": "3:44",
+        "actor": "J. Guentzel",
+        "outcome": "MISS",
+        "distance_ft": 43,
+        "unit": [
+          "Y. Gourde",
+          "J. Guentzel",
+          "A. Cirelli",
+          "M. Crozier",
+          "C. D'Astous"
+        ]
+      },
+      {
+        "id": "416-pl231",
+        "time": "4:01",
+        "actor": "J. Guentzel",
+        "outcome": "SAVE",
+        "distance_ft": 48,
+        "unit": [
+          "Y. Gourde",
+          "J. Guentzel",
+          "A. Cirelli",
+          "M. Crozier",
+          "C. D'Astous"
+        ]
+      },
+      {
+        "id": "416-pl232",
+        "time": "4:02",
+        "actor": "C. D'Astous",
+        "outcome": "MISS",
+        "distance_ft": 16,
+        "unit": [
+          "Y. Gourde",
+          "J. Guentzel",
+          "A. Cirelli",
+          "M. Crozier",
+          "C. D'Astous"
+        ]
+      },
+      {
+        "id": "416-pl233",
+        "time": "4:04",
+        "actor": "A. Cirelli",
+        "outcome": "SAVE",
+        "distance_ft": 7,
+        "unit": [
+          "Y. Gourde",
+          "J. Guentzel",
+          "A. Cirelli",
+          "M. Crozier",
+          "C. D'Astous"
+        ]
+      },
+      {
+        "id": "416-pl234",
+        "time": "4:06",
+        "actor": "Y. Gourde",
+        "outcome": "SAVE",
+        "distance_ft": 2,
+        "unit": [
+          "Y. Gourde",
+          "J. Guentzel",
+          "A. Cirelli",
+          "M. Crozier",
+          "C. D'Astous"
+        ]
+      }
+    ],
+    "sh_counter": [
+      {
+        "id": "416-pl43",
+        "time": "6:04",
+        "actor": "B. Marchand",
+        "outcome": "SAVE",
+        "distance_ft": 13
+      },
+      {
+        "id": "416-pl45",
+        "time": "6:12",
+        "actor": "B. Marchand",
+        "outcome": "SAVE",
+        "distance_ft": 6
+      }
+    ],
+    "sources": [
+      "https://www.nhl.com/scores/htmlreports/20262027/PL020416.HTM",
+      "https://www.nhl.com/scores/htmlreports/20262027/GS020416.HTM",
+      "https://www.nhl.com/scores/htmlreports/20262027/GS020570.HTM",
+      "https://www.nhl.com/scores/htmlreports/20262027/ES020570.HTM"
+    ],
+    "verified": "Reopened official game summary and play-by-play late close chances (7ft, 2ft), recent two PP scoring lineups and actual PP TOI (Carlson 6:54 versus D'Astous 0:51). Full sequence reconstructed from pinned exact event rows."
+  },
+  "transfer_notes": [
+    "First meeting CBJ-WSH: reported Nov Bowness conservative 1-2-2 does not establish current Granato shift geometry or Washington equivalence; use analogue only. PIT-CAR and NJD-BUF same distinction.",
+    "Do not require actual formation confirmation to make a matchup comparison, distinguish UNKNOWN and conditional mechanism. No formation-specific denominator/rate established.",
+    "Dec23 top ranks missed despite known counterarguments: MIN opposing PP mechanism, MTL/CBJ draw/lead loss, NSH/WPG chase. Require concrete counter-scenario impact, don't tune on outcomes or backscore the new artifact.",
+    "408-style generic volume/goalie shortcut is not a substitute for actual player/unit matchup. Rank all eligible games on 60-minute outcome strength, no main category."
+  ],
+  "remaining": [
+    "Independent inspection of source content for every event not completed; sample-based official recheck only.",
+    "Data initially curated from goals; 58 of 61 direct contextual base cases are goal-ending. Supplements address some non-goal paths but no unbiased formation attempt corpus.",
+    "No prospective accuracy comparison possible before Dec27. Dec28 existing trial should not silently merge changed method."
+  ]
+}
