@@ -1,0 +1,2129 @@
+{
+  "schema": "tactical_evidence_supplement_v1",
+  "as_of_kst": "2026-12-25T14:30:00+09:00",
+  "target": {
+    "game_id": 2026020601,
+    "date_kst": "2026-12-27",
+    "away": "TBL",
+    "home": "FLA",
+    "state": "RESEARCH_ONLY_NO_FORECAST"
+  },
+  "base": {
+    "path": "data/shadow/tactical-evidence/2026-12-24/TBL-FLA-direct-v1.json",
+    "commit": "84aa63683ce73047514a247be21cfae87187105e"
+  },
+  "sources": {
+    "pl416": "https://www.nhl.com/scores/htmlreports/20262027/PL020416.HTM",
+    "ro416": "https://www.nhl.com/scores/htmlreports/20262027/RO020416.HTM",
+    "gs416": "https://www.nhl.com/scores/htmlreports/20262027/GS020416.HTM",
+    "es416": "https://www.nhl.com/scores/htmlreports/20262027/ES020416.HTM",
+    "mishkin": "https://www.nhl.com/lightning/news/mishkins-extra-shift-tampa-bay-lightning-2-florida-panthers-1-nov-28-2026",
+    "fla416": "https://www.nhl.com/panthers/news/topic/recaps/recap-panthers-can-t-muster-enough-offense-in-loss-to-lightning",
+    "han2025": "https://jhanhky.substack.com/p/timing-shape",
+    "rawcharge416": "https://www.rawcharge.com/tampa-bay-lightning-find-their-defensive-game-in-2-1-win-over-the-florida-panthers-highlights-recap-final-score/",
+    "pp_report": "https://www.nhl.com/lightning/news/the-fourcheck-what-stands-out-at-the-quarter-mark-of-26-27-lightning-season",
+    "gs570": "https://www.nhl.com/scores/htmlreports/20262027/GS020570.HTM",
+    "es570": "https://www.nhl.com/scores/htmlreports/20262027/ES020570.HTM",
+    "gs590": "https://www.nhl.com/scores/htmlreports/20262027/GS020590.HTM",
+    "es590": "https://www.nhl.com/scores/htmlreports/20262027/ES020590.HTM",
+    "es578": "https://www.nhl.com/scores/htmlreports/20262027/ES020578.HTM",
+    "lineup22": "https://www.nhl.com/news/st-louis-blues-tampa-bay-lightning-game-preview-december-22-2026",
+    "fla_preview": "https://www.nhl.com/panthers/news/preview-panthers-host-blues-in-final-game-before-holiday-break",
+    "fla_back_to_back": "https://www.sunrisehockeyinsider.com/nhl-team/florida-panthers/paul-maurice-calls-out-panthers-sloppy-execution-in-rivalry-loss-to-lightning"
+  },
+  "identity_refs": {
+    "TBL:21": {
+      "name": "B. Point",
+      "nhl_id": 8478010,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:23": {
+      "name": "S. O'Reilly",
+      "nhl_id": 8484770,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-21/games/2026020578-v1.json",
+        "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75",
+        "date_kst": "2026-12-21",
+        "teams": [
+          "TBL",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:24": {
+      "name": "M. Crozier",
+      "nhl_id": 8481719,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:25": {
+      "name": "J. Viel",
+      "nhl_id": 8479705,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:28": {
+      "name": "Z. Girgensons",
+      "nhl_id": 8476878,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:37": {
+      "name": "Y. Gourde",
+      "nhl_id": 8476826,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:49": {
+      "name": "S. Sabourin",
+      "nhl_id": 8477149,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:51": {
+      "name": "C. D'Astous",
+      "nhl_id": 8480426,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:59": {
+      "name": "J. Guentzel",
+      "nhl_id": 8477404,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:71": {
+      "name": "A. Cirelli",
+      "nhl_id": 8478519,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-21/games/2026020578-v1.json",
+        "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75",
+        "date_kst": "2026-12-21",
+        "teams": [
+          "TBL",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:74": {
+      "name": "J. Carlson",
+      "nhl_id": 8474590,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:86": {
+      "name": "N. Kucherov",
+      "nhl_id": 8476453,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-21/games/2026020578-v1.json",
+        "commit": "b2aec50d70c552840a399564aefa06f07e6c0d75",
+        "date_kst": "2026-12-21",
+        "teams": [
+          "TBL",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:88": {
+      "name": "A. Vasilevskiy",
+      "nhl_id": 8476883,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:90": {
+      "name": "J. Moser",
+      "nhl_id": 8482655,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:93": {
+      "name": "G. Goncalves",
+      "nhl_id": 8482201,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "TBL:95": {
+      "name": "I. Mikheyev",
+      "nhl_id": 8481624,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:3": {
+      "name": "S. Jones",
+      "nhl_id": 8477495,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:5": {
+      "name": "A. Ekblad",
+      "nhl_id": 8477932,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:7": {
+      "name": "D. Kulikov",
+      "nhl_id": 8475179,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:8": {
+      "name": "B. Tkachuk",
+      "nhl_id": 8480801,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:9": {
+      "name": "S. Bennett",
+      "nhl_id": 8477935,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:13": {
+      "name": "S. Reinhart",
+      "nhl_id": 8477933,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:15": {
+      "name": "A. Lundell",
+      "nhl_id": 8482113,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:16": {
+      "name": "A. Barkov",
+      "nhl_id": 8477493,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:19": {
+      "name": "M. Tkachuk",
+      "nhl_id": 8479314,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:20": {
+      "name": "L. Eller",
+      "nhl_id": 8474189,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020465-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "FLA",
+          "MTL"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:26": {
+      "name": "U. Balinskis",
+      "nhl_id": 8484304,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:27": {
+      "name": "E. Luostarinen",
+      "nhl_id": 8480185,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:40": {
+      "name": "A. Schmid",
+      "nhl_id": 8481033,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:42": {
+      "name": "G. Forsling",
+      "nhl_id": 8478055,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:63": {
+      "name": "B. Marchand",
+      "nhl_id": 8473419,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    },
+    "FLA:77": {
+      "name": "N. Mikkola",
+      "nhl_id": 8478859,
+      "archive": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      },
+      "jersey_evidence": "RO020416"
+    }
+  },
+  "records": [
+    {
+      "event_id": "416-pl221",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "2:13",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 93,
+        "name": "G. Goncalves",
+        "nhl_id": 8482201
+      },
+      "attack_players": [
+        {
+          "jersey": 21,
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 71,
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "jersey": 93,
+          "name": "G. Goncalves",
+          "nhl_id": 8482201
+        },
+        {
+          "jersey": 74,
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 13,
+          "name": "S. Reinhart",
+          "nhl_id": 8477933
+        },
+        {
+          "jersey": 16,
+          "name": "A. Barkov",
+          "nhl_id": 8477493
+        },
+        {
+          "jersey": 5,
+          "name": "A. Ekblad",
+          "nhl_id": 8477932
+        },
+        {
+          "jersey": 42,
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        }
+      ],
+      "goalie": {
+        "jersey": 40,
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "shot_distance_ft": 60,
+      "outcome": "SAVE",
+      "detail": "Snap shot; opening shot of this PP.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl224",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "2:23",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "MISS_POST",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 21,
+        "name": "B. Point",
+        "nhl_id": 8478010
+      },
+      "attack_players": [
+        {
+          "jersey": 21,
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 93,
+          "name": "G. Goncalves",
+          "nhl_id": 8482201
+        },
+        {
+          "jersey": 23,
+          "name": "S. O'Reilly",
+          "nhl_id": 8484770
+        },
+        {
+          "jersey": 74,
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 13,
+          "name": "S. Reinhart",
+          "nhl_id": 8477933
+        },
+        {
+          "jersey": 16,
+          "name": "A. Barkov",
+          "nhl_id": 8477493
+        },
+        {
+          "jersey": 5,
+          "name": "A. Ekblad",
+          "nhl_id": 8477932
+        },
+        {
+          "jersey": 42,
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        }
+      ],
+      "goalie": {
+        "jersey": 40,
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "shot_distance_ft": 16,
+      "outcome": "MISS_POST",
+      "detail": "Shot struck left post, not SOG.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl227",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "2:28",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 71,
+        "name": "A. Cirelli",
+        "nhl_id": 8478519
+      },
+      "attack_players": [
+        {
+          "jersey": 21,
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 71,
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "jersey": 93,
+          "name": "G. Goncalves",
+          "nhl_id": 8482201
+        },
+        {
+          "jersey": 74,
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 13,
+          "name": "S. Reinhart",
+          "nhl_id": 8477933
+        },
+        {
+          "jersey": 16,
+          "name": "A. Barkov",
+          "nhl_id": 8477493
+        },
+        {
+          "jersey": 5,
+          "name": "A. Ekblad",
+          "nhl_id": 8477932
+        },
+        {
+          "jersey": 42,
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        }
+      ],
+      "goalie": {
+        "jersey": 40,
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "shot_distance_ft": 24,
+      "outcome": "SAVE",
+      "detail": "Tip-in stopped.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl228",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "2:33",
+      "attacking_team": "FLA",
+      "defending_team": "TBL",
+      "strength": "4v5",
+      "phase": "penalty_kill",
+      "pattern": "HIT",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 5,
+        "name": "A. Ekblad",
+        "nhl_id": 8477932
+      },
+      "attack_players": [
+        {
+          "jersey": 13,
+          "name": "S. Reinhart",
+          "nhl_id": 8477933
+        },
+        {
+          "jersey": 16,
+          "name": "A. Barkov",
+          "nhl_id": 8477493
+        },
+        {
+          "jersey": 5,
+          "name": "A. Ekblad",
+          "nhl_id": 8477932
+        },
+        {
+          "jersey": 42,
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 21,
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 71,
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "jersey": 93,
+          "name": "G. Goncalves",
+          "nhl_id": 8482201
+        },
+        {
+          "jersey": 74,
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        }
+      ],
+      "goalie": {
+        "jersey": 88,
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "shot_distance_ft": null,
+      "outcome": "HIT",
+      "detail": "Ekblad hit Guentzel in FLA defensive zone.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl229",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "3:08",
+      "attacking_team": "FLA",
+      "defending_team": "TBL",
+      "strength": "4v5",
+      "phase": "penalty_kill",
+      "pattern": "TAKEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 27,
+        "name": "E. Luostarinen",
+        "nhl_id": 8480185
+      },
+      "attack_players": [
+        {
+          "jersey": 20,
+          "name": "L. Eller",
+          "nhl_id": 8474189
+        },
+        {
+          "jersey": 27,
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "jersey": 42,
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        },
+        {
+          "jersey": 77,
+          "name": "N. Mikkola",
+          "nhl_id": 8478859
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 21,
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 93,
+          "name": "G. Goncalves",
+          "nhl_id": 8482201
+        },
+        {
+          "jersey": 23,
+          "name": "S. O'Reilly",
+          "nhl_id": 8484770
+        },
+        {
+          "jersey": 74,
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        }
+      ],
+      "goalie": {
+        "jersey": 88,
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        1,
+        2
+      ],
+      "shot_distance_ft": null,
+      "outcome": "TAKEAWAY",
+      "detail": "Luostarinen defensive-zone takeaway; no opponent puck carrier assigned.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl230",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "3:44",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "MISS",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 59,
+        "name": "J. Guentzel",
+        "nhl_id": 8477404
+      },
+      "attack_players": [
+        {
+          "jersey": 37,
+          "name": "Y. Gourde",
+          "nhl_id": 8476826
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 71,
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "jersey": 24,
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "jersey": 51,
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 20,
+          "name": "L. Eller",
+          "nhl_id": 8474189
+        },
+        {
+          "jersey": 27,
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "jersey": 3,
+          "name": "S. Jones",
+          "nhl_id": 8477495
+        },
+        {
+          "jersey": 77,
+          "name": "N. Mikkola",
+          "nhl_id": 8478859
+        }
+      ],
+      "goalie": {
+        "jersey": 40,
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "shot_distance_ft": 43,
+      "outcome": "MISS",
+      "detail": "Flubbed slap shot wide right.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl231",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "4:01",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 59,
+        "name": "J. Guentzel",
+        "nhl_id": 8477404
+      },
+      "attack_players": [
+        {
+          "jersey": 37,
+          "name": "Y. Gourde",
+          "nhl_id": 8476826
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 71,
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "jersey": 24,
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "jersey": 51,
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 20,
+          "name": "L. Eller",
+          "nhl_id": 8474189
+        },
+        {
+          "jersey": 27,
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "jersey": 3,
+          "name": "S. Jones",
+          "nhl_id": 8477495
+        },
+        {
+          "jersey": 77,
+          "name": "N. Mikkola",
+          "nhl_id": 8478859
+        }
+      ],
+      "goalie": {
+        "jersey": 40,
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "shot_distance_ft": 48,
+      "outcome": "SAVE",
+      "detail": "Wrist shot stopped.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl232",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "4:02",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "MISS",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 51,
+        "name": "C. D'Astous",
+        "nhl_id": 8480426
+      },
+      "attack_players": [
+        {
+          "jersey": 37,
+          "name": "Y. Gourde",
+          "nhl_id": 8476826
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 71,
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "jersey": 24,
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "jersey": 51,
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 20,
+          "name": "L. Eller",
+          "nhl_id": 8474189
+        },
+        {
+          "jersey": 27,
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "jersey": 3,
+          "name": "S. Jones",
+          "nhl_id": 8477495
+        },
+        {
+          "jersey": 77,
+          "name": "N. Mikkola",
+          "nhl_id": 8478859
+        }
+      ],
+      "goalie": {
+        "jersey": 40,
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "shot_distance_ft": 16,
+      "outcome": "MISS",
+      "detail": "Flubbed snap shot wide left.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl233",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "4:04",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 71,
+        "name": "A. Cirelli",
+        "nhl_id": 8478519
+      },
+      "attack_players": [
+        {
+          "jersey": 37,
+          "name": "Y. Gourde",
+          "nhl_id": 8476826
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 71,
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "jersey": 24,
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "jersey": 51,
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 20,
+          "name": "L. Eller",
+          "nhl_id": 8474189
+        },
+        {
+          "jersey": 27,
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "jersey": 3,
+          "name": "S. Jones",
+          "nhl_id": 8477495
+        },
+        {
+          "jersey": 77,
+          "name": "N. Mikkola",
+          "nhl_id": 8478859
+        }
+      ],
+      "goalie": {
+        "jersey": 40,
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "shot_distance_ft": 7,
+      "outcome": "SAVE",
+      "detail": "Close wrist shot stopped.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl234",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 3,
+      "time_elapsed": "4:06",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 37,
+        "name": "Y. Gourde",
+        "nhl_id": 8476826
+      },
+      "attack_players": [
+        {
+          "jersey": 37,
+          "name": "Y. Gourde",
+          "nhl_id": 8476826
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 71,
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "jersey": 24,
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "jersey": 51,
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 20,
+          "name": "L. Eller",
+          "nhl_id": 8474189
+        },
+        {
+          "jersey": 27,
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "jersey": 3,
+          "name": "S. Jones",
+          "nhl_id": 8477495
+        },
+        {
+          "jersey": 77,
+          "name": "N. Mikkola",
+          "nhl_id": 8478859
+        }
+      ],
+      "goalie": {
+        "jersey": 40,
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        2,
+        1
+      ],
+      "shot_distance_ft": 2,
+      "outcome": "SAVE",
+      "detail": "Close wrist shot stopped.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl43",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "6:04",
+      "attacking_team": "FLA",
+      "defending_team": "TBL",
+      "strength": "4v5",
+      "phase": "penalty_kill",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 63,
+        "name": "B. Marchand",
+        "nhl_id": 8473419
+      },
+      "attack_players": [
+        {
+          "jersey": 15,
+          "name": "A. Lundell",
+          "nhl_id": 8482113
+        },
+        {
+          "jersey": 63,
+          "name": "B. Marchand",
+          "nhl_id": 8473419
+        },
+        {
+          "jersey": 5,
+          "name": "A. Ekblad",
+          "nhl_id": 8477932
+        },
+        {
+          "jersey": 42,
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 21,
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 23,
+          "name": "S. O'Reilly",
+          "nhl_id": 8484770
+        },
+        {
+          "jersey": 86,
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        },
+        {
+          "jersey": 74,
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        }
+      ],
+      "goalie": {
+        "jersey": 88,
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "shot_distance_ft": 13,
+      "outcome": "SAVE",
+      "detail": "Short-handed snap shot stopped.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl45",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "6:12",
+      "attacking_team": "FLA",
+      "defending_team": "TBL",
+      "strength": "4v5",
+      "phase": "penalty_kill",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 63,
+        "name": "B. Marchand",
+        "nhl_id": 8473419
+      },
+      "attack_players": [
+        {
+          "jersey": 15,
+          "name": "A. Lundell",
+          "nhl_id": 8482113
+        },
+        {
+          "jersey": 63,
+          "name": "B. Marchand",
+          "nhl_id": 8473419
+        },
+        {
+          "jersey": 5,
+          "name": "A. Ekblad",
+          "nhl_id": 8477932
+        },
+        {
+          "jersey": 42,
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 21,
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 23,
+          "name": "S. O'Reilly",
+          "nhl_id": 8484770
+        },
+        {
+          "jersey": 86,
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        },
+        {
+          "jersey": 74,
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        }
+      ],
+      "goalie": {
+        "jersey": 88,
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "shot_distance_ft": 6,
+      "outcome": "SAVE",
+      "detail": "Second short-handed snap shot stopped.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl46",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "6:23",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "GIVEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 59,
+        "name": "J. Guentzel",
+        "nhl_id": 8477404
+      },
+      "attack_players": [
+        {
+          "jersey": 21,
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 23,
+          "name": "S. O'Reilly",
+          "nhl_id": 8484770
+        },
+        {
+          "jersey": 86,
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        },
+        {
+          "jersey": 74,
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 15,
+          "name": "A. Lundell",
+          "nhl_id": 8482113
+        },
+        {
+          "jersey": 63,
+          "name": "B. Marchand",
+          "nhl_id": 8473419
+        },
+        {
+          "jersey": 5,
+          "name": "A. Ekblad",
+          "nhl_id": 8477932
+        },
+        {
+          "jersey": 42,
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        }
+      ],
+      "goalie": {
+        "jersey": 40,
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "shot_distance_ft": null,
+      "outcome": "GIVEAWAY",
+      "detail": "Offensive-zone giveaway; no defender individually credited.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl47",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "6:40",
+      "attacking_team": "TBL",
+      "defending_team": "FLA",
+      "strength": "5v4",
+      "phase": "power_play",
+      "pattern": "GIVEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 86,
+        "name": "N. Kucherov",
+        "nhl_id": 8476453
+      },
+      "attack_players": [
+        {
+          "jersey": 21,
+          "name": "B. Point",
+          "nhl_id": 8478010
+        },
+        {
+          "jersey": 59,
+          "name": "J. Guentzel",
+          "nhl_id": 8477404
+        },
+        {
+          "jersey": 23,
+          "name": "S. O'Reilly",
+          "nhl_id": 8484770
+        },
+        {
+          "jersey": 86,
+          "name": "N. Kucherov",
+          "nhl_id": 8476453
+        },
+        {
+          "jersey": 74,
+          "name": "J. Carlson",
+          "nhl_id": 8474590
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 13,
+          "name": "S. Reinhart",
+          "nhl_id": 8477933
+        },
+        {
+          "jersey": 16,
+          "name": "A. Barkov",
+          "nhl_id": 8477493
+        },
+        {
+          "jersey": 3,
+          "name": "S. Jones",
+          "nhl_id": 8477495
+        },
+        {
+          "jersey": 77,
+          "name": "N. Mikkola",
+          "nhl_id": 8478859
+        }
+      ],
+      "goalie": {
+        "jersey": 40,
+        "name": "A. Schmid",
+        "nhl_id": 8481033
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "shot_distance_ft": null,
+      "outcome": "GIVEAWAY",
+      "detail": "Offensive-zone giveaway; no defender individually credited.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl50",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "7:57",
+      "attacking_team": "FLA",
+      "defending_team": "TBL",
+      "strength": "5v5",
+      "phase": "open_play",
+      "pattern": "TAKEAWAY",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 15,
+        "name": "A. Lundell",
+        "nhl_id": 8482113
+      },
+      "attack_players": [
+        {
+          "jersey": 15,
+          "name": "A. Lundell",
+          "nhl_id": 8482113
+        },
+        {
+          "jersey": 20,
+          "name": "L. Eller",
+          "nhl_id": 8474189
+        },
+        {
+          "jersey": 27,
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "jersey": 5,
+          "name": "A. Ekblad",
+          "nhl_id": 8477932
+        },
+        {
+          "jersey": 42,
+          "name": "G. Forsling",
+          "nhl_id": 8478055
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 37,
+          "name": "Y. Gourde",
+          "nhl_id": 8476826
+        },
+        {
+          "jersey": 71,
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "jersey": 25,
+          "name": "J. Viel",
+          "nhl_id": 8479705
+        },
+        {
+          "jersey": 24,
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "jersey": 51,
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        }
+      ],
+      "goalie": {
+        "jersey": 88,
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "shot_distance_ft": null,
+      "outcome": "TAKEAWAY",
+      "detail": "Lundell defensive-zone takeaway.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl51",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "8:03",
+      "attacking_team": "FLA",
+      "defending_team": "TBL",
+      "strength": "5v5",
+      "phase": "open_play",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 20,
+        "name": "L. Eller",
+        "nhl_id": 8474189
+      },
+      "attack_players": [
+        {
+          "jersey": 15,
+          "name": "A. Lundell",
+          "nhl_id": 8482113
+        },
+        {
+          "jersey": 20,
+          "name": "L. Eller",
+          "nhl_id": 8474189
+        },
+        {
+          "jersey": 27,
+          "name": "E. Luostarinen",
+          "nhl_id": 8480185
+        },
+        {
+          "jersey": 7,
+          "name": "D. Kulikov",
+          "nhl_id": 8475179
+        },
+        {
+          "jersey": 26,
+          "name": "U. Balinskis",
+          "nhl_id": 8484304
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 37,
+          "name": "Y. Gourde",
+          "nhl_id": 8476826
+        },
+        {
+          "jersey": 71,
+          "name": "A. Cirelli",
+          "nhl_id": 8478519
+        },
+        {
+          "jersey": 25,
+          "name": "J. Viel",
+          "nhl_id": 8479705
+        },
+        {
+          "jersey": 24,
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "jersey": 51,
+          "name": "C. D'Astous",
+          "nhl_id": 8480426
+        }
+      ],
+      "goalie": {
+        "jersey": 88,
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "shot_distance_ft": 18,
+      "outcome": "SAVE",
+      "detail": "Eller tip-in six seconds after takeaway; same FLA forwards but changed defense pair. No pass or causal connection established.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    },
+    {
+      "event_id": "416-pl53",
+      "game_id": 2026020416,
+      "event_date_et": "2026-11-28",
+      "period": 1,
+      "time_elapsed": "8:27",
+      "attacking_team": "FLA",
+      "defending_team": "TBL",
+      "strength": "5v5",
+      "phase": "open_play",
+      "pattern": "SAVE",
+      "attack_formation": "UNKNOWN",
+      "defense_formation": "UNKNOWN",
+      "actor": {
+        "jersey": 8,
+        "name": "B. Tkachuk",
+        "nhl_id": 8480801
+      },
+      "attack_players": [
+        {
+          "jersey": 9,
+          "name": "S. Bennett",
+          "nhl_id": 8477935
+        },
+        {
+          "jersey": 8,
+          "name": "B. Tkachuk",
+          "nhl_id": 8480801
+        },
+        {
+          "jersey": 19,
+          "name": "M. Tkachuk",
+          "nhl_id": 8479314
+        },
+        {
+          "jersey": 7,
+          "name": "D. Kulikov",
+          "nhl_id": 8475179
+        },
+        {
+          "jersey": 26,
+          "name": "U. Balinskis",
+          "nhl_id": 8484304
+        }
+      ],
+      "defense_players": [
+        {
+          "jersey": 28,
+          "name": "Z. Girgensons",
+          "nhl_id": 8476878
+        },
+        {
+          "jersey": 49,
+          "name": "S. Sabourin",
+          "nhl_id": 8477149
+        },
+        {
+          "jersey": 95,
+          "name": "I. Mikheyev",
+          "nhl_id": 8481624
+        },
+        {
+          "jersey": 24,
+          "name": "M. Crozier",
+          "nhl_id": 8481719
+        },
+        {
+          "jersey": 90,
+          "name": "J. Moser",
+          "nhl_id": 8482655
+        }
+      ],
+      "goalie": {
+        "jersey": 88,
+        "name": "A. Vasilevskiy",
+        "nhl_id": 8476883
+      },
+      "score_before_att_def": [
+        0,
+        0
+      ],
+      "shot_distance_ft": 49,
+      "outcome": "SAVE",
+      "detail": "Tkachuk-Bennett-Tkachuk actual line, longer-distance shot stopped.",
+      "evidence_type": "DIRECT_H2H",
+      "confidence": "OFFICIAL_PL_EVENT_AND_ROSTER",
+      "source_refs": [
+        "pl416",
+        "ro416",
+        "gs416",
+        "es416"
+      ]
+    }
+  ],
+  "whole_team_denominators": [
+    {
+      "game_id": 2026020416,
+      "team": "TBL",
+      "pp_goals": 0,
+      "pp_chances": 4,
+      "pp_time": "06:45",
+      "pp_sog": 5,
+      "pp_sog_per120": 1.4815,
+      "ev_5v5_goals": 2,
+      "ev_5v5_sog": 14
+    },
+    {
+      "game_id": 2026020416,
+      "team": "FLA",
+      "pp_goals": 0,
+      "pp_chances": 5,
+      "pp_time": "08:45",
+      "pp_sog": 3,
+      "pp_sog_per120": 0.6857,
+      "sh_sog": 2,
+      "ev_5v5_goals": 0,
+      "ev_5v5_sog": 11
+    },
+    {
+      "game_id": 2026020570,
+      "team": "TBL",
+      "pp_goals": 2,
+      "pp_chances": 5,
+      "pp_time": "07:49",
+      "pp_sog": 11,
+      "pp_sog_per120": 2.8145
+    },
+    {
+      "game_id": 2026020590,
+      "team": "TBL",
+      "pp_goals": 0,
+      "pp_chances": 2,
+      "pp_time": "04:00",
+      "pp_sog": 3,
+      "pp_sog_per120": 1.5
+    }
+  ],
+  "bounded_sequence": {
+    "game_id": 2026020416,
+    "period": 3,
+    "interval": "2:08–4:08",
+    "score_TBL_FLA": [
+      2,
+      1
+    ],
+    "strength": "5v4",
+    "team": "TBL",
+    "attempts": 8,
+    "sog": 5,
+    "goals": 0,
+    "misses": 3,
+    "blocks": 0,
+    "events": [
+      221,
+      224,
+      227,
+      230,
+      231,
+      232,
+      233,
+      234
+    ],
+    "defensive_actions": [
+      228,
+      229
+    ],
+    "source_refs": [
+      "pl416",
+      "gs416",
+      "es416"
+    ],
+    "limitation": "All recorded TBL shot attempts within one power play; geometry, entry count, actual passing chain and possession denominator unknown. Five PP SOG also match whole-game ES; not five chances created by a single unit."
+  },
+  "reported_context": [
+    {
+      "team": "FLA",
+      "source_refs": [
+        "han2025"
+      ],
+      "date": "2025-05 (historical)",
+      "mechanism": "Han relayed video coach Peters' comparison of 2025 FLA first forechecker pressure and two forwards delaying versus CAR's early two-man pressure. 1-2-2 was analyst description of old offensive-zone forecheck, not a current neutral-zone or shift-specific shape."
+    },
+    {
+      "team": "TBL",
+      "source_refs": [
+        "mishkin",
+        "rawcharge416",
+        "fla416",
+        "fla_back_to_back"
+      ],
+      "date": "2026-11-29",
+      "mechanism": "Direct game reported control through center, deep puck placement and limiting FLA pressure opportunities; rawcharge excerpt only, full page unavailable. FLA suppressed early SOG then one failed exit and one high-press low overload produced goals. Maurice reported unneeded plays; FLA were on back-to-back (local report, prior game Washington). Exact F1/F2 roles unverified."
+    },
+    {
+      "team": "TBL",
+      "source_refs": [
+        "pp_report",
+        "gs570",
+        "es570",
+        "es578",
+        "gs590",
+        "lineup22"
+      ],
+      "mechanism": "Quarter-season 2D description is not current default. Dec19 two actual PP goals used 4F+Carlson, Cirelli then O'Reilly; D'Astous had 0:51 PP of 7:49, Carlson 6:54. Dec20 D'Astous 0:39 vs Carlson 3:21. Dec22 6v5 game-tying goal with both D'Astous and Carlson, not 5v4. Dec22 PP total 0/2; keep one-D and two-D options, recheck allocation."
+    },
+    {
+      "team": "TBL",
+      "source_refs": [
+        "lineup22"
+      ],
+      "mechanism": "Dec22 projected Guentzel-Point-Kucherov; Cirelli-O'Reilly-Goncalves; Hedman and Cernak returned; Gourde out indefinitely. Hagel possible post-break return; recheck. Direct 416 late PP substitute units thus not presumed to carry over."
+    }
+  ],
+  "comparison_questions": [
+    "5v5: if current TBL controlled exits beat FLA forecheck, do O'Reilly/Goncalves/Point still share shifts capable of low overload against Lundell line? Compare FLA's early shot suppression and 5v5 takeaway/transition counter, not just 416's final score.",
+    "PP/PK: FLA killed the direct late PP but allowed a post, 7ft/2ft shots and five SOG; no claim of clean tactical denial. Named Ekblad hit and Luostarinen takeaway are actual disruption, not individual causal proof for whole kill. TBL first PP yielded two Marchand SH chances and two giveaways. Current 4F1D success vs TOR and 0/2 vs STL caution against static 2D label.",
+    "Coach/score state: direct 2-1 protected but prior injury/rest context changed; compare current FLA Bennett/Tkachuk/Barkov/Reinhart retrieval and netfront cases, TBL blocking-lane difficulties and 6v5 recovery. Draw route must use both sides' lead/chase evidence; no forecast here."
+  ],
+  "limitations": [
+    "No observed current shift geometry or formation-specific rate. Direct prior opponent evidence conditioned on same role and current players, not automatic forecast.",
+    "Official shot distance not HDCF or xG; avoid assigning causes to merely co-present players."
+  ],
+  "source_notes": {
+    "roster": "Official RO for historical jersey/name; separately pinned archive for persistent NHL ID. Players detected on ice are exposure, not automatically active contributors. Non-shot goalie is opponent on-ice goalie, not a credited action.",
+    "base_corrections": "GS416 confirms 416-2 TBL defenders Crozier/Gourde/Moser/Goncalves, FLA forwards Bennett/Verhaeghe and Balinskis/Mikkola; 416-3 TBL skaters Point/O'Reilly/McDonagh/Carlson/Goncalves. Listed names in base were incomplete; retain roles vs exposure separately."
+  }
+}
