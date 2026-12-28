@@ -1,0 +1,3982 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-28T07:04:10.008Z",
+  "purpose": "Neutral source coverage repair queue; no predictions or changed metric weights. Existing weekly snapshot remains immutable.",
+  "source_index_commit": "aad80954728303fdd1d4ef15e091da6ae2e861a4",
+  "source_index_path": "data/shadow/daily-archive/weekly-user-inputs/2026-12-28/game-index.json",
+  "coverage": {
+    "games_without_complete_six_group_event": 284,
+    "games_with_historical_archive_reference": 123,
+    "contiguous_all_blank_block": {
+      "first_id": 2026020385,
+      "last_id": 2026020558,
+      "game_count": 174,
+      "regulation_5v5_events": 15579,
+      "dates_et": [
+        "2026-11-24",
+        "2026-12-17"
+      ],
+      "note": "A coverage gap; cause not verified."
+    }
+  },
+  "priority_for_2026_12_29_kst": [
+    {
+      "game_id": 2026020388,
+      "home": "TBL",
+      "away": "CAR",
+      "matchup_rows": 124,
+      "archive_reference": null,
+      "additional_metrics": {
+        "TBL": {
+          "team_5v5_xg": {
+            "path": "data/shadow/daily-archive/2026-12-12/history-team-xg-v1.json",
+            "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+            "selector": "records/2026020388/teams/TBL"
+          }
+        }
+      },
+      "verified_available": "TBL team 5v5 xG lookup available; no verified archived opposing unit/event-level shifts found.",
+      "direct_api_check": "HTTP 403 on direct cloud request for both PBP and shift chart; do not claim recovered.",
+      "official_pbp": "https://api-web.nhle.com/v1/gamecenter/2026020388/play-by-play",
+      "official_shifts": "https://api.nhle.com/stats/rest/en/shiftcharts?cayenneExp=gameId%3D2026020388"
+    },
+    {
+      "game_id": 2026020456,
+      "home": "EDM",
+      "away": "WSH",
+      "matchup_rows": 128,
+      "archive_reference": {
+        "path": "data/postgame/2026020456/f4d45b6502bf549429943b13d026105f463fe622cb57e77be7b6bc394baa41ab.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "WSH",
+          "EDM"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      },
+      "additional_metrics": {
+        "WSH": {
+          "team_5v5_xg": {
+            "path": "data/shadow/daily-archive/2026-12-12/history-team-xg-v1.json",
+            "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+            "selector": "records/2026020456/teams/WSH"
+          }
+        }
+      },
+      "verified_available": "Actual players, individual TOI, regulation score, regulation 5v5 SOG and goals; not shared TOI or event exposure.",
+      "direct_api_check": "HTTP 403 on direct cloud request for both PBP and shift chart; do not claim recovered.",
+      "official_pbp": "https://api-web.nhle.com/v1/gamecenter/2026020456/play-by-play",
+      "official_shifts": "https://api.nhle.com/stats/rest/en/shiftcharts?cayenneExp=gameId%3D2026020456"
+    },
+    {
+      "game_id": 2026020525,
+      "home": "LAK",
+      "away": "VAN",
+      "matchup_rows": 117,
+      "archive_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020525-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "VAN",
+          "LAK"
+        ]
+      },
+      "additional_metrics": null,
+      "verified_available": "269 archived cross-team 5v5 unit matchup rows with overlap TOI; actual rosters and official shift provenance, not event-level attribution.",
+      "direct_api_check": "HTTP 403 on direct cloud request for both PBP and shift chart; do not claim recovered.",
+      "official_pbp": "https://api-web.nhle.com/v1/gamecenter/2026020525/play-by-play",
+      "official_shifts": "https://api.nhle.com/stats/rest/en/shiftcharts?cayenneExp=gameId%3D2026020525"
+    }
+  ],
+  "games": [
+    {
+      "game_id": 2026020154,
+      "date_et": "2026-10-22",
+      "home": "BOS",
+      "away": "NSH",
+      "matchup_rows": 118,
+      "all_six_groups_missing": 118,
+      "reg_5v5_events": 103,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020155,
+      "date_et": "2026-10-22",
+      "home": "TOR",
+      "away": "NYR",
+      "matchup_rows": 118,
+      "all_six_groups_missing": 118,
+      "reg_5v5_events": 108,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020156,
+      "date_et": "2026-10-22",
+      "home": "OTT",
+      "away": "SJS",
+      "matchup_rows": 146,
+      "all_six_groups_missing": 146,
+      "reg_5v5_events": 118,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020157,
+      "date_et": "2026-10-22",
+      "home": "NJD",
+      "away": "ANA",
+      "matchup_rows": 104,
+      "all_six_groups_missing": 104,
+      "reg_5v5_events": 92,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020158,
+      "date_et": "2026-10-22",
+      "home": "PIT",
+      "away": "FLA",
+      "matchup_rows": 95,
+      "all_six_groups_missing": 95,
+      "reg_5v5_events": 75,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020159,
+      "date_et": "2026-10-22",
+      "home": "NYI",
+      "away": "LAK",
+      "matchup_rows": 135,
+      "all_six_groups_missing": 135,
+      "reg_5v5_events": 111,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020160,
+      "date_et": "2026-10-22",
+      "home": "STL",
+      "away": "VGK",
+      "matchup_rows": 115,
+      "all_six_groups_missing": 115,
+      "reg_5v5_events": 109,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020161,
+      "date_et": "2026-10-22",
+      "home": "DAL",
+      "away": "WPG",
+      "matchup_rows": 101,
+      "all_six_groups_missing": 101,
+      "reg_5v5_events": 69,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020162,
+      "date_et": "2026-10-22",
+      "home": "CGY",
+      "away": "MIN",
+      "matchup_rows": 109,
+      "all_six_groups_missing": 109,
+      "reg_5v5_events": 71,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020163,
+      "date_et": "2026-10-22",
+      "home": "EDM",
+      "away": "CAR",
+      "matchup_rows": 114,
+      "all_six_groups_missing": 114,
+      "reg_5v5_events": 78,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020164,
+      "date_et": "2026-10-22",
+      "home": "SEA",
+      "away": "UTA",
+      "matchup_rows": 121,
+      "all_six_groups_missing": 121,
+      "reg_5v5_events": 88,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020165,
+      "date_et": "2026-10-22",
+      "home": "VAN",
+      "away": "DET",
+      "matchup_rows": 101,
+      "all_six_groups_missing": 101,
+      "reg_5v5_events": 84,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020166,
+      "date_et": "2026-10-23",
+      "home": "CHI",
+      "away": "MTL",
+      "matchup_rows": 93,
+      "all_six_groups_missing": 93,
+      "reg_5v5_events": 66,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020167,
+      "date_et": "2026-10-23",
+      "home": "COL",
+      "away": "TBL",
+      "matchup_rows": 122,
+      "all_six_groups_missing": 122,
+      "reg_5v5_events": 96,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020168,
+      "date_et": "2026-10-24",
+      "home": "PHI",
+      "away": "ANA",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 76,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020169,
+      "date_et": "2026-10-24",
+      "home": "NJD",
+      "away": "LAK",
+      "matchup_rows": 98,
+      "all_six_groups_missing": 98,
+      "reg_5v5_events": 78,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020170,
+      "date_et": "2026-10-24",
+      "home": "BOS",
+      "away": "SJS",
+      "matchup_rows": 108,
+      "all_six_groups_missing": 108,
+      "reg_5v5_events": 76,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020171,
+      "date_et": "2026-10-24",
+      "home": "OTT",
+      "away": "NYR",
+      "matchup_rows": 119,
+      "all_six_groups_missing": 119,
+      "reg_5v5_events": 92,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020172,
+      "date_et": "2026-10-24",
+      "home": "PIT",
+      "away": "NSH",
+      "matchup_rows": 118,
+      "all_six_groups_missing": 118,
+      "reg_5v5_events": 104,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020173,
+      "date_et": "2026-10-24",
+      "home": "WSH",
+      "away": "BUF",
+      "matchup_rows": 113,
+      "all_six_groups_missing": 113,
+      "reg_5v5_events": 89,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020174,
+      "date_et": "2026-10-24",
+      "home": "CBJ",
+      "away": "VGK",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 91,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020175,
+      "date_et": "2026-10-24",
+      "home": "STL",
+      "away": "CAR",
+      "matchup_rows": 112,
+      "all_six_groups_missing": 112,
+      "reg_5v5_events": 106,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020176,
+      "date_et": "2026-10-24",
+      "home": "EDM",
+      "away": "TOR",
+      "matchup_rows": 127,
+      "all_six_groups_missing": 127,
+      "reg_5v5_events": 105,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020177,
+      "date_et": "2026-10-24",
+      "home": "UTA",
+      "away": "TBL",
+      "matchup_rows": 120,
+      "all_six_groups_missing": 120,
+      "reg_5v5_events": 92,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020178,
+      "date_et": "2026-10-24",
+      "home": "CGY",
+      "away": "DET",
+      "matchup_rows": 95,
+      "all_six_groups_missing": 95,
+      "reg_5v5_events": 81,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020179,
+      "date_et": "2026-10-24",
+      "home": "SEA",
+      "away": "MIN",
+      "matchup_rows": 124,
+      "all_six_groups_missing": 124,
+      "reg_5v5_events": 92,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020180,
+      "date_et": "2026-10-25",
+      "home": "CHI",
+      "away": "FLA",
+      "matchup_rows": 119,
+      "all_six_groups_missing": 119,
+      "reg_5v5_events": 76,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020181,
+      "date_et": "2026-10-25",
+      "home": "DAL",
+      "away": "NYI",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 96,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020182,
+      "date_et": "2026-10-25",
+      "home": "WPG",
+      "away": "MTL",
+      "matchup_rows": 130,
+      "all_six_groups_missing": 130,
+      "reg_5v5_events": 107,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020183,
+      "date_et": "2026-10-25",
+      "home": "NSH",
+      "away": "COL",
+      "matchup_rows": 106,
+      "all_six_groups_missing": 106,
+      "reg_5v5_events": 81,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020184,
+      "date_et": "2026-10-25",
+      "home": "VAN",
+      "away": "MIN",
+      "matchup_rows": 106,
+      "all_six_groups_missing": 106,
+      "reg_5v5_events": 83,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020185,
+      "date_et": "2026-10-26",
+      "home": "NYR",
+      "away": "LAK",
+      "matchup_rows": 117,
+      "all_six_groups_missing": 117,
+      "reg_5v5_events": 97,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020186,
+      "date_et": "2026-10-26",
+      "home": "CGY",
+      "away": "TOR",
+      "matchup_rows": 114,
+      "all_six_groups_missing": 114,
+      "reg_5v5_events": 77,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020187,
+      "date_et": "2026-10-26",
+      "home": "EDM",
+      "away": "DET",
+      "matchup_rows": 119,
+      "all_six_groups_missing": 119,
+      "reg_5v5_events": 75,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020188,
+      "date_et": "2026-10-27",
+      "home": "PHI",
+      "away": "CBJ",
+      "matchup_rows": 103,
+      "all_six_groups_missing": 103,
+      "reg_5v5_events": 81,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020189,
+      "date_et": "2026-10-27",
+      "home": "CAR",
+      "away": "BOS",
+      "matchup_rows": 104,
+      "all_six_groups_missing": 104,
+      "reg_5v5_events": 77,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020190,
+      "date_et": "2026-10-27",
+      "home": "CHI",
+      "away": "LAK",
+      "matchup_rows": 128,
+      "all_six_groups_missing": 128,
+      "reg_5v5_events": 103,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020191,
+      "date_et": "2026-10-27",
+      "home": "STL",
+      "away": "MTL",
+      "matchup_rows": 129,
+      "all_six_groups_missing": 129,
+      "reg_5v5_events": 92,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020192,
+      "date_et": "2026-10-27",
+      "home": "NSH",
+      "away": "NYI",
+      "matchup_rows": 133,
+      "all_six_groups_missing": 133,
+      "reg_5v5_events": 92,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020193,
+      "date_et": "2026-10-27",
+      "home": "DAL",
+      "away": "NJD",
+      "matchup_rows": 98,
+      "all_six_groups_missing": 98,
+      "reg_5v5_events": 82,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020194,
+      "date_et": "2026-10-27",
+      "home": "WPG",
+      "away": "FLA",
+      "matchup_rows": 101,
+      "all_six_groups_missing": 101,
+      "reg_5v5_events": 71,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020195,
+      "date_et": "2026-10-27",
+      "home": "UTA",
+      "away": "MIN",
+      "matchup_rows": 127,
+      "all_six_groups_missing": 127,
+      "reg_5v5_events": 86,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020196,
+      "date_et": "2026-10-27",
+      "home": "VGK",
+      "away": "OTT",
+      "matchup_rows": 124,
+      "all_six_groups_missing": 124,
+      "reg_5v5_events": 96,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020197,
+      "date_et": "2026-10-27",
+      "home": "ANA",
+      "away": "VAN",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 70,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020198,
+      "date_et": "2026-10-27",
+      "home": "SJS",
+      "away": "BUF",
+      "matchup_rows": 132,
+      "all_six_groups_missing": 132,
+      "reg_5v5_events": 106,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020199,
+      "date_et": "2026-10-28",
+      "home": "WSH",
+      "away": "PHI",
+      "matchup_rows": 123,
+      "all_six_groups_missing": 123,
+      "reg_5v5_events": 98,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020200,
+      "date_et": "2026-10-28",
+      "home": "EDM",
+      "away": "CGY",
+      "matchup_rows": 114,
+      "all_six_groups_missing": 114,
+      "reg_5v5_events": 105,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020201,
+      "date_et": "2026-10-28",
+      "home": "COL",
+      "away": "NJD",
+      "matchup_rows": 124,
+      "all_six_groups_missing": 124,
+      "reg_5v5_events": 104,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020202,
+      "date_et": "2026-10-28",
+      "home": "SEA",
+      "away": "TOR",
+      "matchup_rows": 94,
+      "all_six_groups_missing": 94,
+      "reg_5v5_events": 70,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020203,
+      "date_et": "2026-10-29",
+      "home": "DET",
+      "away": "CHI",
+      "matchup_rows": 108,
+      "all_six_groups_missing": 108,
+      "reg_5v5_events": 95,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020299,
+      "date_et": "2026-11-12",
+      "home": "BOS",
+      "away": "MTL",
+      "matchup_rows": 112,
+      "all_six_groups_missing": 112,
+      "reg_5v5_events": 95,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020300,
+      "date_et": "2026-11-12",
+      "home": "TOR",
+      "away": "MIN",
+      "matchup_rows": 125,
+      "all_six_groups_missing": 125,
+      "reg_5v5_events": 94,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020301,
+      "date_et": "2026-11-12",
+      "home": "OTT",
+      "away": "COL",
+      "matchup_rows": 116,
+      "all_six_groups_missing": 116,
+      "reg_5v5_events": 85,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020302,
+      "date_et": "2026-11-12",
+      "home": "FLA",
+      "away": "DET",
+      "matchup_rows": 106,
+      "all_six_groups_missing": 106,
+      "reg_5v5_events": 94,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020303,
+      "date_et": "2026-11-12",
+      "home": "NJD",
+      "away": "WSH",
+      "matchup_rows": 117,
+      "all_six_groups_missing": 117,
+      "reg_5v5_events": 87,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020304,
+      "date_et": "2026-11-12",
+      "home": "CBJ",
+      "away": "TBL",
+      "matchup_rows": 126,
+      "all_six_groups_missing": 126,
+      "reg_5v5_events": 112,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020305,
+      "date_et": "2026-11-12",
+      "home": "CHI",
+      "away": "BUF",
+      "matchup_rows": 91,
+      "all_six_groups_missing": 91,
+      "reg_5v5_events": 63,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020306,
+      "date_et": "2026-11-12",
+      "home": "DAL",
+      "away": "WPG",
+      "matchup_rows": 119,
+      "all_six_groups_missing": 119,
+      "reg_5v5_events": 95,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020307,
+      "date_et": "2026-11-12",
+      "home": "UTA",
+      "away": "STL",
+      "matchup_rows": 136,
+      "all_six_groups_missing": 136,
+      "reg_5v5_events": 86,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020308,
+      "date_et": "2026-11-12",
+      "home": "LAK",
+      "away": "NYI",
+      "matchup_rows": 106,
+      "all_six_groups_missing": 106,
+      "reg_5v5_events": 91,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020309,
+      "date_et": "2026-11-12",
+      "home": "SEA",
+      "away": "CAR",
+      "matchup_rows": 120,
+      "all_six_groups_missing": 120,
+      "reg_5v5_events": 104,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020310,
+      "date_et": "2026-11-13",
+      "home": "VAN",
+      "away": "NYR",
+      "matchup_rows": 116,
+      "all_six_groups_missing": 116,
+      "reg_5v5_events": 89,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020311,
+      "date_et": "2026-11-13",
+      "home": "VGK",
+      "away": "NSH",
+      "matchup_rows": 138,
+      "all_six_groups_missing": 138,
+      "reg_5v5_events": 108,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020312,
+      "date_et": "2026-11-14",
+      "home": "CHI",
+      "away": "WPG",
+      "matchup_rows": 112,
+      "all_six_groups_missing": 112,
+      "reg_5v5_events": 74,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020313,
+      "date_et": "2026-11-14",
+      "home": "BOS",
+      "away": "MIN",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 73,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020314,
+      "date_et": "2026-11-14",
+      "home": "TOR",
+      "away": "EDM",
+      "matchup_rows": 104,
+      "all_six_groups_missing": 104,
+      "reg_5v5_events": 88,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020315,
+      "date_et": "2026-11-14",
+      "home": "MTL",
+      "away": "COL",
+      "matchup_rows": 118,
+      "all_six_groups_missing": 118,
+      "reg_5v5_events": 83,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020316,
+      "date_et": "2026-11-14",
+      "home": "TBL",
+      "away": "DET",
+      "matchup_rows": 100,
+      "all_six_groups_missing": 100,
+      "reg_5v5_events": 87,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020317,
+      "date_et": "2026-11-14",
+      "home": "PIT",
+      "away": "OTT",
+      "matchup_rows": 111,
+      "all_six_groups_missing": 111,
+      "reg_5v5_events": 98,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020318,
+      "date_et": "2026-11-14",
+      "home": "WSH",
+      "away": "NJD",
+      "matchup_rows": 129,
+      "all_six_groups_missing": 129,
+      "reg_5v5_events": 102,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020319,
+      "date_et": "2026-11-14",
+      "home": "CBJ",
+      "away": "PHI",
+      "matchup_rows": 109,
+      "all_six_groups_missing": 109,
+      "reg_5v5_events": 97,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020320,
+      "date_et": "2026-11-14",
+      "home": "STL",
+      "away": "FLA",
+      "matchup_rows": 109,
+      "all_six_groups_missing": 109,
+      "reg_5v5_events": 85,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020321,
+      "date_et": "2026-11-14",
+      "home": "CAR",
+      "away": "SEA",
+      "matchup_rows": 123,
+      "all_six_groups_missing": 123,
+      "reg_5v5_events": 100,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020322,
+      "date_et": "2026-11-14",
+      "home": "DAL",
+      "away": "BUF",
+      "matchup_rows": 107,
+      "all_six_groups_missing": 107,
+      "reg_5v5_events": 73,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020323,
+      "date_et": "2026-11-14",
+      "home": "UTA",
+      "away": "SJS",
+      "matchup_rows": 131,
+      "all_six_groups_missing": 131,
+      "reg_5v5_events": 73,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020324,
+      "date_et": "2026-11-14",
+      "home": "ANA",
+      "away": "NYI",
+      "matchup_rows": 106,
+      "all_six_groups_missing": 106,
+      "reg_5v5_events": 99,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020325,
+      "date_et": "2026-11-14",
+      "home": "LAK",
+      "away": "CGY",
+      "matchup_rows": 120,
+      "all_six_groups_missing": 120,
+      "reg_5v5_events": 97,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020326,
+      "date_et": "2026-11-15",
+      "home": "PHI",
+      "away": "EDM",
+      "matchup_rows": 107,
+      "all_six_groups_missing": 107,
+      "reg_5v5_events": 63,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020327,
+      "date_et": "2026-11-15",
+      "home": "DAL",
+      "away": "FLA",
+      "matchup_rows": 90,
+      "all_six_groups_missing": 90,
+      "reg_5v5_events": 71,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020328,
+      "date_et": "2026-11-15",
+      "home": "ANA",
+      "away": "CGY",
+      "matchup_rows": 125,
+      "all_six_groups_missing": 125,
+      "reg_5v5_events": 108,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020329,
+      "date_et": "2026-11-15",
+      "home": "VGK",
+      "away": "VAN",
+      "matchup_rows": 116,
+      "all_six_groups_missing": 116,
+      "reg_5v5_events": 89,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020330,
+      "date_et": "2026-11-15",
+      "home": "SJS",
+      "away": "NSH",
+      "matchup_rows": 124,
+      "all_six_groups_missing": 124,
+      "reg_5v5_events": 95,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020331,
+      "date_et": "2026-11-16",
+      "home": "NYR",
+      "away": "MTL",
+      "matchup_rows": 100,
+      "all_six_groups_missing": 100,
+      "reg_5v5_events": 70,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020332,
+      "date_et": "2026-11-16",
+      "home": "UTA",
+      "away": "VAN",
+      "matchup_rows": 135,
+      "all_six_groups_missing": 135,
+      "reg_5v5_events": 91,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020333,
+      "date_et": "2026-11-17",
+      "home": "BOS",
+      "away": "LAK",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 96,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020334,
+      "date_et": "2026-11-17",
+      "home": "TBL",
+      "away": "WSH",
+      "matchup_rows": 117,
+      "all_six_groups_missing": 117,
+      "reg_5v5_events": 110,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020335,
+      "date_et": "2026-11-17",
+      "home": "FLA",
+      "away": "EDM",
+      "matchup_rows": 87,
+      "all_six_groups_missing": 87,
+      "reg_5v5_events": 62,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020336,
+      "date_et": "2026-11-17",
+      "home": "NYI",
+      "away": "CBJ",
+      "matchup_rows": 138,
+      "all_six_groups_missing": 138,
+      "reg_5v5_events": 132,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020337,
+      "date_et": "2026-11-17",
+      "home": "PHI",
+      "away": "BUF",
+      "matchup_rows": 107,
+      "all_six_groups_missing": 107,
+      "reg_5v5_events": 76,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020338,
+      "date_et": "2026-11-17",
+      "home": "CHI",
+      "away": "TOR",
+      "matchup_rows": 100,
+      "all_six_groups_missing": 100,
+      "reg_5v5_events": 79,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020339,
+      "date_et": "2026-11-17",
+      "home": "STL",
+      "away": "ANA",
+      "matchup_rows": 131,
+      "all_six_groups_missing": 131,
+      "reg_5v5_events": 107,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020340,
+      "date_et": "2026-11-17",
+      "home": "MIN",
+      "away": "NSH",
+      "matchup_rows": 123,
+      "all_six_groups_missing": 123,
+      "reg_5v5_events": 108,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020341,
+      "date_et": "2026-11-17",
+      "home": "WPG",
+      "away": "OTT",
+      "matchup_rows": 106,
+      "all_six_groups_missing": 106,
+      "reg_5v5_events": 84,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020342,
+      "date_et": "2026-11-17",
+      "home": "VGK",
+      "away": "DAL",
+      "matchup_rows": 102,
+      "all_six_groups_missing": 102,
+      "reg_5v5_events": 67,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020343,
+      "date_et": "2026-11-17",
+      "home": "SJS",
+      "away": "CGY",
+      "matchup_rows": 112,
+      "all_six_groups_missing": 112,
+      "reg_5v5_events": 81,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020344,
+      "date_et": "2026-11-18",
+      "home": "DET",
+      "away": "BOS",
+      "matchup_rows": 122,
+      "all_six_groups_missing": 122,
+      "reg_5v5_events": 107,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020345,
+      "date_et": "2026-11-18",
+      "home": "NJD",
+      "away": "MTL",
+      "matchup_rows": 126,
+      "all_six_groups_missing": 126,
+      "reg_5v5_events": 92,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020346,
+      "date_et": "2026-11-18",
+      "home": "UTA",
+      "away": "COL",
+      "matchup_rows": 114,
+      "all_six_groups_missing": 114,
+      "reg_5v5_events": 84,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020347,
+      "date_et": "2026-11-19",
+      "home": "TOR",
+      "away": "LAK",
+      "matchup_rows": 117,
+      "all_six_groups_missing": 117,
+      "reg_5v5_events": 81,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020348,
+      "date_et": "2026-11-19",
+      "home": "OTT",
+      "away": "PHI",
+      "matchup_rows": 99,
+      "all_six_groups_missing": 99,
+      "reg_5v5_events": 81,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020349,
+      "date_et": "2026-11-19",
+      "home": "TBL",
+      "away": "EDM",
+      "matchup_rows": 97,
+      "all_six_groups_missing": 97,
+      "reg_5v5_events": 72,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020350,
+      "date_et": "2026-11-19",
+      "home": "PIT",
+      "away": "STL",
+      "matchup_rows": 125,
+      "all_six_groups_missing": 125,
+      "reg_5v5_events": 100,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020351,
+      "date_et": "2026-11-19",
+      "home": "WSH",
+      "away": "BUF",
+      "matchup_rows": 109,
+      "all_six_groups_missing": 109,
+      "reg_5v5_events": 79,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020352,
+      "date_et": "2026-11-19",
+      "home": "CAR",
+      "away": "MTL",
+      "matchup_rows": 115,
+      "all_six_groups_missing": 115,
+      "reg_5v5_events": 102,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020353,
+      "date_et": "2026-11-19",
+      "home": "CHI",
+      "away": "CBJ",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 84,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020354,
+      "date_et": "2026-11-19",
+      "home": "WPG",
+      "away": "NYI",
+      "matchup_rows": 108,
+      "all_six_groups_missing": 108,
+      "reg_5v5_events": 89,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020355,
+      "date_et": "2026-11-19",
+      "home": "CGY",
+      "away": "MIN",
+      "matchup_rows": 111,
+      "all_six_groups_missing": 111,
+      "reg_5v5_events": 92,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020356,
+      "date_et": "2026-11-19",
+      "home": "COL",
+      "away": "ANA",
+      "matchup_rows": 139,
+      "all_six_groups_missing": 139,
+      "reg_5v5_events": 123,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020357,
+      "date_et": "2026-11-19",
+      "home": "SEA",
+      "away": "VAN",
+      "matchup_rows": 134,
+      "all_six_groups_missing": 134,
+      "reg_5v5_events": 103,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020358,
+      "date_et": "2026-11-19",
+      "home": "VGK",
+      "away": "DAL",
+      "matchup_rows": 112,
+      "all_six_groups_missing": 112,
+      "reg_5v5_events": 81,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020385,
+      "date_et": "2026-11-24",
+      "home": "EDM",
+      "away": "VGK",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 92,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020386,
+      "date_et": "2026-11-25",
+      "home": "BOS",
+      "away": "WPG",
+      "matchup_rows": 86,
+      "all_six_groups_missing": 86,
+      "reg_5v5_events": 77,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020387,
+      "date_et": "2026-11-25",
+      "home": "BUF",
+      "away": "NYR",
+      "matchup_rows": 109,
+      "all_six_groups_missing": 109,
+      "reg_5v5_events": 94,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020388,
+      "date_et": "2026-11-25",
+      "home": "TBL",
+      "away": "CAR",
+      "matchup_rows": 124,
+      "all_six_groups_missing": 124,
+      "reg_5v5_events": 103,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020389,
+      "date_et": "2026-11-25",
+      "home": "FLA",
+      "away": "OTT",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 73,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020390,
+      "date_et": "2026-11-25",
+      "home": "NYI",
+      "away": "STL",
+      "matchup_rows": 130,
+      "all_six_groups_missing": 130,
+      "reg_5v5_events": 100,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020391,
+      "date_et": "2026-11-25",
+      "home": "PIT",
+      "away": "CGY",
+      "matchup_rows": 131,
+      "all_six_groups_missing": 131,
+      "reg_5v5_events": 102,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020392,
+      "date_et": "2026-11-25",
+      "home": "WSH",
+      "away": "PHI",
+      "matchup_rows": 122,
+      "all_six_groups_missing": 122,
+      "reg_5v5_events": 94,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020393,
+      "date_et": "2026-11-25",
+      "home": "CBJ",
+      "away": "NJD",
+      "matchup_rows": 112,
+      "all_six_groups_missing": 112,
+      "reg_5v5_events": 68,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020394,
+      "date_et": "2026-11-25",
+      "home": "DET",
+      "away": "VAN",
+      "matchup_rows": 93,
+      "all_six_groups_missing": 93,
+      "reg_5v5_events": 87,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020395,
+      "date_et": "2026-11-25",
+      "home": "DAL",
+      "away": "NSH",
+      "matchup_rows": 104,
+      "all_six_groups_missing": 104,
+      "reg_5v5_events": 90,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020396,
+      "date_et": "2026-11-25",
+      "home": "MIN",
+      "away": "UTA",
+      "matchup_rows": 97,
+      "all_six_groups_missing": 97,
+      "reg_5v5_events": 81,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020397,
+      "date_et": "2026-11-25",
+      "home": "COL",
+      "away": "MTL",
+      "matchup_rows": 133,
+      "all_six_groups_missing": 133,
+      "reg_5v5_events": 114,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020398,
+      "date_et": "2026-11-25",
+      "home": "ANA",
+      "away": "SJS",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 96,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020399,
+      "date_et": "2026-11-25",
+      "home": "SEA",
+      "away": "CHI",
+      "matchup_rows": 124,
+      "all_six_groups_missing": 124,
+      "reg_5v5_events": 99,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020400,
+      "date_et": "2026-11-27",
+      "home": "BOS",
+      "away": "TOR",
+      "matchup_rows": 106,
+      "all_six_groups_missing": 106,
+      "reg_5v5_events": 76,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020401,
+      "date_et": "2026-11-27",
+      "home": "NJD",
+      "away": "CGY",
+      "matchup_rows": 127,
+      "all_six_groups_missing": 127,
+      "reg_5v5_events": 112,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020402,
+      "date_et": "2026-11-27",
+      "home": "NSH",
+      "away": "UTA",
+      "matchup_rows": 131,
+      "all_six_groups_missing": 131,
+      "reg_5v5_events": 111,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020403,
+      "date_et": "2026-11-27",
+      "home": "STL",
+      "away": "DAL",
+      "matchup_rows": 98,
+      "all_six_groups_missing": 98,
+      "reg_5v5_events": 73,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020404,
+      "date_et": "2026-11-27",
+      "home": "TBL",
+      "away": "OTT",
+      "matchup_rows": 91,
+      "all_six_groups_missing": 91,
+      "reg_5v5_events": 82,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020405,
+      "date_et": "2026-11-27",
+      "home": "PHI",
+      "away": "VAN",
+      "matchup_rows": 106,
+      "all_six_groups_missing": 106,
+      "reg_5v5_events": 75,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020406,
+      "date_et": "2026-11-27",
+      "home": "WSH",
+      "away": "FLA",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 90,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020407,
+      "date_et": "2026-11-27",
+      "home": "CBJ",
+      "away": "DET",
+      "matchup_rows": 104,
+      "all_six_groups_missing": 104,
+      "reg_5v5_events": 93,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020408,
+      "date_et": "2026-11-27",
+      "home": "MIN",
+      "away": "COL",
+      "matchup_rows": 123,
+      "all_six_groups_missing": 123,
+      "reg_5v5_events": 73,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020409,
+      "date_et": "2026-11-27",
+      "home": "ANA",
+      "away": "LAK",
+      "matchup_rows": 108,
+      "all_six_groups_missing": 108,
+      "reg_5v5_events": 85,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020410,
+      "date_et": "2026-11-27",
+      "home": "SJS",
+      "away": "VGK",
+      "matchup_rows": 116,
+      "all_six_groups_missing": 116,
+      "reg_5v5_events": 81,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020411,
+      "date_et": "2026-11-27",
+      "home": "CHI",
+      "away": "NYR",
+      "matchup_rows": 96,
+      "all_six_groups_missing": 96,
+      "reg_5v5_events": 80,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020412,
+      "date_et": "2026-11-27",
+      "home": "NYI",
+      "away": "WPG",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 85,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020413,
+      "date_et": "2026-11-27",
+      "home": "BUF",
+      "away": "PIT",
+      "matchup_rows": 91,
+      "all_six_groups_missing": 91,
+      "reg_5v5_events": 75,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020414,
+      "date_et": "2026-11-27",
+      "home": "EDM",
+      "away": "SEA",
+      "matchup_rows": 119,
+      "all_six_groups_missing": 119,
+      "reg_5v5_events": 63,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020415,
+      "date_et": "2026-11-28",
+      "home": "VGK",
+      "away": "MTL",
+      "matchup_rows": 97,
+      "all_six_groups_missing": 97,
+      "reg_5v5_events": 71,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020416,
+      "date_et": "2026-11-28",
+      "home": "FLA",
+      "away": "TBL",
+      "matchup_rows": 90,
+      "all_six_groups_missing": 90,
+      "reg_5v5_events": 61,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020417,
+      "date_et": "2026-11-28",
+      "home": "DET",
+      "away": "NSH",
+      "matchup_rows": 114,
+      "all_six_groups_missing": 114,
+      "reg_5v5_events": 107,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020418,
+      "date_et": "2026-11-28",
+      "home": "NJD",
+      "away": "WPG",
+      "matchup_rows": 109,
+      "all_six_groups_missing": 109,
+      "reg_5v5_events": 94,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020419,
+      "date_et": "2026-11-28",
+      "home": "NYR",
+      "away": "CGY",
+      "matchup_rows": 115,
+      "all_six_groups_missing": 115,
+      "reg_5v5_events": 84,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020420,
+      "date_et": "2026-11-28",
+      "home": "PIT",
+      "away": "TOR",
+      "matchup_rows": 111,
+      "all_six_groups_missing": 111,
+      "reg_5v5_events": 91,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020421,
+      "date_et": "2026-11-28",
+      "home": "CAR",
+      "away": "OTT",
+      "matchup_rows": 121,
+      "all_six_groups_missing": 121,
+      "reg_5v5_events": 93,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020422,
+      "date_et": "2026-11-28",
+      "home": "STL",
+      "away": "WSH",
+      "matchup_rows": 108,
+      "all_six_groups_missing": 108,
+      "reg_5v5_events": 99,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020423,
+      "date_et": "2026-11-28",
+      "home": "PHI",
+      "away": "NYI",
+      "matchup_rows": 104,
+      "all_six_groups_missing": 104,
+      "reg_5v5_events": 84,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020424,
+      "date_et": "2026-11-28",
+      "home": "DAL",
+      "away": "UTA",
+      "matchup_rows": 113,
+      "all_six_groups_missing": 113,
+      "reg_5v5_events": 98,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020425,
+      "date_et": "2026-11-28",
+      "home": "COL",
+      "away": "SJS",
+      "matchup_rows": 116,
+      "all_six_groups_missing": 116,
+      "reg_5v5_events": 90,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020426,
+      "date_et": "2026-11-28",
+      "home": "LAK",
+      "away": "ANA",
+      "matchup_rows": 119,
+      "all_six_groups_missing": 119,
+      "reg_5v5_events": 96,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020427,
+      "date_et": "2026-11-28",
+      "home": "SEA",
+      "away": "EDM",
+      "matchup_rows": 121,
+      "all_six_groups_missing": 121,
+      "reg_5v5_events": 94,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020428,
+      "date_et": "2026-11-29",
+      "home": "CHI",
+      "away": "MIN",
+      "matchup_rows": 104,
+      "all_six_groups_missing": 104,
+      "reg_5v5_events": 87,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020429,
+      "date_et": "2026-11-29",
+      "home": "BOS",
+      "away": "VAN",
+      "matchup_rows": 109,
+      "all_six_groups_missing": 109,
+      "reg_5v5_events": 68,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020430,
+      "date_et": "2026-11-30",
+      "home": "NSH",
+      "away": "OTT",
+      "matchup_rows": 107,
+      "all_six_groups_missing": 107,
+      "reg_5v5_events": 87,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020431,
+      "date_et": "2026-11-30",
+      "home": "NYR",
+      "away": "CAR",
+      "matchup_rows": 133,
+      "all_six_groups_missing": 133,
+      "reg_5v5_events": 99,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020432,
+      "date_et": "2026-11-30",
+      "home": "PIT",
+      "away": "CBJ",
+      "matchup_rows": 113,
+      "all_six_groups_missing": 113,
+      "reg_5v5_events": 93,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020433,
+      "date_et": "2026-11-30",
+      "home": "TOR",
+      "away": "PHI",
+      "matchup_rows": 103,
+      "all_six_groups_missing": 103,
+      "reg_5v5_events": 81,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020434,
+      "date_et": "2026-11-30",
+      "home": "WPG",
+      "away": "CHI",
+      "matchup_rows": 92,
+      "all_six_groups_missing": 92,
+      "reg_5v5_events": 77,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020435,
+      "date_et": "2026-11-30",
+      "home": "UTA",
+      "away": "MTL",
+      "matchup_rows": 115,
+      "all_six_groups_missing": 115,
+      "reg_5v5_events": 98,
+      "existing_reference": null
+    },
+    {
+      "game_id": 2026020436,
+      "date_et": "2026-12-01",
+      "home": "DET",
+      "away": "CGY",
+      "matchup_rows": 92,
+      "all_six_groups_missing": 92,
+      "reg_5v5_events": 78,
+      "existing_reference": {
+        "path": "data/postgame/2026020436/b7d9071c93b265dba1473db01cb854a9ed9d8bcdf2eb90d32e3fee34dfeac9e9.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-02",
+        "teams": [
+          "CGY",
+          "DET"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020437,
+      "date_et": "2026-12-01",
+      "home": "NJD",
+      "away": "SJS",
+      "matchup_rows": 112,
+      "all_six_groups_missing": 112,
+      "reg_5v5_events": 84,
+      "existing_reference": {
+        "path": "data/postgame/2026020437/472d37fea104f005b1f906d2b4c2c77d347b2aa8ad0057125feacd6ee2d3b4b7.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-02",
+        "teams": [
+          "SJS",
+          "NJD"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020438,
+      "date_et": "2026-12-01",
+      "home": "NYI",
+      "away": "FLA",
+      "matchup_rows": 122,
+      "all_six_groups_missing": 122,
+      "reg_5v5_events": 107,
+      "existing_reference": {
+        "path": "data/postgame/2026020438/f84b1be8178ff00aedae661d0c28dac5e4ab9658e193c3f83fcb5f1f69ef54c4.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-02",
+        "teams": [
+          "FLA",
+          "NYI"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020439,
+      "date_et": "2026-12-01",
+      "home": "WSH",
+      "away": "VAN",
+      "matchup_rows": 85,
+      "all_six_groups_missing": 85,
+      "reg_5v5_events": 70,
+      "existing_reference": {
+        "path": "data/postgame/2026020439/858373516541ac6ae8180d5cc329e88d2f23342c4dd8c5c4416b96b033ac69c0.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-02",
+        "teams": [
+          "VAN",
+          "WSH"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020440,
+      "date_et": "2026-12-01",
+      "home": "BOS",
+      "away": "COL",
+      "matchup_rows": 137,
+      "all_six_groups_missing": 137,
+      "reg_5v5_events": 102,
+      "existing_reference": {
+        "path": "data/postgame/2026020440/11582eeb3b1e2dfefa7d2a9ad20b3f227958fe4ee0ae6d24d843d01a3ff59b3c.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-02",
+        "teams": [
+          "COL",
+          "BOS"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020441,
+      "date_et": "2026-12-01",
+      "home": "EDM",
+      "away": "BUF",
+      "matchup_rows": 118,
+      "all_six_groups_missing": 118,
+      "reg_5v5_events": 92,
+      "existing_reference": {
+        "path": "data/postgame/2026020441/33a5914ec685d3986539e781a0eed5cedf3bf10365d8577784c02dac76ea1feb.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-02",
+        "teams": [
+          "BUF",
+          "EDM"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020442,
+      "date_et": "2026-12-01",
+      "home": "SEA",
+      "away": "DAL",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 71,
+      "existing_reference": {
+        "path": "data/postgame/2026020442/468cbb16eb7b241b28c517167f8301f7508ce1cf8801c3730eac8901d7ea3846.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-02",
+        "teams": [
+          "DAL",
+          "SEA"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020443,
+      "date_et": "2026-12-01",
+      "home": "ANA",
+      "away": "MIN",
+      "matchup_rows": 111,
+      "all_six_groups_missing": 111,
+      "reg_5v5_events": 91,
+      "existing_reference": {
+        "path": "data/postgame/2026020443/037bbce28d0c5e7707a2fa47dd6d6092e90a8af0d7a45240deec543136720259.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-02",
+        "teams": [
+          "MIN",
+          "ANA"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020444,
+      "date_et": "2026-12-01",
+      "home": "LAK",
+      "away": "VGK",
+      "matchup_rows": 124,
+      "all_six_groups_missing": 124,
+      "reg_5v5_events": 85,
+      "existing_reference": {
+        "path": "data/postgame/2026020444/376386d3a55f239db44d3ffd15e5a41da66e85232a404cf5a81b736a3bd67473.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-02",
+        "teams": [
+          "VGK",
+          "LAK"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020445,
+      "date_et": "2026-12-02",
+      "home": "MTL",
+      "away": "TBL",
+      "matchup_rows": 96,
+      "all_six_groups_missing": 96,
+      "reg_5v5_events": 75,
+      "existing_reference": {
+        "path": "data/postgame/2026020445/e0492c2bb236fa757ce5ee6e5f902e0790db9d0fb175337302ae4c34d95eaad5.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-03",
+        "teams": [
+          "TBL",
+          "MTL"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020446,
+      "date_et": "2026-12-02",
+      "home": "STL",
+      "away": "PIT",
+      "matchup_rows": 111,
+      "all_six_groups_missing": 111,
+      "reg_5v5_events": 93,
+      "existing_reference": {
+        "path": "data/postgame/2026020446/bf93d9e2dd19d9b595db16aa7e821bf7e6ee99c5caa79521ab50a491080a4bbf.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-03",
+        "teams": [
+          "PIT",
+          "STL"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020447,
+      "date_et": "2026-12-02",
+      "home": "UTA",
+      "away": "WPG",
+      "matchup_rows": 135,
+      "all_six_groups_missing": 135,
+      "reg_5v5_events": 86,
+      "existing_reference": {
+        "path": "data/postgame/2026020447/617970f9117534323bea9ed502c9e395d2a0bd99764381732ccd5a645974121e.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-03",
+        "teams": [
+          "WPG",
+          "UTA"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020448,
+      "date_et": "2026-12-03",
+      "home": "TOR",
+      "away": "FLA",
+      "matchup_rows": 116,
+      "all_six_groups_missing": 116,
+      "reg_5v5_events": 100,
+      "existing_reference": {
+        "path": "data/postgame/2026020448/c924a9ee1d90cabc2fe4e01e3e89f5125f3eae664d2ae1d4691bb43082fd2094.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "FLA",
+          "TOR"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020449,
+      "date_et": "2026-12-03",
+      "home": "OTT",
+      "away": "NJD",
+      "matchup_rows": 104,
+      "all_six_groups_missing": 104,
+      "reg_5v5_events": 93,
+      "existing_reference": {
+        "path": "data/postgame/2026020449/d0846c2a68c2e09e9d87a83b3f0ecb448bce10d27c6abda51222517c8c2d6070.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "NJD",
+          "OTT"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020450,
+      "date_et": "2026-12-03",
+      "home": "DET",
+      "away": "COL",
+      "matchup_rows": 103,
+      "all_six_groups_missing": 103,
+      "reg_5v5_events": 91,
+      "existing_reference": {
+        "path": "data/postgame/2026020450/2cfe4a9b9bddbd4601238b7037ef8192fc9e17071ccd06c8974283b085179a1e.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "COL",
+          "DET"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020451,
+      "date_et": "2026-12-03",
+      "home": "NYR",
+      "away": "SJS",
+      "matchup_rows": 113,
+      "all_six_groups_missing": 113,
+      "reg_5v5_events": 89,
+      "existing_reference": {
+        "path": "data/postgame/2026020451/16ef16fd8aa98bb28fa6e8da5e3cb05cf6172b946d6890dfb20caadb1fbbfaf6.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "SJS",
+          "NYR"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020452,
+      "date_et": "2026-12-03",
+      "home": "PHI",
+      "away": "NYI",
+      "matchup_rows": 99,
+      "all_six_groups_missing": 99,
+      "reg_5v5_events": 73,
+      "existing_reference": {
+        "path": "data/postgame/2026020452/b56ef6e0f7a880191b8e027a11456555ea6cef85585dbe26a0c740424cf25217.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "NYI",
+          "PHI"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020453,
+      "date_et": "2026-12-03",
+      "home": "CAR",
+      "away": "CBJ",
+      "matchup_rows": 128,
+      "all_six_groups_missing": 128,
+      "reg_5v5_events": 96,
+      "existing_reference": {
+        "path": "data/postgame/2026020453/b1ceabbafbbfb87a857362ddf14c88704b64b26ace2fdeec4c602333104951f2.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "CBJ",
+          "CAR"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020454,
+      "date_et": "2026-12-03",
+      "home": "NSH",
+      "away": "CHI",
+      "matchup_rows": 108,
+      "all_six_groups_missing": 108,
+      "reg_5v5_events": 78,
+      "existing_reference": {
+        "path": "data/postgame/2026020454/529623b7f585e47075d9c02665d9e76487c6fb32b8edf6dc7abed210162ff0cf.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "CHI",
+          "NSH"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020455,
+      "date_et": "2026-12-03",
+      "home": "CGY",
+      "away": "BUF",
+      "matchup_rows": 126,
+      "all_six_groups_missing": 126,
+      "reg_5v5_events": 112,
+      "existing_reference": {
+        "path": "data/postgame/2026020455/d67b82faf24bd9ffb67dd4d57df88591322a8dd44ee31e8789660f8bcf65da70.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "BUF",
+          "CGY"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020456,
+      "date_et": "2026-12-03",
+      "home": "EDM",
+      "away": "WSH",
+      "matchup_rows": 128,
+      "all_six_groups_missing": 128,
+      "reg_5v5_events": 89,
+      "existing_reference": {
+        "path": "data/postgame/2026020456/f4d45b6502bf549429943b13d026105f463fe622cb57e77be7b6bc394baa41ab.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "WSH",
+          "EDM"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020457,
+      "date_et": "2026-12-03",
+      "home": "SEA",
+      "away": "DAL",
+      "matchup_rows": 89,
+      "all_six_groups_missing": 89,
+      "reg_5v5_events": 73,
+      "existing_reference": {
+        "path": "data/postgame/2026020457/5f01d6424d4bcb991770a60dfbc378e70122f6c4d556292797f46ebf30ac136c.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "DAL",
+          "SEA"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020458,
+      "date_et": "2026-12-03",
+      "home": "VGK",
+      "away": "UTA",
+      "matchup_rows": 115,
+      "all_six_groups_missing": 115,
+      "reg_5v5_events": 97,
+      "existing_reference": {
+        "path": "data/postgame/2026020458/8948180bf2bf910f175947aaa18da6e263facafe1a64c5aca783f9f112ee9211.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "UTA",
+          "VGK"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020459,
+      "date_et": "2026-12-03",
+      "home": "LAK",
+      "away": "MIN",
+      "matchup_rows": 124,
+      "all_six_groups_missing": 124,
+      "reg_5v5_events": 106,
+      "existing_reference": {
+        "path": "data/postgame/2026020459/a43c0a63253bb70c3bf2563a6414e6b7a187f84ef795b5c37283866a620918ae.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-04",
+        "teams": [
+          "MIN",
+          "LAK"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020460,
+      "date_et": "2026-12-04",
+      "home": "NYI",
+      "away": "SJS",
+      "matchup_rows": 118,
+      "all_six_groups_missing": 118,
+      "reg_5v5_events": 98,
+      "existing_reference": {
+        "path": "data/postgame/2026020460/a11aad3c6bb82a9e92c5583c07ab8cc7bef0205405d18da866f834613b4b3b44.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-05",
+        "teams": [
+          "SJS",
+          "NYI"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020461,
+      "date_et": "2026-12-04",
+      "home": "STL",
+      "away": "CHI",
+      "matchup_rows": 119,
+      "all_six_groups_missing": 119,
+      "reg_5v5_events": 103,
+      "existing_reference": {
+        "path": "data/postgame/2026020461/f39b73fb4e08fd1994af0263208048b36cff2fa753c1dcfc9fe67ac14e6697c3.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-05",
+        "teams": [
+          "CHI",
+          "STL"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020462,
+      "date_et": "2026-12-04",
+      "home": "VAN",
+      "away": "BUF",
+      "matchup_rows": 90,
+      "all_six_groups_missing": 90,
+      "reg_5v5_events": 82,
+      "existing_reference": {
+        "path": "data/postgame/2026020462/17931a22cc033aaf8c14a776b836f437bcdc3a31bd13c28b5b75336b66d22805.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-05",
+        "teams": [
+          "BUF",
+          "VAN"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020463,
+      "date_et": "2026-12-04",
+      "home": "ANA",
+      "away": "SEA",
+      "matchup_rows": 107,
+      "all_six_groups_missing": 107,
+      "reg_5v5_events": 90,
+      "existing_reference": {
+        "path": "data/postgame/2026020463/347a8c84e180c2100aa984f8eed20ba7d988efa82e29179b8a5c609687cf4ddf.json",
+        "commit": "fd547d77a991cc9603d098963a9f1c88c0ea8c9c",
+        "date_kst": "2026-12-05",
+        "teams": [
+          "SEA",
+          "ANA"
+        ],
+        "schema": "existing_postgame_result",
+        "coverage": "verified regulation result and actual players; available fields in source"
+      }
+    },
+    {
+      "game_id": 2026020464,
+      "date_et": "2026-12-05",
+      "home": "BOS",
+      "away": "DET",
+      "matchup_rows": 103,
+      "all_six_groups_missing": 103,
+      "reg_5v5_events": 77,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020464-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DET",
+          "BOS"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020465,
+      "date_et": "2026-12-05",
+      "home": "MTL",
+      "away": "FLA",
+      "matchup_rows": 108,
+      "all_six_groups_missing": 108,
+      "reg_5v5_events": 85,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020465-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "FLA",
+          "MTL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020466,
+      "date_et": "2026-12-05",
+      "home": "NSH",
+      "away": "CBJ",
+      "matchup_rows": 94,
+      "all_six_groups_missing": 94,
+      "reg_5v5_events": 74,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020466-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "CBJ",
+          "NSH"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020467,
+      "date_et": "2026-12-05",
+      "home": "PIT",
+      "away": "NJD",
+      "matchup_rows": 124,
+      "all_six_groups_missing": 124,
+      "reg_5v5_events": 96,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020467-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "NJD",
+          "PIT"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020468,
+      "date_et": "2026-12-05",
+      "home": "CGY",
+      "away": "WSH",
+      "matchup_rows": 100,
+      "all_six_groups_missing": 100,
+      "reg_5v5_events": 71,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020468-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "WSH",
+          "CGY"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020469,
+      "date_et": "2026-12-05",
+      "home": "OTT",
+      "away": "TBL",
+      "matchup_rows": 108,
+      "all_six_groups_missing": 108,
+      "reg_5v5_events": 96,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020469-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "TBL",
+          "OTT"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020470,
+      "date_et": "2026-12-05",
+      "home": "NYR",
+      "away": "COL",
+      "matchup_rows": 148,
+      "all_six_groups_missing": 148,
+      "reg_5v5_events": 131,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020470-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "COL",
+          "NYR"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020471,
+      "date_et": "2026-12-05",
+      "home": "CAR",
+      "away": "TOR",
+      "matchup_rows": 118,
+      "all_six_groups_missing": 118,
+      "reg_5v5_events": 102,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020471-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "TOR",
+          "CAR"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020472,
+      "date_et": "2026-12-05",
+      "home": "VGK",
+      "away": "WPG",
+      "matchup_rows": 121,
+      "all_six_groups_missing": 121,
+      "reg_5v5_events": 98,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020472-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "WPG",
+          "VGK"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020473,
+      "date_et": "2026-12-05",
+      "home": "MIN",
+      "away": "PHI",
+      "matchup_rows": 106,
+      "all_six_groups_missing": 106,
+      "reg_5v5_events": 97,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020473-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "PHI",
+          "MIN"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020474,
+      "date_et": "2026-12-05",
+      "home": "LAK",
+      "away": "UTA",
+      "matchup_rows": 116,
+      "all_six_groups_missing": 116,
+      "reg_5v5_events": 90,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020474-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "UTA",
+          "LAK"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020475,
+      "date_et": "2026-12-05",
+      "home": "VAN",
+      "away": "DAL",
+      "matchup_rows": 83,
+      "all_six_groups_missing": 83,
+      "reg_5v5_events": 69,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-06/games/2026020475-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-06",
+        "teams": [
+          "DAL",
+          "VAN"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020476,
+      "date_et": "2026-12-06",
+      "home": "PIT",
+      "away": "SJS",
+      "matchup_rows": 124,
+      "all_six_groups_missing": 124,
+      "reg_5v5_events": 114,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-07/games/2026020476-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-07",
+        "teams": [
+          "SJS",
+          "PIT"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020477,
+      "date_et": "2026-12-06",
+      "home": "STL",
+      "away": "NSH",
+      "matchup_rows": 130,
+      "all_six_groups_missing": 130,
+      "reg_5v5_events": 100,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-07/games/2026020477-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-07",
+        "teams": [
+          "NSH",
+          "STL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020478,
+      "date_et": "2026-12-06",
+      "home": "MTL",
+      "away": "OTT",
+      "matchup_rows": 106,
+      "all_six_groups_missing": 106,
+      "reg_5v5_events": 83,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-07/games/2026020478-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-07",
+        "teams": [
+          "OTT",
+          "MTL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020479,
+      "date_et": "2026-12-06",
+      "home": "CHI",
+      "away": "EDM",
+      "matchup_rows": 112,
+      "all_six_groups_missing": 112,
+      "reg_5v5_events": 87,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-07/games/2026020479-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-07",
+        "teams": [
+          "EDM",
+          "CHI"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020480,
+      "date_et": "2026-12-06",
+      "home": "ANA",
+      "away": "WPG",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 91,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-07/games/2026020480-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-07",
+        "teams": [
+          "WPG",
+          "ANA"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020481,
+      "date_et": "2026-12-06",
+      "home": "SEA",
+      "away": "BUF",
+      "matchup_rows": 126,
+      "all_six_groups_missing": 126,
+      "reg_5v5_events": 96,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-07/games/2026020481-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-07",
+        "teams": [
+          "BUF",
+          "SEA"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020482,
+      "date_et": "2026-12-07",
+      "home": "NYI",
+      "away": "COL",
+      "matchup_rows": 136,
+      "all_six_groups_missing": 136,
+      "reg_5v5_events": 100,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-08/games/2026020482-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-08",
+        "teams": [
+          "COL",
+          "NYI"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020483,
+      "date_et": "2026-12-07",
+      "home": "TBL",
+      "away": "CBJ",
+      "matchup_rows": 116,
+      "all_six_groups_missing": 116,
+      "reg_5v5_events": 98,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-08/games/2026020483-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-08",
+        "teams": [
+          "CBJ",
+          "TBL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020484,
+      "date_et": "2026-12-07",
+      "home": "NYR",
+      "away": "NJD",
+      "matchup_rows": 119,
+      "all_six_groups_missing": 119,
+      "reg_5v5_events": 93,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-08/games/2026020484-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-08",
+        "teams": [
+          "NJD",
+          "NYR"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020485,
+      "date_et": "2026-12-07",
+      "home": "VAN",
+      "away": "WSH",
+      "matchup_rows": 107,
+      "all_six_groups_missing": 107,
+      "reg_5v5_events": 75,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-08/games/2026020485-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-08",
+        "teams": [
+          "WSH",
+          "VAN"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020486,
+      "date_et": "2026-12-08",
+      "home": "MTL",
+      "away": "VGK",
+      "matchup_rows": 134,
+      "all_six_groups_missing": 134,
+      "reg_5v5_events": 77,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020486-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "VGK",
+          "MTL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020487,
+      "date_et": "2026-12-08",
+      "home": "OTT",
+      "away": "ANA",
+      "matchup_rows": 104,
+      "all_six_groups_missing": 104,
+      "reg_5v5_events": 97,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020487-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "ANA",
+          "OTT"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020488,
+      "date_et": "2026-12-08",
+      "home": "FLA",
+      "away": "BOS",
+      "matchup_rows": 113,
+      "all_six_groups_missing": 113,
+      "reg_5v5_events": 87,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020488-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "BOS",
+          "FLA"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020489,
+      "date_et": "2026-12-08",
+      "home": "PIT",
+      "away": "CHI",
+      "matchup_rows": 100,
+      "all_six_groups_missing": 100,
+      "reg_5v5_events": 88,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020489-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "CHI",
+          "PIT"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020490,
+      "date_et": "2026-12-08",
+      "home": "CAR",
+      "away": "NYR",
+      "matchup_rows": 114,
+      "all_six_groups_missing": 114,
+      "reg_5v5_events": 75,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020490-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NYR",
+          "CAR"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020491,
+      "date_et": "2026-12-08",
+      "home": "STL",
+      "away": "COL",
+      "matchup_rows": 128,
+      "all_six_groups_missing": 128,
+      "reg_5v5_events": 110,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020491-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "COL",
+          "STL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020492,
+      "date_et": "2026-12-08",
+      "home": "WPG",
+      "away": "PHI",
+      "matchup_rows": 125,
+      "all_six_groups_missing": 125,
+      "reg_5v5_events": 105,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020492-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "PHI",
+          "WPG"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020493,
+      "date_et": "2026-12-08",
+      "home": "CGY",
+      "away": "NSH",
+      "matchup_rows": 116,
+      "all_six_groups_missing": 116,
+      "reg_5v5_events": 96,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020493-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "NSH",
+          "CGY"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020494,
+      "date_et": "2026-12-08",
+      "home": "MIN",
+      "away": "EDM",
+      "matchup_rows": 101,
+      "all_six_groups_missing": 101,
+      "reg_5v5_events": 81,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020494-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "EDM",
+          "MIN"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020495,
+      "date_et": "2026-12-08",
+      "home": "SJS",
+      "away": "SEA",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 85,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-09/games/2026020495-v1.json",
+        "commit": "5dbd6112130eb6789b244cfdab9837e9426b6746",
+        "date_kst": "2026-12-09",
+        "teams": [
+          "SEA",
+          "SJS"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020496,
+      "date_et": "2026-12-09",
+      "home": "NJD",
+      "away": "DET",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 91,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-10/games/2026020496-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-10",
+        "teams": [
+          "DET",
+          "NJD"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020497,
+      "date_et": "2026-12-09",
+      "home": "DAL",
+      "away": "TOR",
+      "matchup_rows": 88,
+      "all_six_groups_missing": 88,
+      "reg_5v5_events": 75,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-10/games/2026020497-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-10",
+        "teams": [
+          "TOR",
+          "DAL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020498,
+      "date_et": "2026-12-09",
+      "home": "LAK",
+      "away": "SJS",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 82,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-10/games/2026020498-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-10",
+        "teams": [
+          "SJS",
+          "LAK"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020499,
+      "date_et": "2026-12-10",
+      "home": "BUF",
+      "away": "EDM",
+      "matchup_rows": 119,
+      "all_six_groups_missing": 119,
+      "reg_5v5_events": 79,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020499-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "EDM",
+          "BUF"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020500,
+      "date_et": "2026-12-10",
+      "home": "MTL",
+      "away": "ANA",
+      "matchup_rows": 99,
+      "all_six_groups_missing": 99,
+      "reg_5v5_events": 86,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020500-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "ANA",
+          "MTL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020501,
+      "date_et": "2026-12-10",
+      "home": "OTT",
+      "away": "VGK",
+      "matchup_rows": 94,
+      "all_six_groups_missing": 94,
+      "reg_5v5_events": 76,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020501-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "VGK",
+          "OTT"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020502,
+      "date_et": "2026-12-10",
+      "home": "TBL",
+      "away": "BOS",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 84,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020502-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "BOS",
+          "TBL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020503,
+      "date_et": "2026-12-10",
+      "home": "FLA",
+      "away": "PIT",
+      "matchup_rows": 112,
+      "all_six_groups_missing": 112,
+      "reg_5v5_events": 81,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020503-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "PIT",
+          "FLA"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020504,
+      "date_et": "2026-12-10",
+      "home": "NYI",
+      "away": "CGY",
+      "matchup_rows": 132,
+      "all_six_groups_missing": 132,
+      "reg_5v5_events": 99,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020504-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "CGY",
+          "NYI"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020505,
+      "date_et": "2026-12-10",
+      "home": "CBJ",
+      "away": "MIN",
+      "matchup_rows": 122,
+      "all_six_groups_missing": 122,
+      "reg_5v5_events": 111,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020505-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "MIN",
+          "CBJ"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020506,
+      "date_et": "2026-12-10",
+      "home": "WPG",
+      "away": "CHI",
+      "matchup_rows": 120,
+      "all_six_groups_missing": 120,
+      "reg_5v5_events": 109,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020506-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "CHI",
+          "WPG"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020507,
+      "date_et": "2026-12-10",
+      "home": "UTA",
+      "away": "STL",
+      "matchup_rows": 114,
+      "all_six_groups_missing": 114,
+      "reg_5v5_events": 88,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020507-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "STL",
+          "UTA"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020508,
+      "date_et": "2026-12-10",
+      "home": "VAN",
+      "away": "NSH",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 96,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020508-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "NSH",
+          "VAN"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020509,
+      "date_et": "2026-12-10",
+      "home": "SEA",
+      "away": "WSH",
+      "matchup_rows": 117,
+      "all_six_groups_missing": 117,
+      "reg_5v5_events": 106,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-11/games/2026020509-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-11",
+        "teams": [
+          "WSH",
+          "SEA"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020510,
+      "date_et": "2026-12-11",
+      "home": "DET",
+      "away": "NYR",
+      "matchup_rows": 116,
+      "all_six_groups_missing": 116,
+      "reg_5v5_events": 91,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-12/games/2026020510-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-12",
+        "teams": [
+          "NYR",
+          "DET"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020511,
+      "date_et": "2026-12-11",
+      "home": "PHI",
+      "away": "CGY",
+      "matchup_rows": 115,
+      "all_six_groups_missing": 115,
+      "reg_5v5_events": 110,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-12/games/2026020511-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-12",
+        "teams": [
+          "CGY",
+          "PHI"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020512,
+      "date_et": "2026-12-11",
+      "home": "CAR",
+      "away": "NYI",
+      "matchup_rows": 118,
+      "all_six_groups_missing": 118,
+      "reg_5v5_events": 100,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-12/games/2026020512-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-12",
+        "teams": [
+          "NYI",
+          "CAR"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020513,
+      "date_et": "2026-12-11",
+      "home": "SJS",
+      "away": "LAK",
+      "matchup_rows": 122,
+      "all_six_groups_missing": 122,
+      "reg_5v5_events": 109,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-12/games/2026020513-v1.json",
+        "commit": "a0e948b6f8eea4509f51f28388d32802c030d007",
+        "date_kst": "2026-12-12",
+        "teams": [
+          "LAK",
+          "SJS"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020514,
+      "date_et": "2026-12-12",
+      "home": "BOS",
+      "away": "NJD",
+      "matchup_rows": 100,
+      "all_six_groups_missing": 100,
+      "reg_5v5_events": 65,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020514-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "NJD",
+          "BOS"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020515,
+      "date_et": "2026-12-12",
+      "home": "CBJ",
+      "away": "MTL",
+      "matchup_rows": 103,
+      "all_six_groups_missing": 103,
+      "reg_5v5_events": 80,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020515-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "MTL",
+          "CBJ"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020516,
+      "date_et": "2026-12-12",
+      "home": "TBL",
+      "away": "PIT",
+      "matchup_rows": 118,
+      "all_six_groups_missing": 118,
+      "reg_5v5_events": 85,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020516-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "PIT",
+          "TBL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020517,
+      "date_et": "2026-12-12",
+      "home": "MIN",
+      "away": "WPG",
+      "matchup_rows": 125,
+      "all_six_groups_missing": 125,
+      "reg_5v5_events": 109,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020517-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "WPG",
+          "MIN"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020518,
+      "date_et": "2026-12-12",
+      "home": "BUF",
+      "away": "ANA",
+      "matchup_rows": 115,
+      "all_six_groups_missing": 115,
+      "reg_5v5_events": 107,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020518-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "ANA",
+          "BUF"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020519,
+      "date_et": "2026-12-12",
+      "home": "TOR",
+      "away": "VGK",
+      "matchup_rows": 114,
+      "all_six_groups_missing": 114,
+      "reg_5v5_events": 70,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020519-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "VGK",
+          "TOR"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020520,
+      "date_et": "2026-12-12",
+      "home": "OTT",
+      "away": "EDM",
+      "matchup_rows": 94,
+      "all_six_groups_missing": 94,
+      "reg_5v5_events": 81,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020520-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "EDM",
+          "OTT"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020521,
+      "date_et": "2026-12-12",
+      "home": "DET",
+      "away": "FLA",
+      "matchup_rows": 135,
+      "all_six_groups_missing": 135,
+      "reg_5v5_events": 99,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020521-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "FLA",
+          "DET"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020522,
+      "date_et": "2026-12-12",
+      "home": "CHI",
+      "away": "UTA",
+      "matchup_rows": 99,
+      "all_six_groups_missing": 99,
+      "reg_5v5_events": 66,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020522-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "UTA",
+          "CHI"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020523,
+      "date_et": "2026-12-12",
+      "home": "DAL",
+      "away": "STL",
+      "matchup_rows": 102,
+      "all_six_groups_missing": 102,
+      "reg_5v5_events": 78,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020523-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "STL",
+          "DAL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020524,
+      "date_et": "2026-12-12",
+      "home": "COL",
+      "away": "WSH",
+      "matchup_rows": 107,
+      "all_six_groups_missing": 107,
+      "reg_5v5_events": 74,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020524-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "WSH",
+          "COL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020525,
+      "date_et": "2026-12-12",
+      "home": "LAK",
+      "away": "VAN",
+      "matchup_rows": 117,
+      "all_six_groups_missing": 117,
+      "reg_5v5_events": 104,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020525-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "VAN",
+          "LAK"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020526,
+      "date_et": "2026-12-12",
+      "home": "SEA",
+      "away": "NSH",
+      "matchup_rows": 109,
+      "all_six_groups_missing": 109,
+      "reg_5v5_events": 95,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-13/games/2026020526-v1.json",
+        "commit": "fb46175066778f5c3eb5af558dcf9752efa07e50",
+        "date_kst": "2026-12-13",
+        "teams": [
+          "NSH",
+          "SEA"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020527,
+      "date_et": "2026-12-13",
+      "home": "CAR",
+      "away": "BOS",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 90,
+      "existing_reference": {
+        "commit": "474032edeaf75268bc02d7c69623ef107f56396c",
+        "path": "data/shadow/daily-archive/2026-12-14/games/2026020527-v1.json",
+        "date_kst": "2026-12-14",
+        "teams": [
+          "BOS",
+          "CAR"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020528,
+      "date_et": "2026-12-13",
+      "home": "NYR",
+      "away": "CBJ",
+      "matchup_rows": 104,
+      "all_six_groups_missing": 104,
+      "reg_5v5_events": 85,
+      "existing_reference": {
+        "commit": "474032edeaf75268bc02d7c69623ef107f56396c",
+        "path": "data/shadow/daily-archive/2026-12-14/games/2026020528-v1.json",
+        "date_kst": "2026-12-14",
+        "teams": [
+          "CBJ",
+          "NYR"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020529,
+      "date_et": "2026-12-13",
+      "home": "TOR",
+      "away": "ANA",
+      "matchup_rows": 114,
+      "all_six_groups_missing": 114,
+      "reg_5v5_events": 90,
+      "existing_reference": {
+        "commit": "474032edeaf75268bc02d7c69623ef107f56396c",
+        "path": "data/shadow/daily-archive/2026-12-14/games/2026020529-v1.json",
+        "date_kst": "2026-12-14",
+        "teams": [
+          "ANA",
+          "TOR"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020530,
+      "date_et": "2026-12-13",
+      "home": "STL",
+      "away": "TBL",
+      "matchup_rows": 107,
+      "all_six_groups_missing": 107,
+      "reg_5v5_events": 94,
+      "existing_reference": {
+        "commit": "474032edeaf75268bc02d7c69623ef107f56396c",
+        "path": "data/shadow/daily-archive/2026-12-14/games/2026020530-v1.json",
+        "date_kst": "2026-12-14",
+        "teams": [
+          "TBL",
+          "STL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020531,
+      "date_et": "2026-12-14",
+      "home": "OTT",
+      "away": "BUF",
+      "matchup_rows": 93,
+      "all_six_groups_missing": 93,
+      "reg_5v5_events": 65,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-15/games/2026020531-v1.json",
+        "commit": "19c05235756794140416febe575c258b034d515f",
+        "date_kst": "2026-12-15",
+        "teams": [
+          "BUF",
+          "OTT"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020532,
+      "date_et": "2026-12-14",
+      "home": "PHI",
+      "away": "FLA",
+      "matchup_rows": 125,
+      "all_six_groups_missing": 125,
+      "reg_5v5_events": 90,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-15/games/2026020532-v1.json",
+        "commit": "19c05235756794140416febe575c258b034d515f",
+        "date_kst": "2026-12-15",
+        "teams": [
+          "FLA",
+          "PHI"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020533,
+      "date_et": "2026-12-14",
+      "home": "MTL",
+      "away": "EDM",
+      "matchup_rows": 109,
+      "all_six_groups_missing": 109,
+      "reg_5v5_events": 86,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-15/games/2026020533-v1.json",
+        "commit": "19c05235756794140416febe575c258b034d515f",
+        "date_kst": "2026-12-15",
+        "teams": [
+          "EDM",
+          "MTL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020534,
+      "date_et": "2026-12-14",
+      "home": "COL",
+      "away": "UTA",
+      "matchup_rows": 88,
+      "all_six_groups_missing": 88,
+      "reg_5v5_events": 65,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-15/games/2026020534-v1.json",
+        "commit": "19c05235756794140416febe575c258b034d515f",
+        "date_kst": "2026-12-15",
+        "teams": [
+          "UTA",
+          "COL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020535,
+      "date_et": "2026-12-14",
+      "home": "SJS",
+      "away": "VAN",
+      "matchup_rows": 97,
+      "all_six_groups_missing": 97,
+      "reg_5v5_events": 72,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-15/games/2026020535-v1.json",
+        "commit": "19c05235756794140416febe575c258b034d515f",
+        "date_kst": "2026-12-15",
+        "teams": [
+          "VAN",
+          "SJS"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020536,
+      "date_et": "2026-12-15",
+      "home": "BOS",
+      "away": "FLA",
+      "matchup_rows": 117,
+      "all_six_groups_missing": 117,
+      "reg_5v5_events": 91,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-16/games/2026020536-v1.json",
+        "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+        "date_kst": "2026-12-16",
+        "teams": [
+          "FLA",
+          "BOS"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020537,
+      "date_et": "2026-12-15",
+      "home": "BUF",
+      "away": "CGY",
+      "matchup_rows": 131,
+      "all_six_groups_missing": 131,
+      "reg_5v5_events": 97,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-16/games/2026020537-v1.json",
+        "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+        "date_kst": "2026-12-16",
+        "teams": [
+          "CGY",
+          "BUF"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020538,
+      "date_et": "2026-12-15",
+      "home": "DET",
+      "away": "LAK",
+      "matchup_rows": 125,
+      "all_six_groups_missing": 125,
+      "reg_5v5_events": 99,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-16/games/2026020538-v1.json",
+        "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+        "date_kst": "2026-12-16",
+        "teams": [
+          "LAK",
+          "DET"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020539,
+      "date_et": "2026-12-15",
+      "home": "NJD",
+      "away": "NYR",
+      "matchup_rows": 111,
+      "all_six_groups_missing": 111,
+      "reg_5v5_events": 100,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-16/games/2026020539-v1.json",
+        "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+        "date_kst": "2026-12-16",
+        "teams": [
+          "NYR",
+          "NJD"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020540,
+      "date_et": "2026-12-15",
+      "home": "PIT",
+      "away": "TBL",
+      "matchup_rows": 106,
+      "all_six_groups_missing": 106,
+      "reg_5v5_events": 81,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-16/games/2026020540-v1.json",
+        "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+        "date_kst": "2026-12-16",
+        "teams": [
+          "TBL",
+          "PIT"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020541,
+      "date_et": "2026-12-15",
+      "home": "CBJ",
+      "away": "CAR",
+      "matchup_rows": 98,
+      "all_six_groups_missing": 98,
+      "reg_5v5_events": 95,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-16/games/2026020541-v1.json",
+        "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+        "date_kst": "2026-12-16",
+        "teams": [
+          "CAR",
+          "CBJ"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020542,
+      "date_et": "2026-12-15",
+      "home": "STL",
+      "away": "WPG",
+      "matchup_rows": 128,
+      "all_six_groups_missing": 128,
+      "reg_5v5_events": 106,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-16/games/2026020542-v1.json",
+        "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+        "date_kst": "2026-12-16",
+        "teams": [
+          "WPG",
+          "STL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020543,
+      "date_et": "2026-12-15",
+      "home": "NSH",
+      "away": "SEA",
+      "matchup_rows": 125,
+      "all_six_groups_missing": 125,
+      "reg_5v5_events": 110,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-16/games/2026020543-v1.json",
+        "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+        "date_kst": "2026-12-16",
+        "teams": [
+          "SEA",
+          "NSH"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020544,
+      "date_et": "2026-12-15",
+      "home": "MIN",
+      "away": "TOR",
+      "matchup_rows": 110,
+      "all_six_groups_missing": 110,
+      "reg_5v5_events": 91,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-16/games/2026020544-v1.json",
+        "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+        "date_kst": "2026-12-16",
+        "teams": [
+          "TOR",
+          "MIN"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020545,
+      "date_et": "2026-12-15",
+      "home": "UTA",
+      "away": "NYI",
+      "matchup_rows": 113,
+      "all_six_groups_missing": 113,
+      "reg_5v5_events": 94,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-16/games/2026020545-v1.json",
+        "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+        "date_kst": "2026-12-16",
+        "teams": [
+          "NYI",
+          "UTA"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020546,
+      "date_et": "2026-12-15",
+      "home": "DAL",
+      "away": "WSH",
+      "matchup_rows": 94,
+      "all_six_groups_missing": 94,
+      "reg_5v5_events": 88,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-16/games/2026020546-v1.json",
+        "commit": "5d03cad986ee7716b3e70e8b181e9a687ada83e1",
+        "date_kst": "2026-12-16",
+        "teams": [
+          "WSH",
+          "DAL"
+        ]
+      }
+    },
+    {
+      "game_id": 2026020547,
+      "date_et": "2026-12-16",
+      "home": "PHI",
+      "away": "NYR",
+      "matchup_rows": 115,
+      "all_six_groups_missing": 115,
+      "reg_5v5_events": 78,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-17/games/2026020547-v1.json",
+        "commit": "6218b7bc163dade76041366dfcc747733bddb961",
+        "teams": [
+          "NYR",
+          "PHI"
+        ],
+        "date_kst": "2026-12-17"
+      }
+    },
+    {
+      "game_id": 2026020548,
+      "date_et": "2026-12-16",
+      "home": "COL",
+      "away": "NYI",
+      "matchup_rows": 143,
+      "all_six_groups_missing": 143,
+      "reg_5v5_events": 99,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-17/games/2026020548-v1.json",
+        "commit": "6218b7bc163dade76041366dfcc747733bddb961",
+        "teams": [
+          "NYI",
+          "COL"
+        ],
+        "date_kst": "2026-12-17"
+      }
+    },
+    {
+      "game_id": 2026020549,
+      "date_et": "2026-12-16",
+      "home": "ANA",
+      "away": "VAN",
+      "matchup_rows": 95,
+      "all_six_groups_missing": 95,
+      "reg_5v5_events": 83,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-17/games/2026020549-v1.json",
+        "commit": "6218b7bc163dade76041366dfcc747733bddb961",
+        "teams": [
+          "VAN",
+          "ANA"
+        ],
+        "date_kst": "2026-12-17"
+      }
+    },
+    {
+      "game_id": 2026020550,
+      "date_et": "2026-12-16",
+      "home": "VGK",
+      "away": "SJS",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 81,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-17/games/2026020550-v1.json",
+        "commit": "6218b7bc163dade76041366dfcc747733bddb961",
+        "teams": [
+          "SJS",
+          "VGK"
+        ],
+        "date_kst": "2026-12-17"
+      }
+    },
+    {
+      "game_id": 2026020551,
+      "date_et": "2026-12-17",
+      "home": "BOS",
+      "away": "STL",
+      "matchup_rows": 115,
+      "all_six_groups_missing": 115,
+      "reg_5v5_events": 91,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-18/games/2026020551-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+        "teams": [
+          "STL",
+          "BOS"
+        ],
+        "date_kst": "2026-12-18"
+      }
+    },
+    {
+      "game_id": 2026020552,
+      "date_et": "2026-12-17",
+      "home": "TBL",
+      "away": "CGY",
+      "matchup_rows": 134,
+      "all_six_groups_missing": 134,
+      "reg_5v5_events": 104,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-18/games/2026020552-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+        "teams": [
+          "CGY",
+          "TBL"
+        ],
+        "date_kst": "2026-12-18"
+      }
+    },
+    {
+      "game_id": 2026020553,
+      "date_et": "2026-12-17",
+      "home": "NJD",
+      "away": "TOR",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 86,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-18/games/2026020553-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+        "teams": [
+          "TOR",
+          "NJD"
+        ],
+        "date_kst": "2026-12-18"
+      }
+    },
+    {
+      "game_id": 2026020554,
+      "date_et": "2026-12-17",
+      "home": "PIT",
+      "away": "LAK",
+      "matchup_rows": 125,
+      "all_six_groups_missing": 125,
+      "reg_5v5_events": 87,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-18/games/2026020554-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+        "teams": [
+          "LAK",
+          "PIT"
+        ],
+        "date_kst": "2026-12-18"
+      }
+    },
+    {
+      "game_id": 2026020555,
+      "date_et": "2026-12-17",
+      "home": "WSH",
+      "away": "DET",
+      "matchup_rows": 113,
+      "all_six_groups_missing": 113,
+      "reg_5v5_events": 102,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-18/games/2026020555-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+        "teams": [
+          "DET",
+          "WSH"
+        ],
+        "date_kst": "2026-12-18"
+      }
+    },
+    {
+      "game_id": 2026020556,
+      "date_et": "2026-12-17",
+      "home": "CBJ",
+      "away": "SEA",
+      "matchup_rows": 125,
+      "all_six_groups_missing": 125,
+      "reg_5v5_events": 107,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-18/games/2026020556-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+        "teams": [
+          "SEA",
+          "CBJ"
+        ],
+        "date_kst": "2026-12-18"
+      }
+    },
+    {
+      "game_id": 2026020557,
+      "date_et": "2026-12-17",
+      "home": "EDM",
+      "away": "DAL",
+      "matchup_rows": 105,
+      "all_six_groups_missing": 105,
+      "reg_5v5_events": 87,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-18/games/2026020557-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+        "teams": [
+          "DAL",
+          "EDM"
+        ],
+        "date_kst": "2026-12-18"
+      }
+    },
+    {
+      "game_id": 2026020558,
+      "date_et": "2026-12-17",
+      "home": "UTA",
+      "away": "CAR",
+      "matchup_rows": 115,
+      "all_six_groups_missing": 115,
+      "reg_5v5_events": 95,
+      "existing_reference": {
+        "path": "data/shadow/daily-archive/2026-12-18/games/2026020558-v1.json",
+        "commit": "4a64b558fca20765e2f21af103704758556c39b6",
+        "teams": [
+          "CAR",
+          "UTA"
+        ],
+        "date_kst": "2026-12-18"
+      }
+    }
+  ],
+  "notes": [
+    "The 284 games have no fully populated six-group event; some may have partially populated rows. Verify actual archive fields, not merely a reference.",
+    "Eight opening games 2026020001–2026020008 are absent from matchup CSV entirely; shots exist. First recover priority matchups, reuse archived material, retry only missing IDs as needed.",
+    "For any event-level attribution validate against actual shifts, official event time, situation, and team roster; never infer defender role from overlap. Preserve originals and publish only validated supplementary fields. No need to recollect all season games.",
+    "Mixed snapshot cutoffs: shots through 2026020612 and matchup through 2026020614. Historical validation must filter games confirmed completed before the pregame lock and exclude target game."
+  ]
+}
