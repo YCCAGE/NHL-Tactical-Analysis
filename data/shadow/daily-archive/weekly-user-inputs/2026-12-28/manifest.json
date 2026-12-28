@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "snapshot_date_kst": "2026-12-28",
+  "purpose": "User-provided weekly baseline for NHL v1 RESET; augment daily with official completed game and current lineup/tactics data. Never use target-game outcomes before the forecast cutoff.",
+  "source_credit": "MoneyPuck.com (https://moneypuck.com/data.htm) for team/skater/goalie/line and shot data; NHL official game records and user-created Colab integration for matchup CSV. Preserve attribution; non-commercial analysis.",
+  "source_note": "Original uploaded CSVs gzip-compressed losslessly. The 3 mislabeled game-by-game uploads match the original season aggregates where exact_equal=true. Source files have different actual cutoffs; no exact source publication time asserted. Matchup includes 613/614 after shot CSV cutoff; not all games or player shifts are complete. Presence and count checks are not independent verification of event timing/official shifts and not evidence of causation.",
+  "files": {
+    "nhl_teams_2026.csv": {
+      "path": "data/shadow/daily-archive/weekly-user-inputs/2026-12-28/nhl_teams_2026.csv.gz",
+      "format": "gzip-compressed original CSV",
+      "rows": 160,
+      "columns": 107,
+      "uncompressed_bytes": 95376,
+      "sha256": "719b7a69a2bd5b822595726ee16c18a321c45dcc388ebedb22e01e7fb41ba44d",
+      "gzip_bytes": 33101,
+      "gzip_sha256": "2ffb51acc8074bc3c894d011ab398d8b3f6afec77c2e219c924e685795476073",
+      "git_blob_sha": "a4f5426c47c53fd4fec34cbcf0b2663f07e83b26",
+      "scope": "season aggregate (not game-by-game)"
+    },
+    "nhl_skaters_2026.csv": {
+      "path": "data/shadow/daily-archive/weekly-user-inputs/2026-12-28/nhl_skaters_2026.csv.gz",
+      "format": "gzip-compressed original CSV",
+      "rows": 4170,
+      "columns": 154,
+      "uncompressed_bytes": 3019115,
+      "sha256": "71f834b58f2f8592a41d12e7c89873a2a2da0fe4514f01c6031c1886534e9f4b",
+      "gzip_bytes": 738093,
+      "gzip_sha256": "21252f49609a03d57aeea780f8129d91554e79ec2b5c9b0a955a2880a93d7660",
+      "git_blob_sha": "a42187cff8f0b889499276fd78cf9af2684132fb",
+      "scope": "season aggregate (not game-by-game)"
+    },
+    "nhl_goalies_2026.csv": {
+      "path": "data/shadow/daily-archive/weekly-user-inputs/2026-12-28/nhl_goalies_2026.csv.gz",
+      "format": "gzip-compressed original CSV",
+      "rows": 425,
+      "columns": 36,
+      "uncompressed_bytes": 79219,
+      "sha256": "ab0bbbc117426cdccf6e7f3bbf25fdedacf0b32ba7ca344e97c46f2282571061",
+      "gzip_bytes": 24349,
+      "gzip_sha256": "9068cae3c7e367a8cf15cbb808410ad91af8b1822efae794a45e68bbc277cf4a",
+      "git_blob_sha": "8a3b0fd4372ffdfb52937964c94e8a6d51b95746",
+      "scope": "season aggregate (not game-by-game)"
+    },
+    "nhl_lines_gbg_2026.csv": {
+      "path": "data/shadow/daily-archive/weekly-user-inputs/2026-12-28/nhl_lines_gbg_2026.csv.gz",
+      "format": "gzip-compressed original CSV",
+      "rows": 1724,
+      "columns": 108,
+      "uncompressed_bytes": 927037,
+      "sha256": "f9f9d3ea9d3f49bf53e823d57f0de1b440218cbbda9a919d0336c026ccad28d7",
+      "gzip_bytes": 291560,
+      "gzip_sha256": "d40d541ef8aa853ac2979575aa03d4fefc606e7506c787765038a5048136dbfc",
+      "git_blob_sha": "021961a7414bda254f9514768b93b159d945ea85",
+      "scope": "season aggregate (not game-by-game)"
+    },
+    "shots_2026.csv": {
+      "path": "data/shadow/daily-archive/weekly-user-inputs/2026-12-28/shots_2026.csv.gz",
+      "format": "gzip-compressed original CSV",
+      "rows": 51062,
+      "columns": 124,
+      "uncompressed_bytes": 28161631,
+      "sha256": "65bdb7326b24fc4922e37af97365acd3ac52a519a026118d25a009a57e5e8dc8",
+      "gzip_bytes": 8047973,
+      "gzip_sha256": "676f68595d3bedb522e3a5cdd30ccf845de7296a0338e2ac57d4c6f2ab053889",
+      "git_blob_sha": "57046f52810cfc17d87ed3fdf3ed5c0a93aace5b",
+      "scope": "unblocked shot-level model data; blocked shots excluded"
+    },
+    "nhl_matchup_2026_27_full_606games.csv": {
+      "path": "data/shadow/daily-archive/weekly-user-inputs/2026-12-28/nhl_matchup_2026_27_full_606games.csv.gz",
+      "format": "gzip-compressed original CSV",
+      "rows": 69055,
+      "columns": 27,
+      "uncompressed_bytes": 16449239,
+      "sha256": "f773ab1d92565806722a9bdbe0d10fd9b0dab22d66aab75d5e16183100e7f075",
+      "gzip_bytes": 1701706,
+      "gzip_sha256": "d7076a49bc217170e5c80244e6d12ee8e08ec1f50b9b02c4f1ee4ba5aa8be12f",
+      "git_blob_sha": "259052859beab36e897111bfcac1766462dc753a",
+      "scope": "NHL events with user-computed on-ice names/IDs; missing values retained"
+    }
+  },
+  "duplicate_uploads": {
+    "nhl_teams_gbg_2026.csv": {
+      "same_bytes_as": "nhl_teams_2026.csv",
+      "exact_equal": true
+    },
+    "nhl_skaters_gbg_2026.csv": {
+      "same_bytes_as": "nhl_skaters_2026.csv",
+      "exact_equal": true
+    },
+    "nhl_goalies_gbg_2026.csv": {
+      "same_bytes_as": "nhl_goalies_2026.csv",
+      "exact_equal": true
+    }
+  },
+  "sample_matchup_0612": {
+    "rows": 102,
+    "status": "All common-column rows identical; full file includes stable IDs; retained privately, not duplicated",
+    "common_column_exact_matches": 102
+  },
+  "coverage": {
+    "matchup_game_count": 606,
+    "shot_game_count": 612,
+    "shared_game_count": 604,
+    "matchup_unique_event_count": 69055,
+    "matchup_duplicate_game_event_keys": 0,
+    "shots_duplicate_game_shot_keys": 0,
+    "all_six_groups_present": 35380,
+    "all_six_groups_missing": 32110,
+    "reg_5v5_events": 54145,
+    "reg_5v5_complete_3F2D1G_shooter_present": 25703,
+    "shots_reg_5v5": 39675,
+    "matchup_missing_from_shot_games": [
+      2026020001,
+      2026020002,
+      2026020003,
+      2026020004,
+      2026020005,
+      2026020006,
+      2026020007,
+      2026020008
+    ],
+    "matchup_only_games": [
+      2026020613,
+      2026020614
+    ],
+    "games_with_zero_all_six_groups_present": 284,
+    "games_with_any_all_six_groups_present": 322,
+    "shared_games_unblocked_count_equal": 353
+  },
+  "game_index": "data/shadow/daily-archive/weekly-user-inputs/2026-12-28/game-index.json",
+  "lookup": {
+    "shot_game_id": "short ID + 2026000000 = official 10-digit NHL ID",
+    "matchup_key": [
+      "game_id",
+      "event_id"
+    ],
+    "shot_key": [
+      "game_id",
+      "shotID"
+    ],
+    "join": "Do not equate event_id and shotID. Reconcile official PBP event, period, clock, team, player and shot location; only use matched evidence. No silently imputed unit exposures. Exclude incomplete shift rows for player/unit claims.",
+    "season_aggregate": "not suitable alone for game-by-game or historical pregame reconstructions; update based on official game IDs, avoid double counting.",
+    "daily_increment": "after each file-specific cutoff continue archive and live sourcing; use Game IDs, facts observed before prediction; weekly replacement adds new version, retains older versions."
+  }
+}
