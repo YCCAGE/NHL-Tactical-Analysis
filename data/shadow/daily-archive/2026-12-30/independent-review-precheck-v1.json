@@ -1,0 +1,261 @@
+{
+  "date_kst": "2026-12-30",
+  "type": "independent postgame precheck; for 19:00 archive and conditional correction only; no revised picks or production changes",
+  "version": "v1 RESET-SYM",
+  "pregame_report": "NHL_2026-12-30_V1_RESET.md",
+  "internal_lock_kst": "08:13:54",
+  "independent_library_saved_kst": "08:16:22",
+  "earliest_scheduled_start_kst": "09:00",
+  "eligible": 11,
+  "frozen": 11,
+  "hits": 2,
+  "hit_rate": 0.18181818181818182,
+  "top4_hits": 1,
+  "qualifies": false,
+  "correction_trigger": true,
+  "results": [
+    {
+      "rank": 1,
+      "game_id": 2026020630,
+      "pick": "CAR",
+      "away": "CAR",
+      "home": "PIT",
+      "regulation": [
+        7,
+        4
+      ],
+      "result": "CAR",
+      "hit": true,
+      "official_summary": "https://www.nhl.com/scores/htmlreports/20262027/GS020630.HTM"
+    },
+    {
+      "rank": 2,
+      "game_id": 2026020627,
+      "pick": "DAL",
+      "away": "DAL",
+      "home": "OTT",
+      "regulation": [
+        2,
+        5
+      ],
+      "result": "OTT",
+      "hit": false,
+      "official_summary": "https://www.nhl.com/scores/htmlreports/20262027/GS020627.HTM"
+    },
+    {
+      "rank": 3,
+      "game_id": 2026020636,
+      "pick": "ANA",
+      "away": "TOR",
+      "home": "ANA",
+      "regulation": [
+        5,
+        2
+      ],
+      "result": "TOR",
+      "hit": false,
+      "official_summary": "https://www.nhl.com/scores/htmlreports/20262027/GS020636.HTM"
+    },
+    {
+      "rank": 4,
+      "game_id": 2026020631,
+      "pick": "CHI",
+      "away": "VGK",
+      "home": "CHI",
+      "regulation": [
+        5,
+        2
+      ],
+      "result": "VGK",
+      "hit": false,
+      "official_summary": "https://www.nhl.com/scores/htmlreports/20262027/GS020631.HTM"
+    },
+    {
+      "rank": 5,
+      "game_id": 2026020635,
+      "pick": "PHI",
+      "away": "PHI",
+      "home": "SEA",
+      "regulation": [
+        1,
+        3
+      ],
+      "result": "SEA",
+      "hit": false,
+      "official_summary": "https://www.nhl.com/scores/htmlreports/20262027/GS020635.HTM"
+    },
+    {
+      "rank": 6,
+      "game_id": 2026020629,
+      "pick": "DET",
+      "away": "DET",
+      "home": "NYR",
+      "regulation": [
+        4,
+        5
+      ],
+      "result": "NYR",
+      "hit": false,
+      "official_summary": "https://www.nhl.com/scores/htmlreports/20262027/GS020629.HTM"
+    },
+    {
+      "rank": 7,
+      "game_id": 2026020634,
+      "pick": "UTA",
+      "away": "NJD",
+      "home": "UTA",
+      "regulation": [
+        2,
+        5
+      ],
+      "result": "UTA",
+      "hit": true,
+      "official_summary": "https://www.nhl.com/scores/htmlreports/20262027/GS020634.HTM"
+    },
+    {
+      "rank": 8,
+      "game_id": 2026020628,
+      "pick": "NSH",
+      "away": "NSH",
+      "home": "TBL",
+      "regulation": [
+        4,
+        4
+      ],
+      "result": "DRAW",
+      "hit": false,
+      "official_summary": "https://www.nhl.com/scores/htmlreports/20262027/GS020628.HTM",
+      "note": "NSH won shootout; 4-4 regulation, miss"
+    },
+    {
+      "rank": 9,
+      "game_id": 2026020626,
+      "pick": "DRAW",
+      "away": "CBJ",
+      "home": "MTL",
+      "regulation": [
+        4,
+        3
+      ],
+      "result": "CBJ",
+      "hit": false,
+      "official_summary": "https://www.nhl.com/scores/htmlreports/20262027/GS020626.HTM"
+    },
+    {
+      "rank": 10,
+      "game_id": 2026020632,
+      "pick": "SJS",
+      "away": "SJS",
+      "home": "CGY",
+      "regulation": [
+        1,
+        5
+      ],
+      "result": "CGY",
+      "hit": false,
+      "official_summary": "https://www.nhl.com/scores/htmlreports/20262027/GS020632.HTM"
+    },
+    {
+      "rank": 11,
+      "game_id": 2026020633,
+      "pick": "DRAW",
+      "away": "STL",
+      "home": "COL",
+      "regulation": [
+        3,
+        5
+      ],
+      "result": "COL",
+      "hit": false,
+      "official_summary": "https://www.nhl.com/scores/htmlreports/20262027/GS020633.HTM"
+    }
+  ],
+  "review_leads": [
+    {
+      "game_id": 2026020627,
+      "scope": "DAL five absent players removed; both replacement Johnston goals confirm a scoring route, not whole-unit adequacy. OTT Pinto-Burakovsky scoring route and PK were known. Test score-first OTT vs depleted Dallas, not only Dallas ahead / Ottawa behind aggregate; four OTT first-period goals incl PP, rush, slot, SH. Verify actual 11F/7D shifts, late lineup changes, cover against SH counters; do not infer all injury effects from final score.",
+      "sources": [
+        "https://www.nhl.com/news/dallas-stars-ottawa-senators-game-recap-december-29-2026",
+        "https://www.nhl.com/news/dallas-stars-ottawa-senators-game-preview-december-29-2026"
+      ]
+    },
+    {
+      "game_id": 2026020636,
+      "scope": "ANA case considered Matthews and unknown new coach, but TOR Cowan lower-unit transition scored twice. Compare all current lines' takeaway/rush pathways, special-team exchange and post-SH response; do not assert durable Gallant trend from debut."
+    },
+    {
+      "game_id": 2026020631,
+      "scope": "CHI Donato/Nazar creation succeeded, game was tied before VGK two SH goals on same CHI PP. Prematch reversal emphasized VGK PP when CHI shorthanded. Test both teams' PP entry/turnover/recovery coverage and PK counterattack using prior sample when available; not two-event tuning.",
+      "sources": [
+        "https://www.nhl.com/news/vegas-golden-knights-chicago-blackhawks-game-recap-december-29-2026"
+      ]
+    },
+    {
+      "game_id": 2026020635,
+      "scope": "SEA top-line case, rest, returning Vladar rebound control and new pairs were mentioned. SEA Eberle deflection and McCann PP, Grubauer breakaway/2-on-1 saves; distinguish deflection from rebound hypothesis and verify actual SEA scoring and PK/PP path vs PHI second line."
+    },
+    {
+      "game_id": 2026020629,
+      "scope": "NYR prior four-goal lead, Tarasov matchup, PP, DET travel and projected Cuylle-McLeod-Tarasenko were known. DET's lead metric and NYR chase metric do not answer NYR scores first; NYR led 5-1 incl two PP, DET nearly recovered. Check both initial lead states."
+    },
+    {
+      "game_id": 2026020628,
+      "scope": "Direct regulation 4-4 and draw as second branch noted before game. NSH leveled at 59:58, did not separate in regulation. TBL lower unit Mercuri/Sabourin/Viel scored three; evaluate current alternate scoring-unit evidence rather than infer absent star impact alone.",
+      "sources": [
+        "https://www.nhl.com/lightning/news/the-backcheck-lucas-mercuri-scott-sabourin-jeff-viel-line-scores-three-but-tampa-bay-lightning-fall-in-shootout-tuesday"
+      ]
+    },
+    {
+      "game_id": 2026020626,
+      "scope": "CBJ held lead throughout after scoring first; MTL narrowed margin three times. Recent draws and chasing are not evidence of sustained draw; compare actual equalizing route and rival next-goal response."
+    },
+    {
+      "game_id": 2026020632,
+      "scope": "Frozen report specified direction flip if projected Nurse-Kesselring / Orlov-Cagnoni rather than local pairings; verify actual starting/meaningful 5v5 shifts and pre-puck source timing before labeling missed update. SJS prior 5-0 with 1.64-2.05 5v5 xG was known. CGY Castagna SH, Coronato EV/PP, 4-0 before major penalty; evaluate two-way PP transition.",
+      "sources": [
+        "https://www.nhl.com/news/san-jose-sharks-calgary-flames-game-preview-december-29-2026",
+        "https://www.nhl.com/flames/news/flames-score-early-often-in-win-over-sharks"
+      ]
+    },
+    {
+      "game_id": 2026020633,
+      "scope": "STL restored tie three times; COL immediately or later retook leads incl Makar at 53:42, ENG separated final. Compare repeated re-lead and holding tie, not mere past draw frequency."
+    }
+  ],
+  "next_schedule": {
+    "basis": "NHL US ET times converted with winter EST UTC-5 to KST UTC+9; check official UTC and actual freeze again at execution",
+    "dates": [
+      {
+        "kst": "2026-12-31",
+        "total": 5,
+        "before_0800": 1,
+        "after_0800": 4,
+        "boundary_0800": 0
+      },
+      {
+        "kst": "2027-01-01",
+        "total": 8,
+        "before_0800": 5,
+        "after_0800": 2,
+        "boundary_0800": 1,
+        "boundary_fixture": "COL–UTA Winter Classic; Dec31 18:00 EST = Jan1 08:00 KST"
+      },
+      {
+        "kst": "2027-01-02",
+        "total": 5,
+        "before_0800": 4,
+        "after_0800": 0,
+        "boundary_0800": 1,
+        "boundary_fixture": "MIN–PIT; Jan1 18:00 EST = Jan2 08:00 KST"
+      }
+    ],
+    "rule": "08:00 boundary only if independently locked before actual first faceoff; early games remain archive-only; no cutoff change",
+    "sources": [
+      "https://www.nhl.com/schedule/2026-12-30",
+      "https://www.nhl.com/schedule/2026-12-31",
+      "https://www.nhl.com/events/nhl-winter-classic/",
+      "https://www.nhl.com/scores/2027-01-01"
+    ]
+  },
+  "review_scope": "Leads are hypotheses from prematch report and official recaps; verify full official event and shift evidence and source timing at archive/correction; don't treat result as retroactively available."
+}
