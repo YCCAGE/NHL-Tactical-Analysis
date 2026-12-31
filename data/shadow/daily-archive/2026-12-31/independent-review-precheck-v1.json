@@ -1,0 +1,117 @@
+{
+  "date_kst": "2026-12-31",
+  "version": "v1 COUNTER-FIRST",
+  "purpose": "Independent verified precheck for evening archive and Jan4 audit; no revised picks or production rules",
+  "work": "https://chatgpt.com/c/6b1115cd-7864-83e8-8885-8bf343b9371b?messageId=052b08ec-1467-58d3-a601-3afd29d4ce86",
+  "independent_library": {
+    "name": "NHL_2026-12-31_V1_RESET.md",
+    "created_utc": "2026-12-30T23:15:31.349006Z",
+    "modified_utc": "2026-12-30T23:15:31.349006Z"
+  },
+  "internal_freeze_kst": "08:12:59",
+  "earliest_scheduled_kst": "09:00",
+  "excluded": [
+    {
+      "id": 2026020637,
+      "fixture": "WSH@NYI",
+      "start": "06:00",
+      "reason": "pre-08 cutoff"
+    }
+  ],
+  "eligible": 4,
+  "frozen": 4,
+  "final_hits": 1,
+  "reference_hits": 2,
+  "changed": 4,
+  "qualifies": false,
+  "correction_trigger": false,
+  "trial_cumulative": {
+    "days": 2,
+    "hits": 3,
+    "eligible": 15,
+    "qualifying_days": 0
+  },
+  "rows": [
+    {
+      "rank": 1,
+      "id": 2026020638,
+      "away": "BUF",
+      "home": "FLA",
+      "reference": "FLA",
+      "final": "BUF",
+      "regulation": [
+        3,
+        3
+      ],
+      "result": "DRAW",
+      "weighted_home_draw_away": [
+        6,
+        -2,
+        5
+      ],
+      "review": "BUF established 3-1 but FLA restored 3-3 at P2 16:55; P3 scoreless. Frozen both S mixed, BUF prior #620 lead loss known. Verify reciprocal retention and tie survival independent of lateness; don't count SO winner.",
+      "source": "https://www.nhl.com/news/buffalo-sabres-florida-panthers-game-recap-december-30-2026"
+    },
+    {
+      "rank": 2,
+      "id": 2026020641,
+      "away": "TOR",
+      "home": "LAK",
+      "reference": "LAK",
+      "final": "TOR",
+      "regulation": [
+        2,
+        3
+      ],
+      "result": "LAK",
+      "weighted_home_draw_away": [
+        5,
+        -2,
+        4
+      ],
+      "review": "Toronto led 2-0 via Roslovic goalie puck handling and Tavares rebound, not predicted lower-unit route. LA restored then Armia re-led; frozen #625 Moore-Haula-Armia re-lead known. Test TOR actual response to LA re-level and next goal. Byfield illness actual, pre-puck availability timing unverified.",
+      "source": "https://www.nhl.com/news/toronto-maple-leafs-los-angeles-kings-game-recap-december-30-2026"
+    },
+    {
+      "rank": 3,
+      "id": 2026020639,
+      "away": "EDM",
+      "home": "BOS",
+      "reference": "EDM",
+      "final": "BOS",
+      "regulation": [
+        4,
+        1
+      ],
+      "result": "EDM",
+      "weighted_home_draw_away": [
+        2,
+        -7,
+        5
+      ],
+      "review": "Frozen EDM five straight first goals, four re-leads in seven post-tie cases; BOS 0W1D5L after conceding first. Alternative relied on two lower units vs changed pair but no convincing response to EDM first-goal/re-lead path. EDM Bouchard opened PP, Brazeau re-led PP 54s after BOS tied. Pre-game Bouchard availability check. Critically compare whether candidate actually passed reversal gate, not just different viable route.",
+      "source": "https://www.nhl.com/oilers/news/live-updates-oilers-at-bruins-12-30-26"
+    },
+    {
+      "rank": 4,
+      "id": 2026020640,
+      "away": "SEA",
+      "home": "VAN",
+      "reference": "SEA",
+      "final": "VAN",
+      "regulation": [
+        1,
+        3
+      ],
+      "result": "VAN",
+      "weighted_home_draw_away": [
+        -5,
+        -5,
+        9
+      ],
+      "review": "VAN opener 8s, net-front rebound 2-0, late rebound 3-1; SEA 0/3 PP. Home-first/separation path occurred. Credit final direction but don't equate outcome alone with validation of hypothesized named Rossi/Muller route.",
+      "source": "https://www.nhl.com/news/seattle-kraken-vancouver-canucks-game-recap-december-30-2026"
+    }
+  ],
+  "review_limit": "Actual outcome != proven mistake; verify full event/roster source timing. No production rewrite at 25%. Archive computes existing next-day adaptive weights from confirmed actual analytical defects only."
+}
